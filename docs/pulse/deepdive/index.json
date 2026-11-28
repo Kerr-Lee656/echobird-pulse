@@ -25666,5 +25666,50 @@
   "site_name": "TopHub",
   "published_at": null,
   "fetched_at": "2026-11-28T12:57:03.603931+00:00"
+ },
+ "3953d8b93f75": {
+  "id": "3953d8b93f75",
+  "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+  "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+  "source": "BBC News",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-11-28T21:43:04.888166+00:00"
+ },
+ "4d2b12edb5e9": {
+  "id": "4d2b12edb5e9",
+  "url": "https://www.36kr.com/p/4088907395070594",
+  "title": "奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了",
+  "source": "36氪 · 24小时热榜",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-11-28T21:43:14.791239+00:00"
+ },
+ "4bf144342eb1": {
+  "id": "4bf144342eb1",
+  "url": "https://www.cyzone.cn/article/855389.html",
+  "title": "马斯克公开认输 AI 模型之争，向员工承认「落后于对手」，警告浪费 GPU 者将被开除",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-11-28T21:43:24.557113+00:00"
+ },
+ "6319eb1ef1d6": {
+  "id": "6319eb1ef1d6",
+  "url": "https://news.mydrivers.com/1/1169/1169341.htm",
+  "title": "英伟达 B300 服务器国内报价飙升至 2300 万元，8 颗 GPU 堪比上海一套房",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-11-28T21:43:32.886180+00:00"
+ },
+ "699839fb3828": {
+  "id": "699839fb3828",
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "source": "Hacker News · 24h最热",
+  "site_name": "Zeli",
+  "published_at": "2026-11-28T11:57:04Z",
+  "fetched_at": "2026-11-28T21:44:44.001643+00:00"
  }
 }

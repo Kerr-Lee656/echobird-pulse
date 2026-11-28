@@ -1,0 +1,24 @@
+{
+ "id": "3953d8b93f75",
+ "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+ "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+ "source": "BBC News",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-11-28T21:43:04.888166+00:00",
+ "content": "OpenAI counter-sues Apple over alleged theft of trade secrets\n- Published\nChatGPT-maker OpenAI has counter-sued Apple, alleging that the iPhone maker stole trade secrets through a former employee.\nIn a federal lawsuit filed in July, Apple sued the artificial intelligence (AI) company and two of its employees who previously worked for Apple, claiming it had engaged in a \"pattern of theft\" of proprietary information.\nA countersuit, filed in California on Friday, alleged that Apple gained confidential information through the hiring of a former OpenAI employee and accuses it of discouraging hardware suppliers from working on future OpenAI devices.\nApple denied the counterclaims, describing them as \"a transparent attempt to distract from the substance\" of its own case.\nOpenAI is developing AI-enabled personal devices, which it claims in the countersuit could threaten to \"outcompete Apple on what Apple views as its own turf\".\nThe filing alleged Apple had gained confidential information by rehiring a former employee who had worked at OpenAI for six months.\nOpenAI accused the employee, who it said gained access to information on a new device and the company's roadmap for future physical products, of sending \"dozens of OpenAI documents\" to his personal phone numbers. It also said he presented OpenAI's plans to senior Apple staff \"at Apple's request\".\nOpenAI said: \"Given the timing, it now appears that stealing those documents may have been his reason for joining OpenAI in the first place.\"\nThe counterclaim also alleged Apple encourages employees to mix work files with their personal iCloud (Apple's cloud storage service) accounts so it could later accuse those who leave to work for competitors of theft.\nA spokesperson for Apple said: \"This case is about OpenAI employees deliberately stealing, accessing, and using Apple's secret and confidential information regarding our unreleased technologies, processes, and products - not about inadvertent retention of Apple information.\"\nIn its own lawsuit, the tech giant alleged that at least two long-time Apple workers who left the company to join OpenAI took part in a \"pattern of theft\" by emailing themselves internal Apple information.\nApple also accused the AI firm of undertaking a \"strategy to extract Apple's confidential information\".\nA spokesperson for OpenAI previously denied the claims, telling the BBC: \"We have no interest in other companies' trade secrets.\"\nAlong with OpenAI, and two former Apple employees, Apple is also suing io Products, the design startup founded by Sir Jony Ive, a long-time Apple executive who designed the iMac, iPod, iPhone and iPad.\nOpenAI acquired the company last year in a $6.5bn (£4.7bn) deal.\nRelated topics\n  - Published10 July\n  - Published25 August 2025\n  - Published16 November",
+ "report": {
+  "summary": "OpenAI反诉苹果窃取商业机密",
+  "background": "苹果7月起诉OpenAI及两名前苹果员工，指其系统性窃取未发布技术信息，并将Jony Ive创办的io Products列为被告；OpenAI否认相关指控。如今OpenAI在加州联邦法院反诉，称苹果通过重新聘用前OpenAI员工获取其AI硬件路线图，并施压供应商。双方围绕AI个人设备与人才流动的竞争明显升温。",
+  "key_points": [
+   "OpenAI称一名前员工在OpenAI工作六个月，接触新设备和未来硬件路线图，把数十份文件发到个人手机，后返苹果并向高管展示计划。",
+   "OpenAI反诉苹果诱导员工混用工作文件与个人iCloud，以便离职去竞争对手时反指窃密。",
+   "OpenAI还指苹果施压硬件供应商，阻止其参与OpenAI未来设备，涉及AI个人硬件入口竞争。",
+   "苹果否认反诉，称案件核心是OpenAI员工故意窃取、访问和使用未发布技术机密，而非无意保留。",
+   "案件还牵涉Jony Ive创办的io Products，OpenAI去年以65亿美元收购，苹果将其一并起诉。"
+  ],
+  "impact": "对行业而言，AI硬件成为巨头新战场，人才流动与商业秘密诉讼将更频繁；对开发者而言，跳槽、文件管理和知识产权合规风险上升，工作与个人云账户混用可能成为证据；对普通用户而言，短期产品不受直接影响，但可能延缓AI个人设备上市，并加剧苹果与OpenAI生态合作的不确定性。",
+  "tools": "想跟进可关注CourtListener/PACER查阅诉讼文书，或追踪BBC、Reuters科技频道；企业侧可了解Microsoft Purview、Google Workspace DLP等数据防泄漏工具，开源可看Nextcloud权限审计与OpenDLP类项目。"
+ },
+ "lang": "zh"
+}
