@@ -1,0 +1,24 @@
+{
+ "id": "cc92f106f1dd",
+ "url": "https://mashable.com/tech/openai-countersues-apple-alleging-unfair-competition-and-theft-of-intellectual",
+ "title": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property",
+ "source": "Mashable",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-11-29T13:18:12.116709+00:00",
+ "content": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property\nThis past summer, Apple — one of the world's most valuable companies — took legal action against OpenAI, alleging that the frontier AI lab obtained \"confidential information to help build its own consumer hardware.\"\nBut before that case goes to trial in mid-2027, OpenAI hit back with a lawsuit of its own, alleging that the Cupertino-based tech giant has been \"stealing its trade secrets and blocking its access to hardware suppliers,\" according to reporting by the Financial Times. OpenAI even went a step further, alleging that Apple engaged in restrictive employment practices.\nIn the complaint issued after the court filing, OpenAI alleges that \"Apple set quite a trap for employees. Bright young minds thought they would work in Cupertino. Instead they were joining Hotel California: you can check out any time you like, but you can never leave.\"\nYou May Also Like\nApple AirPods Pro 3 Noise Cancelling Heart Rate Wireless Earbuds — $149.00 (List Price $249.00)\nApple iPad 11\" 128GB Wi-Fi Retina Tablet (Silver, 2025 Release) — $379.00 (List Price $449.00)\nApple Watch Series 12 (GPS, 42mm, S/M Sand Sport Band) — $299.00 (List Price $399.00)\nSamsung Galaxy Tab A11+ 128GB Wi-Fi 11\" Tablet (Gray) — $199.99 (List Price $299.99)\nRing 2K Battery Doorbell (2026 Release, Speckled Gray) — $38.99 (List Price $99.99)\nBlink Outdoor 4 1080p 3-Camera Kit With Sync Module Core + Doorbell — $65.99 (List Price $259.98)\nAmazon Fire TV Stick 4K Plus Streaming Player With Remote (2025 Model) — $29.99 (List Price $69.99)\nLogitech G Pro X2 Superstrike Haptics Wireless Gaming Mouse (Black/White) — $149.99 (List Price $179.99)\nAmazon Alexa Tablet 12 Pro 128GB Nanomatte Tablet (2026 Release, Graphite) — $399.99 (List Price $549.99)\nApple iPad Mini A20 Pro Chip 128GB Tablet (2026 Release, Midnight) — $599.00 (List Price $699.00)\nAside from the song lyric reference, this is standard legal saber-rattling. Apple accuses OpenAI of poaching its employees and illegally using their insider information, so, naturally, OpenAI counters that Apple's employee restrictions are overly broad, amounting to a \"trap\" worthy of judicial scrutiny.\nApple said as much in its statement about the lawsuit, as quoted by FT: \"OpenAI’s counterclaims are a transparent attempt to distract from the substance of Apple’s lawsuit, in which OpenAI has already been ordered to stop using Apple’s confidential information.\"\nWith the trial more than six months away, we'll have a long time to wait to see whose lawyers prevail, but critics and fans of artificial intelligence alike should pay close attention to the lawsuit, since Apple has the legal and financial muscle to put a serious dent in OpenAI's race for AI supremacy.\nTopics Apple Artificial Intelligence OpenAI",
+ "report": {
+  "summary": "OpenAI反诉苹果窃取商业秘密、封锁硬件供应链",
+  "background": "2025年夏天，苹果起诉OpenAI，指控其获取“机密信息以帮助打造自有消费硬件”，案件预计2027年中开庭。OpenAI随即反诉，称苹果窃取商业秘密、阻挠其接触硬件供应商，并批评苹果用宽泛的竞业与离职限制“困住”员工，还引用《Hotel California》歌词讽刺。苹果回应称反诉是“转移视线的透明尝试”，并强调法院已命令OpenAI停止使用其机密信息。这场官司标志着AI实验室与传统硬件巨头在人才、供应链和终端入口上的正面碰撞。",
+  "key_points": [
+   "法律战升级：苹果先以“挖人窃密”起诉OpenAI，OpenAI反手指控苹果垄断供应链、窃取商业秘密，双方各执一词，正式开庭要等到2027年中。",
+   "“加州旅馆”式雇佣指控：OpenAI称苹果用宽泛的竞业与离职限制困住员工，让年轻人才“能进不能出”，这是硅谷人才争夺战法律化的典型案例。",
+   "真正的焦点是硬件入口：纠纷围绕OpenAI自研消费级AI硬件展开，苹果试图阻止其借助前员工经验快速切入，反映AI公司正从软件走向终端设备。",
+   "供应链封锁指控涉及反垄断：OpenAI称苹果向零部件供应商施压、限制其采购，若指控成立，将触及科技巨头以规模优势排挤新进入者的老问题。",
+   "苹果拥有压倒性资源优势：凭借雄厚现金储备和顶级律师团队，苹果即使最终不赢，也能用漫长诉讼拖慢OpenAI的产品节奏与市场叙事。"
+  ],
+  "impact": "对AI行业而言，这意味着竞争从模型能力延伸到硬件、人才和供应链，初创公司面对巨头“生态护城河”的成本被显著抬高。对开发者来说，若OpenAI硬件计划被拖慢，围绕其平台的软硬件生态和接口预期都会变得不确定，押注需更谨慎。对普通用户而言，短期看不到产品变化，但AI助手的入口之争将决定未来手机、耳机、眼镜等设备由谁定义，选择权和隐私条款都受此影响。",
+  "tools": "想跟进可关注CourtListener/RECAP查阅美国法院文书原文，追踪双方官方声明与金融时报、The Verge等报道；硬件侧可留意iFixit拆解、TechInsights供应链分析，以及Jetson、ESP32、Raspberry Pi等开源硬件平台，观察AI终端原型走向。"
+ },
+ "lang": "zh"
+}
