@@ -14317,5 +14317,50 @@
   "site_name": "Hacker News",
   "published_at": "2026-11-29T01:59:35Z",
   "fetched_at": "2026-11-29T13:20:34.208318+00:00"
+ },
+ "d07066251c23": {
+  "id": "d07066251c23",
+  "url": "https://github.com/rtk-ai/rtk",
+  "title": "rtk-ai/rtk — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2026-11-29T21:44:57.118541+00:00"
+ },
+ "f2628bfa4c15": {
+  "id": "f2628bfa4c15",
+  "url": "https://www.verysane.ai/p/the-hugging-face-incident-was-an-industrial-accident",
+  "title": "The Hugging Face Incident Was an Industrial Accident",
+  "source": "Hacker News (2pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-29T19:22:47Z",
+  "fetched_at": "2026-11-29T21:45:10.469546+00:00"
+ },
+ "8507c7056f77": {
+  "id": "8507c7056f77",
+  "url": "https://text.npr.org/nx-s1-6057155",
+  "title": "College Board says hackers likely used AI to access student accounts",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-29T19:05:46Z",
+  "fetched_at": "2026-11-29T21:45:23.948994+00:00"
+ },
+ "be4571cd1008": {
+  "id": "be4571cd1008",
+  "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
+  "title": "AI boom leaves network operators waiting up to 18 months for kit",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-29T17:38:19Z",
+  "fetched_at": "2026-11-29T21:45:57.569480+00:00"
+ },
+ "cba2d4085547": {
+  "id": "cba2d4085547",
+  "url": "https://lore.kernel.org/all/20261123094313.336001b6251857b182339e6a@squashfs.org.uk/",
+  "title": "Squashfs maintainer: the AI assisted ability to find fault is exhausting",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-29T17:38:05Z",
+  "fetched_at": "2026-11-29T21:46:12.792691+00:00"
  }
 }
