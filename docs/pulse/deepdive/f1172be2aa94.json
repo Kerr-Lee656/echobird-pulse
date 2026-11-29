@@ -1,0 +1,25 @@
+{
+ "id": "f1172be2aa94",
+ "url": "https://thenextweb.com/news/nvidias-chip-financing-cant-sustain-the-ai-boom-alone-lbs-professor-says",
+ "title": "Nvidia’s chip financing can’t sustain the AI boom alone, LBS professor says",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-11-29T03:02:56.628880+00:00",
+ "content": "Nvidia’s deals to finance demand for its own chips can get data centres built, but only steady customer spending can justify the next ones. That is the argument of Michael Jacobides, a professor at London Business School, in a Fortune commentary published on Saturday.\nThe piece follows Jensen Huang’s return as Nvidia’s chief executive on 23 November, 11 days after he resigned. Shares in cloud providers CoreWeave and Nebius, both backed by Nvidia, rose by more than a fifth on the news, Jacobides wrote.\nHe pointed to CoreWeave as an example of how Nvidia supports its customers. CoreWeave’s quarterly filing shows it made $207m in operating profit in the three months to September, but paid $846m in net interest. Nvidia is a shareholder and has agreed to buy some computing capacity CoreWeave cannot sell.\nNvidia has also agreed to provide up to $105bn in guarantees for an Ohio data centre campus leased to OpenAI.\nJacobides said there is a good reason for this kind of support. It gets companies to invest together and makes Nvidia harder to replace. But repeat business must cover the cost of equipment, electricity and financing, he argued.\nThat depends on who keeps the gains from AI. Jacobides cited research in which a consultancy executive said market research jobs now sell for a fifth of their old price or less. When all rivals can make the same savings, they tend to pass them on to customers, and margins shrink.\nHe also cited an estimate from the BCG Henderson Institute that the planned buildout would need about $2.6tn a year in AI spending by 2030, excluding China. Jacobides is an academic adviser to the institute, which Fortune discloses.\nThe real test will come when computing contracts are renewed, he wrote. Investors should watch how much customers buy, for how long and at what price.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "LBS教授：英伟达式芯片融资能建起机房，却难以独自支撑AI繁荣",
+  "background": "英伟达已不只是芯片供应商，还成为客户的融资方：它入股CoreWeave、Nebius，承诺买下CoreWeave卖不掉的算力，并为俄亥俄州一座租给OpenAI的数据中心提供最高1050亿美元担保。这种“供应商融资”能迅速把需求提前释放，也让AI资本开支与单一公司的信用深度绑定。随着数据中心杠杆和折旧压力上升，市场开始追问：AI省下的钱会不会被竞争迅速传导给客户，从而压缩算力产业链的利润空间。",
+  "key_points": [
+   "融资解决的是“谁来先买单”，但不能解决“谁来持续买单”：建起数据中心之后，下一批必须靠客户真金白银的复购来支撑。",
+   "CoreWeave的财报是关键样本：单季经营利润2.07亿美元，净利息支出却高达8.46亿美元，杠杆成本远超主业赚钱能力。",
+   "1050亿美元担保把英伟达的资产负债表与OpenAI的长租约绑在一起，风险由客户一侧部分转移到供应商自身。",
+   "生产率红利可能被竞争抵消：文中引用调研称市场研究类岗位报价跌至原价五分之一，客户会把节省让给买家，毛利被压薄。",
+   "BCG测算2030年前（不含中国）每年需约2.6万亿美元AI支出；真正的检验点是算力合同续签时的采购量、期限和价格。",
+   "黄仁勋回归的消息一度推动英伟达系云厂商CoreWeave、Nebius股价涨超两成，说明市场情绪仍高度依赖单一人物与叙事。"
+  ],
+  "impact": "对AI行业，这意味着从“拼投资”转向“拼回报”，融资驱动的算力扩张会先于需求见顶，估值分化加剧。对开发者，短期算力供给充足、价格竞争激烈，但中长期可能因整合而集中到少数平台，迁移成本上升。对普通用户，AI服务价格战仍会持续，但若上游利润被压缩到无法覆盖资本成本，免费或低价补贴难以长期维持，续约季将是关键观察窗口。",
+  "tools": "想跟进可关注：CoreWeave、Nebius的季度财报（经营利润与利息支出对比）、SemiAnalysis等算力市场分析；工程侧可用vLLM、SGLang等开源推理框架压低单位token成本，用LiteLLM做多供应商路由以避免被单一算力商锁定。"
+ },
+ "lang": "zh"
+}

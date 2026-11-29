@@ -1,0 +1,24 @@
+{
+ "id": "7c875fdd7738",
+ "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+ "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-11-29T03:02:15.650074+00:00",
+ "content": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.\nAccording to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI’s access to talented engineers.”\nThe suit also accuses Apple of stealing OpenAI’s trade secrets.\nApple told the Financial Times that the countersuit is “a transparent attempt to distract from the substance of Apple’s lawsuit, in which OpenAI has already been ordered to stop using Apple’s confidential information.”\nApple previously alleged that OpenAI leaders, including Chief Hardware Officer Tang Tan, asked candidates to bring Apple hardware components to their job interviews and coached them on how to evade security procedures. OpenAI responded that it has “no interest in other companies’ trade secrets.”\nThe dueling lawsuits mark a dramatic souring of the relationship between two companies that in 2024 partnered to integrate OpenAI’s ChatGPT with Apple’s Siri.",
+ "report": {
+  "summary": "OpenAI反诉苹果施压供应商并窃取商业秘密",
+  "background": "苹果今夏起诉OpenAI，指其窃取商业机密，并称OpenAI高管在招聘中索取苹果硬件组件、教员工规避安全流程。OpenAI否认后如今反诉，称苹果非法施压供应商不与OpenAI合作，并以广泛雇佣限制阻碍其招募工程师，同时指控苹果窃取其商业机密。两家公司曾在2024年合作将ChatGPT整合进Siri，如今关系急剧恶化。",
+  "key_points": [
+   "OpenAI反诉核心是指控苹果非法施压供应商不得与OpenAI合作，并用广泛雇佣限制削弱其人才招募。",
+   "OpenAI同时指控苹果窃取其商业机密，使纠纷从苹果单方起诉升级为双方互诉。",
+   "苹果回应称反诉是转移视线，并强调法院已命令OpenAI停止使用苹果机密信息。",
+   "案件源头是苹果今夏起诉OpenAI，称其招聘中索取苹果硬件组件并教唆规避安全流程。",
+   "两家公司2024年才在Siri整合ChatGPT上合作，如今诉讼显示合作关系明显破裂。"
+  ],
+  "impact": "对AI行业而言，硬件入场、供应商关系和人才流动正成为大厂竞争的法律战场，供应链施压与雇佣限制可能受到更严格审视。对开发者而言，平台集成和供应商合作的不确定性上升，需关注合规与合同风险。对普通用户而言，Siri与ChatGPT整合及OpenAI硬件计划可能受诉讼拖累，产品上线节奏和功能体验存在变数。",
+  "tools": "若跟进诉讼，可用CourtListener/RECAP检索美国法院文书，用Bloomberg Law等跟踪进展；技术侧可关注OpenAI硬件生态传闻、Apple Intelligence与Siri集成更新。"
+ },
+ "lang": "zh"
+}

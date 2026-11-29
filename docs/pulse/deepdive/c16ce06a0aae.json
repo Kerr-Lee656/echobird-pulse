@@ -1,0 +1,24 @@
+{
+ "id": "c16ce06a0aae",
+ "url": "https://www.businessinsider.com/us-army-ai-data-centers-military-bases-fort-bragg-2026-11",
+ "title": "The US Army is looking to turn its military bases into sites for AI data centers",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-11-29T03:02:24.561336+00:00",
+ "content": "The US Army has spied a potentially lucrative opportunity: AI data centers.\nThe Department of the Army announced earlier this month it is seeking competitive proposals from public, nonprofit, and private entities that want to develop data centers and power generation facilities on its land.\nThe Army said the long-term lease agreements were available at several military installations, including Fort Bragg, Fort Rucker, and Blue Grass Army Depot.\nThe Army said it prefers \"integrated power generation facility and commercial data center\" projects, but entities can choose to \"propose power generation only.\"\n\"Proposals for a data center-only will not be considered,\" the department said.\nThe request for proposals comes after the US Army announced in March it reached a \"conditional agreement\" with two companies to build and operate hyperscale data centers at the US military installations.\nThe Army selected global investment firm Carlyle for a project at Fort Bliss in Texas and CyrusOne for a project at Dugway Proving Ground in Utah. CyrusOne is a company held by funds managed by BlackRock and KKR, the Army said.\nDespite broad support from the Trump administration, developers and tech companies are struggling to build out America's AI infrastructure. Supporters have said data centers could boost local economies, create jobs, and cement the country's lead in the global AI race.\nThat, however, has been a tough sell for many Americans, who don't want the often massive facilities near their homes. Residents across the US have protested data center developments, sometimes leading to project cancellations.\nSome lawmakers have implemented pauses or outright bans on data centers. Earlier this month, Virginia's Loudoun County — home to America's \"Data Center Alley\" — paused legislative data center applications for a year.",
+ "report": {
+  "summary": "美国陆军开放军事基地土地，招标建设配套发电的AI数据中心。",
+  "background": "AI算力需求爆发，美国数据中心建设却卡在选址、电力与社区反对上：全美多地居民抗议大型数据中心，弗吉尼亚Loudoun County（“数据中心一条街”）甚至暂停审批一年。特朗普政府力推AI基建，科技公司却难落地。陆军手里有大量土地和电力资源，今年3月已与Carlyle（德州Fort Bliss）、CyrusOne（犹他州Dugway）达成有条件协议，此次把招标范围扩大到更多基地，等于把军事用地变成AI基建的“避风港”。",
+  "key_points": [
+   "陆军向公共、非营利和私营实体开放长期租约，首批包括Fort Bragg、Fort Rucker和Blue Grass Army Depot等军事基地。",
+   "招标硬性要求“发电设施+商业数据中心”打包，纯数据中心提案不予受理，只建电厂也可以，说明电力是准入门槛。",
+   "今年3月已有先例：Carlyle在Fort Bliss、CyrusOne在Dugway Proving Ground分别推进超大规模数据中心项目。",
+   "军事基地能绕开民间“邻避”阻力，但把AI基建与国防土地绑定，也带来监管和公众知情权的新问题。",
+   "官方叙事是带动地方经济、创造就业、巩固美国AI领先地位，但能否说服周边社区仍是未知数。"
+  ],
+  "impact": "对AI行业，这开辟了“土地+电力”捆绑的新选址范式，缓解算力扩张的电力瓶颈；对开发者，长期算力供给预期改善，但项目方需自带发电能力，门槛显著抬高；对普通用户，AI服务成本可能下降，但军事用地商业化、地方电价与环境负担等争议会持续发酵，数据中心选址的政治化也将加剧。",
+  "tools": "想跟进可关注sam.gov上的陆军招标公告，以及CyrusOne、Carlyle的公开项目信息；技术侧可用OpenDC做数据中心能耗仿真、Electricity Maps查电网碳强度、Cloud Carbon Footprint估算算力碳排。"
+ },
+ "lang": "zh"
+}
