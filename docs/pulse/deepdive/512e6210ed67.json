@@ -1,0 +1,24 @@
+{
+ "id": "512e6210ed67",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+ "title": "Jensen Huang scheduled to testify before Congress this week",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-11-30T15:17:05.650896+00:00",
+ "content": "Nvidia’s on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.\nJensen Huang scheduled to testify before Congress this week\nHuang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday\nOn Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company’s sale of chips to intermediaries who may have been smuggling them to China. On Thursday, Huang will then have to face the Senate Banking Committee in a public hearing.\nLawmakers on either side of the aisle are unlikely to let the issue drop after this week. House Democrats and Senate Minority Leader Chuck Schumer have made it clear that they’re not inclined to let Jensen Huang off the hook. But even Republicans have expressed skepticism about Huang’s return as Nvidia CEO and President Trump’s alleged pressure campaign to have him reinstated.",
+ "report": {
+  "summary": "黄仁勋本周赴国会作证，涉对华芯片与政治压力。",
+  "background": "英伟达CEO黄仁勋本周将在美国国会作证：周二先接受众议院情报、外交等三个委员会闭门质询，周三总法律顾问Tim Teter出席众议院部分委员会闭门会，周四再赴参议院银行委员会公开听证。议员关注他与疑似中国间谍Alice Huang的关系，以及芯片经中间商可能流向中国的问题；其回归CEO及特朗普施压传闻也引发两党质疑。",
+  "key_points": [
+   "周二众议院三个委员会闭门质询黄仁勋，情报与外交委员会参与，重点问其与疑似中国间谍Alice Huang的关系。",
+   "周三英伟达总法律顾问Tim Teter将出席众议院部分委员会闭门会，公司芯片销售与合规流程预计受追问。",
+   "周四黄仁勋将在参议院银行委员会公开作证，芯片经中间商流向中国是核心议题之一。",
+   "两党均未打算轻易放过：民主党、舒默施压，共和党也质疑其回归CEO及特朗普 alleged 施压。",
+   "事件把英伟达对华出口合规、供应链透明度和高管政治风险同时推到台前。"
+  ],
+  "impact": "对AI行业，英伟达对华销售与出口管制不确定性上升，可能扰动GPU供应和政策预期；开发者需关注云GPU价格、配额与合规限制；普通用户可能间接受AI产品成本和可用性波动影响。听证还可能加剧中美科技脱钩叙事，并强化国会对企业芯片流向的审查。",
+  "tools": "可关注出口管制合规筛查工具（如OpenSanctions）、供应链溯源与芯片流向审计平台，以及企业合规培训和举报系统；开发者可跟踪美国BIS出口管制更新与英伟达财报披露。"
+ },
+ "lang": "zh"
+}

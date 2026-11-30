@@ -1,0 +1,24 @@
+{
+ "id": "5f1b9ac5a834",
+ "url": "https://www.aibase.com/news/32586",
+ "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-11-30T05:01:24.936Z",
+ "fetched_at": "2026-11-30T15:18:20.703408+00:00",
+ "content": "As of November 30, 2026, OpenAI's ChatGPT has officially reached its fourth anniversary since launch. According to official disclosures, as of October 5, 2026, its weekly active users had reached 1.2 billion; meanwhile, Anthropic's Claude and its coding tool Claude Code are accelerating their catch-up through rapid growth and high enterprise penetration, pushing the global generative AI market into a new phase of head-to-head competition between a consumer giant and an enterprise dark horse.\nSince its launch as a research preview on November 30, 2022, ChatGPT has built a massive consumer user moat. Data from Sensor Tower and Similarweb show that in May 2026, the ChatGPT app's global monthly active users surpassed 1 billion and 1.12 billion, respectively.",
+ "report": {
+  "summary": "ChatGPT 周活跃用户达 12 亿，Claude Code 企业渗透率 58%",
+  "background": "2022 年 11 月 30 日，ChatGPT 以“研究预览”形态上线，意外引爆全球生成式 AI 浪潮。四年间，它从聊天机器人演化为超级入口：Sensor Tower 与 Similarweb 数据显示，2026 年 5 月其移动端月活已分别突破 10 亿与 11.2 亿。与此同时，消费端的增长红利逐渐见顶，企业市场成为新战场。Anthropic 借助 Claude 与编码工具 Claude Code 切入软件开发这一高频付费场景，形成“消费级巨头与专注企业市场的领先者”的对峙格局。",
+  "key_points": [
+   "用户体量：截至 2026 年 10 月 5 日，ChatGPT 周活跃用户达 12 亿；同年 5 月，移动端月活已突破 10 亿，四年建成难以复制的消费级护城河。",
+   "企业侧突击：Claude Code 企业渗透率升至 58%，说明编程是当前 AI 商业化最快的入口，Anthropic 以开发者工作流切入公司内部流程。",
+   "竞争逻辑分化：消费端比拼规模与使用习惯，企业端比拼集成深度与替换成本，两套衡量标准开始分离。",
+   "增长引擎不同：ChatGPT 依靠 C 端口碑与生态分发扩张，Claude 依靠企业付费与高频工作场景形成留存与复购。",
+   "数据需交叉验证：不同第三方机构对 MAU（月活跃用户）的统计存在近 10% 的差异，说明评估市场规模需多源比对。"
+  ],
+  "impact": "对 AI 行业而言，编码场景被验证为企业付费的最快通道，竞争焦点从模型参数转向工作流集成与代理执行能力；对开发者而言，多用工具并行将成常态，需同时掌握通用助手与能自主执行任务的编码代理；对普通用户而言，AI 助手能力更强，但订阅分层与配额限制加剧，实际体验取决于使用场景和预算。",
+  "tools": "想跟进可关注 Claude Code、OpenAI Codex 系列、Cursor、GitHub Copilot、Aider、Cline、Continue 等编码代理工具，并留意 MCP 等工具协议生态与各厂商企业版的落地节奏。"
+ },
+ "lang": "zh"
+}

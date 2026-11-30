@@ -1,0 +1,25 @@
+{
+ "id": "736bcfb92a8c",
+ "url": "https://arxiv.org/abs/2611.33896",
+ "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+ "source": "Hacker News · 24h最热",
+ "site_name": "Zeli",
+ "published_at": "2026-11-30T01:08:47Z",
+ "fetched_at": "2026-11-30T15:18:29.863857+00:00",
+ "content": "Computer Science > Machine Learning\n  [Submitted on 25 Nov 2026]\nTitle:Looped Models are Fast Multi-Token Predictors\nView PDF HTML (experimental)\n            Abstract:Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-speculative decoding, taking shallow loops as fast drafters and deep loops as verifiers, which is effective since drafting still uses full parameters. In this paper, we show that shallow loops can be also predictive of several future tokens and leverage this to drastically accelerate the inference of looped language models. To that end, we present Floodgates, a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. Across seven models, five benchmarks, a range of batch sizes, and both greedy and sampled decoding, Floodgates is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. Through analysis, we show that this speedup is enabled by all-depth training of looped models, with the shallow drafter's ability to leverage full-depth computation by conditioning on deep prefix cache evaluated during verification.\n    \nSubmission history\nFrom: Ayhan Suleymanzade [view email]\n[v1] Wed, 25 Nov 2026 07:16:56 UTC (2,821 KB)\nAdditional Features\nReferences & Citations\n    \n    Loading...\nBibliographic and Citation Tools\n            Bibliographic Explorer (What is the Explorer?)\n          \n            Connected Papers (What is Connected Papers?)\n          \n            Litmaps (What is Litmaps?)\n          \n            scite Smart Citations (What are Smart Citations?)\n          \nCode, Data and Media Associated with this Article\n            alphaXiv (What is alphaXiv?)\n          \n            CatalyzeX Code Finder for Papers (What is CatalyzeX?)\n          \n            DagsHub (What is DagsHub?)\n          \n            Gotit.pub (What is GotitPub?)\n          \n            Hugging Face (What is Huggingface?)\n          \n            ScienceCast (What is ScienceCast?)\n          \nDemos\nRecommenders and Search Tools\n              Influence Flower (What are Influence Flowers?)\n            \n              CORE Recommender (What is CORE?)\n            \n              IArxiv Recommender\n              (What is IArxiv?)\n            \narXivLabs: experimental projects with community collaborators\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+ "report": {
+  "summary": "循环语言模型借自投机解码实现最高7.5倍无损加速",
+  "background": "大模型推理的主要瓶颈在于逐词串行生成，且解码阶段显存带宽受限，算力并非主要矛盾。「投机解码」因此成为主流思路：用小而快的草稿模型先猜若干词，再由大模型一次性并行校验，从而在不改变输出分布的前提下提速，EAGLE、Medusa、Lookahead Decoding 都属于这一类。而「循环模型」（looped/recurrent-depth transformer，如 Universal Transformer 一脉）把同一组参数反复迭代多轮，用循环次数控制计算量。此前已有工作用「浅循环当草稿、深循环当验证」做自投机解码，但草稿阶段仍未跳出一个词的限制。本文进一步发现，浅层循环不仅能猜下一个词，还能同时预测未来多个词，于是提出 Floodgates。",
+  "key_points": [
+   "Floodgates 在输入末尾追加一整块「掩码占位符」，让模型一次性并行猜出后续多个词，而不是一次只猜一个。",
+   "它只用一个低秩适配（LoRA）微调过的浅层循环来当草稿器，因此额外训练成本极小，也无需另训独立小模型。",
+   "关键在于草稿器能复用验证阶段已经算好的深层前缀缓存，相当于「深度计算免费搭车」，使浅层预测依然准确。",
+   "在 7 个模型、5 个基准、多种批大小、贪心与采样解码下，多数场景都是最快的无损解码方案，最高提速 7.5 倍。",
+   "作者指出这种加速源于循环模型的「全深度训练」特性：每个循环层在训练时都见过完整深度的表征，浅层才会具备多词预测能力。",
+   "「无损」意味着输出与原始模型逐词一致，属于纯工程加速，不牺牲质量，可直接替换现有推理流程。"
+  ],
+  "impact": "对 AI 行业而言，这是一条不靠堆算力、也不损失质量的提效路径，尤其利好循环深度这类新兴架构，可能影响未来模型设计与推理栈的选型；对开发者，多词并行草稿加一次性校验的范式可迁移到现有投机解码框架，7.5 倍意味着同等 GPU 上的吞吐与成本结构显著改善；对普通用户，最直接感受是长文本生成、代码补全、实时对话的响应更快，且在服务端成本下降后，高吞吐场景的定价与可用性也可能随之改善。",
+  "tools": "想跟进可关注：PEFT/LoRA 用于轻量草稿适配；EAGLE、Medusa、Lookahead Decoding 等开源投机解码实现做对照；vLLM、SGLang 等推理框架观察其是否集成本方法；Hugging Face Transformers 与 alphaXiv、Connected Papers 用于复现与追踪后续引用。"
+ },
+ "lang": "zh"
+}

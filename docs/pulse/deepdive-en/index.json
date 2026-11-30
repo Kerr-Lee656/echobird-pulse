@@ -14398,5 +14398,77 @@
   "site_name": "Hacker News",
   "published_at": "2026-11-29T22:10:01Z",
   "fetched_at": "2026-11-30T03:26:06.859161+00:00"
+ },
+ "b4044ef81a9e": {
+  "id": "b4044ef81a9e",
+  "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "source": "The Verge",
+  "site_name": "The Verge",
+  "published_at": "2026-11-30T15:15:41.000Z",
+  "fetched_at": "2026-11-30T15:19:11.098401+00:00"
+ },
+ "d8ce1ccdf4ac": {
+  "id": "d8ce1ccdf4ac",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "source": "Hugging Face",
+  "site_name": "Hugging Face",
+  "published_at": "2026-11-30T15:10:01.000Z",
+  "fetched_at": "2026-11-30T15:19:44.050552+00:00"
+ },
+ "a5b261eb143a": {
+  "id": "a5b261eb143a",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "title": "Google adds opt-out from training AI models on your Search and Maps activity",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-30T15:04:28Z",
+  "fetched_at": "2026-11-30T15:19:58.880711+00:00"
+ },
+ "d56ac25a4749": {
+  "id": "d56ac25a4749",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+  "source": "The Verge",
+  "site_name": "The Verge",
+  "published_at": "2026-11-30T15:03:11.000Z",
+  "fetched_at": "2026-11-30T15:20:14.792149+00:00"
+ },
+ "4c348f00339e": {
+  "id": "4c348f00339e",
+  "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+  "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+  "source": "Hacker News (4pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-30T14:56:10Z",
+  "fetched_at": "2026-11-30T15:20:24.900802+00:00"
+ },
+ "4ede72acc03d": {
+  "id": "4ede72acc03d",
+  "url": "https://www.bbc.co.uk/news/live/cwy805dlpej8t",
+  "title": "Cyber attack on DWP likely carried out using 'AI tools'",
+  "source": "Hacker News (5pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-30T14:50:40Z",
+  "fetched_at": "2026-11-30T15:20:37.642472+00:00"
+ },
+ "78faadf02022": {
+  "id": "78faadf02022",
+  "url": "https://bsky.app/profile/nadim.computer/post/3n3jrvxsn422c",
+  "title": "Anthropic's Forthcoming Cryptanalytic Result",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-11-30T14:31:24Z",
+  "fetched_at": "2026-11-30T15:21:07.198625+00:00"
+ },
+ "47b335b0ec6b": {
+  "id": "47b335b0ec6b",
+  "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+  "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-11-30T14:11:43.000Z",
+  "fetched_at": "2026-11-30T15:21:23.387510+00:00"
  }
 }

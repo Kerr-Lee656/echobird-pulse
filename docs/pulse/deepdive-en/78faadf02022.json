@@ -1,0 +1,23 @@
+{
+ "id": "78faadf02022",
+ "url": "https://bsky.app/profile/nadim.computer/post/3n3jrvxsn422c",
+ "title": "Anthropic's Forthcoming Cryptanalytic Result",
+ "source": "Hacker News (3pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-11-30T14:31:24Z",
+ "fetched_at": "2026-11-30T15:21:07.198625+00:00",
+ "content": "Post\nNadim Kobeissi\nnadim.computer\ndid:plc:zpu3zbbixhvl5uvcfq2tlci6\nI've seen Anthropic's forthcoming cryptanalytic result. Yes, it's real. Yes, it's very significant. It seems to have been discovered entirely by prompting Claude. I'll defer to the authors until publication this week. It doesn't concern RSA, and I don't believe it affects Bitcoin or Ethereum today.\n2026-11-30T12:58:37.858Z",
+ "report": {
+  "summary": "Anthropic is reportedly set to publish a significant cryptanalytic result discovered entirely by prompting Claude, though it does not concern RSA or threaten Bitcoin/Ethereum today.",
+  "background": "Cryptanalysis is the discipline of finding weaknesses in cryptographic systems, historically driven by human mathematicians and specialized researchers using tools such as SageMath and formal verification software. Recent advances in large language models have prompted interest in whether AI systems can assist with hard mathematical discovery, code generation, and proof search. Anthropic and other labs have increasingly positioned frontier models as research assistants for science and mathematics. Nadim Kobeissi, a cryptographer, says he has seen the forthcoming result and characterizes it as real and significant, but he explicitly defers to the authors until publication. Because the claim appeared on social media before formal publication, the details, scope, and severity remain unverified. The cryptographic community will likely scrutinize the methodology, reproducibility, and whether the discovery reflects genuine AI reasoning or human-guided prompting.",
+  "key_points": [
+   "Nadim Kobeissi says he has seen Anthropic's forthcoming cryptanalytic result and calls it real and very significant, but he declines to disclose details before the authors publish this week.",
+   "The result is said to have been discovered entirely by prompting Claude. If confirmed, that would be a notable case of an LLM contributing to hard cryptographic research rather than just code assistance.",
+   "Kobeissi states the work does not concern RSA and that he does not believe it affects Bitcoin or Ethereum today. That limits immediate fears about mainstream cryptocurrency security.",
+   "The claim is pre-publication and not yet peer-reviewed. Readers should treat the significance as provisional until the paper, methodology, and reproducibility details are available."
+  ],
+  "impact": "For the AI industry, the claim—if validated—would strengthen the case that frontier models can assist with difficult mathematical and security research, while also highlighting dual-use risks and the need for careful disclosure norms. For developers, it is not a signal to panic-migrate Bitcoin or Ethereum systems today, but it reinforces the importance of crypto-agility, dependency auditing, and watching which cryptographic assumptions are affected once details emerge. For regular users, there is no immediate action indicated for RSA-based or major blockchain systems, but the episode shows how AI-assisted research could accelerate vulnerability discovery and why timely security updates remain essential. The broader impact depends on whether the result is a practical break, a theoretical advance, or mainly a methodological demonstration.",
+  "tools": "Watch Anthropic's official publication and the authors' disclosure for specifics. Related follow-up tools include Claude for AI-assisted research, SageMath and PARI/GP for cryptographic experimentation, Z3 and Lean for formal reasoning and verification, and CryptoHack for hands-on cryptanalysis practice. Agent frameworks that orchestrate model prompting with code execution may also be relevant for reproducing AI-assisted discovery workflows."
+ },
+ "lang": "en"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "38e2601bc169",
+ "url": "https://www.aibase.com/news/32590",
+ "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-11-30T05:01:24.936Z",
+ "fetched_at": "2026-11-30T15:18:10.648759+00:00",
+ "content": "SK AI Committee held the “K-AI Alliance Seoul Meetup 2026” in Seoul and unveiled a membership expansion plan: alliance membership is to grow from the current 54 companies to 100, and the combined value of companies in the ecosystem is to reach KRW 100 trillion (approximately RMB 496.5 billion). The alliance is led by SK Telecom. When it was founded in February 2023, it had only 7 companies; in three years, its scale has grown nearly eightfold.\nIn his speech, the Chairman pointed out the crux of the problem: today’s AI flywheel is mainly driven by capital and investment, and its momentum is still confined to infrastructure, without carrying through to the application layer. He sees the next one to two years as a watershed for the industry and argues for shifting the flywheel into a self-sustaining loop of “customer value—revenue—reinvestment in infrastructure.”\nThree Things for Next Year and One Trump Card\nSK laid out its action list for next year: lower the cost of using AI, create AI services that are genuinely useful in industrial settings and daily life, and establish mechanisms for members to share the fruits of growth.\nIts confidence comes from its foundational layout—according to SK’s vision, it will first use SK hynix’s AI semiconductor strength to support its data center business, and once the data center business grows larger, it will boost demand for power, energy, and AI services. The Chairman emphasized that global big tech companies and frontier model companies are each building an end-to-end chain from infrastructure to the application layer, and Korea must bring together leading companies in semiconductors, infrastructure, models, services, robotics, healthcare, and other fields into a single force.",
+ "report": {
+  "summary": "SK 拟将 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元 AI 生态",
+  "background": "K-AI 联盟由 SK 电讯牵头，2023 年 2 月成立时仅有 7 家企业，三年间规模增长近八倍至 54 家。在「K-AI Alliance Seoul Meetup 2026」上，SK AI 委员会宣布将成员扩容至 100 家，生态内企业合计估值目标达 100 万亿韩元（约 4965 亿元人民币）。这一动作的背景是韩国 AI 产业的结构性焦虑：算力与存储（SK 海力士 HBM）强，但模型与应用层薄弱，且全球大厂正以「基础设施到应用」的端到端链条形成闭环，韩国希望以联盟方式把半导体、数据中心、模型、机器人、医疗等分散优势捏成一个整体。",
+  "key_points": [
+   "联盟计划从 54 家扩至 100 家，生态企业合计估值瞄准 100 万亿韩元，三年内成员数已增长近八倍，扩容意在把分散的韩国 AI 力量组织成统一战线。",
+   "SK 掌门人指出当前 AI 飞轮由资本与投资驱动，动能止步于基础设施层，未传导到应用层，因此未来一两年是行业分水岭。",
+   "核心思路是让飞轮转向「客户价值—收入—再投资基础设施」的自我循环，即用真实付费需求而非融资来支撑算力扩张。",
+   "明年三件事：降低 AI 使用成本、做出工业与生活中真正有用的 AI 服务、建立成员共享增长收益的机制。",
+   "底气来自纵向布局：以 SK 海力士的 AI 存储芯片支撑数据中心业务，数据中心做大后再拉动电力能源与 AI 服务需求。"
+  ],
+  "impact": "对 AI 行业而言，这是国家级「抱团补应用短板」的样本，若跑通将给存储器以外的韩国 AI 企业打开估值空间，也提示各国算力优势未必自动转化为应用优势。对开发者，联盟扩容意味着更多 API、算力补贴与行业数据集可能开放，尤其是制造、机器人、医疗场景的落地机会，但生态更倾向绑定本地大厂。对普通用户，短期看点是 AI 使用成本下降与更贴地的韩语行业服务，长期取决于「客户价值—收入」闭环能否真正成立。",
+  "tools": "可关注 SK 电讯的 AI 服务平台与联盟成员公开的行业模型、韩国开源韩语 LLM 项目（如 Upstage、Naver 系模型），以及 SK 海力士 HBM 相关的算力与推理优化方案；想跟进生态动态可跟踪 K-AI Alliance 官网与 SK AI Committee 的发布节奏。"
+ },
+ "lang": "zh"
+}

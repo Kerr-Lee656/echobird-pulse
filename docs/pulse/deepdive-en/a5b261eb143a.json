@@ -1,0 +1,23 @@
+{
+ "id": "a5b261eb143a",
+ "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+ "title": "Google adds opt-out from training AI models on your Search and Maps activity",
+ "source": "Hacker News (2pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-11-30T15:04:28Z",
+ "fetched_at": "2026-11-30T15:19:58.880711+00:00",
+ "content": "We're rolling out a new model training control for Search Services History.\nWe’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months.\nTo review and manage your settings, visit your Search Services History page.",
+ "report": {
+  "summary": "Google now lets users keep Search and Maps history on while opting out of using future activity to train its generative AI models, rolling out globally.",
+  "background": "Google’s search and maps products have long collected activity history to personalize results, recommendations, and ads. As generative AI became central to Search—through AI Overviews and Gemini integrations—Google began using that activity to train models, raising privacy concerns. Regulators in Europe and elsewhere have scrutinized how Big Tech uses personal data for AI, while users have limited visibility into training pipelines. Google already offers controls like Web & App Activity, auto-delete, and Incognito, but those generally govern collection and retention, not specifically AI training. The new Search Services History control tries to separate keeping history for service functionality from allowing future data to train generative AI. It follows growing pressure for opt-out or consent mechanisms and reflects a broader industry shift toward giving users granular data controls as AI training data scrutiny intensifies.",
+  "key_points": [
+   "The new setting lets you keep your Search Services History turned on while excluding future activity in Google Search, Maps, and Shopping from training Google’s generative AI models. It is a separate toggle, so you do not have to delete your history or pause personalization to opt out of AI training.",
+   "Google says the control will roll out globally over the coming months. You manage it from the Search Services History page. The opt-out applies to future activity after you change the setting; it does not necessarily remove or retroactively exclude data already collected or already used for model training.",
+   "The scope is limited to Search services listed—Search, Maps, and Shopping. Other Google products and AI systems, such as YouTube or Gemini apps, may have their own settings and data practices. Users should review each product’s controls rather than assume one toggle covers all Google AI training.",
+   "The change highlights a tension between personalization and AI training. Google frames it as granular control, but privacy advocates may still argue that AI training should require explicit opt-in consent. The timing reflects regulatory pressure and public concern over how personal data feeds generative AI."
+  ],
+  "impact": "For the AI industry, Google’s move sets a precedent: service personalization data and AI training data can be governed separately. That may pressure other platforms to offer similar opt-outs, especially as regulators examine AI training data provenance. For developers, the practical effect may be modest because Google’s training corpora are vast and many opt-outs apply only to future activity, but it signals that data-access assumptions should be revisited. For regular users, the benefit is more control without losing search history features; the downside is that the setting may be buried and does not address past data. Overall, it is an incremental privacy win, not a fundamental shift to opt-in AI training.",
+  "tools": "To follow up, check Google’s Search Services History page and My Activity dashboard for controls. Google Takeout lets you export activity data. For privacy-minded alternatives, try DuckDuckGo or Brave Search, or self-host open-source metasearch engines like SearXNG and Whoogle. Privacy guides from EFF and Mozilla can help track AI training opt-outs."
+ },
+ "lang": "en"
+}
