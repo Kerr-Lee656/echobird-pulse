@@ -1,0 +1,25 @@
+{
+ "id": "851f1f2af334",
+ "url": "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+ "title": "Anthropic Delays Its Next AI Model As Amodei Calls For Laws To Slow the Frontier",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-01T06:47:06.846062+00:00",
+ "content": "Anthropic Delays Its Next AI Model As Amodei Calls For Laws To Slow the Frontier (techcrunch.com) 74\n\t\t\t\n\t\t \t\n\t\t\t\tAn anonymous reader quotes a report from TechCrunch: In his latest essay advocating for pacing the development of AI, Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model by at least six weeks, from November to January, to gain time to \"improve the security guarding its model weights and the quality of its alignment.\" Amodei said the delay wasn't in response to any specific safety or security incidents, but was intended to hold the company to a \"higher standard of safety.\" Part of that includes moving more than 100 technical employees working on reinforcement learning (RL), pretraining, and inference -- the teams dedicated to pushing the frontier -- to projects focused on alignment, security, monitoring, and safeguards.\nIn a competitive environment where releasing the latest and greatest AI model can be the difference between winning the frontier race and losing, a delay of even six weeks is substantial. However, Amodei noted in the footnotes section of the essay that Anthropic has not paused smaller-scale internal R&D, \"which will allow us to make up some (but far from all) of the delay.\" While the pretraining gets pushed, the company will take other moves to strengthen its security environment, such as finding and fixing vulnerabilities; setting up highly restricted computing clusters for inference and training of sensitive models; cleaning RL environments and pretraining data to improve model alignment; and replacing third-party dependencies with internally built software.\nThe delay is part of a series of moves from Anthropic to demonstrate that it's at the forefront of AI safety, and that it is willing to go at least part of the way towards committing to the type of legislation Amodei proposes. [...] Despite Amodei's strong stance on the apparent dangers of RSI, he has only committed Anthropic to taking a small step towards slowing down. As an \"experiment,\" Anthropic will wait two weeks after training new frontier models until it applies that model to research aimed at improving the capabilities of future AI models. Amodei acknowledges that 14 days is much shorter than the 60+ days he suggests for legislation, but says even a limited delay gives researchers more time to study new models before they use it to contribute to the next one. In the essay, Amodei proposes giving government agencies the authority to block \"the training or deployment of models that reach certain capability thresholds without corresponding improvements in safety and security,\" alongside mandatory risk assessments, \"rigorous, mandatory testing by government agencies and/or third-party organizations,\" and embedded evaluators with employee-like access to AI companies.\nHe also advocates imposing a \"speed limit\" on RSI, requiring a 60- to 90-day waiting period during which \"a frontier AI model with significantly greater capabilities cannot be used to enhance the capabilities of future frontier AI models.\"",
+ "report": {
+  "summary": "Anthropic 将下一代模型预训练推迟六周，Amodei 同时呼吁立法给 AI 前沿研发限速。",
+  "background": "在前沿模型竞赛白热化的当下，各家 AI 实验室都在抢首发，六周的延期代价不小。Anthropic 长期以“安全优先”为品牌定位，其 CEO Dario Amodei 多次撰文主张放慢 AI 发展节奏。此次延期发生在 AI 自我改进（RSI，即用 AI 来加速研发更强的 AI）能力引发广泛担忧的背景下：监管机构和研究者都在讨论，是否应在模型能力跨过某些门槛时强制介入。Anthropic 希望通过主动让利、公开提出立法方案，换取政策制定者对其“负责任参与者”身份的认可，同时为行业设定一个可被引用的自律先例。",
+  "key_points": [
+   "Anthropic 把下一代模型的预训练从 11 月推迟到次年 1 月，至少延迟六周，理由是要提升模型权重的安全防护和对齐质量。",
+   "官方强调延期并非因为发生了具体的安全或泄密事故，公司只是想把自己放到“更高的安全标准”上；小规模内部研发并未暂停。",
+   "超过 100 名从事强化学习、预训练和推理的前沿工程师被调往对齐、安全、监控与防护类项目。",
+   "具体加固措施包括查找并修复漏洞、为敏感模型的训练与推理搭建高度受限的算力集群、清洗强化学习环境和预训练数据以及用自研软件替代第三方依赖。",
+   "Amodei 提议立法赋予政府机构权力，可封禁能力达到特定阈值、但安全水平未同步提升的模型训练或部署，并要求强制风险评估和第三方测试；他还主张设置 60 至 90 天的“限速期”，在此期间不得用新前沿模型去增强下一代模型。相比之下，Anthropic 自己只承诺在训练新模型后等待两周再将其用于研究。",
+   "Amodei 承认两周远短于他建议立法的 60 天以上，但认为哪怕有限的等待也能让研究者有时间先审视新模型。"
+  ],
+  "impact": "对 AI 行业而言，头部实验室主动放缓为“能力竞赛”引入了安全成本这一变量，也可能成为监管立法的现实模板，迫使竞争对手在发布节奏上作出回应。对开发者来说，依赖 Anthropic 新模型能力的应用可能需要重新排期，短期内算力与模型供给更紧，但安全与对齐工具链会获得更多人才和投入。对普通用户，短期可能感受不到变化，但模型上线更审慎、测试更严格，长期看有助于降低失控风险；不过“自律加建议立法”能否替代真正的监管，仍待观察。",
+  "tools": "想跟进可关注 Anthropic 的 Constitutional AI 与对齐研究方向、开源评测框架如 EleutherAI lm-evaluation-harness、模型权重安全实践（如权限隔离、推理沙箱）、以及 METR 等第三方 AI 风险评估机构的报告与方法论。"
+ },
+ "lang": "zh"
+}

@@ -14470,5 +14470,59 @@
   "site_name": "TechCrunch AI",
   "published_at": "2026-11-30T14:11:43.000Z",
   "fetched_at": "2026-11-30T15:21:23.387510+00:00"
+ },
+ "5cfa55849fae": {
+  "id": "5cfa55849fae",
+  "url": "https://github.com/finiteloop/truss",
+  "title": "Truss: A programming language designed for agent-written software",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-01T05:03:10Z",
+  "fetched_at": "2026-12-01T06:48:38.653791+00:00"
+ },
+ "df328fe1a6fe": {
+  "id": "df328fe1a6fe",
+  "url": "https://arxiv.org/abs/2611.35273",
+  "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-01T05:00:00.000Z",
+  "fetched_at": "2026-12-01T06:48:50.440661+00:00"
+ },
+ "9fe5036cfbc5": {
+  "id": "9fe5036cfbc5",
+  "url": "https://arxiv.org/abs/2611.35282",
+  "title": "Prompt Optimization Makes Reward Hacking Legible",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-01T05:00:00.000Z",
+  "fetched_at": "2026-12-01T06:49:01.808799+00:00"
+ },
+ "1510af2d7055": {
+  "id": "1510af2d7055",
+  "url": "https://arxiv.org/abs/2611.35492",
+  "title": "AI writing on social media is associated with greater engagement and productivity",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-01T05:00:00.000Z",
+  "fetched_at": "2026-12-01T06:49:13.516559+00:00"
+ },
+ "3f7ef0bf5081": {
+  "id": "3f7ef0bf5081",
+  "url": "https://arxiv.org/abs/2611.35868",
+  "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-01T05:00:00.000Z",
+  "fetched_at": "2026-12-01T06:49:44.602838+00:00"
+ },
+ "060b4c0bc959": {
+  "id": "060b4c0bc959",
+  "url": "https://arxiv.org/abs/2611.35886",
+  "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-01T05:00:00.000Z",
+  "fetched_at": "2026-12-01T06:49:58.065909+00:00"
  }
 }

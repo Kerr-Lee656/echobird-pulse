@@ -1,0 +1,24 @@
+{
+ "id": "6359d3e2f7d5",
+ "url": "https://thenextweb.com/news/ibm-granite-docling-v2-open-document-conversion-models",
+ "title": "IBM releases free AI models that turn PDFs into clean, structured data",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-01T06:47:27.658238+00:00",
+ "content": "IBM has released Granite Docling V2, two open-source AI models that read page images and turn them into structured documents, keeping tables, formulas, code and reading order. IBM says the larger model tops ten benchmarks, though it rescored those tests itself.\nIBM has released Granite Docling V2, two small, free AI models that turn scanned pages and PDFs into structured documents, it said on Monday. They are available under the open Apache 2.0 licence.\nMost conversion tools flatten pages into plain text and lose tables, formulas and the order things should be read in. IBM’s models keep each heading, table, formula, code block and picture, along with where it sits on the page.\nThe output can be turned into Markdown, HTML or JSON, formats that AI models read easily. That makes it useful for companies feeding documents into AI search tools and agents.\nThe 2B model is built for accuracy. The smaller 500M model is built for speed, converting about 18 pages a second on a single GPU, IBM says. It only looks harder at dense pages, such as newspapers and small print.\nIBM says the 2B model is the most accurate system across ten benchmarks. But it rescored those benchmarks itself, correcting the answers and using one scoring method for every system. It says the results cannot be compared with the public leaderboards, and two of the test sets are internal.\nThe models replace IBM’s earlier Granite Docling and use DocLang, an open format backed by IBM, Nvidia, Red Hat and others. Faster “Flash” versions are available in IBM’s paid watsonx service.\nDocument reading is a busy field. In June, Mistral released OCR 4, which companies can also run on their own servers.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "IBM开源Granite Docling V2，将PDF转结构化数据",
+  "background": "文档解析是RAG、企业搜索和AI智能体的关键前置环节。传统PDF转换工具往往把页面压成纯文本，丢失表格、公式、代码块和阅读顺序，导致后续AI理解出错。IBM此前已推出Granite Docling，此次V2以Apache 2.0开源两个小模型，并采用IBM、Nvidia、Red Hat等支持的DocLang开放格式。该赛道竞争升温，Mistral也在近期发布可自部署的OCR模型。",
+  "key_points": [
+   "V2包含2B和500M两个模型：2B主打精度，500M主打速度，单GPU约每秒18页，只在报纸等密集版面做更重处理。",
+   "转换时保留标题、表格、公式、代码块、图片及其页面位置，可输出Markdown、HTML或JSON，方便直接喂给AI搜索和智能体。",
+   "采用Apache 2.0许可证，企业可自行部署；底层使用DocLang开放格式，并获得Nvidia、Red Hat等生态支持。",
+   "IBM称2B模型在十项基准中最准，但测试由IBM自行重评分、统一评分方法并纠正答案，且含两个内部测试集，不能直接与公开榜单比较。",
+   "付费watsonx服务还提供更快的Flash版本，显示IBM同时布局开源生态与商业化文档处理能力。"
+  ],
+  "impact": "对AI行业而言，文档结构化数据准备的门槛进一步降低，OCR与文档解析赛道竞争加剧。开发者可低成本自建RAG和文档智能体管道，但需针对自身文档自测精度。普通用户和企业则更容易把扫描件、合同、报表转成可检索、可编辑的结构化内容。",
+  "tools": "可关注Granite Docling V2、DocLang格式，并对照Mistral OCR 4。上手时可将输出Markdown/JSON接入LangChain、LlamaIndex等RAG框架，重点测试表格、公式和复杂版面的还原效果。"
+ },
+ "lang": "zh"
+}
