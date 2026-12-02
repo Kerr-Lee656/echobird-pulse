@@ -1,0 +1,24 @@
+{
+ "id": "70af13eb4939",
+ "url": "https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns",
+ "title": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:44:00.957716+00:00",
+ "content": "China Curbs Some Humanoid Robot Exports Over Security Concerns 38\n\t\t\t\n\t\t \t\n\t\t\t\tCiting national security concerns, China is imposing export controls on certain advanced legged robots, including humanoids and robotic dogs, as well as related components and software. The restrictions will take effect on December 29. Bloomberg reports:  Under the new rules, Beijing will restrict exports of items that can be used for military purposes, including reconnaissance and explosive ordnance disposal, and those that have dual-use characteristics, the Ministry of Commerce said in a statement on Monday. Exporters will need to apply for licenses to sell such products abroad. The rules focus on mobile robots that use one or more legs to move, meaning the controls can potentially cover both humanoid robots and four-legged robotic dogs. Whether exports are controlled depends on specifications including weight, operating temperature, communications capability, speed, range and ability to jump or climb, according to the ministry.\nThe move comes months after Washington tightened restrictions on some foreign-made robots, citing possible supply-chain vulnerabilities identified by US national security officials. The Federal Communications Commission in July added \"advanced robotic devices\" to a list of communications-related items it considers to pose an \"unacceptable risk.\" China's export controls will also apply to certain integrated robotic joints as well as software and technologies specifically designed for robots with legs. The measures will take effect Dec. 29 when China will also update its dual-use export-control list.",
+ "report": {
+  "summary": "中国以国家安全为由，对部分人形机器人与机器狗实施出口管制。",
+  "background": "人形机器人与四足机器人正被视为继电动车、无人机之后的下一个战略产业，而中国在电机、减速器、一体化关节等环节占据全球主要产能。今年 7 月，美国 FCC 以「供应链脆弱性」为由，将「先进机器人设备」列入其认为存在「不可接受风险」的通信设备清单，此前美方也已收紧对部分外国机器人的限制。中方此次以「军民两用」为由出台对等措施：管制对象不只包括整机，还包括一体化关节、专用软件与技术，并要求出口商逐单申请许可。这与近年来稀土、无人机、镓锗等领域的出口管制思路一致，显示技术出口管制正从半导体延伸到机器人。",
+  "key_points": [
+   "管制范围包括靠一条或多条腿移动的机器人，既涵盖人形机器人，也涵盖四足机器狗；12 月 29 日生效，出口需申请许可证。",
+   "判定是否受管制看多项参数：重量、工作温度、通信能力、速度、续航里程，以及跳跃和攀爬能力。",
+   "官方理由是可用于军事用途，包括侦察与爆炸物处置（EOD），同时具备军民两用属性。",
+   "管制不限于整机，还覆盖一体化机器人关节，以及专门为腿式机器人设计的软件与技术。",
+   "此举是对美方限制的对称回应：FCC 7 月刚把「先进机器人设备」列入风险清单，双方在机器人供应链上开始相互设限。"
+  ],
+  "impact": "对行业而言，全球机器人整机厂与科研机构将面临交付延迟与合规成本，短期内可能加速欧美寻找非中国供应链，但关节模组等环节短期难以替代。对开发者，跨境采购关键零部件、开源模型配套硬件及技术资料转移都需重新评估合规风险，涉及出口的项目要提前做许可规划。对普通用户，消费级机器狗、人形机器人海外售价与到货周期可能波动，但成熟消费产品通常参数较低，未必落入管制名单，实际影响有限。",
+  "tools": "想跟进可关注宇树 Unitree、波士顿动力等整机厂商的合规动态，开发层面可用 ROS 2、MuJoCo、NVIDIA Isaac Sim 做腿式机器人仿真，Hugging Face LeRobot 提供开源机器人学习框架；出口合规可查阅商务部两用物项出口管制清单与许可目录。"
+ },
+ "lang": "zh"
+}

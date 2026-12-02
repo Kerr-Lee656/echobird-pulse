@@ -1,0 +1,24 @@
+{
+ "id": "6f84b5203535",
+ "url": "https://openrsi.foundation/openrsi-physics/#home",
+ "title": "Show HN: OpenRSI Physics:AI Starting to Beat the Record on Open Physics Problems",
+ "source": "Hacker News (1pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-02T05:19:59Z",
+ "fetched_at": "2026-12-02T05:46:43.808748+00:00",
+ "content": "OpenRSI-Physics · an OpenRSI Foundation initiative. Every score comes from running the problem's official checking program on a fresh copy of the model's final answer.\nThis benchmark's data should never be used to train AI models.",
+ "report": {
+  "summary": "The OpenRSI Foundation's new OpenRSI-Physics benchmark reports that AI systems are beginning to match or beat records on open physics problems, with every score verified by the problem's official checking program on a fresh copy of the model's answer.",
+  "background": "AI has been steadily encroaching on domains once considered safe for human expertise — chess, Go, protein folding, competitive programming and olympiad mathematics. Physics has been a tougher frontier because solutions often require multi-step symbolic reasoning, unit and dimensional consistency, approximations, and physically sensible interpretation rather than a single final number. A wave of benchmarks — SciBench, OlympiadBench, PhysBench and others — has tried to measure progress, but results are frequently undermined by data contamination (models trained on the test set) and by grading that rewards superficially similar answers. Open, reproducible evaluation with strict answer checking has therefore become a priority for the research community. The OpenRSI Foundation frames itself as an open-science initiative, and this release extends its benchmarking approach to physics problems, emphasising reproducibility and explicitly forbidding use of the benchmark data for model training.",
+  "key_points": [
+   "Verification-first scoring: each result comes from running the problem's official checking program against a fresh copy of the model's final answer, rather than relying on human eyeballing or an LLM judge. That makes the numbers harder to game and easier to reproduce independently.",
+   "The claim is incremental, not absolute: the headline is that AI is 'starting to beat the record' on open physics problems — meaning narrow, benchmark-specific gains over prior best results, not a general physics capability. It signals a trend line rather than a finished milestone.",
+   "Contamination guardrails: the project states plainly that the benchmark data should never be used to train AI models. This is an explicit defence against the problem that has eroded trust in many earlier leaderboards.",
+   "Open, community-driven framing: it is presented as an OpenRSI Foundation initiative with a public home page, positioning physics evaluation as shared infrastructure that others can inspect, rerun and extend, rather than a closed vendor claim.",
+   "Physics as the next reasoning frontier: the benchmark tests multi-step quantitative reasoning — choosing equations, handling units and approximations — which is closer to real scientific work than multiple-choice question answering."
+  ],
+  "impact": "For the AI industry, a verifiable physics benchmark shifts competition from headline scores toward reproducibility: labs will face pressure to submit to independent checkers rather than self-reported results. For developers, it offers a harder signal for evaluating reasoning models and reasoning-focused training techniques — particularly whether chain-of-thought actually helps on quantitative problems. It also highlights demand for tooling: symbolic math engines, unit checkers and sandboxed execution as part of evaluation harnesses. For regular users, the practical effect is modest in the short term, but it points toward AI assistants that can be trusted with real calculations in engineering, education and research settings, where a plausible-looking wrong answer is worse than no answer. The main caveat is scope: strong benchmark performance on curated problems does not yet translate into open-ended scientific discovery.",
+  "tools": "To follow up, look at the benchmark itself at openrsi.foundation, and compare against OlympiadBench, SciBench and PhysBench for physics and science reasoning. If you want to build your own evaluation loop, pair a model with a symbolic engine (SymPy), a code sandbox for numerical verification, and PySR for symbolic regression tasks. For formal, machine-checkable reasoning, watch Lean and Isabelle integrations, which offer the strongest guarantees that an answer is actually correct rather than merely similar."
+ },
+ "lang": "en"
+}

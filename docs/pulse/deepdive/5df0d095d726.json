@@ -1,0 +1,24 @@
+{
+ "id": "5df0d095d726",
+ "url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html",
+ "title": "百度开源文心 Unlimited SVG，像人一样画出原始图像，0.5B 本地一键跑",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:45:36.075284+00:00",
+ "content": "0\n12月1日，百度正式发布并开源文心 Unlimited SVG，能够以人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。该模型仅约 0.5B 激活参数，可实时生成超过 10,000 个 Token 的复杂 SVG 内容，让小模型也能拥有 GPT-6.2 Astra 级别的强视觉感知能力，探索语言模型迈向物理 AI 第一步。\n与传统矢量化技术通过像素描点复现原图不同，文心 Unlimited SVG 能够理解图像中的物体、轮廓、颜色和空间关系，区分前景与背景，推理遮挡关系，并按照合理的图层顺序逐层重绘。生成的 SVG 包含精确坐标、图形分组和图层信息，支持独立编辑，还可通过重新渲染进行像素级验证，可应用于人像、物体、CAD、建筑图纸及房屋设计等多种复杂场景。\n值得关注的是，将复杂的图像转换为结构化的 SVG 格式的强视觉感知能力，此前主要由 GPT-6.2 Astra、Claude Fable 5.2 等国际前沿大模型所拥有，文心 Unlimited SVG 首次将其带入了约 0.5B 激活参数的小模型中。其技术突破主要来自输入和解码两端的效率优化：在输入侧，能将一张 2048×2048 的图像压缩为仅 1024 个视觉 Token，同时保留小文字、细线和精确空间坐标等细节；在解码侧，通过 MoE（混合专家）架构，每个 Token 解码仅激活约 0.5B 参数。两端协同，使文心 Unlimited SVG 能够以实时速度生成超过 10,000 个 Token 的复杂 SVG 内容，在降低计算开销的同时，实现轻量化、本地化部署。\n此次开源是百度继文心 Unlimited OCR 系列后，在视觉理解领域的又一技术探索。目前，文心 Unlimited SVG 已同步开源至 HuggingFace 和 Github，广大开发者和企业用户可下载使用。\n文心 Unlimited SVG 开源地址：\nHuggingFace：https://huggingface.co/baidu/Unlimited-SVG\nGithub：https://github.com/baidu/Unlimited-SVG\n技术博客：https://unlimited-svg.github.io/\n线上体验：https://unlimited-svg.github.io/demo/",
+ "report": {
+  "summary": "百度开源0.5B的Unlimited SVG，逐笔临摹图像生成可编辑矢量图",
+  "background": "把位图转成SVG的传统方案（如Potrace、VTracer）靠像素描点加曲线拟合，出来的是大量无结构路径，改一处就乱一片；而能真正\"理解\"图像结构再重绘的视觉能力，此前基本只掌握在头部闭源大模型手里，因为图像转结构化SVG需要上万Token的长序列输出，算力和显存门槛极高。百度今年在视觉理解方向连续出手，先是Unlimited OCR系列，此次Unlimited SVG延续了\"小参数、强感知、可本地跑\"的思路，把图层化矢量重建这类重活压到端侧，也是其面向物理AI（需要精确几何与空间表示）的一次探路。",
+  "key_points": [
+   "模型不是描点而是\"看图作画\"：先识别物体、轮廓、颜色与空间关系，判断谁挡谁、谁在前谁在后，再按合理图层顺序一层层重绘。",
+   "输出的是带坐标、分组和图层信息的结构化SVG，每个图形可单独选中修改，还能重新渲染回像素做校验，适合人像、CAD、建筑图纸等场景。",
+   "效率靠两端优化：输入把2048×2048大图压成1024个视觉Token且保留小字细线，解码用MoE每Token仅激活约0.5B参数，实时吐出上万Token。",
+   "门槛大幅下探：此前这类能力由GPT-6.2 Astra、Claude Fable 5.2等前沿大模型把持，现在0.5B激活参数即可本地一键跑，成本与隐私都更友好。",
+   "已在HuggingFace和GitHub同步开源，并提供在线Demo，开发者可直接下载、微调或集成进自家设计工具流水线。"
+  ],
+  "impact": "对AI行业，它证明\"结构化视觉输出\"不必依赖超大模型，小模型加MoE加高效视觉编码就能逼近前沿水平，会带动一批端侧视觉生成模型的竞赛；对开发者，矢量图重建这块长期靠传统CV硬啃的活有了可本地部署的开源方案，做设计工具、图纸识别、教育白板的团队可直接接入；对普通用户，意味着一键把截图、照片转成能自由放大修改的矢量素材，且不必上传云端，隐私和响应速度都更好。",
+  "tools": "想上手可直接取HuggingFace的baidu/Unlimited-SVG权重或GitHub仓库，先用官方Demo试效果；生成结果用Inkscape或Figma编辑验证图层；做对比可参考VTracer（传统矢量化）、StarVector、OmniSVG等开源方案。"
+ },
+ "lang": "zh"
+}

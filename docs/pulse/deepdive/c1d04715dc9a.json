@@ -1,0 +1,24 @@
+{
+ "id": "c1d04715dc9a",
+ "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress",
+ "title": "Anthropic delays its next model and asks Congress for an AI speed limit",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:44:26.884482+00:00",
+ "content": "Anthropic has pushed back pretraining of its next generation of models by at least six weeks, from November to January. Chief executive Dario Amodei announced it on Monday. In the same essay, he asks Congress to make the whole industry slow down.\nThe essay, We Must Pace the Frontier, Part 2, follows his first essay in September. Anthropic will use the extra time to better protect the next model’s weights and improve its alignment, he wrote. No safety or security incident caused the delay. Anthropic will extend it if it is not satisfied with its progress by January.\n“A six-week delay is very substantial in a race where US frontier AI companies are rarely more than a few months apart,” Amodei wrote.\nWhat Anthropic has already changed\nAnthropic has also paused the general release of new frontier models until its misuse classifiers improve. Some launches slipped as a result. In recent months it moved dozens of technical staff from its core capability teams to alignment, security and safeguards work. More than 100 more are moving now, including several of its most senior capabilities leads.\nFor 14 days after training any model that advances the frontier, Anthropic will not use it for research aimed at improving future models. Amodei called the waiting period an experiment that may grow longer. It comes weeks after Anthropic said it meets its own threshold for AI dramatically speeding up its research.\nThe company has also found and fixed more than 18,000 security issues in its internal systems, he wrote.\nFive rules for Congress\nAmodei wants a federal law built on five principles. Companies would assess the risks each time they start training or internally deploying a new frontier model. Government agencies, or third parties they license, would test models and could block both releases and internal training runs. Embedded evaluators with access close to an employee’s would become mandatory.\nThe fourth principle is a speed limit on recursive self-improvement, the use of AI models to build their own successors. Amodei proposes a waiting period of perhaps 60 to 90 days before a much more capable model may help improve future ones. The fifth would let a qualified agency block models that cross capability thresholds without matching safety and security.\nThe rules should apply only to companies at or near the frontier, he wrote. A federal law should be a floor that states can go beyond. It also should not weaken liability for harms, and he disagreed with those who say liability alone keeps AI safe. Trump’s former AI czar David Sacks made that case in September.\n“No one should trust self-regulation by large tech companies as a complete solution,” Amodei wrote.\nGoogle credits self-improvement\nA day earlier, Google DeepMind’s new chief gave recursive self-improvement credit for the lab’s recent gains. Koray Kavukcuoglu said advances in it drove DeepMind’s leap in capability and faster releases, Stephen Morris reported for the Financial Times. He stressed that Google would never completely give up human oversight.\n“Being at the frontier is priority zero and Google is executing,” Kavukcuoglu told the FT.\nKavukcuoglu replaced Demis Hassabis as head of the lab in August. Google has released four new Gemini models in recent months. In October, Google DeepMind’s own Argon safety report found no significant overall speed-up of its AI research.\nPassing as much of the five principles as possible will be one of his top priorities as chief executive, Amodei wrote.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Anthropic推迟下一代模型并呼吁国会设AI限速",
+  "background": "Anthropic将下一代模型预训练从11月推迟到1月，至少六周，CEO Dario Amodei在《We Must Pace the Frontier, Part 2》中称无安全事故，延长期用于加强模型权重保护和对齐。背景是美国前沿实验室竞赛仅相隔数月，递归自我改进与滥用风险引发监管争论；此前他已于9月发文，主张以联邦立法为行业设底线。",
+  "key_points": [
+   "下一代模型预训练至少推迟六周，从11月到1月；若1月仍不满意将继续延期，官方称并非安全事件所致。",
+   "Anthropic暂停新前沿模型广泛发布，直到滥用分类器改进；数十名技术员工转岗对齐与安全，百余人正在转岗，包括资深能力负责人。",
+   "任何推进前沿的模型训练后14天内不得用于改进未来模型的研究，Amodei称这是可能延长的实验；公司还修复逾1.8万个内部安全问题。",
+   "Amodei向国会提出五原则：每次训练/部署风险评估、政府或第三方测试并可阻止、嵌入评估员、递归自我改进60-90天等待、机构可拦越阈值模型。",
+   "他主张规则只覆盖前沿公司、联邦法为底线且不削弱责任，并称不能信任大公司完全自律；对照之下，Google DeepMind新负责人称递归自我改进推动能力跃升但需人类监督。"
+  ],
+  "impact": "对AI行业，前沿模型发布节奏可能放慢，安全评估与政府审查或成准入条件，竞赛从纯速度转向速度与合规并重。对开发者，新模型/API可能延期，需预留替代方案并把安全评测纳入上线流程。对普通用户，短期新功能变少，但模型滥用与权重泄露风险有望降低，长期取决于立法是否平衡创新与安全。",
+  "tools": "可关注Anthropic的Responsible Scaling Policy、METR的前沿模型评估方法，以及Inspect、HELM、OpenAI Evals等开源评测框架；同时留意模型权重安全、滥用分类器与红队测试实践。"
+ },
+ "lang": "zh"
+}

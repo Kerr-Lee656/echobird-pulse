@@ -1,0 +1,24 @@
+{
+ "id": "7aadc3b33890",
+ "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+ "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+ "source": "Ars Technica",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:44:47.008788+00:00",
+ "content": "Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, citing “the recent substantial increase in games… shipping on Steam” and the delays that increase is causing in Valve’s traditional review process.\nIn recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog. Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboarding process,” Valve writes.\nIn light of these problems, Valve writes that it is “taking more time to work on improvements that won’t be ready in time for February.” This includes previously announced submission process improvements aimed at “helping developers solve any potential issues on their own without having to wait for a review.” It also includes hiring additional staff to handle the influx of submissions, which could be a big change for a company with as few employees and immense profits as Valve.\nAn artificial increase?\nWhile Valve’s announcement doesn’t directly mention AI-generated content or coding tools, they remain the elephant in the room given the overwhelming number of new releases hitting the platform. One number-crunching Reddit user found that just over 40 percent of the games released on Steam in 2026 included a self-reported AI content disclosure, a proportion that rises to nearly 50 percent for October 2026 releases. That could help explain how and why Steam jumped from an already large mark of around 2,000 releases in October 2025 to 3,765 in October 2026, according to SteamDB tracking.",
+ "report": {
+  "summary": "Valve因AI游戏泛滥取消下一届Next Fest",
+  "background": "Steam Next Fest是Valve为即将发售游戏提供Demo曝光的重要活动。近年Steam新游数量激增，2026年10月发行量达3765款，较2025年同期约2000款近乎翻倍；约四成2026年新游自我披露含AI内容，10月接近一半。Valve称审核积压已让原本3-5个工作日的流程延长数周，Next Fest前夕Demo集中送审更雪上加霜，新人开发者入驻也被拖慢。",
+  "key_points": [
+   "Valve取消原定2027年2月的Next Fest，理由是Steam新游数量大幅增加，导致审核流程严重积压。",
+   "Next Fest前后大量Demo集中送审，使本已紧张的审核资源进一步拥堵，新开发者入驻等待更久。",
+   "Valve未直接归因AI，但数据表明2026年约四成新游披露AI内容，10月接近五成，AI被视为发行洪流背后的关键因素。",
+   "Valve正改进提交流程、让开发者自行解决部分问题，并计划增聘审核人员，但赶不上2月活动。",
+   "事件反映平台审核与曝光机制正被AI辅助开发带来的供给激增压垮，独立开发者首当其冲。"
+  ],
+  "impact": "对AI行业而言，这是生成式AI改变内容供给结构的标志性事件，平台治理与审核成本成为新瓶颈。对开发者，尤其独立团队，Demo曝光窗口减少、审核等待变长，发行节奏和竞争强度都会受影响。对普通用户，短期少了一个集中试玩新作的入口，长期可能面对更多低质或AI批量生成游戏，平台筛选与披露机制的重要性上升。",
+  "tools": "可关注SteamDB跟踪发行量与趋势、Steamworks审核和AI披露政策；独立开发者可用itch.io先行发布Demo，并用Godot、Unity等工具控制原型成本。"
+ },
+ "lang": "zh"
+}

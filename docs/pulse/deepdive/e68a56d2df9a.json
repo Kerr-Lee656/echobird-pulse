@@ -1,0 +1,24 @@
+{
+ "id": "e68a56d2df9a",
+ "url": "https://www.aibase.com/zh/news/32625",
+ "title": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅 14 个月",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:46:08.710722+00:00",
+ "content": "11月30日，OpenAI 正式停止对可视化智能体构建工具 Agent Builder 的支持，距离该工具作为 AgentKit 套件的一部分在去年开发者日发布仅过去14个月。\n 继今年6月发布停用公告并给予开发者六个月过渡期后，此次关停同步下线了用于存储提示词的 /v1/prompts API，并将 Evals 控制面板、API 及评分器全面转为只读模式，标志着 OpenAI 正将智能体开发重心从托管式图形界面转向自管理代码与原生产品生态。\n根据官方迁移方案，开发者需在 Agent Builder 顶部导航栏通过“代码”选项导出工作流，以获取 Python 或 TypeScript 代码并接入 Agents SDK;ChatGPT 商业版、企业版及教育版用户亦可将代码导入聊天构建器，通过指令将其转化为工作区代理。\n值得注意的是，导出功能无法直接转换原有工作流程图，且不保留 API、OAuth 及应用访问令牌，开发者需重新配置身份验证并逐一测试工具组件。此外，OpenAI 建议开发者将存储的提示词直接嵌入本地代码，并采用开源工具 Promptfoo 替代原有的 Evals 评估体系。\n在生态组件调整方面，去年同期发布的交互式界面组件 ChatKit 得以保留并继续运行，但此前依赖 Agent Builder 托管后端的开发者需自行搭建服务器以维持服务。此次调整折射出 AI 智能体开发工具正从早期低代码可视化探索向更可控、可定制的工程化 SDK 架构收敛，进一步提升了企业级生产环境的部署自主权。",
+ "report": {
+  "summary": "OpenAI关停Agent Builder，智能体开发转向代码与SDK。",
+  "background": "Agent Builder去年开发者日随AgentKit发布，曾被寄望降低智能体搭建门槛。今年6月OpenAI发布停用公告并给六个月过渡期，11月30日正式停止支持。同期/v1/prompts API下线、Evals转只读，显示OpenAI正把智能体开发从托管式图形界面转向自管理代码与原生产品生态。",
+  "key_points": [
+   "OpenAI在11月30日正式停止支持Agent Builder，距其作为AgentKit套件发布仅14个月，此前已给开发者六个月过渡期。",
+   "同步下线/v1/prompts API，Evals控制面板、API及评分器转为只读，托管式提示词与评估能力被收缩。",
+   "迁移需从顶部导航“代码”导出Python或TypeScript工作流并接入Agents SDK；商业版、企业版、教育版可导入聊天构建器转为工作区代理。",
+   "导出不转换原流程图，也不保留API、OAuth及应用访问令牌，开发者要重新配置身份验证并逐一测试工具组件。",
+   "ChatKit保留，但依赖其托管后端的开发者需自建服务器；官方建议提示词嵌入本地代码，并用开源Promptfoo替代Evals。"
+  ],
+  "impact": "对行业而言，智能体工具正从低代码可视化探索收敛到可控、可定制的工程化SDK；开发者短期面临迁移与自托管成本，长期获得更强部署自主权；普通用户将少见到托管式低代码入口，但企业智能体有望更稳定、更易定制。",
+  "tools": "可关注OpenAI Agents SDK用于代码化编排，Promptfoo用于提示词与模型评估，ChatKit用于前端交互组件；企业团队还需准备自托管后端与身份认证方案。"
+ },
+ "lang": "zh"
+}

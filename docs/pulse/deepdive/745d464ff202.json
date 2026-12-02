@@ -1,0 +1,23 @@
+{
+ "id": "745d464ff202",
+ "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs",
+ "title": "Google is adding a new way to opt out of its AI training programs",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:44:13.529628+00:00",
+ "content": "Google is adding a new way to opt out of its AI training programs\nKeep your search history without giving Google yet more data.\nEarlier this year, Google ticked off a lot of people by quietly adopting a policy that allowed it to take \"images, files and audio and video recordings\" uploaded by users to its search tools as training materials for its AI services. In other words, if you uploaded a photo to Google Lens for a shopping spree, the company could take that image and use it for further developing its AI offerings. People were automatically opted into this approach and would have to dig into their settings to prevent the company from training on your uploaded media.\nToday, Google stepped back from that approach and introduced new controls for opting out of AI training. Over the next few months, the company will roll out an option for users to prevent their future Search activity from being used to teach AI while retaining full search history. The toggle will prevent services including Google Search, Maps, and Shopping from funneling your data to its AI programs. This setting is controlled under the Search Services History page, which is also one of the places you could opt out of the previous training policies.\nThere are still plenty of places that Google and other AI companies can turn your data to training material, so if that's a concern, it's good to be aware of what your settings are with any businesses that are working on developments in that field.",
+ "report": {
+  "summary": "谷歌新增AI训练退出选项，保留搜索历史",
+  "background": "今年早些时候，谷歌悄然允许将用户上传至搜索工具的图片、文件、音视频用于AI训练，且默认开启，用户需深入设置才能关闭，引发隐私争议。如今谷歌调整政策，将在未来几个月推出新选项：用户可保留完整搜索历史，但阻止未来搜索活动被用于训练AI。该开关覆盖搜索、地图和购物等服务，入口在搜索服务历史页面。此举反映AI公司正面临用户同意与训练数据透明度的更大压力。",
+  "key_points": [
+   "此前政策默认将用户上传的图片、文件、音视频纳入AI训练，用户必须手动找设置关闭，引发大量不满。",
+   "新选项允许用户保留搜索历史，同时禁止未来搜索活动被用于AI训练，兼顾使用体验与隐私选择。",
+   "该开关覆盖Google搜索、地图和购物等服务，将在未来几个月逐步上线，入口位于搜索服务历史页面。",
+   "这并非全面保护：谷歌及其他AI公司仍可能通过其他产品收集数据，用户需逐项检查隐私设置。"
+  ],
+  "impact": "对AI行业，默认同意和训练数据来源将受更严审视，平台需提供更清晰的退出机制；对开发者，数据合规与隐私设计不再是可选项，训练集来源、用户同意和删除机制要可审计；对普通用户，选择权增加，但仍需主动关闭且无法阻止所有数据流向，应定期检查账号设置。",
+  "tools": "可先检查 Google 账号的“搜索服务历史/我的活动”设置；关注开源同意管理工具 Klaro、隐私清理工具 Privacy Badger，以及 PII 脱敏项目 Presidio，帮助理解数据控制与合规实践。"
+ },
+ "lang": "zh"
+}

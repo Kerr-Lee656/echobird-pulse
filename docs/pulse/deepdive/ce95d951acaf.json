@@ -1,0 +1,24 @@
+{
+ "id": "ce95d951acaf",
+ "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+ "title": "Apple says OpenAI stole at least 481 trade secrets in its recruiting war",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:44:56.968332+00:00",
+ "content": "Apple says OpenAI's push into hardware was fueled by 481 trade secrets it stole from the company.\nIn an amended lawsuit filed on Monday in federal court in San Jose, Apple said it identified at least 481 trade secrets that OpenAI, its hardware unit io Products, and former Apple employees allegedly misappropriated while building out a consumer-device business.\nThe filing follows months of court-ordered discovery in Apple's trade-secrets case against OpenAI, io, OpenAI hardware chief Tang Tan, and former Apple engineer Chang Liu. Apple said the investigation uncovered \"extensive and deliberate\" theft, access, and use of confidential information.\n\"This is the tip of the iceberg,\" Apple wrote in the amended lawsuit. \"Apple lacks visibility into what's been happening behind closed doors at OpenAI, where such misconduct is normalized and exemplified by leadership.\"\nApple added, \"At every level, from members of its Technical Staff to its Chief Hardware Officer, and in coordination with business partners, OpenAI has been stealing Apple's trade secrets and confidential information.\"\nThe iPhone maker said that the secrets include product development, manufacturing, costs, supplier relationships, technical files, and employee compensation information.\nTan, a 24-year Apple veteran who previously led product design for the iPhone and Apple Watch, is central to the claims. Apple alleges that shortly before leaving in 2024, Tan used Apple's Migration Assistant tool to clone his company-issued MacBook and retained confidential files. Tan later co-founded io, the hardware startup that OpenAI acquired for about $6.5 billion in 2025, and is now OpenAI's chief hardware officer.\nThe complaint also says that Liu, an Apple engineer who joined OpenAI in January, retained and used confidential engineering information by downloading internal files.\nThe suit, which was first filed in July, underscores how quickly the two companies went from partners to rivals. The relationship frayed after OpenAI accelerated its consumer hardware efforts by hiring former Apple talent, including Jony Ive, the iPhone maker's ex-chief design officer.\nApple's original lawsuit accused OpenAI of probing Apple job candidates for confidential details, asking them to prepare technical presentations and, in some cases, bring physical Apple components to interviews.\nOpenAI has denied the allegations, saying it does not have or want Apple's trade secrets. Last week, it countersued Apple, accusing the company of designing employment practices intended to \"trap\" staffers and prevent them from working on competitors' technology.\nA representative for OpenAI referred Business Insider to the counterclaims the company filed on Friday.",
+ "report": {
+  "summary": "苹果修改诉讼称OpenAI在硬件招募中窃取至少481项商业秘密，双方互诉升级。",
+  "background": "苹果与OpenAI曾因Siri合作等关系密切，但OpenAI进军消费硬件后迅速转为竞争对手。OpenAI以约65亿美元收购前苹果设计核心Jony Ive参与创立的io Products，并挖走大量苹果硬件人才，包括前iPhone、Apple Watch产品设计负责人Tang Tan。苹果7月首次起诉OpenAI及io，指控其招募面试套取机密；经过法院要求的证据开示后，苹果将指控升级为至少481项商业秘密被挪用。OpenAI否认需用苹果秘密，并反诉苹果用雇佣规则“困住”员工。",
+  "key_points": [
+   "苹果在修改后的诉讼中称，经证据开示发现至少481项商业秘密被OpenAI、io及前苹果员工挪用，涉及产品开发、制造、成本、供应商关系、技术文件和薪酬信息。",
+   "核心人物是前苹果24年老将Tang Tan：苹果指其在2024年离职前不久用Migration Assistant克隆公司MacBook并保留机密文件，后联合创立io并被OpenAI收购。",
+   "苹果还称工程师Chang Liu今年1月加入OpenAI时下载并使用了内部工程机密；原诉讼则指控OpenAI在面试中要求苹果候选人做技术演示甚至携带实物零件。",
+   "OpenAI否认持有或想要苹果商业秘密，并反诉苹果的雇佣做法意在“困住”员工、阻止其加入竞争者，案件从单向指控变成双向法律战。",
+   "此案凸显AI公司做硬件时对成熟消费电子供应链和设计人才的争夺，也把员工离职、文件管理和面试合规推到法律风险中心。"
+  ],
+  "impact": "对AI行业而言，硬件化竞争正从模型延伸到供应链、设计和制造机密，企业会更重视人才流动中的知识产权隔离。对开发者，跳槽和面试时携带前公司资料、演示未公开技术可能带来严重法律风险，入职前需明确合规边界。对普通用户，短期不影响现有AI产品，但若诉讼拖延，OpenAI消费硬件节奏可能放缓，也可能促使行业建立更规范的竞业与机密管理。",
+  "tools": "关注者可跟踪法院文件与科技媒体诉讼报道；企业可部署代码/文件溯源与DLP工具（如Black Duck、FOSSA、Microsoft Purview），建立离职设备克隆审批、面试演示脱敏和clean-room开发流程，降低商业秘密风险。"
+ },
+ "lang": "zh"
+}

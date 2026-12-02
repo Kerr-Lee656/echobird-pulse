@@ -1,0 +1,24 @@
+{
+ "id": "5f86f82d3ee8",
+ "url": "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds",
+ "title": "Nvidia and partners will put 200,000 AI chips in Israel by 2030",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-02T05:44:37.615886+00:00",
+ "content": "Nvidia says it will work with Crusoe, Highrise AI, Nebius and SDS AI to deploy more than 200,000 of its GPUs in Israel by 2030. The buildout comes as Nvidia tightens oversight of the cloud firms that rent out its chips abroad.\nNvidia and four cloud partners will install more than 200,000 of its GPUs in Israel by 2030, Bloomberg reported. It is a major expansion of the country’s AI data centres.\nThe partners are Crusoe, Highrise AI, Nebius and SDS AI, which rent out computing power to AI companies. They will deploy Nvidia’s Blackwell chips and its newest Rubin chips in phases, Nvidia said on Monday. No investment figure was given.\nNebius says it has more than 200 megawatts of power contracted in Israel. SDS AI plans 30,240 Rubin chips in 2027 and 100,000 chips by 2029.\n“Global AI companies will be able to train their next models in our AI factories in Israel,” said Danny Bilitski, SDS AI’s chief executive.\nIsrael has been slow to build large data centres. Its AI chief, Erez Askal, had set a goal of 100,000 GPUs within five years. Nvidia already has about 6,000 staff in the country, and its Israeli unit drove as much as half of Israel’s economic growth last quarter, Bloomberg said.\nThe deal landed the same day Nvidia said cloud firms outside the US that rent its chips must use a tool that tracks where they are, for US government audits. Nvidia has backed such firms with more than $170B in commitments.\nThe deal comes a week after Nvidia’s board reinstated Jensen Huang as chief executive. He had resigned less than two weeks earlier amid reports about his affair with a woman US intelligence reportedly suspects of spying for China, and a board investigation continues.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "英伟达联合四家云商2030年前在以色列部署20万+GPU",
+  "background": "全球AI算力竞赛正从美国扩展到中东，以色列此前大型数据中心建设较慢，其AI负责人曾提出五年10万GPU目标。英伟达在以色列已有约6000名员工，当地业务上季度甚至贡献了以色列经济增长的相当大比例。此次由Crusoe、Highrise AI、Nebius和SDS AI等neocloud分阶段部署Blackwell与Rubin芯片，同时英伟达正加强对海外租芯片云商的追踪与审计。",
+  "key_points": [
+   "英伟达与Crusoe、Highrise AI、Nebius、SDS AI合作，2030年前在以色列部署超20万GPU，未披露投资额。",
+   "部署将分阶段进行，采用Blackwell和最新Rubin芯片；SDS AI计划2027年部署30240颗Rubin，2029年达10万颗。",
+   "Nebius称已在以色列锁定超200兆瓦电力，显示大规模AI数据中心正补足以色列基础设施短板。",
+   "同日英伟达要求境外租芯片的云商使用位置追踪工具供美国政府审计，反映AI芯片出口监管趋严。",
+   "英伟达此前已向此类云商提供超1700亿美元承诺支持，说明neocloud正成为其扩张算力的重要渠道。"
+  ],
+  "impact": "对AI行业，以色列有望成为中东新兴算力枢纽，neocloud竞争和芯片地缘政治进一步交织；对开发者，更多云平台可提供Blackwell/Rubin算力，但使用范围和合规审计更严格；对普通用户，云端AI训练与推理供给增加可能降低部分服务成本，但算力集中和出口管制也可能带来服务区域差异。",
+  "tools": "可关注Nebius AI Studio、Crusoe Cloud等neocloud平台，以及NVIDIA NIM、NeMo、CUDA和Blackwell/Rubin路线图；企业还需关注GPU位置追踪与出口合规审计工具。"
+ },
+ "lang": "zh"
+}
