@@ -1,0 +1,24 @@
+{
+ "id": "385742c5d9eb",
+ "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
+ "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters",
+ "source": "Mashable",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-03T07:04:02.235840+00:00",
+ "content": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters\nAmazon is getting into the open AI model game.\nOn Tuesday, Amazon Web Services announced its very own open weight AI model, dubbed Amazon Ergo, at the company's re:Invent conference in Las Vegas. The new model has 1.1 trillion parameters and uses 55 billion of them for each token, the company announced.\n\"Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work,\" the company's announcement reads. \"We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.\"\nYou May Also Like\nWhile users can pay to utilize Amazon Ergo on Amazon's hosted web services, the company is also releasing it as an open-weight model so that anyone can host Ergo on their own system at no cost.\nAs CNBC points out, Amazon's release of an open-weight model is well-timed, as the U.S. government is considering new rules regarding commercial use of China-based AI models. Back in July, Axios reported that the U.S. Department of Commerce was considering a requirement that businesses obtain a license to use China-based AI models. In addition, there was consideration of requiring U.S. companies to disclose their use of China-based AI models on their website.\nAmazon specifically touts Ergo's capabilities when it comes to coding tasks and agentic workflows. You can review independent benchmark evaluations at Artificial Analysis, where it ranks second in intelligence for open-weight models but middle-of-the-pack in cost and overall performance.\nThe company released a number of benchmark scores that show Ergo's exceptional performance in these areas. In some benchmark tests, Ergo even outscored OpenAI and Anthropic's closed models, which are technically more capable than open-weight models.\nErgo often scores as the best or second-best open-weight model, according to Amazon. When not the top open-weight model, Ergo finds itself neck-and-neck with Kimi, from the China-based Moonshot AI.\nIf opting for the hosted option with AWS, Amazon Ergo costs $1 per million input tokens and $3 per million output tokens, making it among the most affordable AI models.\nWant more science and tech news delivered straight to your inbox? Sign up for Mashable's Light Speed newsletter or get Mashable push alerts today.\nTopics Amazon Artificial Intelligence",
+ "report": {
+  "summary": "亚马逊发布1.1万亿参数开源权重模型Ergo，主打企业级智能体与编程任务",
+  "background": "长期以来，亚马逊在基础大模型上依赖投资伙伴Anthropic，自身只提供Bedrock平台和Nova系列模型。随着开源权重模型（Meta Llama、DeepSeek、Qwen、Moonshot Kimi）在能力上快速逼近闭源模型，企业客户越来越希望模型可私有化部署、成本可控、不受供应商限制。与此同时，美国商务部正在考虑对来自中国的AI模型实施商用许可和披露要求，这让\"美国本土出品的开源权重模型\"成为一个明显空缺。亚马逊在re:Invent大会上推出Ergo，既补齐自身模型栈，也为企业提供一个政治与合规风险更低的替代选项。",
+  "key_points": [
+   "Ergo总参数1.1万亿，但每个token只激活550亿，属于稀疏MoE架构，因此在保持大模型能力的同时大幅压低推理算力和成本。",
+   "定位明确：面向企业智能体（agent）和软件开发场景，亚马逊称其为\"为真实工作打造的智能体推理模型\"，而非通用聊天机器人。",
+   "AWS托管版定价为每百万输入token 1美元、输出3美元，属于当前最便宜的模型之一；同时开放权重，可自行免费部署。",
+   "第三方评测机构Artificial Analysis显示，Ergo在开源权重模型智能水平排名第二，但成本与综合表现仅处于中游，说明评分对测试集较敏感。",
+   "部分基准测试中Ergo超过OpenAI和Anthropic的闭源模型；在非第一时通常与月之暗面的Kimi互有胜负。"
+  ],
+  "impact": "对AI行业而言，开源权重赛道又多了一个万亿级玩家，模型竞争从“谁的分数高”转向“谁的单位成本更低”，闭源厂商的定价权会被进一步压缩。对开发者来说，多了一个可私有化部署、可微调的强力底座，尤其在代码生成和智能体编排场景；但真实体验还要看中游的成本和综合表现是否拖后腿。对普通用户，短期感知不强，长期会体现为各类企业软件里的AI助手更便宜、更快、更愿意替你连续执行多步任务。",
+  "tools": "想上手可关注：Hugging Face（获取权重）、vLLM 与 SGLang（高吞吐推理部署）、llama.cpp 与 Ollama（本地轻量运行）、AWS Bedrock（托管调用）、Artificial Analysis（横向对比评测）。"
+ },
+ "lang": "zh"
+}

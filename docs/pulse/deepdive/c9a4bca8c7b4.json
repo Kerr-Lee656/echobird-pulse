@@ -1,0 +1,24 @@
+{
+ "id": "c9a4bca8c7b4",
+ "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
+ "title": "AI data startup Eon raises $250M at $7B valuation",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-03T07:03:54.715718+00:00",
+ "content": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. The round was led by Georgian, a firm that that only invests in six companies a year then helps them with in-house AI/ML engineers and other technical expertise.\nSequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated. In a post on X discussing the round, co-founder and CEO Ofir Ehrlich named former NBA player Omri Casspi and Ivanka Trump among its other investors.\nEon last raised a $300 million Series D about a year ago also led by Georgian and co-led by Elad Gil. That previous round was at a $4 billion valuation, so that’s a 1.75x mark up a year, justified by a 10x growth in annualized run rate revenue, Ehrlich said on X, although he didn’t attach a dollar figure to that revenue. The company says it launched its first product last year and already has 500 companies using it.\nEon previously raised a $70 million Series C in November, 2024 at a $1.4 billion valuation, with Bond leading that round. Greenoaks led a $77 million Series B when the startup came out of stealth in October, 2024. So it’s been raising hefty sums at increasing valuations ever since.\nOne reason investors are so gung hu is the backgrounds of the founders. Co-founders Ehrlich, Gonen Stein, and Ron Kimchi were the team behind a company called CloudEndure, acquired by Amazon in 2019, reportedly for around $200 million. They then built data-recovery services for AWS.",
+ "report": {
+  "summary": "Eon 以70亿美元估值完成2.5亿美元融资",
+  "background": "Eon 由 CloudEndure 团队创办，后者2019年被亚马逊收购，团队随后为 AWS 构建数据恢复服务。Eon 去年推出首款产品，把备份与灾难恢复数据转化为 AI 可用上下文，已获500家企业使用。过去一年多，它从14亿美元估值连续融资至40亿、再到70亿美元，反映企业数据与 AI 基础设施赛道升温，以及资本对连续创业团队和收入高增长的追捧。",
+  "key_points": [
+   "Eon 完成2.5亿美元融资，估值70亿美元，由 Georgian 领投，红杉、Lightspeed、Greenoaks 等老股东跟投。",
+   "产品聚焦数据备份与灾难恢复，并把企业数据整理成 AI 可用的上下文，切入 AI 数据基础设施层。",
+   "CEO 称年化收入一年增长10倍，估值一年仅上涨1.75倍；公司已有500家企业客户，但未披露收入金额。",
+   "创始人团队曾创办 CloudEndure，2019年被亚马逊以约2亿美元收购，并承建 AWS 数据恢复服务，连续创业背景受资本青睐。",
+   "投资方阵容包括 Sequoia、Lightspeed、Greenoaks、Elad Gil，以及 Omri Casspi、Ivanka Trump 等个人，AI 数据赛道热度可见。"
+  ],
+  "impact": "对 AI 行业而言，Eon 的高估值说明“企业数据到 AI 上下文”的基础设施层正成为资本热点，备份恢复不再只是运维工具，而是 AI 数据供应链的一环。开发者可关注其数据接入与上下文构建能力；普通用户则可能间接受益于企业更安全、更充分地利用数据训练和部署 AI，但也要关注数据隐私与合规。",
+  "tools": "想跟进可关注 Eon 官网及 Georgian 投资组合；开源侧可用 Velero、Restic、BorgBackup 做备份恢复，用 LlamaIndex、Unstructured、Apache NiFi 做数据接入与 AI 上下文构建。"
+ },
+ "lang": "zh"
+}

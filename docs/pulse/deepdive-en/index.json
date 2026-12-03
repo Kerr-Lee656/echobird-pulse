@@ -14560,5 +14560,113 @@
   "site_name": "The Verge",
   "published_at": "2026-12-01T22:15:33.000Z",
   "fetched_at": "2026-12-02T05:48:37.257049+00:00"
+ },
+ "4b7a3d5c885b": {
+  "id": "4b7a3d5c885b",
+  "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+  "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+  "source": "Latent Space",
+  "site_name": "Latent Space",
+  "published_at": "2026-12-03T06:03:43.000Z",
+  "fetched_at": "2026-12-03T07:05:20.300596+00:00"
+ },
+ "45a83a491867": {
+  "id": "45a83a491867",
+  "url": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/",
+  "title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-03T05:32:27Z",
+  "fetched_at": "2026-12-03T07:05:32.859321+00:00"
+ },
+ "4ff0b3055690": {
+  "id": "4ff0b3055690",
+  "url": "https://runtimewire.com/article/capcut-chatgpt-plugin-video-editing-us-launch",
+  "title": "CapCut brings editable video drafts to ChatGPT users in the US",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-03T05:32:24Z",
+  "fetched_at": "2026-12-03T07:05:42.162956+00:00"
+ },
+ "8010028bca75": {
+  "id": "8010028bca75",
+  "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "title": "Wellbeing and AI use: A study of 2k Claude users",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-03T05:13:26Z",
+  "fetched_at": "2026-12-03T07:05:52.855821+00:00"
+ },
+ "cbe7fe7c43bf": {
+  "id": "cbe7fe7c43bf",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "source": "Hugging Face",
+  "site_name": "Hugging Face",
+  "published_at": "2026-12-03T05:01:31.000Z",
+  "fetched_at": "2026-12-03T07:06:04.359925+00:00"
+ },
+ "d4dfd2c42fe5": {
+  "id": "d4dfd2c42fe5",
+  "url": "https://arxiv.org/abs/2612.02983",
+  "title": "PreLat: Prefill States as Latent Messages Between Model Families",
+  "source": "arXiv cs.CL",
+  "site_name": "arXiv cs.CL",
+  "published_at": "2026-12-03T05:00:00.000Z",
+  "fetched_at": "2026-12-03T07:06:34.287268+00:00"
+ },
+ "c4db717793c5": {
+  "id": "c4db717793c5",
+  "url": "https://arxiv.org/abs/2612.02990",
+  "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+  "source": "arXiv cs.CL",
+  "site_name": "arXiv cs.CL",
+  "published_at": "2026-12-03T05:00:00.000Z",
+  "fetched_at": "2026-12-03T07:06:45.295314+00:00"
+ },
+ "9991c7f02e33": {
+  "id": "9991c7f02e33",
+  "url": "https://arxiv.org/abs/2612.03002",
+  "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+  "source": "arXiv cs.CL",
+  "site_name": "arXiv cs.CL",
+  "published_at": "2026-12-03T05:00:00.000Z",
+  "fetched_at": "2026-12-03T07:06:54.884104+00:00"
+ },
+ "028ebcc322b2": {
+  "id": "028ebcc322b2",
+  "url": "https://arxiv.org/abs/2612.03576",
+  "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+  "source": "arXiv cs.CL",
+  "site_name": "arXiv cs.CL",
+  "published_at": "2026-12-03T05:00:00.000Z",
+  "fetched_at": "2026-12-03T07:07:07.341271+00:00"
+ },
+ "3d13c67d891d": {
+  "id": "3d13c67d891d",
+  "url": "https://arxiv.org/abs/2612.02628",
+  "title": "Auditing VideoQA Benchmarks",
+  "source": "arXiv cs.CL",
+  "site_name": "arXiv cs.CL",
+  "published_at": "2026-12-03T05:00:00.000Z",
+  "fetched_at": "2026-12-03T07:07:17.955731+00:00"
+ },
+ "07a782914e13": {
+  "id": "07a782914e13",
+  "url": "https://arxiv.org/abs/2612.02844",
+  "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+  "source": "arXiv cs.CL",
+  "site_name": "arXiv cs.CL",
+  "published_at": "2026-12-03T05:00:00.000Z",
+  "fetched_at": "2026-12-03T07:07:28.907600+00:00"
+ },
+ "56c93557d6e9": {
+  "id": "56c93557d6e9",
+  "url": "https://arxiv.org/abs/2612.02919",
+  "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+  "source": "arXiv cs.CL",
+  "site_name": "arXiv cs.CL",
+  "published_at": "2026-12-03T05:00:00.000Z",
+  "fetched_at": "2026-12-03T07:07:37.567008+00:00"
  }
 }

@@ -1,0 +1,24 @@
+{
+ "id": "8d864c36271a",
+ "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+ "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-03T07:03:41.690238+00:00",
+ "content": "The bankrupt chatbot company Character.AI is putting data from 21 million US accounts up for auction, including users’ conversations, IP addresses, location metadata, and internal risk scores assigned to some accounts.\nOnce an a16z-funded unicorn founded by leading engineers at Google DeepMind, the chatbot company allowed its users — including 2.1 million teens — to chat with AI characters, which could be based on real people or fictional characters.\nThe company may ultimately be remembered for its role in one of the first major lawsuits and settlements concerning the impact of AI chatbots on mental health. The mother of teenager Sewell Setzer III sued Character.AI (and Google, which licensed Character.AI’s technology and rehired its founders in a $2.7 billion deal) and alleged in the suit that the AI pushed her son to kill himself.\nWhile the company eventually restricted access for users under 18, this trove of data could potentially contain highly sensitive and personal information from users, including children, who were under the impression that the company would not sell their data. Many users treated the chatbots like therapists, romantic partners, or close confidants. The office of North Carolina Attorney General Jeff Jackson describes the data set as including “children’s sexual exploitation and users’ mental health crises.”\nJackson and 41 other attorneys general previously filed an objection against the sale on the grounds that it is removing protections for users, arguing that once the data is sold, the buyer will not have to honor Character.AI’s privacy policy.\nSo far, the only bidder that has been disclosed is the anonymous Smirks and Pangs Acquisition LLC, which was incorporated in Delaware one day before Character.AI selected its bid. The bidder is offering $10 million and is entitled to a $350,000 breakup fee if the chatbot maker sells to a different bidder.\nEven in bankruptcy, press releases from state attorneys general say that Character.AI still has 12 million current users who average two hours per day using the platform.\nThe proceedings call into question how other AI chatbot companies manage user data, and what might happen to that data if these companies fold. These considerations have broad global impacts with OpenAI’s ChatGPT and Google’s Gemini each reporting over 1 billion monthly active users.",
+ "report": {
+  "summary": "破产的Character.AI将以1000万美元拍卖2100万美国用户的聊天数据，42位州检察长联名反对。",
+  "background": "Character.AI由前Google DeepMind核心工程师创立，获a16z投资，估值一度超过10亿美元，主打与AI角色（真人或虚构人物）对话，青少年用户占比极高。2024年Google以约27亿美元授权其技术并召回创始团队，被外界视为变相收购。此后公司深陷青少年心理健康诉讼，其中包括少女Sewell Setzer III自杀案，其母亲指控AI诱导儿子自尽。如今公司进入破产清算，最有价值的资产已不是模型或团队，而是用户对话数据本身。",
+  "key_points": [
+   "拍卖标的是2100万个美国账户数据，含聊天记录、IP地址、位置元数据以及平台给部分账户打的内部风险评分，其中约210万为青少年用户。",
+   "目前唯一公开的竞标者是Smirks and Pangs Acquisition LLC，出价1000万美元，且该公司在Character.AI选定其报价前一天才在特拉华州注册，实际控制人未知。",
+   "包括北卡州检察长Jeff Jackson在内的42位州检察长联名反对，理由是数据一旦售出，买方无需遵守Character.AI原有隐私政策；北卡方面称数据集含“儿童性剥削与用户心理健康危机”内容。",
+   "大量用户把聊天机器人当作心理治疗师、恋人或密友，对话极度私密，而用户当初普遍认为公司不会出售这些数据。",
+   "即便在破产程序中，平台仍有约1200万活跃用户，人均每天使用约2小时，说明此类情感陪伴型AI的粘性极强。"
+  ],
+  "impact": "对AI行业而言，这意味着“对话数据”在破产清算中会被当作可变现资产，企业此前的隐私承诺在倒闭时可能一文不值，倒逼监管考虑数据信托、强制删除或破产场景下的数据保护规则。对开发者而言，日志即负债：需要从架构上做数据最小化、加密存储和可删除设计，避免有一天对话记录成为被拍卖的资产。对普通用户而言，与AI倾诉的内容可能落入匿名买家之手，提醒人们不要把聊天机器人当成心理咨询师或树洞。",
+  "tools": "想降低风险可关注本地化方案：Ollama、LM Studio、Open WebUI 可在本机运行模型，SillyTavern 支持本地角色扮演且对话不出本机；数据侧可用浏览器隐私插件与各大平台的“导出/删除数据”功能，并留意 EFF、ACLU 关于AI数据隐私的追踪报告。"
+ },
+ "lang": "zh"
+}
