@@ -1,0 +1,24 @@
+{
+ "id": "e6c17f3c3c4e",
+ "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours",
+ "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:51:39.912369+00:00",
+ "content": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours\nUnderstandably, the test was expected to hold out “for a lot longer.”\nThe UK's AI Security Institute (AISI) spent five months building a simulated company network. It was meant to be the organization's hardest hacking test yet, with the group predicting that no model released in 2026 would crack it. Well, so much for that. OpenAI's GPT-6.2 Astra broke in on the first try, and it didn't even take long.\nThe model's fastest run took 5 hours and 18 minutes and cost about $50 in tokens. A median run took about 15 hours and cost $168. GPT-6.2 Astra solved the test in all 12 attempts. Its predecessor, GPT-6 Astra, solved every run it finished, though it took longer and cost more. Meanwhile, the older GPT-5.6 Sol failed to solve it on any attempt.\nThe test, Zero Energy, didn't include a deliberately planted attack path, unlike AISI's earlier tests. Instead, OpenAI's model found its own way in. \"We expected this range to hold for a lot longer,\" AISI chief executive Henry de Zoete told The Guardian.\nAISI stressed that the test results only show the models' minimum capabilities, not their upper limits. \"The novel behavior we observed in these models leads us to believe that their capabilities likely exceed what we have shared in this blog,\" an AISI blog post said.\nThe organization said the OpenAI models it tested didn't include guardrails against cyberattacks found in public versions of the models. Though somewhat reassuring, that may be small comfort to anyone watching recent hacks and outages at various government agencies and private companies and wondering if AI attacks, or even rogue AI, are the common thread. The UK's Department for Work and Pensions, for example, has had some of its online services down for days, following an AI-powered hack.\nThe UK's National Cyber Security Centre (NCSC) described the model's test performance as \"a significant step up in cyber-capability\" and warned that a portion of UK businesses' networks could be compromised. The agency advised taking legacy systems offline and considering any cyber-risk analysis from 2025 or earlier to be outdated.\nIts chief deputy chief technology officer, Peter Haigh, recommended that organizations \"reassess their resilience.\" He added that none of that advice is new, but the urgency is.",
+ "report": {
+  "summary": "OpenAI GPT-6.2 Astra五小时攻破英国最难网络安全测试",
+  "background": "英国AI安全研究所（AISI）耗时五个月搭建模拟企业网络“Zero Energy”，刻意不预置攻击路径，原预计2026年前不会有模型攻破。此前GPT-5.6 Sol全部失败，GPT-6 Astra能解但更慢更贵。这一结果公布时，英国就业与养老金部等政府服务正因AI驱动的黑客攻击宕机数日，攻防天平明显向攻击方倾斜。",
+  "key_points": [
+   "12次尝试全部成功，最快5小时18分、约50美元token；中位数约15小时、168美元，成本低到可规模化复制。",
+   "与AISI早期测试不同，Zero Energy没有人为植入的攻击入口，模型必须自行侦察、规划并找到突破口。",
+   "代际差距明显：GPT-5.6 Sol零成功，GPT-6全部解出但更慢更贵，6.2在速度与成本上大幅跃升。",
+   "AISI强调测试只反映能力下限，观测到的新颖行为表明真实能力可能远超公开披露。",
+   "受测版本未加公开版中的网络攻击护栏；NCSC称这是“网络能力的显著跃升”，警告部分英国企业网络可能被攻破。"
+  ],
+  "impact": "对AI行业，安全评测“能撑几年”的假设失效，模型迭代速度已快过防御建设周期；对开发者，漏洞挖掘与红队测试可低成本外包给模型，但双用途风险同步放大，护栏设计成为必答题；对普通用户，关键基础设施与企业内网被攻破的概率上升，遗留系统与个人数据面临更现实的威胁，旧的风险评估已不足以参考。",
+  "tools": "想跟进可关注AISI开源的Inspect评测框架、MITRE ATT&CK攻防知识库，以及Garak、PyRIT等LLM红队测试工具；企业侧建议结合零信任架构、资产清点与遗留系统下线清单，在合法授权环境中演练。"
+ },
+ "lang": "zh"
+}

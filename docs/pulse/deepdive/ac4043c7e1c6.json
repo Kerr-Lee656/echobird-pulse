@@ -1,0 +1,24 @@
+{
+ "id": "ac4043c7e1c6",
+ "url": "https://yro.slashdot.org/story/26/12/02/0231256/google-backtracks-on-controversial-ai-training-policy",
+ "title": "Google Backtracks On Controversial AI Training Policy",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:51:00.931142+00:00",
+ "content": "Google Backtracks On Controversial AI Training Policy 16\n\t\t\t\n\t\t \t\n\t\t\t\tGoogle is reversing a controversial policy that allowed it to train its AI models on users' search history unless they disabled search history entirely. A new standalone privacy setting is rolling out that will allow users to retain their search history while opting out of having future activity across Google services used to train generative AI models. TechCrunch reports:  In a brief announcement on its corporate blog, Google said the new security setting will allow users to opt out of having their \"future activity in Search services ... used to train generative AI models.\" The setting will be rolling out globally over the months ahead, the company added. Google didn't share the reason for backtracking, but the policy certainly had its critics. Nonprofit advocacy groups, like the Electronic Frontier Foundation and the Consumer Federation of America, had raised concerns about the burden this change had placed on consumers to protect their data. The update also follows a possible legal fight over Google's access to user data.",
+ "report": {
+  "summary": "谷歌撤销强制二选一，新增独立开关允许用户退出AI训练",
+  "background": "此前谷歌将“是否允许用搜索历史训练生成式AI”与“是否保存搜索历史”绑定：用户若想退出AI训练，只能彻底关闭搜索历史，也就等于放弃个性化推荐、历史记录等功能。电子前沿基金会（EFF）、美国消费者联合会等机构批评这一做法把保护数据的负担转嫁给用户，构成“隐私绑架”。同时，谷歌在用户数据获取上正面临潜在法律诉讼，监管环境趋严。谷歌此次在企业博客低调宣布，将推出一个独立隐私设置，全球分阶段上线，但未解释改弦更张的原因。",
+  "key_points": [
+   "新设置与搜索历史解耦：用户可以保留搜索记录、维持个性化体验，同时禁止未来在谷歌各项服务中的活动被用于训练生成式AI模型。",
+   "旧政策被指“捆绑胁迫”：退出AI训练的唯一方式是彻底关闭搜索历史，用户被迫用产品体验换隐私保护，缺乏真正的选择权。",
+   "舆论与法律双重压力：EFF、消费者联合会等公开施压，加上潜在的数据访问诉讼，谷歌虽未说明理由，但时机耐人寻味。",
+   "只覆盖“未来”数据：公告明确针对后续活动，此前已收集数据如何处理、能否删除，均未交代，退出不具追溯力。",
+   "行业风向转变：AI公司数据采集正从“默认全收、退出困难”转向“可选项+透明告知”，用户信任成为竞争维度。"
+  ],
+  "impact": "对AI行业：以“默认收割用户数据”训练模型的做法面临挤压，OpenAI、Meta等厂商可能被迫提供更清晰的退出选项，数据来源合规成为模型竞争的新门槛。对开发者：需在产品中区分“功能必需数据”与“模型训练数据”，设计独立开关与同意流程，短期合规成本上升，长期有助于建立信任。对普通用户：多了一个选择，但该设置默认仍开启、需主动寻找，实际保护程度取决于隐私意识。",
+  "tools": "普通用户可关注 Google 账号“我的活动”与隐私检查页面；开发者可参考 GDPR 同意管理框架、NIST AI 风险管理框架设计数据用途分层；关注隐私优先分析工具如 Plausible、Matomo，以及 Consent-O-Matic 等自动化同意管理开源项目。"
+ },
+ "lang": "zh"
+}

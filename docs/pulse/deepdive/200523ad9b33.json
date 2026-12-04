@@ -1,0 +1,24 @@
+{
+ "id": "200523ad9b33",
+ "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+ "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:51:30.508304+00:00",
+ "content": "Senator Bernie Sanders (I-VT) spoke on the Senate floor on Wednesday to declare AI a national emergency.\n“Right now, we are dealing with a product that leading experts warn could potentially wipe out all of humanity, and Congress is allowing that product to be developed and deployed without even the most basic safeguards,” Sanders said. “So, where do we go from here? What is our job in terms of protecting the people of our country and, in fact, people throughout the world?”\nThe senator’s warning comes at a time when AI is top of mind on Capitol Hill. Nvidia CEO Jensen Huang spent nearly 12 hours testifying before House committee leaders on Tuesday, fielding questions about his relationship with alleged Chinese spy Alice Huang and AI chip diversion to China, which legislators worry could jeopardize the U.S.’s dominance in the AI race. Huang will also appear before the Senate Banking Committee on Thursday for a public hearing.\nThe topic is pertinent across the nation, too. As Sanders pointed out, Americans have voted on 47 measures related to AI data centers on various local ballots this year, and only one measure favoring data center development passed.\nAs one of the most progressive U.S. senators, Sanders knows that he has a reputation for opposing Big Tech, which makes his warnings about AI seem less significant.\n“I understand that some people call me an alarmist, and [say] that I’m anti-innovation and anti-progress,” he said. “I would rather be safe than sorry.”\nHe spent a significant portion of his speech quoting influential AI pioneers like Yoshua Bengio and Geoffrey Hinton, wagering that words from experts could have more of an impact on his colleagues than his own.\n“These are two of the scientists credited with creating AI, who have been working on this technology for decades, and they are saying that this technology has a significant chance of eliminating or severely damaging the human race,” Sanders said of Bengio and Hinton.\nHe also cited AI researchers who have left leading AI labs due to concerns about the future of AI, like former Google DeepMind scientists Jonathan Richard Schwarz and Alex Turner, as well as current AI business leaders like Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk. In fact, Amodei and OpenAI leaders Sam Altman and Greg Brockman all said on Monday that they think the AI industry needs to slow down.\n“We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make,” Altman and Brockman wrote together in an OpenAI blog post.\nWhether we can trust the leaders of the biggest AI companies in the world to stick to their word is a toss-up, which is why Sanders is advocating for his colleagues to work on legislation to slow down the pace of AI development. It is unclear how Sanders would implement a pause, or whether a pause could be effective when a technology is global. Many leading AI companies like OpenAI, Anthropic, Google, Meta, and Nvidia are American companies, but other countries like China are also making progress in AI innovation.\n“In the coming weeks, I look forward to working with my colleagues to see that legislation is passed that pauses advanced AI and bans superintelligence,” Sanders said. “We must control this exploding and dangerous technology.”",
+ "report": {
+  "summary": "桑德斯宣布AI为国家紧急状态，吁国会暂停高级AI。",
+  "background": "AI监管正成为美国国会焦点。英伟达CEO黄仁勋刚就与中国间谍关系及芯片流向中国作证近12小时，议员担忧美国AI主导权。今年地方选举中47项AI数据中心议案仅1项支持。桑德斯作为进步派参议员，历来反科技巨头，此次引用Bengio、Hinton等AI先驱警告，以及Altman、Amodei、Musk等业界领袖呼吁放缓，推动立法暂停先进AI并禁止超级智能。",
+  "key_points": [
+   "桑德斯在参议院演讲称AI可能“消灭全人类”，国会却无基本保障，宣布国家紧急状态。",
+   "他引用AI先驱Bengio、Hinton及离职研究员警告，认为专家证词比自身立场更有说服力。",
+   "黄仁勋国会作证12小时、地方47项AI数据中心议案仅1项通过，显示AI政治压力升温。",
+   "桑德斯计划推动立法暂停先进AI、禁止超级智能，但如何实施全球性技术暂停尚不明确。",
+   "奥特曼、Amodei、Musk等业界领袖同日呼吁行业放缓，但承诺可信度存疑。"
+  ],
+  "impact": "对AI行业，美国监管立法压力增大，可能影响前沿模型研发节奏和算力部署，但全球竞争下单边暂停效果有限。对开发者，需关注合规与安全审查，前沿研究或面临更严披露要求，开源社区可能受间接影响。对普通用户，AI安全议题进入主流政治，短期服务不变；若立法落地，产品迭代可能放缓，数据隐私与就业保护或成焦点。",
+  "tools": "跟进AI政策可关注AI Index、OECD AI Policy Observatory；安全评估可用NIST AI RMF、MITRE ATLAS；开源工具可看EleutherAI eval harness、IBM AI Fairness 360。"
+ },
+ "lang": "zh"
+}

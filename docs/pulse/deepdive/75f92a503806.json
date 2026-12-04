@@ -1,0 +1,24 @@
+{
+ "id": "75f92a503806",
+ "url": "https://news.slashdot.org/story/26/12/02/0722222/us-curbs-push-tencent-alibaba-and-bytedance-from-nvidia-to-local-chips",
+ "title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:50:50.919954+00:00",
+ "content": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips (reuters.com) 10\n\t\t\t\n\t\t \t\n\t\t\t\tAn anonymous reader quotes a report from Reuters: Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their AI ambitions, according to four people familiar with the matter. The companies are revising their spending plans amid heightened US scrutiny of Nvidia's business in the world's second-largest economy, and after the US Commerce Department last month tightened restrictions on Chinese companies' remote access to cutting-edge Nvidia computing at overseas data centers, mostly in Southeast Asia.\nRenting overseas computing capacity had become a crucial workaround for Chinese AI developers seeking to train cutting-edge models, even as Washington sought to keep the most advanced chips out of mainland China. Reuters reported last week that the restrictions were already disrupting China's AI startups. Z.AI had fallen behind schedule on its next flagship model, while Moonshot AI warned that losing overseas computing access could stretch major release cycles from six months to more than a year. [...] Tencent is considering moving as much as half of its budget for renting and buying Nvidia chips and related hardware to domestic suppliers, two sources said. If it loses access to Nvidia chips altogether, most of that spending would shift locally, they added.\n[...] Reuters reported last month that TSMC had suspended some advanced chip orders from Chinese designers and was generally steering them towards older 28-nanometre and 40-nanometre processes after the rules closed a compliance pathway that had allowed some firms to access advanced manufacturing without individual export licences. [...] On November 19, Alibaba CEO Eddie Wu told analysts and investors that the company could lower its long-term target of 20 gigawatts of data-centre capacity, reducing its overall capital expenditure plan. A day earlier, Tencent President Martin Lau said of the US rule: \"It sets everyone back in China.\"",
+ "report": {
+  "summary": "美管制收紧，腾讯阿里字节转向国产芯片与算力",
+  "background": "美国持续收紧对华先进AI芯片出口，并堵住通过东南亚数据中心远程租用Nvidia算力的通道。此前中国云厂商和AI公司依赖海外算力训练大模型；新规使2027预算和模型路线被迫调整，国产替代从备选变成刚需。",
+  "key_points": [
+   "腾讯拟将最多一半的Nvidia芯片及租赁预算转向国内供应商，若完全断供则几乎全部转本地。",
+   "阿里可能下调20GW数据中心容量长期目标，并压缩整体资本开支，反映算力扩张预期降温。",
+   "字节等公司同步重排2027预算，海外算力租赁这一绕行路径被美国商务部新规收紧。",
+   "冲击已传导至初创：Z.AI旗舰模型延期，Moonshot警告发布周期或从半年拉长到一年以上。",
+   "台积电也收紧中国设计公司先进制程订单，转向28/40nm，进一步压缩国产芯片先进制造空间。"
+  ],
+  "impact": "对AI行业，英伟达在华高端算力市场受挤压，国产AI芯片迎来订单和迭代窗口，但短期训练效率与供给仍承压；开发者需适配CANN、BANG等国产软件栈，迁移成本上升；普通用户可能面对AI产品更新变慢、价格与可用性波动。",
+  "tools": "可关注华为昇腾CANN/MindSpore、寒武纪BANG、百度飞桨及vLLM/SGLang的国产后端适配；迁移时优先做算子兼容与混合精度调优。"
+ },
+ "lang": "zh"
+}

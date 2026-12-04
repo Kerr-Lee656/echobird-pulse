@@ -1,0 +1,24 @@
+{
+ "id": "48cad9ece17d",
+ "url": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+ "title": "Meta nears deals worth tens of billions to rent Google’s AI chips",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:51:57.714775+00:00",
+ "content": "Meta is nearing a deal worth tens of billions of dollars to lease about 375MW of Google TPUs from Crux AI, a venture backed by Blackstone and Alphabet, Bloomberg reports. A separate Google Cloud capacity deal of similar size is also close. Terms could still change.\nMeta is close to a deal to rent Google’s AI chips from Crux AI, a venture backed by Blackstone and Alphabet, Bloomberg reported on Wednesday. Citing people familiar with the matter, it said the deal should be worth tens of billions of dollars.\nMeta is also close to a separate deal with Google Cloud that could be worth tens of billions too, some of the people said. Terms on both are still being negotiated and could change.\nThe Crux AI deal involves leasing about 375 megawatts of Google’s tensor processing units, or TPUs, and Meta is discussing a five-year lease. That would be 75% of the 500 megawatts the venture aims to rent out next year.\nMeta, Google and Blackstone declined to comment to Bloomberg, and Crux AI did not reply.\nBlackstone took a majority stake in the venture in May, putting in $5B of equity. Crux AI says demand is higher than expected, and it has asked banks to raise its $22B loan to $29B, according to Bloomberg.\nThe deals would add to Meta’s heavy spending on outside computing power, including up to $27B with Nebius. Its filings already show about $825B in future commitments, mostly for AI infrastructure. Yet Zuckerberg has also said that an AI cloud business renting out Meta’s spare capacity “makes sense”.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Meta拟以数百亿美元租用谷歌TPU，加速布局外部算力",
+  "background": "Meta此前主要依赖自建GPU集群和英伟达芯片，但AI训练与推理需求暴增，扎克伯格公开表示出租闲置算力“说得通”。谷歌TPU长期只服务自家与云客户，如今通过Blackstone和Alphabet合资的Crux AI对外批量出租，等于把TPU变成可租赁的“算力地产”。与此同时，Meta已与Nebius签下最高270亿美元合同，财报披露的未来承诺高达8250亿美元，显示超大规模厂商正从“买卡”转向“租算力+多元化芯片供应”。",
+  "key_points": [
+   "Meta拟从Crux AI租用约375兆瓦谷歌TPU，五年期，金额达数百亿美元，相当于Crux明年可出租容量的75%。",
+   "另有一份与谷歌云规模相近的协议接近敲定，但条款仍在谈判，最终数字可能变化。",
+   "Crux AI由Blackstone和Alphabet支持，Blackstone今年5月投入50亿美元股权，并已将220亿美元贷款申请上调至290亿美元。",
+   "这是Meta在自建数据中心之外的又一次大规模外购算力，此前已与Nebius达成最高270亿美元合作。",
+   "信号意义明显：TPU开始作为英伟达GPU之外的规模化替代方案进入超大规模采购清单。"
+  ],
+  "impact": "对AI行业而言，TPU以租赁形式大规模外供，打破了英伟达在高端AI算力上的单一主导，算力市场从“卖卡”转向“卖瓦特”；对开发者，谷歌TPU生态（JAX、PyTorch/XLA、vLLM）可能获得更多投入与就业需求；对普通用户，算力供给扩张短期利好模型能力与价格，但超大厂商锁定量级产能也可能推高中小公司的租用成本与排队时间。",
+  "tools": "想跟进可关注：Google Cloud TPU（Ironwood/Trillium）试用与文档、JAX与PyTorch/XLA、支持TPU后端的vLLM与SGLang；关注Crux AI的算力租赁产品，以及Nebius、CoreWeave等GPU云作为对比参照。"
+ },
+ "lang": "zh"
+}

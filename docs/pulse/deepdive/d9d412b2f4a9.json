@@ -1,0 +1,24 @@
+{
+ "id": "d9d412b2f4a9",
+ "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
+ "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:51:19.209449+00:00",
+ "content": "AI legal startup Manifest on Wednesday announced it has acquired DiRaimondo & Schroeder, a 14-year-old New York immigration law firm, as part of its push to become a law firm, not just a legal tech vendor.\nManifest even goes so far as to say the deal could be the first AI-native law firm rollup in the U.S. (Lawhive, a venture-backed AI legal startup, got there first in the U.K., acquiring Woodstock Legal Services last year.) According to Manifest, the founding partners of DiRaimondo & Schroeder had weighed an eight-figure offer from a PE firm, but they opted to take less money from Manifest. A source said the price was around $5 million, largely in equity.\nThe firm’s employees will join Manifest Law, the startup’s law firm arm. It runs on tech from Manifest OS, which automates administrative work. Manifest OS, the New York-based company behind Manifest Law, is nearly three years old and raised a $60 million Series A round in April backed by Menlo Ventures, Kleiner Perkins, First Round Capital, and Quiet Capital.\nThe idea of AI legal startups being actual law firms is not a totally new one. AI law firm competitor Crosby launched around two years ago, for instance. But AI rollups are gaining mindshare and funding in Silicon Valley. On top of that, the fast disintegration last month of white-shoe law firm Weil, Gotshal & Manges has been like a warning flare, further suggesting that AI legal firms with a rollup strategy could become a bigger trend.",
+ "report": {
+  "summary": "AI法律创业公司Manifest收购移民律所，开启AI律所“并购整合”新趋势。",
+  "background": "过去几年，法律AI大多只向律所出售软件，即卖SaaS工具；而Manifest选择直接买下律所，自己成为执业主体。它收购了纽约经营14年的移民律所DiRaimondo & Schroeder，交易价约500万美元，且以股权为主，创始人甚至放弃了私募股权基金开出的八位数报价。Manifest依靠自研的Manifest OS自动化行政事务，今年4月刚完成6000万美元A轮融资，投资方包括Menlo Ventures、Kleiner Perkins等。英国Lawhive去年已做类似尝试；而美国老牌大所Weil上月迅速瓦解，被视作AI冲击传统律所模式的警示信号。",
+  "key_points": [
+   "Manifest不再只是法律科技供应商，它将收购来的律所并入自营的Manifest Law，用AI系统替代行政与流程工作，人力主要留给需要判断力的法律专业服务。",
+   "交易金额约500万美元，且以股权为主，低于私募基金开出的八位数现金报价，说明部分律师更看重AI平台带来的长期增长，而非一次性套现。",
+   "Manifest自称这是美国首个“AI原生律所整合”，但英国Lawhive去年已收购Woodstock Legal Services，说明该模式正在跨市场扩散。",
+   "Crosby等“AI律所”已运营约两年，加上Weil大所突然解体，资本与市场都开始相信，AI加并购可以重塑律所的组织形态。",
+   "一体化模式的优势在于数据、流程和利润全部内部化；但这也意味着Manifest要承担执业合规、人才留任和服务质量等传统律所风险。"
+  ],
+  "impact": "对AI行业而言，法律成为继客服、编程之后又一个从“卖工具”转向“买业务、吃服务费”的赛道，收入模型从订阅费变为法律服务费，估值逻辑随之改变；对开发者，法律垂直Agent、文档审阅、合规流程自动化等需求将随整合加速而放大；对普通用户，移民等标准化程度高的法律服务可能更便宜、更快，但律所被资本整合后，收费透明度与执业独立性也值得持续观察。",
+  "tools": "想跟进可关注Manifest OS（AI律所运营平台）、英国Lawhive（AI律所加并购模式样本）、Crosby（AI原生律所）、Harvey与Robin AI（法律文档与合同审查工具）；开发者可从合同审查、移民材料生成等细场景切入，搭建垂直法律Agent原型。"
+ },
+ "lang": "zh"
+}

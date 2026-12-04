@@ -1,0 +1,24 @@
+{
+ "id": "6daab14383d2",
+ "url": "https://news.slashdot.org/story/26/12/02/2355215/openais-nonprofit-becomes-largest-us-charity-with-167-billion",
+ "title": "OpenAI's Nonprofit Becomes Largest US Charity, With $167 Billion",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:50:42.488973+00:00",
+ "content": "OpenAI's Nonprofit Becomes Largest US Charity, With $167 Billion (nytimes.com) 47\n\t\t\t\n\t\t \t\n\t\t\t\tAn anonymous reader quotes a report from The New York Times: Last year, OpenAI transformed its structure to become a for-profit entity and to separate itself from its roots as a nonprofit. The move, its leaders said, would create a stand-alone nonprofit, the OpenAI Foundation, and turn it into \"one of the most well-resourced philanthropic organizations in the world.\" Just how well resourced? By the latest count $167 billion, making the OpenAI Foundation the country's largest charity by estimated assets and one of the biggest potential philanthropic winners of the artificial intelligence boom.\n[...] In a new tax filing obtained by The New York Times -- OpenAI's first since the restructuring was completed -- the ChatGPT maker revealed that the value of the OpenAI Foundation's stake amounted to about $167 billion, a figure that almost certainly increased this year as the company notched higher and higher valuations. At that scale, the foundation has more net assets than the country's biggest charities, like Harvard University or the hospitals affiliated with Kaiser Permanente. And while the OpenAI Foundation is not private, its assets surpass the country's biggest private foundations, the Lilly Endowment and the Gates Foundation.\nThe tax filing shows the finances of the organization as of Dec. 31, 2025. The OpenAI Foundation entered that year with just about $14 million on hand. By the end of 2025, the foundation held rights to about $26.8 billion in OpenAI shares and about $140.2 billion in equity in the for-profit company, according to the filing. OpenAI said in October 2025 that the foundation's stake was about 26 percent, not including the rights to the $26.8 billion. [...] This year, the OpenAI Foundation has hired more staff and detailed more of its funding priorities, which include disease research and the mitigation of the downsides of A.I. development. Last year, the nonprofit awarded about $41 million in grants to over 200 organizations, the filing shows.",
+ "report": {
+  "summary": "OpenAI基金会以1670亿美元资产成美国最大慈善机构",
+  "background": "OpenAI 2015年以非营利组织起家，2019年引入“有限利润”子公司，此后完成重组：营利业务独立，同时剥离出持有约26%股权的OpenAI Foundation。首份税表显示，这家基金会一年内从约1400万美元现金，膨胀为持有超1400亿美元营利实体股权和268亿美元股份权利的巨型机构。AI估值狂飙带来的财富效应，使一个立志“造福全人类”的非营利组织，一夜之间超过哈佛大学、盖茨基金会等百年机构，也让“使命是否被资本稀释”的争论更加尖锐。",
+  "key_points": [
+   "税表显示，基金会年初账面仅约1400万美元，年底已持有约268亿美元OpenAI股份权利与1402亿美元营利实体股权，合计1670亿美元。",
+   "按资产估算，它已超过哈佛大学、凯撒医疗等大型非营利机构，也超过盖茨基金会和礼来基金会等美国最大私人基金会。",
+   "资产与支出严重不匹配：2025年实际拨款约4100万美元、覆盖200多家机构，仅为资产的万分之几量级。",
+   "资金重点投向疾病研究和“缓解AI负面影响”，等于用AI红利反过来治理AI风险，形成自我循环。",
+   "结构上仍是“非营利+营利”混合体，资产集中在单一未上市公司股权，流动性差，价值随估值大起大落。"
+  ],
+  "impact": "对AI行业，这说明头部实验室的估值已能派生国家级慈善资本，非营利治理与商业竞争将进一步纠缠；对开发者，基金会可能成为AI安全、可解释性、医疗AI等方向的新资助来源，但钱多不等于钱快；对普通用户，短期内难感知，因为实际拨款规模远小于资产数字，真正影响取决于未来是否强制变现并大额投放。",
+  "tools": "想跟进可查 ProPublica Nonprofit Explorer 或 Candid 调阅990税表；关注 OpenAI Foundation 官网的资助方向与申请通道；AI安全方向可留意 OpenAI 的 safety 相关开源与 Red Teaming 资源，以及 Giving What We Can 等捐赠评估参考。"
+ },
+ "lang": "zh"
+}

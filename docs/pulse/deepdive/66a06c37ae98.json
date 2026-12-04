@@ -1,0 +1,24 @@
+{
+ "id": "66a06c37ae98",
+ "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+ "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+ "source": "Ars Technica",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T06:52:08.629904+00:00",
+ "content": "Google began rolling out its first Gemini 4 text models this fall, and now it’s time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, including in Google’s soon-to-be-released intelligent eyewear.\nAccording to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds.\nGoogle is using a little sleight of hand to make Gemini 4 Live interactions feel more fluid. When a request requires more processing or calling multiple tools, the model will acknowledge the user immediately to kill a little time while the task runs in parallel. Developers working with the model can also adjust thinking levels on the fly. Gemini 4 Live also has enhanced vision processing, allowing it to proactively speak up when a scene changes.\nGemini 4 Live Translate, which works across more than 70 languages, doesn’t make as much progress as the standard Live model, but Google says it replies almost twice as fast as Gemini 3.5 Live Translate. The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4. This purportedly gets close enough to the cadence of normal human conversation that it won’t fall significantly behind the speaker.",
+ "report": {
+  "summary": "谷歌发布Gemini 4实时语音与翻译模型，延迟大降。",
+  "background": "谷歌今年秋季开始推送Gemini 4文本模型，如今把升级扩展到音频模型。语音智能体长期难以兼顾速度与准确率，实时语音和翻译对延迟尤其敏感。新模型将替换Gemini 3.8 Live和3.5 Live Translate，覆盖Gemini应用、Antigravity及即将发布的智能眼镜等生态。",
+  "key_points": [
+   "Gemini 4 Live首回复延迟仅0.39秒，比3.8 Live快三倍以上，已在Gemini应用和Antigravity上线。",
+   "复杂请求会先即时回应用户，再并行调用工具处理；开发者可动态调整思考等级以平衡速度与质量。",
+   "视觉处理增强，模型能在场景变化时主动开口，提升佩戴式与多模态交互的主动感知能力。",
+   "Live Translate支持70多种语言，首译等待从3.2秒降到1.83秒，接近正常人类对话节奏。",
+   "新模型将逐步替换旧版，进入Google AI生态和智能眼镜，实时语音竞争转向延迟与交互自然度。"
+  ],
+  "impact": "对行业而言，实时多模态语音代理从演示走向可用，竞争焦点转向延迟、打断处理和轮次节奏。开发者可用更低延迟构建语音助手、同传和可穿戴应用，但需适配并行工具调用与动态思考等级。普通用户将获得更少等待、更自然对话和更可用的实时翻译，智能眼镜等设备体验也会提升。",
+  "tools": "可关注Gemini Live API、Google AI Studio与Vertex AI、Antigravity；想自建实时语音链路可看Pipecat、LiveKit Agents、WebRTC及Whisper等开源方案。"
+ },
+ "lang": "zh"
+}

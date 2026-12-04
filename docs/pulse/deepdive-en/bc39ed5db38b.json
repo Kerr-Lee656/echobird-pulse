@@ -1,0 +1,24 @@
+{
+ "id": "bc39ed5db38b",
+ "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+ "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+ "source": "公众号：腾讯混元",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-04T03:37:40.000Z",
+ "fetched_at": "2026-12-04T06:54:18.951095+00:00",
+ "content": "公众号：腾讯混元·\n腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver\nHy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手\n腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。\n腾讯混元公开 Hy4 权重、52 道题的原始思维链轨迹和 HyProver 系统，读者可以按需复现和检验其数学证明过程。\n来源：公众号：腾讯混元 · mp.weixin.qq.com",
+ "report": {
+  "summary": "Tencent Hunyuan open-sources Hy4 math model weights, releases the HYM140 open-problem benchmark with raw reasoning traces, and open-sources the HyProver multi-agent proof system.",
+  "background": "AI for mathematics has shifted from solving standardized contest problems to attacking genuinely open research questions, where success is judged by verifiable proofs rather than final answers. Recent months have seen models from OpenAI, Google DeepMind and others post strong results on olympiad-style benchmarks, but most vendors disclose only scores, not the messy reasoning paths behind them. That makes it hard for mathematicians to audit whether a model discovered a proof or merely pattern-matched. Meanwhile, open-weight models have lagged proprietary systems on hard math, and cost per attempt matters for research use. Tencent Hunyuan's release targets both gaps: it opens Hy4's weights, publishes 52 full chain-of-thought trajectories from its HYM140 benchmark, and open-sources HyProver, a multi-agent proof system. The comparison with GPT-6.1 Sol—59.3% pass rate at $1.55 per problem versus Hy4's 26.4%—sets a transparent baseline for open models.",
+  "key_points": [
+   "Tencent released the full weights of Hy4, letting researchers run and fine-tune the math model locally. The model achieved a 26.4% single-pass rate on the 140-problem HYM140 set and a 9.5% hallucination rate, giving open-source users a concrete benchmark rather than a marketing claim.",
+   "HYM140 contains 140 open mathematics problems. Tencent published the complete raw chain-of-thought trajectories for the 52 problems Hy4 solved, including dead ends and corrections. This is unusual transparency: mathematicians can audit reasoning step by step instead of trusting a final proof.",
+   "HyProver is an open-source multi-agent proof system that coordinates multiple model instances to propose, critique and verify proofs. It is designed to reduce single-model errors and make automated proof search more reliable, and readers can reproduce or test its outputs.",
+   "Hy4 solved the Hammer 1961 two-point-source directional X-ray convex-body determination problem, an open geometry question. Solving a decades-old problem is a stronger signal than benchmark scores alone, though the result still needs independent mathematical review.",
+   "In Tencent's evaluation, GPT-6.1 Sol led with a 59.3% single-pass rate at $1.55 per problem, while Hy4 reached 26.4%. The gap is real, but the disclosed cost and open weights let labs evaluate trade-offs between accuracy, price and reproducibility."
+  ],
+  "impact": "For the AI industry, the release raises the bar for transparency: publishing raw reasoning traces and a hard benchmark makes it harder to cherry-pick scores. For developers, open weights plus HyProver provide a reproducible base for building math agents, verifiers and education tools without paying per-token API costs, though Hy4's 26.4% pass rate means human oversight remains essential. For regular users, the near-term effect is better math tutoring and proof-checking assistants, not autonomous research. The 9.5% hallucination rate is a caution: in mathematics, a confident wrong step can invalidate an entire proof. The larger significance is methodological—open trajectories let the community study how models actually reason, which may matter more than a single benchmark gap.",
+  "tools": "Watch Hy4 weights on Hugging Face or Tencent Hunyuan's GitHub, HyProver's repository for multi-agent proof orchestration, and the HYM140 evaluation set for reproducible testing. Related open projects include Lean 4 and Mathlib for formal verification, and proof assistants such as Coq or Isabelle for checking outputs. For practitioners, pair Hy4 with a Lean-based verifier to filter hallucinated steps; for readers, follow Tencent Hunyuan's WeChat account for trajectory releases."
+ },
+ "lang": "en"
+}
