@@ -14731,5 +14731,86 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-04T00:16:07Z",
   "fetched_at": "2026-12-04T06:55:51.843238+00:00"
+ },
+ "a0fdda849626": {
+  "id": "a0fdda849626",
+  "url": "https://shivam.dev/blog/augmentative-scaffolding",
+  "title": "Rethinking agent harnesses in the age of frontier models",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T16:48:17Z",
+  "fetched_at": "2026-12-04T16:58:01.542569+00:00"
+ },
+ "94bcc8641b1b": {
+  "id": "94bcc8641b1b",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T16:19:22Z",
+  "fetched_at": "2026-12-04T16:58:13.371328+00:00"
+ },
+ "e7551dee97c1": {
+  "id": "e7551dee97c1",
+  "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+  "title": "Commitment tuning: Training reasoning models without annotated rationales",
+  "source": "Google Research",
+  "site_name": "Google Research",
+  "published_at": "2026-12-04T16:05:12.000Z",
+  "fetched_at": "2026-12-04T16:58:24.245135+00:00"
+ },
+ "e91960e63bb6": {
+  "id": "e91960e63bb6",
+  "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+  "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+  "source": "OpenAI 官网动态",
+  "site_name": "AI HOT 精选",
+  "published_at": "2026-12-04T16:00:00.000Z",
+  "fetched_at": "2026-12-04T16:58:36.625815+00:00"
+ },
+ "b4f1e4aac772": {
+  "id": "b4f1e4aac772",
+  "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+  "title": "Nvidia GPUs helped train a Chinese satellite's AI. Iran used it to attack the US",
+  "source": "Hacker News (4pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T15:38:22Z",
+  "fetched_at": "2026-12-04T16:58:47.834450+00:00"
+ },
+ "4d233fcb8e86": {
+  "id": "4d233fcb8e86",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "Hugging Face",
+  "site_name": "Hugging Face",
+  "published_at": "2026-12-04T15:30:06.000Z",
+  "fetched_at": "2026-12-04T16:58:58.000574+00:00"
+ },
+ "ca3f382c0dde": {
+  "id": "ca3f382c0dde",
+  "url": "https://news.northwestern.edu/stories/2026/11/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy",
+  "title": "No AI apps met benchmarks for identifying concerning or benign lesions, study",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T14:58:59Z",
+  "fetched_at": "2026-12-04T16:59:08.958538+00:00"
+ },
+ "16726f8978db": {
+  "id": "16726f8978db",
+  "url": "https://www.qurren.com/reports/ai-companies-ship-retired-models",
+  "title": "We scanned 47 AI coding companies; 1 in 5 ships a retired AI model",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T14:05:46Z",
+  "fetched_at": "2026-12-04T16:59:37.375114+00:00"
+ },
+ "e92152ecb59a": {
+  "id": "e92152ecb59a",
+  "url": "https://huggingface.co/black-forest-labs/flung-8b",
+  "title": "Black-forest-labs/flung-8B language flow transformer",
+  "source": "Hacker News (8pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T14:04:50Z",
+  "fetched_at": "2026-12-04T16:59:47.113572+00:00"
  }
 }

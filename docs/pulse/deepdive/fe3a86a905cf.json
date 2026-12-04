@@ -1,0 +1,24 @@
+{
+ "id": "fe3a86a905cf",
+ "url": "https://news.slashdot.org/story/26/12/03/2057211/chinas-deepseek-sets-limits-on-open-source-models",
+ "title": "China's DeepSeek Sets Limits On Open-Source Models",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T16:56:58.807711+00:00",
+ "content": "China's DeepSeek Sets Limits On Open-Source Models 10\n\t\t\t\n\t\t \t\n\t\t\t\tChinese AI startup DeepSeek has outlined (PDF) conditions under which it would withhold its most advanced AI models from public download, citing four key risks: cyberattacks, chemical and biological threats, harmful manipulation of people and AI escaping human control. Reuters reports:  Its new policy signals growing recognition within China's AI industry of dangers long highlighted by US developers, with DeepSeek acknowledging that safety concerns could outweigh its commitment to making models freely available. The company outlined three levels of risk in a document published on its website, with increasingly stringent safety requirements as its models become more powerful.\nFor models that match or surpass the world's leading systems in any of four risk areas, DeepSeek said public downloads may not proceed unless its assessment of \"red-line\" risks concludes with an internally documented margin of safety. Those risks are cyberattacks, chemical and biological threats, harmful manipulation of people and AI escaping human control. DeepSeek said it would test models intended for public download without the additional safety filters used in its online services to assess the risks they could pose when operated independently of the company.",
+ "report": {
+  "summary": "DeepSeek首次为开源模型划定红线，触及风险或不再公开权重",
+  "background": "DeepSeek 凭借 V3、R1 等开放权重模型在 2025 年成为全球开源大模型的重要一极，“免费下载权重”几乎是它的品牌标签。但长期以来，OpenAI、Anthropic 等美国厂商一直主张：能力逼近前沿的模型不应无条件开放权重，因为一旦权重流出就无法撤回、无法加装安全护栏。中国厂商此前鲜少公开讨论这类“AI 失控”风险。此次 DeepSeek 在官网发布政策文件，首次系统性承认安全考量可能压过其开源承诺，标志着中国 AI 行业对前沿模型风险的立场开始向国际主流靠拢。",
+  "key_points": [
+   "DeepSeek 在官网发布政策文件，明确列出四类红线风险：网络攻击、生化威胁、对人有害操纵、AI 脱离人类控制。",
+   "按能力划分三级风险，模型越强要求越严；一旦在任一风险领域追平或超越世界最强系统，就可能暂停公开下载。",
+   "放行条件很苛刻：内部评估必须证明存在“有文档记录的安全余量”，而不是简单通过测试。",
+   "测试方式刻意去掉线上服务中的安全过滤，模拟模型被他人独立部署后的真实危险能力。",
+   "这是 DeepSeek 首次公开承认：安全担忧可能优先于其“模型自由可得”的开源承诺。"
+  ],
+  "impact": "对 AI 行业而言，最强开源阵营出现“有条件的开源”，可能推动其他中国厂商跟进制定类似分级政策，开源与闭源的边界被重新定义。对开发者来说，最前沿权重可能不再第一时间可下载，依赖最新 DeepSeek 模型做微调、私有化部署的团队需要预留替代方案与合规评估成本。对普通用户，短期内产品体验影响不大，但“人人可下载最强模型”的时代正在收窄，模型能力越强，获取门槛越高。",
+  "tools": "想跟进可关注：Hugging Face 上 DeepSeek 已发布权重、vLLM 与 SGLang 做本地推理部署、Ollama/llama.cpp 做轻量试用；安全评估可参考 OpenAI Preparedness Framework、Anthropic Responsible Scaling Policy 及 MLCommons AILuminate、EleutherAI lm-evaluation-harness 等评测工具。"
+ },
+ "lang": "zh"
+}

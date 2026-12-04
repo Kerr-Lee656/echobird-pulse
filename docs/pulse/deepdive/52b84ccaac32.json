@@ -1,0 +1,23 @@
+{
+ "id": "52b84ccaac32",
+ "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business",
+ "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-04T16:57:09.121296+00:00",
+ "content": "Character.AI reaches a deal to sell what's left of its brand and business\nThe company pledges that it won't sell data from children to a third-party data broker.\nAfter going into bankruptcy in October, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC for just over \"$32 million in cash and other valuable consideration,\" the company announced yesterday. Character added that a Disney company affiliate was the successful bidder for certain assets \"including a non-exclusive, perpetual license of certain Company intellectual property\" for $20 million. The transaction is subject to closing conditions and court approval.\nThe company emphasized that data collected from children is not a separate part of the sale, which appears to address the concerns of 42 state attorneys general trying to block the auction. Lawmakers were worried that sensitive data could fall into the hands of a third-party buyer, despite Character.AI promises that its user data would not be sold. The company said that the transaction \"is not a sale of user data to a data buyer.\" Rather, Smirks and Pangs is acquiring Character.AI to continue operating the platform, and user information is transferring with the platform so that existing users can continue to access their accounts, the company said. \"No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs under the terms of the transaction,\" Character.AI added.\nOnce valued at over $1 billion, Character.AI allows users to create characters and their personalities based on fictional media or wholly original sources. Specific parameters like the name, voice, description and greeting can be set, then published to the community for others to chat with, or placed in specific scenarios.\nThe site, which first appeared in 2022, quickly ran into IP and other issues. Pennsylvania sued Character.AI over chatbots pretending to be doctors, and the company was investigated by Texas over what the state AG called \"misleading\" mental health claims. Disney put a cease-and-desist order on the company over the use of its cartoon characters and the company banned teens from talking to its chatbots last year.",
+ "report": {
+  "summary": "Character.AI破产后以约3200万美元出售剩余品牌与业务",
+  "background": "Character.AI 2022年上线，允许用户创建并分享角色聊天机器人，曾估值超10亿美元，是AI陪伴赛道代表。但IP侵权、未成年人保护、心理健康误导等争议引来诉讼与调查；2025年10月破产后进入资产出售，迪士尼关联方也参与竞购IP许可。",
+  "key_points": [
+   "买家Smirks and Pangs以约3200万美元现金及其他对价收购剩余品牌和业务，交易仍需法院批准与交割条件满足。",
+   "迪士尼关联方以2000万美元竞得部分资产，包括公司部分知识产权的非独占、永久许可，显示IP方在清算中回收角色资产。",
+   "42州总检察长曾试图阻止拍卖，担心儿童敏感数据外流；公司称18岁以下账户及相关数据不转移，用户数据随平台迁移而非卖给数据经纪。",
+   "公司此前因医生机器人被宾州起诉、因心理健康宣称被德州调查，并遭迪士尼停止侵权函，去年已禁止青少年与聊天机器人对话。"
+  ],
+  "impact": "对AI行业，AI陪伴产品的高估值将更依赖合规、IP授权与未成年人保护，清算价格凸显监管风险折价。开发者需补齐年龄验证、内容审核和数据隔离，否则难获资本与平台支持。普通用户短期可继续使用，但资产易主后隐私承诺需法院和监督机构持续验证，也应警惕情感依赖与数据风险。",
+  "tools": "想跟进可关注开源角色聊天方案 SillyTavern、KoboldAI、Text-generation-webui；自建时应配套内容审核、年龄验证与数据隔离，避免直接复用受版权保护角色。"
+ },
+ "lang": "zh"
+}
