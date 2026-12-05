@@ -1,0 +1,24 @@
+{
+ "id": "6a43ca47f84b",
+ "url": "https://finance.yahoo.com/technology/articles/york-loses-shot-thousands-good-192500432.html",
+ "title": "SK海力士叫停约450亿美元芯片项目，纽约错失“数千个高薪工作岗位” - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-05T04:29:37.167Z",
+ "fetched_at": "2026-12-05T20:24:23.667837+00:00",
+ "content": "Chipmaker SK Hynix's U.S. subsidiary Solidigm has dropped plans to build a flash memory chip factory in upstate New York, two people familiar with the matter told Reuters on Friday.\nA spokesperson for New York Governor Kathy Hochul confirmed the decision, saying: \"While we are disappointed that Solidigm will not pursue New York State to expand its operations, we respect the company's decision.\nMust Read\n- Jeff Bezos backs a platform that lets anyone invest in rental homes for as little as $100 — 5 ways to build wealth like a landlord without actually being one\n- Dave Ramsey warns nearly 50% of Americans are making 1 big Social Security mistake. Here's what it is and 3 simple steps to fix it ASAP\n- Millionaires under 45 keep two-thirds of their wealth out of stocks. Here's where their money is actually going\n\"It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good-paying jobs that would follow,\" the spokesperson told Reuters.\nThe decision followed SK Hynix's struggle to win Washington's approval to ship U.S. chipmaking equipment to expand at its factory in Dalian, China. Solidigm had made building a NAND memory chip factory in the U.S. conditional on the approval, Reuters reported in October.\nSolidigm said it was \"exploring options for building a NAND memory fab at potential locations around the world. No decision regarding any specific course of action has been made.\"\nThe Commerce Department did not immediately respond to requests for comment.\nTensions between U.S. and China over chips\nChina's access to U.S. technology is under intense scrutiny in Washington in the wake of news of Nvidia (NASDAQ:NVDA) CEO Jensen Huang's relationship with Alice Huang, a former Megaspeed executive with whom Jensen Huang has acknowledged having an affair. She has been accused by U.S. officials of having links to Chinese intelligence, an allegation China denies. Reuters has been unable to reach her for comment.\nThe U.S. issued sweeping restrictions on exports of advanced chips and chipmaking equipment to China several years ago in an effort to curb Beijing's military modernization, a move that has also affected South Korean chipmakers with large manufacturing operations in China.\nSK Hynix was seeking Washington's approval to export U.S. chipmaking equipment to its Dalian facility in China to increase production there to fund building in the U.S., sources have said.\nIts Solidigm unit had planned to invest about $45 billion and build two NAND plants in Marcy, New York, Reuters reported, with investment potentially reaching about $100 billion over time.",
+ "report": {
+  "summary": "SK海力士旗下Solidigm放弃纽约州450亿美元NAND晶圆厂项目",
+  "background": "SK海力士通过收购英特尔NAND业务成立Solidigm，原本计划在纽约州马西镇（Marcy）建设两座NAND闪存厂，首期投资约450亿美元，长期可能累计到1000亿美元，被视为纽约州打造“芯片走廊”（美光在雪城、格芯在马耳他）的关键一环。但该项目有一个前提：华盛顿需批准其把美国产芯片设备运往中国大连工厂扩产，用中国产能的现金流为美国建厂提供资金。随着审批迟迟未落地，这笔交易最终告吹。这背后是美国自2022年起对华先进芯片与设备出口的全面管制，而在华有大量产能的韩国企业也因此被波及。",
+  "key_points": [
+   "项目体量巨大：Solidigm原计划在纽约州马西镇建两座NAND闪存厂，首期投资约450亿美元，长期投资规模可能高达1000亿美元，如今正式放弃。",
+   "有一个前提条件：建厂的前提是华盛顿批准其把美国芯片设备运到中国大连厂扩产，用中国产能的利润支持美国投资，但审批不断受阻，导致建厂计划作废。",
+   "出口管制影响外溢：美国限制对华出口先进芯片与设备，本意是遏制中国军力现代化，却连带打击了在华有大型工厂的三星、SK海力士等韩国厂商。",
+   "引发政治争论：纽约州长霍楚尔的发言人表示“遗憾特朗普政府未能为这项投资和随之而来的数千个高薪岗位扫清障碍”，联邦与州政府之间互相推卸责任。",
+   "选址转向全球：Solidigm称正在评估全球其他潜在地点建设NAND工厂，但尚未就具体方案做出最终决定。"
+  ],
+  "impact": "对AI行业而言，美国本土NAND产能扩张放缓，长期存储供给弹性下降，叠加HBM挤压产能，SSD与内存价格对AI训练推理成本的压力更难缓解。对开发者来说，存储采购成本与供货周期的不确定性上升，且供应链地域化会进一步影响云厂商的扩容节奏。对普通用户来说，纽约州“数千个高薪岗位”落空，地方税收与配套产业预期受挫；而消费级SSD、手机存储的价格与可选方案，也更受地缘政治左右。",
+  "tools": "想跟进可关注：美国BIS出口管制规则原文（Federal Register）与CSET、CSIS的政策追踪；产业侧看TrendForce、TechInsights的NAND价格与产能报告；SIA、SEMI的全球晶圆厂投资统计；以及纽约州CHIPS激励与Empire State Development的项目公告。"
+ },
+ "lang": "zh"
+}
