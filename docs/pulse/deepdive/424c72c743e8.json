@@ -1,0 +1,24 @@
+{
+ "id": "424c72c743e8",
+ "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+ "title": "OpenAI’s revenue stalls 20% below its internal target, WSJ reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T00:55:28.870305+00:00",
+ "content": "OpenAI ended November with about $50bn in annualised revenue, nearly 20% below the target it set itself for the fourth quarter, The Wall Street Journal reported, citing people familiar with the matter.\nThat figure is roughly where OpenAI stood two months earlier. The Wall Street Journal said sales growth stalled mainly because of a lukewarm reception for GPT-6.2, the model OpenAI released in mid-November, as consumers and businesses spent less than the company had expected.\nGrowth had picked up in the third quarter, when OpenAI’s quarterly revenue passed $10bn for the first time.\nThe report comes seven months after the Journal said OpenAI had missed earlier targets for revenue and ChatGPT users, a claim the company called clickbait at the time.\nThis time an OpenAI spokesperson told the newspaper that the company is still in the very early stages of capturing the economic potential of AI, and pointed to growth in its advertising business.\nMarkets reacted quickly because a large part of the AI industry depends on OpenAI’s spending. Nasdaq 100 futures fell more than 2% overnight, while South Korea’s Kospi closed 5% lower and Japan’s Nikkei 225 lost 2.7%.\nSoftBank, which co-led OpenAI’s $122bn funding round in March, rose as much as 15% in Tokyo before reversing to close about 7% lower. Nvidia, Oracle, CoreWeave and AMD, which all supply OpenAI with chips or computing capacity, also fell in after-hours trading in New York, as did shares in rival Anthropic.\nThe annualised figure is an internal measure that combines income from active paid plans with a yearly estimate of recent product use, so it differs from the revenue a company reports in its accounts. OpenAI uses it to track growth between quarters.\nAccording to the Journal, OpenAI is also finding it hard to close a new $20bn funding round, which it had first planned at $30bn.\nThat would come on top of the record round it closed in March, first announced at $110bn in February, as the company prepares for a stock market listing next year.\nOpenAI’s fourth quarter ends on 31 December, and US markets open later on Friday, when investors will see how far the sell-off in futures carries into regular trading.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "OpenAI年化收入约500亿美元，较Q4目标低近20%",
+  "background": "OpenAI此前增长强劲，第三季度季度收入首次突破100亿美元，并于3月完成创纪录融资，同时筹备明年上市。但《华尔街日报》称，其11月末年化收入约500亿美元，较第四季度内部目标低近20%，且与两个月前基本持平。增长停滞主要因11月中发布的GPT-6.2市场反响平淡，消费者和企业支出低于预期。这距离此前“未达收入与用户目标”报道仅七个月，当时OpenAI斥之为标题党。",
+  "key_points": [
+   "收入停滞：11月末年化收入约500亿美元，环比两个月前几乎无增长，较公司第四季度内部目标低近20%。",
+   "GPT-6.2遇冷：11月中发布的新模型消费者和企业支出低于预期，成为收入增长停滞的主因；Q3曾首次单季突破100亿美元。",
+   "融资承压：OpenAI难以完成新的200亿美元融资，原计划规模为300亿美元，且公司仍在为明年IPO做准备。",
+   "市场连锁反应：因AI行业高度依赖OpenAI支出，纳指期货跌超2%，韩国Kospi跌5%，日经跌2.7%，软银、英伟达、Oracle、CoreWeave、AMD及Anthropic均受波及。",
+   "官方回应：OpenAI称仍处于AI经济潜力早期，并强调广告业务增长；年化收入是内部跟踪指标，不同于财报收入。"
+  ],
+  "impact": "对AI行业而言，OpenAI收入不及目标可能压低对模型升级和算力资本开支的乐观预期，并加大供应商与同行估值压力。对开发者，API定价、模型路线和算力供给可能更受商业回报约束，同时给替代模型留下竞争窗口。对普通用户，短期影响有限，但新模型迭代和免费/低价功能扩张可能更谨慎。",
+  "tools": "想跟进可关注：OpenAI API定价与用量、Azure OpenAI服务；算力链看CoreWeave、Oracle Cloud、Nvidia；模型对比用LMArena、OpenRouter；开源推理可试vLLM、SGLang，并关注Llama、Qwen等替代模型。"
+ },
+ "lang": "zh"
+}

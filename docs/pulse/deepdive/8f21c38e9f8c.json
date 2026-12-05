@@ -1,0 +1,24 @@
+{
+ "id": "8f21c38e9f8c",
+ "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai",
+ "title": "King Charles’s AI summit produces 10 principles for human-centred AI",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T00:55:20.418711+00:00",
+ "content": "The Ditchley Foundation published 10 principles on Friday for building and using artificial intelligence, the result of King Charles’s private AI summit in September. The foundation, which runs discussions on international affairs, organised the meeting.\nThe Dumfries House Principles are named after the Scottish estate where the King met AI leaders, including Nvidia’s Jensen Huang and Google DeepMind’s Demis Hassabis.\nHe urged them there to keep the technology under human control, and Ditchley then developed the text in confidential talks with participants.\nTo mark the publication, the King hosted a reception at Buckingham Palace for those who worked on the principles. Ditchley said they included people from Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft and Amazon, as well as figures from government, universities and charities.\nThe principles document describes AI as an essential engine of human progress. It also says that AI must serve people and the environment, that caution at the frontier is common sense, and that power over the technology should not go unaccountable.\nHumans must stay accountable where the stakes are highest, and the principles cover the physical world as well as the digital one.\nThe remaining principles say that AI should be safe, honest and transparent by design, and that its benefits and burdens should be shared fairly.\nThey also say AI can and should create more fulfilling work and widen access to education for young and disadvantaged people.\nDitchley said the principles were not meant to set out a system of regulation. Instead, they offer values and limits against which companies and governments can judge their choices when AI raises new dilemmas.\n“This is the beginning not the end of the AI story, but these Principles give us a human-centred framework to guide choices as AI presents us with new opportunities and new dilemmas,” said James Arroyo, Ditchley’s director.\nGeorge Osborne, the former UK chancellor who now leads OpenAI for Countries, welcomed the principles and thanked the King for his leadership.\n“Those of us building this technology have a responsibility to ensure that safety sets the pace of progress and that people are always in control,” Osborne said.\nThe UK government is working on a separate international agreement. Prime Minister Andy Burnham wants countries to sign a global AI deal, which he calls the Manchester Compact, when Britain hosts the G20 summit in Manchester in November 2027.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "查尔斯国王AI峰会发布10项以人为本原则",
+  "background": "2025年9月，查尔斯国王在苏格兰邓弗里斯宫主持私人AI峰会，会见英伟达黄仁勋、DeepMind哈萨比斯等AI领袖，呼吁将技术置于人类控制之下。会后，Ditchley基金会与参会各方闭门磋商，形成《邓弗里斯宫原则》，并于周五发布。参与方包括Google DeepMind、OpenAI、Anthropic、微软、亚马逊及政府、高校和慈善机构代表。该文件定位为价值观与边界，而非监管规则。",
+  "key_points": [
+   "《邓弗里斯宫原则》共10条，源自国王私人AI峰会，参与方覆盖主要AI公司和公共机构。",
+   "原则强调AI应服务人类与环境，前沿领域保持谨慎，最高风险场景必须由人类担责。",
+   "AI应做到安全、诚实、透明 by design，收益与负担应公平分配，并兼顾物理世界与数字世界。",
+   "文件不设监管制度，而是提供价值判断框架，供企业和政府面对AI新难题时参考。",
+   "英国政府另推国际协议“曼彻斯特契约”，拟借2027年G20峰会推动各国签署。"
+  ],
+  "impact": "对AI行业，这是一套软性治理信号，虽无法律约束力，但主要实验室公开参与会强化“安全定节奏”的声誉压力。对开发者，安全、透明、可问责和公平分配将被更多写入产品设计与评审。对普通用户，原则强调人类控制和教育普惠，但未提供可执行权利或救济机制，实际保护仍取决于后续监管与公司自律。",
+  "tools": "想跟进可关注NIST AI风险管理框架、OECD AI原则、UNESCO AI伦理建议、Model Cards与Datasheets for Datasets，以及AI Incident Database等开源/公共资源。"
+ },
+ "lang": "zh"
+}

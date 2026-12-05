@@ -1,0 +1,24 @@
+{
+ "id": "ee8924d13229",
+ "url": "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12",
+ "title": "DoorDash says hackers used AI to access customers’ delivery addresses",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T00:55:36.724388+00:00",
+ "content": "DoorDash says hackers used AI tools to gain access to user information, including delivery addresses and drop-off locations, in a security incident the company discovered in November.\nMost of the information affected was contact data, including email addresses, DoorDash said in a blog post. It said passwords, payment card information, and full bank account information were not accessed.\nThe disclosure did not say how many people were affected, or how the AI tools were used in the attack.\nThe hack also affected some of its delivery riders, which the company calls \"Dashers.\" For a \"relatively small\" subset of them, the information accessed may also have included their first delivery date, the number of deliveries made or assigned, and details of certain referral bonuses, the company said.\nDoorDash said it shut down the unauthorized access, notified affected users, contacted law enforcement, and brought in an outside cybersecurity firm. It said it has no evidence that the information has been used to harm anyone, but urged users to watch for phishing attempts, when hackers use stolen information to trick a target.\nThe disclosure comes as more organizations report the use of AI in cyberattacks. This week, the UK's Department for Work and Pensions said it believed an attack on its systems had been enabled by AI tools.\nIn a September report, Google's threat intelligence team said it had observed attackers using AI to research targets, develop malware, and automate parts of intrusions.\nThe DoorDash incident lands amid broader concern about AI and cybersecurity.\nOn Thursday, the NSA and major tech companies urged organizations to accelerate upgrades to encryption standards in response to advances in AI's mathematical capabilities. While the agency said there was no immediate risk, Cloudflare CEO Matthew Prince put it bluntly: \"Do not ignore this.\"",
+ "report": {
+  "summary": "DoorDash遭黑客用AI窃取用户配送地址",
+  "background": "外卖与本地生活平台掌握海量用户住址、联系方式与配送轨迹，长期是黑客的重点目标。生成式AI的普及进一步降低了攻击门槛：攻击者可自动搜集目标情报、批量生成钓鱼话术、编写恶意代码、自动化入侵环节。DoorDash在11月发现入侵，披露的信息很有限。同期，英国就业与养老金部也承认其系统遭AI辅助攻击，谷歌威胁情报团队9月的报告同样记录了AI被用于侦察与攻击的趋势。此事与业界对AI安全、后量子加密升级的普遍焦虑叠加在一起。",
+  "key_points": [
+   "DoorDash在11月发现未授权访问，泄露数据以邮箱等联系方式、配送地址与投递点为主；密码、支付卡和完整银行账户信息未被获取。",
+   "公司没有披露受影响人数，也没有说明AI工具在攻击中具体起什么作用，外界难以评估攻击的自动化程度与规模。",
+   "部分骑手（Dasher）受影响，少数人还被看到首次配送日期、配送单量以及推荐奖励等细节数据。",
+   "处置上已切断访问、通知受影响用户、联系执法部门并聘请外部安全公司，目前称无证据显示信息被用于伤害用户。",
+   "更大趋势是AI正被系统性用于网络攻击：英国DWP、谷歌威胁情报报告均记录了AI用于目标侦察、恶意软件开发和入侵自动化。"
+  ],
+  "impact": "对AI行业而言，安全与合规正成为产品落地的前置条件，AI攻防对抗类产品会加速商业化；对开发者，凡涉及地址、位置、身份的系统都要落实最小权限、访问审计与异常检测，并避免让AI代理在客服、风控环节拥有过大权限或可信判断能力；对普通用户，外卖地址泄露的现实风险是精准钓鱼与社工诈骗，需警惕假冒平台的短信和邮件，尽量开启多因素认证，并留意账号异常登录。",
+  "tools": "可用Have I Been Pwned核查自身信息是否泄露；跟进Google Threat Intelligence与微软安全博客了解AI攻击趋势；开发者可参考OWASP LLM Top 10与MITRE ATLAS框架梳理AI攻防风险，并部署Passkey或多因素认证工具降低账号被盗风险。"
+ },
+ "lang": "zh"
+}

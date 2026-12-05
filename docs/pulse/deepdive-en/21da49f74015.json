@@ -1,0 +1,24 @@
+{
+ "id": "21da49f74015",
+ "url": "https://news.bloomberglaw.com/ip-law/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48",
+ "title": "OpenAI's Win Overturned in News Outlets' Copyright Appeal",
+ "source": "Hacker News (2pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-04T23:28:04Z",
+ "fetched_at": "2026-12-05T00:57:25.141801+00:00",
+ "content": "A split Second Circuit Friday resurrected a lawsuit from two news outlets accusing OpenAI Inc. of violating copyright law by stripping author names from articles before feeding the works to artificial intelligence models for training.\nRaw Story Media Inc. and AlterNet Media Inc. plausibly alleged that OpenAI’s removal process — “text extraction” — involved unauthorized copying under the Digital Millennium Copyright Act, the US Court of Appeals for the Second Circuit said. The law prohibits removal of copyright management information, or CMI, and OpenAI allegedly did so with knowledge that it would facilitate infringement.\nThat claimed infringement satisfies the ...\nLearn more about Bloomberg Law or Log In to keep reading:\nSee Breaking News in Context\nBloomberg Law provides trusted coverage of current events enhanced with legal analysis.\nAlready a subscriber?\nLog in to keep reading or access research tools and resources.",
+ "report": {
+  "summary": "A federal appeals court revived a DMCA lawsuit accusing OpenAI of stripping author names from news articles used in AI training.",
+  "background": "Raw Story Media and AlterNet Media sued OpenAI, alleging its “text extraction” preprocessing removed copyright management information—such as author names—from news articles before feeding them to AI models. A lower court had dismissed the case, giving OpenAI an early win. The Second Circuit, in a split decision, reversed and found the outlets plausibly alleged a violation of the Digital Millennium Copyright Act, which bars removing CMI with knowledge that it will facilitate infringement. The ruling lands amid broader copyright battles over AI training, including fair-use disputes involving news publishers. While it does not decide whether OpenAI ultimately infringed, it turns a data-preprocessing detail into a live appellate issue and gives publishers a separate legal theory beyond fair use.",
+  "key_points": [
+   "The Second Circuit revived the outlets’ lawsuit in a split decision, finding they plausibly alleged that OpenAI’s “text extraction” process removed author names and other copyright management information before training. The case returns for further proceedings; the court did not rule that OpenAI is ultimately liable.",
+   "The claim relies on the DMCA’s CMI protections, not only fair use. It targets the alleged removal of author, title, or terms information while knowing it could facilitate infringement. That gives publishers a parallel legal route even when core copyright claims face complex fair-use defenses.",
+   "The decision puts AI preprocessing under scrutiny. Converting articles into plain text for training may be risky if pipelines drop metadata. The outlets’ plausibility showing turned partly on alleged knowledge that stripping CMI would aid infringement, making documentation and intent central.",
+   "The ruling is influential but narrow and split. As a Second Circuit decision, it may encourage more CMI-based claims from publishers and rightsholders, while AI companies argue text extraction is routine data preparation. Its practical reach will depend on further litigation.",
+   "For AI developers, the case signals that data-cleaning choices can create legal exposure separate from whether training itself is fair use. Preserving provenance, licenses, and attribution metadata is becoming a compliance issue, not just an engineering preference."
+  ],
+  "impact": "For the AI industry, the ruling raises the cost of ignoring data provenance. Companies may need to preserve copyright management information, document licenses, and audit scraping and preprocessing pipelines. More publishers could bring DMCA claims, pushing AI firms toward licensing deals and more conservative dataset practices. For developers, “text extraction” and deduplication scripts now deserve legal review; retaining metadata and lineage logs can reduce risk. Regular users may not notice immediately, but stricter curation could affect model capabilities, access to news content, attribution features, and pricing as compliance costs rise. The case does not settle fair use, but it broadens the legal surface area around generative AI training.",
+  "tools": "To follow the case, watch CourtListener/RECAP and Bloomberg Law for dockets and opinions. For compliance, AI teams can use Hugging Face dataset cards, Croissant metadata, C2PA provenance standards, and open dataset-audit scripts; preserve CMI in ETL pipelines and log data lineage."
+ },
+ "lang": "en"
+}

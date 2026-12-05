@@ -1,0 +1,24 @@
+{
+ "id": "42545f742fd5",
+ "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+ "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+ "source": "Ado Kukic",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-04T22:50:08.000Z",
+ "fetched_at": "2026-12-05T00:58:00.461161+00:00",
+ "content": "Ado· @adocomplete · X·\nClaude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上\nAdo Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。\n原文给出两行配置的具体做法和 token 节省数字，读者可直接迁移到自己的多 server MCP 场景。\n两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或正则变体，然后对你很少使用的一切设置 defer_loading: true。\nClaude 的上下文一开始只有搜索工具。它会搜索名称、描述和参数名，API 默认会就地展开最多 5 个匹配项。根据文档，一个典型的五服务器 MCP 配置在任何工作开始前就会在定义上消耗约 55k token，而搜索通常能将其削减 85% 以上。选择也依然精准，因为加载工具超过 30 到 50 个后准确率会下降。\n来源：Ado · x.com",
+ "report": {
+  "summary": "Claude Code’s two-line MCP change adds BM25 tool search and defers rarely used tool definitions, cutting multi-server context overhead over 85% while keeping tool selection precise.",
+  "background": "Model Context Protocol (MCP) lets Claude Code connect to multiple tool servers, but every tool’s name, description, and JSON schema must be placed in context before work begins. In multi-server setups this creates heavy fixed overhead: a typical five-server configuration reportedly consumes about 55,000 tokens on definitions alone. That leaves less room for code, logs, and conversation, and increases cost and latency. It can also hurt reliability, because tool-selection accuracy tends to degrade once an agent loads more than roughly 30 to 50 tools. Ado Kukic’s tip addresses this with retrieval-style context management: expose a search tool first, then load only the tools the model actually needs. This mirrors a broader shift in agent engineering from “load everything” to “discover and defer.”",
+  "key_points": [
+   "The change is deliberately small: add tool_search_tool_bm25_20251119, a natural-language tool search, or its regex variant, then set defer_loading: true on tools that are rarely used. No rewrites of MCP servers are required.",
+   "The economics are significant. A five-server MCP setup can spend about 55k tokens on definitions before any task starts. Tool search typically cuts that overhead by more than 85%, freeing context for actual work.",
+   "Claude starts with only the search tool in context. The search matches tool names, descriptions, and parameter names, and the API expands up to five matching tools in place by default, so the model sees details only when relevant.",
+   "Search also protects selection accuracy. Loading more than 30 to 50 tools can degrade tool choice; deferring the long tail keeps the active tool set small and more precise.",
+   "The pattern is directly portable to other multi-server MCP deployments. Teams can choose natural-language search for broad discovery or regex for predictable naming conventions."
+  ],
+  "impact": "This is a practical lesson in context engineering for agent platforms. As MCP servers multiply, fixed tool-definition overhead becomes a major cost and reliability problem. Retrieval-based tool loading changes the economics: developers can connect many servers without paying the full token price on every request, and they can keep the active tool set within the accuracy-friendly range. It also raises the bar for tool metadata, because names, descriptions, and parameter names become search indexes, not just documentation. Poorly described tools may be missed. For regular users, the likely benefits are faster, cheaper, and more reliable Claude Code sessions, especially in large repositories with many integrations. The trade-off is an extra search step and dependence on search quality, so teams should test recall on their most important tools before broadly deferring definitions.",
+  "tools": "Watch Claude Code’s built-in tool_search_tool_bm25_20251119 and its regex variant, plus the defer_loading flag in MCP tool configuration. Review Anthropic’s MCP documentation and context-management guidance. For hands-on testing, inventory your MCP servers, mark low-frequency tools for deferral, and compare token usage, latency, and tool-selection accuracy before and after. Also monitor open-source MCP gateways and agent frameworks that add tool retrieval or dynamic tool loading."
+ },
+ "lang": "en"
+}

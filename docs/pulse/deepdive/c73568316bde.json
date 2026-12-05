@@ -1,0 +1,24 @@
+{
+ "id": "c73568316bde",
+ "url": "https://www.aibase.com/news/32717",
+ "title": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-04T15:54:57.283Z",
+ "fetched_at": "2026-12-05T00:56:11.455133+00:00",
+ "content": "According to a December 3 report by The Wall Street Journal (December 4 Beijing time), people familiar with the matter said OpenAI’s fourth-quarter revenue progress failed to keep pace with internal targets, further increasing pressure to improve its financial performance as the company advances a potential IPO. As of the end of November, OpenAI’s annualized revenue was about $50 billion, essentially flat from two months earlier and nearly 20% below the company’s internal fourth-quarter outlook.\nThe report noted that since the end of the third quarter, OpenAI’s sales growth has slowed markedly, with spending expansion on both the consumer and enterprise sides falling short of expectations. GPT-6, released in September this year, had brought positive market feedback and a sales boost, but the subsequently launched GPT-6.2 received a more muted response. Combined with pressure from competitors such as Anthropic, this has led to a recent slowdown in growth momentum.\nRapid Expansion and Narrowing Losses in the Third Quarter\nThe market and the company internally had previously held high expectations for the fourth quarter, and OpenAI had expected annualized revenue to reach or exceed $70 billion by the end of the year. Looking back at the third quarter, the company’s annualized revenue reached about $50 billion at the end of September, with actual quarterly revenue exceeding the $10 billion mark for the first time, up nearly 50% quarter over quarter. The annualized growth rate of its enterprise business reached 107%.\nOn financial performance, people familiar with the matter said OpenAI’s adjusted operating margin improved to -109% in the third quarter from -150% in the previous quarter, with losses narrowing. However, as investment in compute infrastructure continues, the company still faces challenges in cash burn and the pace of monetization.\nExpanding Into Advertising and New Businesses to Seek a Breakthrough\nIn response to the temporary slowdown in growth, OpenAI said it is still in the early stage of unlocking the technology’s economic potential and holds more than $130 billion in cash to support its long-term development plans.\nThe company also said its advertising business is growing rapidly and that it is opening up new commercial opportunities in areas such as cybersecurity, while planning to further expand advertising coverage in ChatGPT. With faster model iteration and intensifying industry competition, whether monetization of new businesses can drive a fourth-quarter sprint remains to be seen.",
+ "report": {
+  "summary": "OpenAI四季度营收约500亿美元年化，落后内部目标近20%",
+  "background": "9月发布的GPT-6曾带来明显销售提振，OpenAI三季度年化营收达约500亿美元、单季营收首破100亿美元、环比增近50%，企业业务年化增速107%，调整后经营利润率从-150%收窄至-109%。公司内部原预期年底年化营收达到甚至超过700亿美元，但后续GPT-6.2市场反响平淡，叠加Anthropic等对手竞争，消费端与企业端支出扩张均不及预期。据《华尔街日报》12月3日报道，截至11月底年化营收环比基本持平，四季度进度明显落后，而此时公司正推进潜在IPO，财务表现压力被放大。",
+  "key_points": [
+   "增长几乎停摆：截至11月底年化营收约500亿美元，与两个月前基本持平，比内部四季度预期低近20%，距年底700亿美元目标差距明显。",
+   "模型边际效应递减：9月GPT-6带来一波正面反馈和销售增量，但紧随其后的GPT-6.2反响平淡，说明靠小版本迭代拉动收入的效果在减弱。",
+   "亏损在收窄但烧钱未止：三季度调整后经营利润率由-150%改善至-109%，可算力基建投入持续，商业化速度仍是核心矛盾。",
+   "转向新变现渠道：公司称广告业务增长迅速，计划扩大ChatGPT内广告覆盖，并在网络安全等领域开辟新商业机会，试图四季度冲刺。",
+   "现金底牌充足：账面现金超1300亿美元，官方强调技术经济潜力仍处早期，短期增速放缓不改变长期投入节奏。"
+  ],
+  "impact": "对AI行业而言，头部公司增速失速是一个信号：模型代际升级带来的收入弹性可能被高估，市场将更严格审视“投入-变现”节奏，估值与融资环境或趋紧。对开发者，OpenAI大概率加速推进广告、企业级与安全类商业化产品，API定价与产品分层可能更频繁调整，同时Anthropic等替代方案的吸引力上升。对普通用户，ChatGPT内广告将进一步铺开，免费与付费层体验分化加剧，产品迭代节奏可能从“大版本冲刺”转向“变现优先”。",
+  "tools": "想跟进可关注：OpenAI官方定价与产品更新页、ChatGPT企业版/API用量与计费面板；对比测试可用Anthropic Claude、Google Gemini及开源模型（Llama、Qwen、DeepSeek）做成本-效果基准；关注财报与IPO相关披露及WSJ、The Information等一手报道。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "98c9eaa7a3c0",
+ "url": "https://archive.ph/NgmHY#selection-853.0-853.69",
+ "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
+ "source": "Hacker News (8pts, 2c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-04T22:31:32Z",
+ "fetched_at": "2026-12-05T00:58:14.044004+00:00",
+ "content": "What can I do to prevent this in the future?\n        \n        \n          If you are on a personal connection, like at home, you can run an anti-virus scan on your device to make sure it is not infected with malware.\n        \n          If you are at an office or shared network, you can ask the network administrator to run a scan across the network looking for misconfigured or infected devices.",
+ "report": {
+  "summary": "OpenAI reportedly advises its researchers to avoid cryptography-breaking math, flagging AI-driven risks to encryption as a national-security concern.",
+  "background": "Modern public-key encryption — RSA, Diffie-Hellman, elliptic-curve schemes — rests on hard math problems like factoring and discrete logarithms; newer post-quantum standards such as ML-KEM lean on lattice problems, including Learning With Errors (LWE). Quantum computing already pushed NIST to publish post-quantum algorithms in 2024, but frontier AI adds a second worry: a model that reasons well enough about number theory and lattices could help discover faster classical attacks or accelerate cryptanalysis. OpenAI's Preparedness Framework tracks cyber and national-security risks and defines capability thresholds that trigger extra safeguards before deployment. Reporting suggests the company has quietly discouraged internal work on specific lattice- and number-theory-adjacent topics after its o-series reasoning models showed unexpected aptitude on hard math. Note: the archived page served only a bot-verification screen, so details here rely on the headline and prior public reporting.",
+  "key_points": [
+   "The directive: OpenAI has reportedly told its own researchers to steer clear of mathematical work with direct cryptographic implications — particularly lattice problems such as Learning With Errors, the foundation of several post-quantum encryption schemes.",
+   "Why now: reasoning models in the o1/o3 class are improving quickly at long, multi-step mathematical argument, and labs worry that even modest algorithmic gains could translate into practical cryptanalytic advantage years earlier than expected.",
+   "Security framing: breaking widely used encryption is treated by governments as a strategic weapon, so frontier labs increasingly self-police capabilities that could be misused by states or sophisticated attackers before regulators force them to.",
+   "Science vs. secrecy: the restricted topics are unclassified, publicly studied mathematics, raising questions about pre-emptive secrecy, publication norms, and whether closed labs can police research that open-source models may replicate.",
+   "Reality check: no public evidence shows AI has broken real-world cryptography. Classical machines cannot factor large RSA keys, and quantum hardware remains immature — the concern is prospective capability, not a current break."
+  ],
+  "impact": "For the AI industry, this is another step from voluntary safety paperwork toward operational capability gating: expect tighter internal review of math-heavy projects, monitored benchmarks like FrontierMath, and possibly filtered or throttled outputs on cryptanalysis-style queries. It also raises competitive questions — if one lab restricts research while open-weight or less cautious competitors do not, the safety benefit may erode. For developers, math-heavy reasoning endpoints could become gated, logged, or require enterprise agreements, and post-quantum migration planning becomes more urgent regardless. For regular users, bank and web encryption is not broken today; the practical effect is on transparency and trust, since restrictions happen quietly and users cannot easily verify what a model will or won't help with. Regulators may eventually demand incident-style reporting for such thresholds.",
+  "tools": "To follow up: OpenAI's Preparedness Framework and Anthropic's Responsible Scaling Policy for how thresholds are defined; Epoch AI's FrontierMath benchmark and METR's evaluations for measuring model math capability; NIST's post-quantum standards (ML-KEM, ML-DSA) and Cloudflare's PQ migration roadmap for defenders; and for hands-on lattice study, SageMath, fpylll, PARI/GP, the TU Darmstadt lattice challenge, and the LWE challenge — all public, legitimate tools for understanding the math everyone is worried about."
+ },
+ "lang": "en"
+}

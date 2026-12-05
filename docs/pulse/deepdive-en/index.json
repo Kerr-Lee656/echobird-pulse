@@ -14812,5 +14812,95 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-04T14:04:50Z",
   "fetched_at": "2026-12-04T16:59:47.113572+00:00"
+ },
+ "8070e13f8298": {
+  "id": "8070e13f8298",
+  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-05T00:14:47.000Z",
+  "fetched_at": "2026-12-05T00:56:49.422383+00:00"
+ },
+ "9887f9082254": {
+  "id": "9887f9082254",
+  "url": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
+  "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T23:36:46Z",
+  "fetched_at": "2026-12-05T00:56:58.163150+00:00"
+ },
+ "c8b185903fcb": {
+  "id": "c8b185903fcb",
+  "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+  "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+  "source": "The Verge",
+  "site_name": "The Verge",
+  "published_at": "2026-12-04T23:32:35.000Z",
+  "fetched_at": "2026-12-05T00:57:11.026992+00:00"
+ },
+ "21da49f74015": {
+  "id": "21da49f74015",
+  "url": "https://news.bloomberglaw.com/ip-law/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48",
+  "title": "OpenAI's Win Overturned in News Outlets' Copyright Appeal",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T23:28:04Z",
+  "fetched_at": "2026-12-05T00:57:25.141801+00:00"
+ },
+ "3e76b76587b9": {
+  "id": "3e76b76587b9",
+  "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+  "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+  "source": "Ars Technica",
+  "site_name": "Ars Technica",
+  "published_at": "2026-12-04T22:52:03.000Z",
+  "fetched_at": "2026-12-05T00:57:51.455441+00:00"
+ },
+ "42545f742fd5": {
+  "id": "42545f742fd5",
+  "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+  "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+  "source": "Ado Kukic",
+  "site_name": "AI HOT 精选",
+  "published_at": "2026-12-04T22:50:08.000Z",
+  "fetched_at": "2026-12-05T00:58:00.461161+00:00"
+ },
+ "98c9eaa7a3c0": {
+  "id": "98c9eaa7a3c0",
+  "url": "https://archive.ph/NgmHY#selection-853.0-853.69",
+  "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
+  "source": "Hacker News (8pts, 2c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T22:31:32Z",
+  "fetched_at": "2026-12-05T00:58:14.044004+00:00"
+ },
+ "c44a8b7e6de6": {
+  "id": "c44a8b7e6de6",
+  "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+  "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+  "source": "SemiAnalysis",
+  "site_name": "AI HOT 精选",
+  "published_at": "2026-12-04T22:19:30.000Z",
+  "fetched_at": "2026-12-05T00:58:28.509622+00:00"
+ },
+ "805c523ed4bf": {
+  "id": "805c523ed4bf",
+  "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-04T22:07:35.000Z",
+  "fetched_at": "2026-12-05T00:58:40.285322+00:00"
+ },
+ "46089d677367": {
+  "id": "46089d677367",
+  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "source": "Hacker News (13pts, 4c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-04T22:01:24Z",
+  "fetched_at": "2026-12-05T00:58:52.603498+00:00"
  }
 }
