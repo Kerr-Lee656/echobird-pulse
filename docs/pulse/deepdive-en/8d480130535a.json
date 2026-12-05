@@ -1,0 +1,24 @@
+{
+ "id": "8d480130535a",
+ "url": "https://news.ycombinator.com/item?id=50771349",
+ "title": "Experimenting with AI agents to make new browser engine from scratch",
+ "source": "Hacker News (2pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-05T08:07:19Z",
+ "fetched_at": "2026-12-05T10:39:54.497302+00:00",
+ "content": "Of course, I won't expect much from this experiment as I think they can't create it that fast like chromium, gecko or webkit. So, it's just a fun experiment.\nlet me know what you all think about this :)\nGitHub :- https://github.com/pahal-desai/BrowserEngineExperiment",
+ "report": {
+  "summary": "A developer is testing whether AI coding agents can build a browser engine from scratch, and sharing early results on GitHub for community feedback.",
+  "background": "Browser engines are among the most complex software artifacts in existence — Chromium, Gecko and WebKit each represent decades of engineering, millions of lines of code, and thousands of contributors. That complexity has produced a de facto monoculture around Chromium (now also the base for Edge, Opera and Brave), while independent efforts like Servo (Mozilla's Rust engine) and Ladybird have struggled for years to reach basic web compatibility. Meanwhile, LLM-based coding agents such as Claude Code, OpenAI Codex and open-source frameworks like OpenHands and Aider have made it cheap to generate and iterate on large codebases automatically. This experiment sits at the intersection: can an agent loop — plan, write, test, fix — make meaningful progress on a project that normally demands a large funded team?",
+  "key_points": [
+   "The experiment is explicitly framed as exploratory fun, not a serious attempt to rival Chromium, Gecko or WebKit; the author expects the output to be far less capable and far slower to mature than existing engines.",
+   "The core question is whether AI agents can sustain progress on a long-horizon, deeply coupled codebase where each subsystem (parsing, layout, rendering, networking, JavaScript) depends on many others.",
+   "Progress is being shared as an open GitHub repository, so others can inspect the code, reproduce the setup and critique the agent's architectural choices as they emerge.",
+   "Realistically, the near-term value is less a working browser and more a testbed for measuring how agentic coding degrades as project size and interdependency grow.",
+   "The framing reflects broader 2025-2026 debate about agent capability: impressive demos on greenfield tasks versus unproven performance on decade-scale systems software."
+  ],
+  "impact": "For the AI industry, this is a useful stress test of agentic coding beyond CRUD apps and greenfield demos — evidence about where long-horizon autonomy breaks down (architectural consistency, test coverage, regression management). For developers, it is a reminder that agents are strongest at scaffolding and weakest at maintaining coherence across millions of lines, so human architecture review remains essential. For regular users, the practical impact is essentially nil in the near term: web compatibility is enforced by entrenched standards and a Chromium-dominated ecosystem, and no agent-built engine will run your daily sites soon. The larger signal is cultural — experiments like this normalize using agents for ambitious, speculative R&D, which will gradually change how systems software gets prototyped and evaluated.",
+  "tools": "Watch Ladybird and Servo as the realistic independent-engine benchmarks, and the HTML/CSS parsing and layout specs (WHATWG, W3C) for what any engine must implement. On the agent side, try Claude Code, OpenAI Codex CLI, Aider and OpenHands; use SWE-bench-style evaluations plus a browser test suite (Web Platform Tests) to measure actual progress rather than demo screenshots. The author's repo, github.com/pahal-desai/BrowserEngineExperiment, is the place to follow or fork the experiment."
+ },
+ "lang": "en"
+}

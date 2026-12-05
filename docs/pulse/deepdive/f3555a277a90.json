@@ -1,0 +1,27 @@
+{
+ "id": "f3555a277a90",
+ "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
+ "title": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T10:37:31.016510+00:00",
+ "content": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off (theguardian.com) 48\n\t\t\t\n\t\t \t\n\t\t\t\tAn anonymous reader quotes a report from The Guardian: OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lackluster debut of its latest model, GPT-6.2, according the Wall Street Journal. OpenAI -- which decided against an initial public offering this year, citing safety concerns over artificial intelligence -- ended November with annualized revenue of $50 billion. That was roughly the same level as the figure two months earlier, and was almost a fifth lower than the company's internal forecast for the fourth quarter. \"We are still in the very early stages of realizing the economic potential of this technology,\" an OpenAI spokesperson said. \"Our advertising business is scaling rapidly, and we're unlocking significant new commercial opportunities in areas like cybersecurity.\"\nNews of the sales slowdown sparked a wider tech sell-off, with South Korea's tech-heavy Kospi index falling by 5.2% and Japan's Nikkei sliding 2.7%. In London, the FTSE 100 avoided the sell-off as it had fewer stocks directly exposed to the AI sector.  Chris Beauchamp, the chief market analyst at the investment and trading platform IG, said that, after the questioning the Nvidia chief executive, Jensen Huang, faced from US lawmakers during a Senate hearing on Thursday, the AI market was once again looking shaky. \"A chill wind is blowing through tech this morning on reports of OpenAI's revenue struggles,\" Beauchamp said. \"[This] continues to weigh on sentiment across the globe. With Jensen Huang's position looking increasingly untenable following his testimony, the foundations of the AI trade are now tottering again.\"",
+ "report": {
+  "summary": "OpenAI营收未达标引发全球科技股抛售",
+  "background": "OpenAI是ChatGPT背后的公司，原计划潜在上市前需证明商业化能力。但自9月以来销售增长乏力，最新模型GPT-6.2首发表现平淡，导致第四季度收入明显低于内部预期。叠加英伟达CEO黄仁勋在参议院听证会上面临质询，市场对AI交易的高估值和持续性产生怀疑，进而触发科技股集体回调。",
+  "key_points": [
+   "OpenAI截至11月的年化收入约500亿美元，与两个月前基本持平，比第四季度内部预测低近五分之一，销售增长自9月起陷入停滞。",
+   "GPT-6.2首发表现不佳被指是收入不及预期的主因，说明模型迭代并未自动转化为付费增长，商业化仍依赖场景和渠道。",
+   "市场反应剧烈：韩国Kospi指数跌5.2%，日经指数跌2.7%；伦敦FTSE 100因AI敞口较少而避免抛售，显示冲击集中在科技板块。",
+   "OpenAI今年放弃IPO并称出于AI安全考虑，但收入放缓让潜在上市前景更受压；公司发言人称仍处早期，广告和网络安全是新增机会。",
+   "黄仁勋在参议院听证会遭质询后，市场对AI龙头治理和估值的担忧升温，进一步动摇了AI交易的信心基础。",
+   "对AI行业而言，收入兑现速度将比模型参数更受关注，算力投入和估值可能面临重新校准。",
+   "对开发者而言，API定价、模型选型和成本控制会更重要，多模型切换与降本工具需求上升。",
+   "对普通用户而言，短期免费或低价策略可能延续，但长期付费门槛和功能分层或随商业化压力调整。"
+  ],
+  "impact": "对AI行业，资本将从追概念转向看收入，高估值和算力扩张面临修正；对开发者，模型选型更重性价比和落地效果，单一供应商风险受关注；对普通用户，产品迭代仍快，但免费额度和付费分层可能更谨慎。",
+  "tools": "可关注OpenAI API定价页、GPT-6.2评测与企业案例；开源侧看LangChain、LlamaIndex做应用，vLLM做推理降本，OpenRouter做多模型成本对比。"
+ },
+ "lang": "zh"
+}

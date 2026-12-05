@@ -1,0 +1,25 @@
+{
+ "id": "80e502c44878",
+ "url": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
+ "title": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T10:38:16.240396+00:00",
+ "content": "IBM Research has open-sourced CoFrNets, neural network layers inspired by continued fractions that can replace standard layers in language models. IBM says they perform as well or better with 30% to 50% fewer parameters, and can now train image models too. The results are IBM’s own, and it has yet to test them in large models.\nIBM has released the code for CoFrNets, a new kind of building block for AI models, IBM Research said on Friday. It says CoFrNets can match standard designs with far fewer parameters, and anyone can now test them.\nCoFrNets borrow the shape of continued fractions, a maths form in which divisions are nested inside one another like a ladder. IBM says this lets them capture complicated patterns with relatively few parameters.\nDivisions run slowly on modern chips and can blow up when numbers get close to zero, which made the networks hard to train. IBM says each ladder now needs only one division, and it has found ways to keep training stable without a special layer-by-layer process.\nWhen CoFrNets replace standard layers in language models, they perform as well or better with 30% to 50% fewer parameters, IBM says. Its latest version has also trained image-generation models, which earlier versions could not do.\nIBM says it saw even larger gains in mixture-of-experts models, a design used in frontier AI. The results are its own, though, and come from tests on smaller models such as GPT-2. IBM says it still needs to build CoFrNets into larger open and closed models to see if the savings hold.\nThe work will be presented at NeurIPS, the AI research conference, next week. IBM has also been releasing small open models, including Granite Docling V2 on Monday.\nMaking AI do more with less is a growing bet. Stanford’s AI100 panel says scaling is running out of road, and Spain’s Multiverse Computing is betting on compressing AI models rather than scaling them. On Friday, it shrank a robot model to run on an 8GB board.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "IBM开源CoFrNets：参数少30%–50%仍可比肩",
+  "background": "大模型长期依赖扩大参数和数据来提升能力，但业界开始担忧“ scaling 走到尽头”，模型压缩与高效架构成为新方向。IBM Research 将连分数“嵌套除法梯子”的结构引入神经网络，做成可替换标准层的 CoFrNets。早期因除法在芯片上慢、接近零时数值不稳定而难训练；IBM 称已通过每层仅一次除法等方式稳定训练。现在代码开源，论文将在 NeurIPS 展示，但验证仍集中在 GPT-2 等较小模型。",
+  "key_points": [
+   "CoFrNets 借用连分数的嵌套除法结构，用较少参数捕捉复杂模式，目标是替代语言模型中的标准网络层。",
+   "IBM 称在语言模型中替换标准层后，参数减少 30% 到 50%，性能仍相当或更好，但这是其自家小模型测试结果。",
+   "最新版本还能训练图像生成模型，早期版本做不到；在混合专家（MoE）模型中，IBM 称参数节省收益更明显。",
+   "关键工程问题是除法慢且数值易不稳定；IBM 表示每层只需一次除法，并找到不依赖逐层特殊流程的稳定训练方法。",
+   "代码已开源，成果将在 NeurIPS 展示；但尚未装入大型开放或闭源模型验证，节省是否在大模型上成立仍待检验。",
+   "行业上下文是“用更少算力做更多事”的押注升温，斯坦福 AI100 等声音认为单靠扩大规模难持续，压缩路线受关注。"
+  ],
+  "impact": "对 AI 行业，CoFrNets 为高效架构和模型压缩增加一条可验证路线，可能影响 MoE 与端侧模型设计；对开发者，开源代码便于在小模型上复现替换层实验，但需重点验证训练稳定性、推理速度和实际显存收益；对普通用户，若大模型验证成功，未来可能看到更便宜、更小、更易本地运行的 AI 应用，但短期不会改变主流模型格局。",
+  "tools": "可关注 IBM Research 的 CoFrNets 开源代码和 NeurIPS 论文；用 GPT-2 等小模型做替换层复现，测试参数量、训练稳定性与推理速度；也可对比 MoE 实现和现有模型压缩工具，但大模型效果需自行验证。"
+ },
+ "lang": "zh"
+}

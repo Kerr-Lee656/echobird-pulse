@@ -1,0 +1,24 @@
+{
+ "id": "c04877f669cf",
+ "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+ "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+ "source": "Ars Technica",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T10:38:34.219124+00:00",
+ "content": "Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day.\nThe new law, which only applies to large companies—defined as those that take in at least $500 million in annual revenue—allows residents of the Golden State to bypass AI-only chatbots.\nAdditionally, the law says businesses operating in California may not “represent that a customer service chatbot is a human,” and chatbots must provide “a clear and conspicuous disclosure that the customer service chatbot is artificially generated.”\nThe bill, which was signed into law in late September by outgoing Gov. Gavin Newsom, was authored by Assemblymember Rick Chavez Zbur. The legislator represents a swath of western Los Angeles County that extends from Santa Monica to Hollywood.\nWhen Ars asked Zbur why a law like this is necessary, he had a quick answer.\n“Because people are not able to get to human beings when they need it!” he said.\n“I gotta tell you, this is probably the most popular bill that I had last cycle! All you have to do is talk about customer service platforms, any workplace, any party—and everyone will have complaints about the inability to have simple needs resolved through customer service platforms.”",
+ "report": {
+  "summary": "加州2027年起要求大企业允许用户转人工客服",
+  "background": "近年AI客服大规模替代人工，用户常被困在机器人菜单中，难以解决复杂或紧急问题。加州由此立法：2027年1月1日起，年营收至少5亿美元的大企业须允许居民要求真人客服，并在15分钟内响应或一个工作日内安排；同时禁止把聊天机器人伪装成人类，要求显著披露AI身份。法案由州众议员Rick Chavez Zbur提出，9月底由州长Newsom签署。",
+  "key_points": [
+   "2027年1月1日起，加州居民可要求与真人客服对话，企业不得只提供AI聊天机器人。",
+   "大企业须在用户提出转人工后15分钟内响应；若无法即时，须在一个工作日内安排。",
+   "适用范围是年营收至少5亿美元的加州大型企业，中小商家暂不受该法约束，监管聚焦头部平台。",
+   "企业不得声称AI聊天机器人是真人，且必须清晰、显著地披露其为人工智能生成。",
+   "立法者称这是其最受欢迎的提案之一，反映消费者对AI客服绕不开、转不了人的普遍不满。"
+  ],
+  "impact": "对AI行业，客服自动化将从“全AI”转向“AI+人工兜底”，合规与披露成为产品默认项；对开发者，需设计可审计的转人工链路、身份披露和响应SLA；对普通用户，获得可预期的真人求助通道，但大企业可能通过排队、分层服务控制成本。",
+  "tools": "可关注 Rasa、Botpress、LangGraph 等对话编排与人工转接方案，Zendesk/Intercom 的AI客服路由，以及用于披露、日志审计和SLA监控的合规工具。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "810981b57981",
+ "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+ "title": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T10:38:07.570635+00:00",
+ "content": "OpenAI president Greg Brockman has told staff that near-term revenue, not weekly users, is now the company’s most important metric as it prepares to go public next year, Bloomberg reports. Projects should aim for six months, not two years. The memo came as the WSJ reported OpenAI’s revenue had stalled 20% below target.\nOpenAI has told staff to put near-term revenue ahead of user growth as it prepares to go public next year, Bloomberg reported on Friday, citing a memo it had seen. President Greg Brockman wrote that “time-discounted revenue” would be the company’s north star.\nBrockman said staff should weigh a project’s revenue impact before pursuing it, rather than chase “proxy metrics” such as weekly users. Those, he wrote, “require a second step to turn into revenue”.\n“We’re going to become a public company, which means we’ll have increasing scrutiny on our business metrics,” Brockman wrote.\nHe also told staff to plan around six months rather than two years, because “two years is an eternity in AI”. OpenAI will still make long-term bets such as AI drug development, and will keep investing to stay at the frontier of reasoning models, he said.\nThe memo went out on Thursday, the same day The Wall Street Journal reported that OpenAI’s revenue had stalled below target. It ended November at about $50B a year, nearly 20% short, and AI stocks fell on the report.\nOpenAI said its enterprise revenue run rate doubled in the third quarter and its ad business is growing fast. It still plans to grow its 1.2 billion weekly users, a person familiar with the matter told Bloomberg.\nThe pressure is building. OpenAI expects to burn $45B in cash this year and is struggling to close a $20B funding round at a $1.25T valuation. Rival Anthropic’s revenue overtook OpenAI’s in the second quarter.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "OpenAI将近期收入定为IPO前北极星指标",
+  "background": "OpenAI正筹备明年IPO，总裁Brockman发内部备忘录，要求团队以近期收入而非周活用户为核心，项目周期从两年缩短至六个月。同日WSJ报道其营收停滞、低于目标近20%，引发AI股票下跌。此前OpenAI现金消耗巨大、融资承压，且Anthropic季度收入反超，迫使公司从增长叙事转向变现与财务纪律。",
+  "key_points": [
+   "Brockman在备忘录中提出“时间折现收入”为北极星，项目评估先看收入影响，不再追逐周活用户等需二次转化的代理指标。",
+   "项目规划从两年缩短到六个月，理由是“两年在AI里是永恒”；但AI制药等长期押注和前沿推理模型投入仍保留。",
+   "直接导火索是营收不及预期：11月年化收入约500亿美元，比目标低近20%，消息公布后AI股票下跌。",
+   "财务压力显著：今年预计烧450亿美元现金，200亿美元融资在1.25万亿美元估值下推进艰难，Anthropic二季度收入已反超。",
+   "OpenAI称企业收入环比翻倍、广告业务增长快，仍计划扩大12亿周活，但内部优先级已明确转向短期变现。",
+   "这标志OpenAI在IPO前从“用户增长”叙事转向“收入与盈利”叙事，组织节奏和项目取舍将更偏商业化。"
+  ],
+  "impact": "对AI行业，头部公司转向收入和IPO审查，可能带动估值逻辑从用户规模转向盈利能力，竞争更聚焦企业客户与变现效率。对开发者，API定价、企业方案和产品路线可能更频繁调整，实验性项目窗口收窄，成本与ROI评估更重要。对普通用户，免费功能可能更受广告或订阅策略影响，产品迭代更快但更商业化。",
+  "tools": "可关注OpenAI与Anthropic官方API定价和企业方案、OpenRouter比价、LMArena模型榜、Similarweb流量数据；开源可用LiteLLM统一接入并监控调用成本。"
+ },
+ "lang": "zh"
+}

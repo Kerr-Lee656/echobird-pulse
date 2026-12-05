@@ -1,0 +1,25 @@
+{
+ "id": "395a6148ca9e",
+ "url": "https://thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales",
+ "title": "Google finds a way to train reasoning AI without worked examples",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T10:38:24.482959+00:00",
+ "content": "Google researchers have found a way to train AI models to reason step by step without first showing them worked examples, the company said on Friday. The method, called commitment tuning, learns from questions and answers alone.\nReasoning models are usually trained in two stages. First they study examples written out step by step, then reinforcement learning rewards them for right answers.\nThat first stage needs someone to write the steps down, which is hard in fields such as robotics or chemistry. Without it, reinforcement learning tends to stall, because a model that almost never gets an answer right has almost nothing to learn from.\nGoogle’s fix is a single setting, which it calls commitment, that gives extra weight to questions the model keeps getting wrong. At the highest setting, the push on a question the model almost never solves can be a billion times stronger than in standard reinforcement learning.\nWithout worked examples or prompts, standard reinforcement learning scored zero on all three question-answering tests Google used. Google’s version, called GARL, took off once the setting was high enough, and beat a prompted version of the standard method on every model and test, Google says.\nThe setting is a trade-off. When Google swapped in wrong answers for 20% of training examples, the highest setting lost up to 29% of its accuracy. A slightly lower setting lost no more than 3%.\nThe tests used small open models, Alibaba’s Qwen 3 and Google’s Gemma 4, on text questions only. Google says the method is aimed at robotics and science, but it has not tested it there. Robot training data is scarce enough that startups such as Maxinsights pay people to film their chores.\nLabs are hunting for ways to do more with less data. Stanford’s AI100 panel said last month that scaling is running out of good data, and Turing Award winner Richard Sutton has called synthetic data a “big mistake”.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "谷歌提出commitment tuning，无需推理范例即可训练推理模型",
+  "background": "推理模型通常分两阶段训练：先用人工写好的分步解答做冷启动微调，再用强化学习奖励正确答案。第一阶段高度依赖专家撰写推理过程，在机器人、化学等数据稀缺领域几乎无法规模化；而缺少这一步，强化学习极易停滞——模型几乎从不答对，就几乎没有可学习的信号。与此同时，业界正遭遇\"数据墙\"：斯坦福AI100报告指出优质数据正在耗尽，图灵奖得主Richard Sutton更直言合成数据是\"大错误\"。谷歌这项研究正是在\"少数据也能训练推理\"这一方向上的一次尝试。",
+  "key_points": [
+   "核心方法叫commitment tuning（对应实现GARL），只给问题和答案、不提供任何分步解答，靠一个\"commitment\"参数给模型反复答错的题目额外加权。",
+   "加权幅度极大：最高设置下，对几乎从不会做的题目，其训练权重可达标准强化学习的一亿倍量级，从而把\"从零起步\"的稀疏信号放大成可学习信号。",
+   "对比实验中，不带范例和提示的标准强化学习在三项问答测试上全部得零分；GARL在参数足够高后开始起效，并在所有模型与测试上超过带提示的标准方法。",
+   "代价是鲁棒性下降：训练样本中混入20%错误答案时，最高设置准确率最多掉29%，而略低一档的设置损失不超过3%，说明参数需谨慎调。",
+   "验证范围有限：仅用阿里Qwen 3与谷歌Gemma 4等小模型做纯文本问答测试，论文目标是机器人与科学场景，但尚未在这些领域实测。",
+   "谷歌并非唯一探索者——机器人训练数据稀缺到有创业公司（如Maxinsights）付费请人拍摄做家务视频，行业对\"少标注、少示范\"方法需求迫切。"
+  ],
+  "impact": "对AI行业而言，这提供了一条不依赖人工推理链的推理能力训练路径，若能扩展到多模态与机器人，可大幅降低数据标注成本，缓解\"数据墙\"焦虑；但目前只是小模型文本实验，离替代专家标注还很远。对开发者，意味着在自有任务上即使只有问答对、没有标准解法，也可能训出推理能力，但需谨慎调commitment参数并防范错误标注带来的精度滑坡。对普通用户，短期无感，长期可能让专业领域的AI（科研、机器人）更快落地，同时错误数据导致的\"自信答错\"风险也需警惕。",
+  "tools": "想跟进可关注三类资源：小模型Qwen3与Gemma系列（便于本地复现）；强化学习训练框架如TRL、verl、OpenRLHF，支持自定义奖励与样本加权，可实现类似commitment机制；机器人数据方向可看LeRobot、Open X-Embodiment等开源数据集与工具链。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "17eb56105b51",
+ "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+ "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-05T10:37:42.244035+00:00",
+ "content": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix.\nTSMC breaks ground on fifth Arizona chipmaking plant\nPresident Donald Trump, Tim Cook, and Lisa Su joined TSMC’s groundbreaking ceremony in Phoenix.\nThe groundbreaking comes as TSMC prepares to start producing chips using the more efficient 3-nanometer process for the first time in the US. “We’re proud to be TSMC Arizona’s first and largest customer,” Cook said following the ceremony, adding that the company’s US facilities will produce over 100 million chips for Apple devices this year. Meanwhile, Qualcomm plans to use TSMC’s US-produced chips for its Snapdragon X series processor that Anduril will use in its BlueChip laptops, Amon said. TSMC also highlighted its $100 billion investment into US manufacturing, which it first announced in July.\nTSMC’s first fabrication plant in Arizona came online in 2024, but now the company is preparing to manufacture 3nm chips outside of Taiwan. During an earnings call in April, TSMC CEO C.C. Wei confirmed the company’s second Arizona factory will use 3nm technologies, with production slated to begin in the second half of 2027, earlier than its previous 2028 timeline.",
+ "report": {
+  "summary": "台积电美国第五厂动工，将产3nm芯片",
+  "background": "台积电是全球最大晶圆代工厂，先进制程长期集中在台湾。近年来美国推动半导体制造回流，通过《芯片与科学法案》补贴吸引台积电赴美建厂。台积电2020年宣布在亚利桑那投资120亿美元建厂，后追加至1000亿美元。第一座工厂2024年量产，第二座预计2027年下半年生产3nm芯片。此次第五座工厂动工，标志着美国首次具备3nm先进制程产能，是供应链本地化的重要一步。",
+  "key_points": [
+   "台积电在亚利桑那州凤凰城破土动工第五座晶圆厂，特朗普与苹果、AMD、高通等CEO出席，政治与产业意义重大。",
+   "台积电首次在美国生产3nm芯片，第二座亚利桑那工厂计划2027年下半年量产，比原定2028年提前。",
+   "苹果CEO库克表示，台积电美国工厂今年将为苹果生产超过1亿颗芯片，苹果是该厂最大客户。",
+   "高通计划将台积电美国产芯片用于骁龙X系列处理器，Anduril的BlueChip笔记本电脑将采用。",
+   "台积电重申对美国制造投资1000亿美元，这是其海外最大规模投资之一，凸显美国产能布局决心。"
+  ],
+  "impact": "对AI行业，美国本土3nm产能有助于缓解先进芯片供应风险，但成本可能上升；对开发者，芯片供应多元化降低地缘风险，但短期影响有限；对普通用户，未来苹果、高通设备可能用上美国造芯片，价格和性能需观察。",
+  "tools": "可关注台积电官方技术路线图、SEMI半导体行业报告，以及开源EDA工具OpenROAD、SkyWater PDK了解芯片设计与制造趋势。"
+ },
+ "lang": "zh"
+}
