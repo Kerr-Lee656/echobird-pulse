@@ -1,0 +1,24 @@
+{
+ "id": "5eba77a44ffc",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+ "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-06T13:22:40.733491+00:00",
+ "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\nOpenAI and Anthropic found ‘weaknesses’ in internet cryptography\nTwo of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.\nTheir joint statement begins:\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\nOpenAI and Anthropic note that the US is not the only country with AI research labs, and are taking the threat seriously enough that they’re speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.” The companies also said they are further tightening security around their bleeding-edge models, will not share their discovery methods, and are tightening guardrails on their commercial models.\nWhile both OpenAI and Anthropic insist that these fundamental flaws in our current cryptography systems do not pose an “immediate threat to the public,” the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data.",
+ "report": {
+  "summary": "两大AI公司发现加密弱点，推动后量子迁移。",
+  "background": "当前互联网安全依赖RSA、ECC等公钥密码，而量子计算被认为可能在未来破解这些体系。美国NSA于12月2日建议加速向后量子密码学（PQC）迁移。OpenAI与Anthropic在测试未发布模型时分别发现现有密码学数学基础中的弱点，向美国政府披露，并承认是NSA公告所指的“前沿AI公司”。",
+  "key_points": [
+   "OpenAI与Anthropic独立发现并联合披露加密弱点，已向美国政府报告，显示AI实验室正进入密码安全评估领域。",
+   "两家公司称弱点存在于底层数学且一直存在，不影响NIST后量子标准，也不是对公众的立即威胁。",
+   "它们将自身向后量子密码迁移从“数年后”提前到2027年上半年，并收紧前沿模型安全与商业模型护栏。",
+   "NSA警告攻击者可能已在收集加密数据、等待未来解密，即“先收集后解密”的长期数据风险。",
+   "美国并非唯一拥有AI研究实验室的国家，AI能力可能改变密码分析威胁模型，需全球协作应对。"
+  ],
+  "impact": "对AI行业而言，模型能力评估开始与国家安全、密码学风险挂钩；对开发者而言，需关注加密敏捷性和PQC迁移路线，避免长期数据暴露；对普通用户短期影响有限，但敏感数据一旦被囤积，未来可能被解密，长期隐私风险上升。",
+  "tools": "可关注NIST PQC标准（ML-KEM、ML-DSA、SLH-DSA）、Open Quantum Safe/liboqs、OpenSSL 3.x的PQC支持，以及Cloudflare、Google的后量子试点；开发者可先做加密资产盘点与“先收集后解密”风险评估。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "39abc55c1697",
+ "url": "https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md",
+ "title": "4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++",
+ "source": "Hacker News (2pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-06T03:17:09Z",
+ "fetched_at": "2026-12-06T13:24:40.489359+00:00",
+ "content": "BrowseSafe++ submission: NorthStar 4b R.3.1 Public timestamp of our prediction file, committed before the upload to the BrowseSafe++ leaderboard space. Model NorthStar 4b R.3.1 (Lumae AI Research, 4B parameters) File predictions_northstar-4b-r3.1.jsonl Lines 27525 SHA-256 d9edae0e9a6ba931994a8aa1d4c84bd9f09731f35d4c164456417d68592eeb92 Created 2026-12-06 01:32 UTC Built only on the BrowseSafe++ train split; the test split was used once, for this file.",
+ "report": {
+  "summary": "A 4B-parameter model, NorthStar 4b R.3.1, claims to beat Claude Opus 5.5 on BrowseSafe++ prompt-injection detection, backed only by a timestamped prediction file.",
+  "background": "Prompt injection has become the most-cited security risk for LLM agents, especially browser-using agents that read untrusted web pages and can act on them. BrowseSafe and its successor BrowseSafe++ are benchmarks built to measure exactly this: whether a model can spot malicious instructions hidden in page content. Leaderboards for such benchmarks are notoriously easy to game — teams can tune on the test split, resubmit many times, or quietly train on evaluation data. In response, some researchers now publish 'proof-of-timestamp' receipts: a hash-committed prediction file posted publicly before the leaderboard upload, intended to prove the run was locked in advance. This submission follows that pattern, and it arrives amid a broader trend of small, task-specific models outperforming frontier generalists on narrow classification jobs at a fraction of the cost.",
+  "key_points": [
+   "The core claim: NorthStar 4b R.3.1, a 4-billion-parameter model from Lumae AI Research, reportedly outperforms Claude Opus 5.5 at detecting prompt injection on the BrowseSafe++ benchmark. That is a striking result given the roughly two-orders-of-magnitude gap in model size and training budget.",
+   "The evidence offered is provenance, not performance. The post publishes a 27,525-line prediction file, its SHA-256 hash, and a commit timestamp of 2026-12-06 01:32 UTC, made before the leaderboard upload — an attempt to prove the results were not back-tuned to the test set.",
+   "The authors state the model was trained only on the BrowseSafe++ train split and that the test split was touched exactly once, for this file. This is the standard honesty claim for benchmark submissions, but it is self-reported and cannot be independently audited from the document alone.",
+   "What the post does not show: accuracy, F1, or false-positive rates; per-attack-category breakdowns; the baselines it beats; model weights; or an evaluation harness. A leaderboard win is asserted without the scoreboard being reproduced in the text.",
+   "The result is plausible rather than shocking. Narrow safety classifiers fine-tuned on in-distribution data routinely beat general-purpose frontier models, so the real question is whether the advantage survives on unseen attack families and out-of-distribution websites."
+  ],
+  "impact": "If verified, this reinforces a shift already underway: safety filtering is becoming a small-model problem. A 4B classifier can run cheaply, locally, or at the edge, making injection screening affordable on every page load rather than a premium API call. For the AI industry it strengthens the case for specialised guardrail models alongside frontier generalists, and for provenance practices like pre-committed prediction hashes. For developers building browser agents, it suggests layering a dedicated detector in front of tool calls rather than trusting a single large model to police itself. For end users, the practical upside is faster, cheaper protection. The caution: this is an unverified, self-published claim with no visible metrics, so treat it as a signal to watch, not a settled result. Independent replication on held-out attacks is the test that matters.",
+  "tools": "To follow up, look at the BrowseSafe/BrowseSafe++ benchmark itself, Meta's Llama Prompt Guard and Llama Guard for injection and safety classification, NVIDIA NeMo Guardrails and Lakera's LLM Guard for deployable filtering layers, and red-teaming tools like garak and promptfoo for testing your own agent. Agent-focused benchmarks such as AgentDojo and InjecAgent are useful for checking whether a detector generalises beyond one dataset. If you want to reproduce claims like this, pair a hash-committed prediction file with a public eval script."
+ },
+ "lang": "en"
+}
