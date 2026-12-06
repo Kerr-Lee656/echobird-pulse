@@ -1,0 +1,24 @@
+{
+ "id": "50ef39f55bea",
+ "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
+ "title": "AI labs told the NSA they could plausibly break encryption, Axios reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-06T21:49:10.912616+00:00",
+ "content": "Anthropic, OpenAI and, to a lesser extent, Google told the US government their AI was making far faster progress than expected on the maths that could help break encryption. Axios reported the private talks on Sunday. They began in the summer with the NSA and the Center for AI Standards and Innovation (CAISI), Axios co-founder Jim VandeHei wrote.\nThe labs have not cracked encryption, according to the report. They believe they plausibly could if they used enough computing power. That spooked the NSA, and the Trump administration asked the labs to pause the work. It is unclear whether all of them did. TNW has not independently verified the report.\nA quieter review of unreleased models\nThe NSA reviews unreleased models more thoroughly than is publicly known, and occasionally slows them, Axios reported. VandeHei compared it to a secret regulatory regime. The administration has rejected or pulled back several models, he wrote. It is not clear why it keeps that oversight under wraps.\nIntelligence officials fear that China could steal the labs’ work and use it to break encryption itself. The labs secure and police themselves, Axios noted. The Financial Times reported on Friday that Anthropic and OpenAI remain vulnerable to state hackers.\nWhy the warning came early\nThe labs’ disclosures pushed the NSA to warn the public sooner than even the companies expected, according to the report. It then published specific guidelines. All three companies saw that as good news, Axios said. The NSA told national security systems on 2 December to adopt post-quantum encryption immediately.\nOn Saturday, OpenAI and Anthropic confirmed the weaknesses in a joint statement. They said the flaws pose no immediate threat. The White House shared it on X with a statement from Jay Clayton. The director of national intelligence chairs Trump’s Super Intelligence Force.\n“Cooperation among these companies and the federal government is essential to America’s commercial leadership and our national security,” Clayton wrote.\nVandeHei wrote that the NSA’s hidden role in AI safety almost certainly helped Clayton get that job, since he oversees the intelligence agencies. Google has not commented publicly on its part in the talks.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "AI 实验室向 NSA 示警：AI 或可破解加密，政府要求暂停",
+  "background": "AI 大模型在数学与密码分析上的能力提升，正在改变国家安全议题的走向。2025 年夏天起，Anthropic、OpenAI 和 Google 与美国国家安全局（NSA）及人工智能标准与创新中心（CAISI）举行闭门会谈，讨论自家模型在可能用于破解加密的数学方向上进度远超预期。这并非「已破解」，而是「有足够算力就可能做到」，直接触动了 NSA 的神经。与此同时，NSA 对未发布模型的审查比外界所知更深入，甚至偶尔会要求推迟发布，形成一套不公开的准监管机制。情报界另一层担忧是：这些成果若被中国获取，加密防线将同样承压。",
+  "key_points": [
+   "三家实验室向 NSA 承认，AI 在可能帮助破解加密的数学问题上进展快于预期，但强调目前并未真正破解任何加密算法。",
+   "实验室的判断是：如果投入足够算力，「有可能」实现突破。正是这种不确定性让 NSA 紧张，特朗普政府随即要求暂停相关工作，但不确定是否所有公司都照做。",
+   "NSA 对未发布的模型有一套比公众所知更严格的私下审查，偶尔会延迟或叫停发布，Axios 将其形容为「秘密监管制度」。",
+   "NSA 已于 12 月 2 日要求国家安全系统立即采用抗量子加密；OpenAI 与 Anthropic 也在周六联合声明确认相关弱点，但称没有即时威胁。",
+   "美国情报官员担心中国可能窃取实验室成果并自行用于破解加密，而目前这些实验室基本是自我监管、自我审查。"
+  ],
+  "impact": "对 AI 行业而言，前沿模型能力评估正式被纳入国家安全轨道，闭门审查可能成为头部实验室的常态成本，模型发布节奏将更多受政府节奏影响。对开发者来说，最直接的信号是「现在就把抗量子加密排上日程」，而不是等到量子计算机成熟。对普通用户，短期没有可感知风险，但银行、政务、通信等基础设施的加密迁移会加速，长期反而更安全；同时也要接受一个现实：最强的 AI 能力将越来越难被外界看见。",
+  "tools": "想跟进可关注 NIST 后量子标准（ML-KEM/Kyber、ML-DSA/Dilithium、SLH-DSA），工程侧可用 OpenSSL 3.5+、liboqs、Cloudflare CIRCL、Google BoringSSL 试验混合密钥交换；通信协议可参考 Signal 的 PQXDH，云厂商的 PQC 迁移指南也值得一读。"
+ },
+ "lang": "zh"
+}

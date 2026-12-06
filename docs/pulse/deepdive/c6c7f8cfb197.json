@@ -1,0 +1,24 @@
+{
+ "id": "c6c7f8cfb197",
+ "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws",
+ "title": "AI模型发现安全漏洞后，OpenAI和Anthropic加快加密升级，计划于2027年完成 - Fox Business",
+ "source": "www.foxbusiness.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-06T15:57:40.290Z",
+ "fetched_at": "2026-12-06T21:50:09.003018+00:00",
+ "content": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws\nRival AI developers notified federal officials and tightened model safeguards after internal testing revealed vulnerabilities in widely used cryptography\nOpenAI and Anthropic are speeding up plans to upgrade their internal systems to post-quantum encryption by the first half of 2027 after their unreleased artificial intelligence models uncovered previously unknown mathematical weaknesses in current internet security standards.\nIn a joint statement released Saturday, the two AI companies said researchers separately identified the vulnerabilities while testing pre-release models. Both firms said the flaws exist in the underlying mathematics of widely used cryptography and have always existed, though they do not pose an immediate threat to the public and do not affect post-quantum encryption standards established by the National Institute of Standards and Technology (NIST).\nOpenAI and Anthropic said they promptly reported the findings to the U.S. government and have consulted closely with federal officials on disclosure timing. As a precaution, both companies are pulling their internal migration to post-quantum cryptography forward by several years to the first half of 2027, with critical systems scheduled to finish transitioning even earlier.\nCIA DIRECTOR PRESSED ON NVIDIA CEO JENSEN HUANG'S SECURITY CLEARANCE, CHINA CONCERNS\nThe announcement follows a Dec. 2 advisory from the National Security Agency urging National Security Systems owners, operators and vendors to immediately accelerate their transition to post-quantum cryptography. The NSA noted that frontier AI companies had responsibly disclosed discoveries affecting current cryptographic systems, warning that delaying modernization exposes sensitive information, increases costs and risks disrupting critical mission systems.\nIn its release, the NSA warned that adversaries are already harvesting encrypted data to decrypt once advanced capabilities become available. The agency also flagged firmware signatures and hardware roots of trust as major operational hurdles, noting that failing to build quantum-resistant protections into systems during acquisition could require costly hardware replacements later.\nTo mitigate immediate risks, OpenAI and Anthropic said they are restricting internal access to the research, tightening security around their most advanced models, withholding technical methods and discovery timelines, and strengthening safeguards on commercial and internal AI models to prevent them from being used to develop attacks against widely used encryption.\nCLICK HERE TO GET FOX BUSINESS ON THE GO\nThe industry push extends beyond the two firms, as a coalition of nine major technology companies — Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle — also issued a joint statement on Dec. 2 backing federal guidance to accelerate the shift to NIST's post-quantum cryptography standards across the internet.",
+ "report": {
+  "summary": "AI模型发现加密弱点，两公司提前至2027年升级抗量子加密",
+  "background": "量子计算带来“先收集、后解密”的长期威胁，NIST已发布后量子密码（PQC）标准，NSA也敦促国家安全系统加速迁移。OpenAI与Anthropic在内部测试未发布前沿模型时，发现现有广泛使用密码学的未知数学弱点。漏洞并非新出现，也不构成即时公众威胁，但促使两家公司提前数年启动内部系统抗量子迁移，并与美国政府协调披露。",
+  "key_points": [
+   "OpenAI和Anthropic在测试未发布模型时，各自发现广泛使用密码学的未知数学弱点，漏洞一直存在但无即时公众威胁。",
+   "两家公司已向美国政府报告并协商披露节奏，同时限制研究访问、收紧先进模型安全、隐藏技术细节。",
+   "内部向后量子加密迁移提前数年，目标2027年上半年完成，关键系统更早切换。",
+   "NSA 12月2日建议国家安全系统立即加速PQC迁移，警告对手已在收集加密数据等待未来解密。",
+   "亚马逊、苹果、谷歌、Meta、微软等九家公司联合支持NIST后量子标准，行业迁移从个体扩展到生态。"
+  ],
+  "impact": "对AI行业，模型正成为密码学审计新工具，但也带来双用途风险；对开发者，密码敏捷性和PQC迁移将进入路线图；对普通用户，短期无感，长期依赖更安全基础设施，但迁移成本和兼容性挑战需数年消化。",
+  "tools": "可关注NIST PQC标准（ML-KEM、ML-DSA、SLH-DSA）、Open Quantum Safe/liboqs、OpenSSL 3.5+及Cloudflare CIRCL，用于测试抗量子迁移。"
+ },
+ "lang": "zh"
+}

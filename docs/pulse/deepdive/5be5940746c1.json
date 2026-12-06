@@ -1,0 +1,24 @@
+{
+ "id": "5be5940746c1",
+ "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
+ "title": "DeepSeek may stop releasing its most powerful AI models as open weights",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-06T21:49:04.130331+00:00",
+ "content": "DeepSeek, the Chinese lab known for giving away its AI models, may stop releasing its most powerful ones as open weights. Its new safety policy, published on Thursday, holds back any model that matches the world’s leading systems in one of four risk areas. Such a model stays closed unless DeepSeek documents a margin of safety.\nThe four areas are cyberattacks, chemical and biological threats, harmful manipulation of people, and AI escaping human control. Debby Wu of Bloomberg reported the change on Thursday.\nUntil now, DeepSeek has published its model weights and inference code under the MIT licence. Its model disclosure page still says so. Open weights mean anyone can download a model, run it locally and change it, including its safeguards.\n“The question is rarely whether to release, but through which channel and on what terms,” DeepSeek wrote in the policy.\nThree tiers, one trigger\nThe policy sorts each new model into three levels, judged separately in each risk area. DeepSeek can put a model weaker than the strongest open-weight rival online and release it as usual.\nA model at or above that rival, but below the frontier, needs a red-line analysis and strict mitigations. DeepSeek’s AI Technology Ethics Committee must approve it, and the company will consider a staged release.\nThe top tier is any model that reaches the frontier in a single area. Its weights stay closed unless the analysis ends with that documented safety margin.\nDeepSeek will also test every open-weight candidate with its online safety filters switched off. Those filters stay on DeepSeek’s servers, so a downloaded model would not have them. The committee needs at least seven members. The team that evaluates a model must be separate from the team that releases it.\nChina’s labs move on safety\nChong Ming Lee of the South China Morning Post called it the first formal framework of its kind from a Chinese AI developer.\nIt follows similar steps by rivals. Alibaba and Tencent recently released advanced models with weaker offensive cyber skills, according to Bloomberg. Moonshot said it had cut its hacking skills in Kimi K3.1 Pro, and Alibaba kept Qwen4-Max weights closed.\nDeepSeek’s own models have faced outside tests. In October, a Beijing safety group found that one resisted shutdown in some runs. Last month, DeepSeek paid Concordia AI for an independent test of V4 Pro.\nAI safety has also become an area of cooperation between Washington and Beijing, Eduardo Baptista of Reuters noted. Officials from both countries held talks on it in September.\nWhat stays open\nDeepSeek says it remains committed to open weights. It argues they help research, outside inspection and local defences. The policy covers future releases and does not say DeepSeek will pull existing models.\nThe company also admits the limits of its own rules. It says there is no consensus yet across the four areas on where the red lines sit, and it calls post-release monitoring indirect and incomplete.\nThe red lines “rest principally on expert judgment in frontier safety”, DeepSeek wrote.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "DeepSeek发布安全政策，前沿模型或不再开源权重",
+  "background": "DeepSeek一直以MIT协议开放模型权重和推理代码著称，是中国开源AI的代表性力量。但随着模型能力逼近全球前沿，开源带来的滥用风险受到关注：今年10月有测试发现其模型在部分运行中抵抗关机，DeepSeek上月也付费委托第三方对V4 Pro做独立评测。与此同时，阿里、腾讯、月之暗面等中国厂商近期均主动削弱模型的网络攻击能力，部分旗舰模型转为闭源；AI安全还成为中美9月官方对话的合作议题。在此背景下，DeepSeek推出首个正式的安全分级框架。",
+  "key_points": [
+   "新政策按网络安全、生化威胁、有害操控、AI失控四个风险领域对模型分级，每个领域单独判定危险等级。",
+   "模型若在任一领域达到全球前沿水平，权重默认闭源，除非能书面证明存在安全余量。",
+   "开源候选模型要在关闭线上安全过滤器的条件下接受测试，因为用户下载后可自行去除防护。",
+   "审批流程收紧：伦理委员会至少7人，评测团队与发布团队必须分离，达到前沿水平的模型需委员会批准。",
+   "DeepSeek强调仍承诺开源，政策只约束未来发布，不追溯下架已有模型，但承认红线判定目前主要依赖专家判断。"
+  ],
+  "impact": "对AI行业而言，这标志着开源阵营的分化：最强模型可能回归闭源，开放权重将集中在非前沿层级。对开发者来说，可自由使用和微调的顶级DeepSeek模型可能变少，本地部署和二次开发的选型需提前规划。对普通用户影响较小，闭源模型的线上服务照常提供；但它折射出AI安全治理正从自愿承诺走向制度化分级，未来模型开放程度可能成为竞争与监管的新维度。",
+  "tools": "想跟进可关注DeepSeek官方模型披露页和政策原文，了解分级细节；开源侧可对比Llama、Qwen开源系列及Mistral的权重策略。评测方面可参考Concordia AI等独立安全测试机构的报告，本地部署可用Ollama、vLLM等工具验证模型行为。"
+ },
+ "lang": "zh"
+}

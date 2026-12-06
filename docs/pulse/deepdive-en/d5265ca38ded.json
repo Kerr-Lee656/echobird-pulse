@@ -1,0 +1,23 @@
+{
+ "id": "d5265ca38ded",
+ "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+ "title": "Anthropic's AI coding boom pushed it to replace Git",
+ "source": "Hacker News (1pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-06T18:26:54Z",
+ "fetched_at": "2026-12-06T21:52:14.827105+00:00",
+ "content": "What happens when AI gets so good at writing software that we can't keep up?\nAnthropic is already finding out. Check out the chart below. In May, the company was incorporating about 2,500 changes into its software each day. On September 9, that number hit 30,401.\nThe deluge overwhelmed Git, the system that software developers have relied on for roughly two decades to manage changes to their code.\nAnthropic ripped out Git from its main software repository and replaced it with a homegrown system called Scion. With Claude's help, a team of just seven people built this and several related tools and completed the switch in five months. Previously, such a project would have taken years and many more engineers.\nComing soon to a company near you?\nAnthropic anticipates that \"this class of problems will become more commonplace over the next six to 12 months.\"\nSign up for the AI Insider newsletter here. Reach out to me via email at abarr@businessinsider.com",
+ "report": {
+  "summary": "Anthropic replaced Git in its main code repository with a homegrown system, Scion, after AI-assisted coding drove daily changes from about 2,500 to 30,401.",
+  "background": "Git has been the default version-control system for most software teams for roughly two decades. It was designed for distributed collaboration, branching, merging, and reviewing code changes. AI coding assistants and agents are now increasing the volume of code, tests, and pull requests that teams produce, which shifts bottlenecks from writing code to integrating, reviewing, and merging it. Large repositories and monorepos can feel this pressure first. Anthropic's experience is an early example: a surge in AI-generated changes overwhelmed its existing workflow, prompting the company to rethink version control and related developer tooling rather than just add more engineers.",
+  "key_points": [
+   "Anthropic's daily code changes rose from about 2,500 in May to 30,401 on September 9, according to the article. That scale made ordinary code-review and merge workflows hard to sustain.",
+   "Git, the two-decade-old standard for managing code changes, became the bottleneck. Anthropic removed Git from its main software repository and replaced it with a homegrown system called Scion.",
+   "A team of just seven people built Scion and related tools and completed the switch in five months. Anthropic says Claude helped; comparable projects would previously have taken years and many more engineers.",
+   "Anthropic expects this kind of infrastructure strain to spread. It anticipates that this class of problems will become more commonplace over the next six to 12 months as AI coding tools improve."
+  ],
+  "impact": "The story signals that AI coding's main constraint may move from code generation to integration, review, and version control. If AI agents can produce far more changes, companies may need AI-native developer infrastructure, stronger merge queues, automated review, and new repository designs. For developers, that means workflow and architecture skills matter more, not less. Git will likely remain dominant, but specialized alternatives may gain attention for high-volume teams. For regular users, faster software delivery could bring quicker features, but also more pressure on quality, security, and review processes. The broader lesson is that AI productivity gains can expose hidden bottlenecks elsewhere in the engineering pipeline.",
+  "tools": "Watch Anthropic's Scion for details or a possible open-source release. Also track Git-adjacent and review-focused tools such as GitHub and GitLab merge queues, Graphite for stacked pull requests, Sapling, Jujutsu, Gerrit, and CI analytics platforms. Teams can experiment with trunk-based development, automated code review, and AI-assisted review tools before considering a full version-control migration."
+ },
+ "lang": "en"
+}

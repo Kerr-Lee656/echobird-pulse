@@ -1,0 +1,24 @@
+{
+ "id": "72d95906b6d9",
+ "url": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+ "title": "英国间谍机构负责人警告称，人工智能带来“灾难性风险”，并将扰乱网络安全 - CNBC",
+ "source": "www.cnbc.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-06T16:13:40.369Z",
+ "fetched_at": "2026-12-06T21:50:01.319114+00:00",
+ "content": "Britain's spy chief warned Saturday of \"potentially catastrophic risks\" surrounding artificial intelligence and said that the world should prepare for \"a period of broad, complex cyber disruption ahead.\"\nIn a speech at the Doha Forum, the head of the U.K.'s foreign intelligence agency, Blaise Metreweli, said AI is being used \"to accelerate conflict, and drive mistrust\" while also offering \"incredible life-enhancing potential.\"\nShe said MI6 is also tracking \"emerging, potentially catastrophic risks\" where AI may be used by rogue actors to develop chemical, biological or autonomous weapons, attacks on critical national infrastructure and the cryptography that underpins the global economy.\nHer comments come after the AI sector and the U.S. National Security Agency warned this week that rapidly evolving AI could undermine the digital defenses currently underpinning everything from online banking to sensitive government information and national infrastructure.\nShe said the world needed to \"buckle up for extraordinary changes ahead\" and that \"conflict, tech and trust\" are the three interconnected forces at play.\nOnly a global collective effort can limit the risks, she said. The U.K., she added, will use its presidency of the Group of 20 leading industrial and developing nations to forge a global agreement to build what she termed \"AI for Good.\"\nMetreweli said the agency was an early adopter of AI and is focused on how it is \"being used and abused,\" whether by states or rogue actors.\n\"We're in the room for debates about safety and sovereignty, we're with the labs, we are alive to the algorithms,\" she said. \"That gives us an unusual and privileged view of both the promise and the peril. And the peril is real.\"\nMetreweli said MI6 is focused on AI's \"unprecedented leaps\" in capability.\n\"With imminent recursive self-improvement, we must have the mechanisms in place to ensure AI capabilities don't surge beyond our ability to oversee or control them,\" she said.\nHer comments come as British Prime Minister Andy Burnham warned that AI development is in danger of speeding beyond human control and that the world urgently needs to build guardrails. Burnham revealed that a cyberattack on the Department for Work and Pensions that has left some services still offline a week later was \"AI-enabled.\"\nKing Charles III also gathered industry executives to unveil a set of principles for the \"responsible development\" of AI.\n\"They both recognize that regulation will lag the exponential development of this technology, and so containing the growing threats requires us not to wait to be compelled, but to develop an adaptive moral framework,\" Metreweli said in a rare public outing.\nShe urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\n\"If we are to retain human sovereignty and reap the benefits, what we all do next really counts,\" she said. \"No nation can make this exponential tech safe alone. A model released anywhere can pose a risk everywhere.\"",
+ "report": {
+  "summary": "英情报首脑警告AI灾难性风险与网络大扰动",
+  "background": "事件发生在多哈论坛，英国军情六处负责人罕见公开谈AI。此前美国NSA及AI行业警告，快速演进的AI可能削弱从网银到政府机密和关键基础设施的数字防御；英国首相称一起政府网络攻击为AI赋能，国王查尔斯也召集业界发布负责任AI原则。英国正担任G20主席国，试图推动全球AI治理协议，背景是AI能力快速跃升而监管滞后。",
+  "key_points": [
+   "英国军情六处负责人Metreweli在多哈论坛称，AI既能提升生活，也被用来加速冲突、制造不信任，风险真实存在。",
+   "她点名AI可能被恶意行为者用于化生武器、自主武器、关键基础设施攻击，以及破坏支撑全球经济的密码体系。",
+   "此前美国NSA与AI业界警告，快速演进的AI可能削弱从网银到政府机密和基础设施的数字防御，英国也有AI赋能网络攻击案例。",
+   "她呼吁全球集体行动，英国将借G20主席国推动AI for Good协议，并要求开发者开放测试、关键决策保持人类参与。",
+   "她特别担忧递归自我改进，认为需建立机制确保AI能力不会超出人类监督与控制能力。"
+  ],
+  "impact": "对AI行业，安全评估、红队测试和模型发布治理将从合规项变成核心竞争力；对开发者，开放测试、可解释性与人类在环设计会更受重视；对普通用户，网络诈骗、关键服务中断和密码体系风险上升，但也将看到更严格的国家级AI安全协作。",
+  "tools": "可关注AI红队与评测工具Garak、Inspect、Promptfoo，安全知识库MITRE ATLAS，治理框架NIST AI RMF，以及后量子密码迁移工具和开源模型卡、系统卡实践。"
+ },
+ "lang": "zh"
+}

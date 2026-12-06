@@ -1,0 +1,24 @@
+{
+ "id": "d5265ca38ded",
+ "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+ "title": "Anthropic's AI coding boom pushed it to replace Git",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-06T21:49:27.600672+00:00",
+ "content": "What happens when AI gets so good at writing software that we can't keep up?\nAnthropic is already finding out. Check out the chart below. In May, the company was incorporating about 2,500 changes into its software each day. On September 9, that number hit 30,401.\nThe deluge overwhelmed Git, the system that software developers have relied on for roughly two decades to manage changes to their code.\nAnthropic ripped out Git from its main software repository and replaced it with a homegrown system called Scion. With Claude's help, a team of just seven people built this and several related tools and completed the switch in five months. Previously, such a project would have taken years and many more engineers.\nComing soon to a company near you?\nAnthropic anticipates that \"this class of problems will become more commonplace over the next six to 12 months.\"\nSign up for the AI Insider newsletter here. Reach out to me via email at abarr@businessinsider.com",
+ "report": {
+  "summary": "AI写码量暴增压垮Git，Anthropic自研Scion替换",
+  "background": "Git 由 Linus Torvalds 于 2005 年创建，二十年来一直是代码协作的默认底座，但其设计前提是“人类提交频率”。随着 Claude 等 AI 编程代理大规模入场，提交量从人类尺度跃升到机器尺度，代码审查、合并与仓库管理随之成为瓶颈。Google 曾为超大规模单体仓库自研 Piper，Meta 也做了 Sapling，如今 Anthropic 也走到了同一步。Anthropic 判断，这类问题将在 6 到 12 个月内变成普遍现象。",
+  "key_points": [
+   "5 月日均约 2500 次代码变更，9 月 9 日飙至 30401 次，四个月增长十余倍，人类审查和工具链都跟不上。",
+   "Git 无法承受机器级的并发提交，在分支管理、合并冲突和仓库膨胀上全面吃紧，最终从主干仓库中被移除。",
+   "7 人小队借助 Claude，用 5 个月自研 Scion 及多项配套工具并完成迁移；同类工程过去需要数年、更多工程师。",
+   "Anthropic 明确表示这只是开始，未来 6 到 12 个月更多公司将撞上“AI 产出超过基础设施承载力”的问题。",
+   "信号很清晰：瓶颈正从“写代码”转向“审查、集成与版本管理”，研发基建需要为 AI 原生重新设计。"
+  ],
+  "impact": "对 AI 行业，这标志着竞争焦点从模型能力下移到研发基建层，“AI 原生工具链”可能成为新赛道。对开发者，写代码不再稀缺，代码审查、架构判断与合并治理成为核心技能，平台与基建工程师价值反而上升。对普通用户，产品迭代会更快，但单位代码获得的人工审视更少，质量与安全风险需要新的自动化防线来兜底。",
+  "tools": "想跟进可关注 Jujutsu(jj)、Meta 开源的 Sapling、GitButler 等新一代版本控制工具，以及 Graphite、Aviator、Mergify 这类堆叠式 PR 与合并队列服务；配合 Claude Code 等代理工具和主干开发实践，可先在小仓库压测提交流量。"
+ },
+ "lang": "zh"
+}
