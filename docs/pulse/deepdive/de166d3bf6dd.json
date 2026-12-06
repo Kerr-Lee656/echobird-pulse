@@ -1,0 +1,24 @@
+{
+ "id": "de166d3bf6dd",
+ "url": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout",
+ "title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-06T03:12:48.439752+00:00",
+ "content": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout (cnbc.com) 12\n\t\t\t\n\t\t \t\n\t\t\t\tLongtime Slashdot reader schwit1 shares a report from CNBC:  Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment at the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona, where it began producing the country's most advanced chips for artificial intelligence in 2024. \"The American workers who are building this engineering marvel will change the entire world,\" President Donald Trump said from the stage Friday. The Arizona campus is expected to create 18,000 direct jobs, with another 20,000 jobs supported indirectly in the region, TSMC CEO C.C. Wei said Friday. [...]\nTSMC is the world's leading manufacturer of the most advanced chips that power AI and all the world's electronics. Only two other companies in the world, Samsung\n and Intel, make chips at the leading edge, but TSMC makes more than 90% of them. It currently makes nearly all of its most advanced 2nm chips in Taiwan, but that is poised to change with the third fab in Arizona that broke ground last year. \"Less than 2% of chips that we use in America, those cutting-edge chips, were made in America,\" said U.S. Commerce Secretary Howard Lutnick. \"And now we are building, going to 40, and then 50% of our demand will be built right here in America, protecting us.\"\n[...] The Taiwanese chip giant first announced the Arizona project in 2020, and broke ground the next year on the first of four fabrication plants now on the site. The site has grown from an initial $12 billion investment to more than $265 billion over the past six years, and the fourth fab broke ground in March. The site will also include at least two fabs for advanced packaging, the next step after the chips are manufactured, in which they are connected together so they can communicate to each other and the broader system where they're deployed. TSMC currently does all of its advanced packaging in Asia, forcing chips to make a trip to Taiwan even when they're manufactured in Arizona. Packaging has become another bottleneck in the chip manufacturing process, creating a window for top packaging rival Intel to gain customers. Speakers at the groundbreaking ceremony included President Trump, Commerce Secretary Howard Lutnick, TSMC's Wei, former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon. A recording of the ceremony is available on YouTube.",
+ "report": {
+  "summary": "台积电追加1000亿美元投资亚利桑那，总规模超2650亿",
+  "background": "台积电2020年宣布赴美建厂，最初投资120亿美元，此后不断加码：凤凰城园区已有四座晶圆厂，2024年起在美国本土量产面向AI的最先进芯片，第三座厂将导入2nm制程，第四座于今年3月动工。此次在第五座厂动工仪式上再追加1000亿美元，使总投资超过2650亿美元。背景是美国推动半导体制造回流：先进芯片此前几乎全部在台湾生产，美国本土产能占比不足2%，而台积电独占全球90%以上的最先进制程产能，供应链地缘风险成为华盛顿与硅谷的共同焦虑。",
+  "key_points": [
+   "投资规模六年翻逾20倍：从2020年的120亿美元膨胀到超2650亿美元，凤凰城园区规划五座晶圆厂，另加至少两座先进封装厂。",
+   "产能目标直指「去风险」：美国商务部长称本土先进芯片占比要从不足2%升到40%—50%，第三座厂将量产2nm，改变「最先进制程只在台湾」的格局。",
+   "先进封装首次落地美国：台积电目前在亚洲完成全部先进封装，芯片即便在亚利桑那制造也需运回台湾，本地封装厂将缓解CoWoS等环节的瓶颈。",
+   "就业与政治背书：园区预计创造1.8万个直接岗位、2万个间接岗位；特朗普、库克、苏姿丰、陈福阳、安蒙等政商高层同台，显示客户深度绑定。",
+   "竞争格局生变：封装成为新战场，英特尔正以封装能力争取大客户，台积电赴美补链既是防守也是抢单。"
+  ],
+  "impact": "对AI行业：先进制程与封装产能向美国分散，长期有助于缓解GPU/AI加速卡的供给瓶颈，但成本上升几乎必然传导至芯片价格。对开发者：短期芯片交付与云算力价格不会突变，中期供应来源多元化、地缘断供风险下降；美国厂良率爬坡期可能带来型号与交期波动。对普通用户：AI产品供给更稳，但「美国制造」的溢价可能体现在终端设备与云服务账单上，同时本地就业与区域经济受益。",
+  "tools": "想跟进可关注：SemiAnalysis、TrendForce、台积电季报电话会（追踪CoWoS/2nm产能）；芯片设计入门可用开源EDA OpenROAD、OpenLane 与 Chipyard；供应链动态可订阅其凤凰城园区公告与CNBC相关报道。"
+ },
+ "lang": "zh"
+}

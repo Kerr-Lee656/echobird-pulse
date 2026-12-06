@@ -26602,5 +26602,77 @@
   "site_name": "Buzzing",
   "published_at": "2026-12-05T04:29:37.167Z",
   "fetched_at": "2026-12-05T20:24:23.667837+00:00"
+ },
+ "4f74d0be6288": {
+  "id": "4f74d0be6288",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "Hacker News",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-06T03:12:33.575338+00:00"
+ },
+ "415333925118": {
+  "id": "415333925118",
+  "url": "https://mistral.ai/products/vibe",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "source": "Hacker News",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-06T03:12:40.406569+00:00"
+ },
+ "de166d3bf6dd": {
+  "id": "de166d3bf6dd",
+  "url": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout",
+  "title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
+  "source": "Slashdot",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-06T03:12:48.439752+00:00"
+ },
+ "dd3aaa828295": {
+  "id": "dd3aaa828295",
+  "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+  "title": "MI6 chief wants crisis hotlines with China and AI testing before release",
+  "source": "The Next Web",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-06T03:12:57.120369+00:00"
+ },
+ "8a1c1ed59f38": {
+  "id": "8a1c1ed59f38",
+  "url": "https://www.techradar.com/tech/china-proposes-limits-on-excessive-emotional-companionship-for-robots-government-says-humanoids-need-one-click-off-switch-for-intimate-interactions",
+  "title": "China proposes limits on 'excessive emotional companionship' for robots",
+  "source": "TechRadar",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-06T03:13:06.304145+00:00"
+ },
+ "b71221fb0cfc": {
+  "id": "b71221fb0cfc",
+  "url": "https://www.36kr.com/p/4098562168521729",
+  "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+  "source": "36氪 · 24小时热榜",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-06T03:13:14.868434+00:00"
+ },
+ "ed14d2894783": {
+  "id": "ed14d2894783",
+  "url": "https://www.itbear.com.cn/html/2026-12/1613931.html",
+  "title": "中国电信开源 2850 亿参数模型 Xing4.1-Preview，8192 张昇腾完成训练",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-06T03:13:42.472278+00:00"
+ },
+ "92eb47c98bbd": {
+  "id": "92eb47c98bbd",
+  "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
+  "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+  "source": "Hacker News · 24h最热",
+  "site_name": "Zeli",
+  "published_at": "2026-12-05T17:04:27Z",
+  "fetched_at": "2026-12-06T03:14:02.012182+00:00"
  }
 }
