@@ -1,0 +1,24 @@
+{
+ "id": "1feb9c21971c",
+ "url": "https://www.aibase.com/news/32733",
+ "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-07T10:42:57.224Z",
+ "fetched_at": "2026-12-07T15:08:20.728505+00:00",
+ "content": "Anthropic and OpenAI issued a joint statement confirming that, while testing unreleased models, researchers at both organizations independently discovered weaknesses in some of the cryptography that protects the internet. The two companies said these weaknesses stem from underlying mathematical principles and have always existed; they currently pose no immediate threat to the public and will not affect the U.S. National Institute of Standards and Technology (NIST) post-quantum cryptography standards.\nBoth parties promptly reported the findings to the U.S. government and maintained close communication on the timing and content of disclosure; the U.S. government also mentioned the matter in its December 2 announcement. The statement also specifically noted that these weaknesses are unrelated to Anthropic's recently published lattice cryptography paper.\nAccelerating Migration and Tightening Model Safeguards\nBoth companies are actively supporting the U.S. government's call to accelerate the migration to post-quantum cryptography, because the new standards are based on different mathematical principles and will not share the same type of weaknesses. Anthropic and OpenAI have decided to move their own system migration plans up significantly, from the original timeline of several years to the first half of 2027, with critical systems to be switched even earlier.\nTo reduce security risks, both parties have restricted access to these findings, are not publicly disclosing the specific methods or the exact discovery timeline, and have tightened security protections around highly capable models. At the same time, both labs are strengthening safety guardrails for commercial and internal models to prevent models from helping develop new types of attacks against mainstream cryptography.\nEarly Discovery and Early Defense Reshape the Industry's Pace\nTesting models' cryptographic capabilities before release is meant to identify potential weaknesses as early as possible and give defenders enough time to respond. The statement cited Turing Award winner and cryptographer Shafi Goldwasser, noting that slowing down legitimate research will not stop adversaries from making the same discoveries.\nAs AI capabilities evolve rapidly and more than one lab worldwide is conducting related research, the industry needs to act in accordance with guidance from organizations such as the U.S. National Security Agency. This joint statement sends a clear signal: migrating to post-quantum cryptography has shifted from \"should do\" to \"do as soon as possible.\"",
+ "report": {
+  "summary": "两大AI实验室称模型发现密码学弱点，加速抗量子迁移",
+  "background": "随着量子计算进展，业界长期担忧\"先窃取、后解密\"的威胁，美国 NIST 已于 2024 年正式发布 ML-KEM、ML-DSA 等后量子密码标准，推动全球迁移。按惯例，前沿实验室会在模型发布前做\"危险能力\"评估，包括其密码学与网络攻防水平。此次 Anthropic 与 OpenAI 在测试未发布模型时各自独立发现部分现行公钥密码体系的数学弱点，并按规定向美国政府报告、协调披露节奏（美政府在 12 月 2 日公告中提及此事）。两家竞争对手罕见联合发声，也顺带澄清该发现与 Anthropic 此前的格密码论文无关。",
+  "key_points": [
+   "两家在测试尚未发布的模型时，各自独立发现部分保护互联网的加密算法存在弱点；这些弱点源于底层数学原理，属\"一直存在\"的问题，当前对公众没有紧迫威胁。",
+   "弱点不影响 NIST 已发布的后量子密码标准，因为新标准建立在不同的数学难题上，不会共享同类缺陷，这也是加速迁移的核心逻辑。",
+   "两家把自身系统的后量子迁移时间表从原计划\"数年\"大幅提前到 2027 年上半年，关键系统更早切换，并已向美国政府报告、协调信息披露时间。",
+   "同时收紧高风险模型的访问权限与安全护栏，不公开具体方法与发现时间点，防止模型被用来协助研发针对主流密码学的新型攻击。",
+   "声明引用图灵奖得主 Shafi Goldwasser 的观点：压制正当研究并不能阻止对手获得同样发现，防御方必须提前行动。"
+  ],
+  "impact": "对 AI 行业而言，这是一次明确的\"能力外溢\"预警：前沿模型的攻防能力已足以触及基础安全假设，模型评估与负责任披露流程将被重新定义，可能催生跨实验室的漏洞共享机制。对开发者来说，后量子迁移不再是远期规划，TLS、签名、密钥交换的敏捷化改造要在 2027 年前完成，遗留系统与长生命周期固件是最大风险点。对普通用户，短期无需恐慌，但账号与数据的长期机密性依赖服务商能否按时切换算法。",
+  "tools": "想跟进可关注：OpenSSL 3.5+ 已支持 ML-KEM，liboqs/OQS 提供开源 PQC 实现，BoringSSL 与 Chrome/Cloudflare 默认启用的 X25519MLKEM768 混合密钥交换，AWS/GCP/Azure KMS 的 PQC 混合模式，以及 NIST NCCoE 迁移指南与 CBOM 工具（如 IBM cbomkit）用于盘点加密资产。"
+ },
+ "lang": "zh"
+}

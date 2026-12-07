@@ -1,0 +1,24 @@
+{
+ "id": "a70216bf53e7",
+ "url": "https://www.aibase.com/news/32728",
+ "title": "苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-07T09:43:57.224Z",
+ "fetched_at": "2026-12-07T15:08:48.235957+00:00",
+ "content": "Apple is said to be considering offering an AI agent version of the App Store and is exploring a system for linked installation of apps and agents. According to a report in Bloomberg's Power On newsletter, Apple has already discussed internally the creation of an app store dedicated to AI agents.\nIn one concept, when a user downloads an iPhone app from the App Store, the system automatically installs the AI agent corresponding to that app at the same time. This is similar to the way iMessage extensions are installed alongside an app.\nThe report also examines the iPhone's positioning as a product in the AI era, suggesting that Apple may keep its current hardware form while redesigning iOS so that AI agents can directly invoke the functions of various apps. This adjustment may involve a large-scale overhaul of the software architecture, similar to Apple's work when it rebuilt Mac OS for the original iPhone.\nIf this concept comes to fruition, the App Store's distribution model could expand from conventional app downloads to coordinated distribution of apps and agents, and iOS may gradually shift from an app-centric to an agent-centric interaction system. Currently, the related plans are still at the internal discussion stage.",
+ "report": {
+  "summary": "苹果内部探讨AI智能体版App Store，应用与Agent同步安装",
+  "background": "自 2024 年 Apple Intelligence 发布以来，苹果在生成式 AI 上一直被认为落后于谷歌、OpenAI。Siri 的升级屡次延期，迫使苹果重新思考 iPhone 在 AI 时代的定位。与此同时，AI 智能体（Agent）正在成为新入口：用户不再逐个打开应用，而是让 AI 代为调用服务。这让以 App 下载和分发为核心的 App Store 模式面临根本挑战。彭博社 Power On 披露，苹果已内部讨论智能体商店与“应用+Agent 联动安装”方案，思路借鉴 iMessage 扩展的随装机制，目前仍停留在讨论阶段，尚无产品落地时间表。",
+  "key_points": [
+   "应用与 Agent 捆绑安装：用户下载某个 iPhone 应用时，系统会自动装上该应用对应的 AI 智能体，机制类似现在的 iMessage 扩展，用户无需单独寻找和配置。",
+   "独立的智能体商店雏形：苹果讨论为 AI 智能体单独设立分发入口，这意味着 App Store 的分发对象从“应用”扩展到“应用+智能体”的组合。",
+   "iOS 或迎架构级重写：为了让智能体能直接调用各应用的功能，苹果可能需要大规模重构软件架构，力度被类比为当年为初代 iPhone 重写 Mac OS。",
+   "交互重心从 App 转向 Agent：iOS 可能从“以应用为中心”逐步过渡到“以智能体为中心”，用户通过对话或指令完成任务，而非在不同 App 间切换。",
+   "仍处早期讨论阶段：消息来自彭博社 Power On 通讯，相关计划尚未确定，也没有公布时间表，存在变数。"
+  ],
+  "impact": "对行业而言，若苹果真的开放智能体分发，等于承认“App 为中心”的移动生态正在让位于 Agent 入口，可能引发谷歌 Android、微信小程序等平台跟进，形成新一轮入口之争。对开发者来说，既要维护 App，还要提供可被调用的 Agent 接口和能力描述，开发与合规成本上升，但早期布局者有望获得新的流量红利。对普通用户，未来可能只需一句话就完成任务，不再手动切换应用，但应用权限、数据边界与隐私透明度将成为新的关注焦点。",
+  "tools": "想跟进这一方向，可关注苹果的 App Intents、SiriKit 与 Shortcuts，它们是让应用能力被系统级 AI 调用的现成入口；跨平台侧可研究 MCP（模型上下文协议）、LangGraph、OpenAI Agents SDK、Claude 的 Computer Use 等 Agent 框架，理解“智能体调用应用功能”的工程实现路径。"
+ },
+ "lang": "zh"
+}

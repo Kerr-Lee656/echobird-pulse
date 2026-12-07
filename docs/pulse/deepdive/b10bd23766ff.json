@@ -1,0 +1,24 @@
+{
+ "id": "b10bd23766ff",
+ "url": "https://www.aibase.com/news/32732",
+ "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-07T10:42:57.224Z",
+ "fetched_at": "2026-12-07T15:08:31.497857+00:00",
+ "content": "17-year-old developer Chen Guangyu recently announced that he has officially joined AI startup Discovery Loop. He left Kimi only in October this year. Earlier, he joined Moonshot AI before graduating from high school, and he has drawn considerable attention in the AI developer community.\nChen shared his thoughts about joining the company on social media, saying he really enjoys working with his new colleagues and solving problems together. He noted that although the company is still at a very early stage, the daily work is full of fun, and he has encountered more challenges than expected.\nFounded by Four Google Tech Veterans\nDiscovery Loop was co-founded in August this year by former Google chief scientist Jeff Dean and three Google tech veterans. Jeff Dean worked at Google for 27 years, helped create Google Brain, and led core projects such as MapReduce, BigTable, TensorFlow, and TPU.\nThe other three co-founders also have impressive backgrounds, including former Google senior researcher Sanjay Ghemawat, Google Brain co-founder Quoc Le, and former Google DeepMind vice president of research Oriol Vinyals.\n$1.2 Billion Seed Round with a Star-Studded Lineup\nOn December 2, Jeff Dean announced that the company had completed a $1.2 billion (approximately 8 billion yuan) seed round. The round was led by Radical Ventures and Khosla Ventures, with Lightspeed Venture Partners, Kleiner Perkins, Doerr Capital, and Google parent Alphabet also participating.\nIn addition, more than 200 individual investors participated, including Nobel laureate Geoffrey Hinton, Turing Award winner Yann LeCun, and Stanford University professor Fei-Fei Li. With a top-tier technical team and huge funding, this early-stage AI startup's moves continue to draw industry attention.",
+ "report": {
+  "summary": "Jeff Dean 新公司 Discovery Loop 获 12 亿美元种子轮，17 岁少年从 Kimi 转投",
+  "background": "2025 年 AI 人才流动与资本热度双双升温。一方面，Jeff Dean 在谷歌工作 27 年、主导 MapReduce、BigTable、TensorFlow、TPU 与 Google Brain 后选择出走，与 Sanjay Ghemawat、Quoc Le、Oriol Vinyals 三位谷歌核心老将，于今年 8 月共同创办 Discovery Loop；另一方面，国内大模型公司月之暗面（Kimi）培养的少年开发者陈光宇在高中阶段即入职，10 月离职，转投这家成立仅数月的新公司。两件事叠加，折射出顶级科学家创业潮与「少年天才」争夺战同时进入白热化。",
+  "key_points": [
+   "17 岁的陈光宇今年 10 月离开月之暗面 Kimi，加入成立仅数月的 Discovery Loop；他称新公司虽处早期，但工作有趣、挑战超出预期。",
+   "Discovery Loop 由 Jeff Dean 与三位谷歌老将 Sanjay Ghemawat、Quoc Le、Oriol Vinyals 于今年 8 月共同创办，几乎覆盖谷歌 AI 基础设施与大模型的核心班底。",
+   "12 月 2 日公司宣布完成 12 亿美元（约 80 亿元）种子轮，Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Alphabet 等跟投。",
+   "200 多位个人投资人参与，包括诺奖得主 Geoffrey Hinton、图灵奖得主 Yann LeCun 与斯坦福教授李飞飞，背书阵容堪称全明星。",
+   "公司尚未公布产品与技术路线，但如此阵容与资金规模，外界普遍猜测其瞄准下一代基础模型或全新的 AI 计算范式。"
+  ],
+  "impact": "对 AI 行业而言，超大额种子轮说明资本正从应用层回流到基础模型与新范式，顶级科学家的个人号召力已可直接兑换成十亿美元级资金，创业门槛与竞争强度同步抬升。对开发者，这意味着新的平台、框架与就业机会可能出现，但也要面对更激烈的人才竞争，少年天才正成为稀缺资产被提前锁定。对普通用户，短期没有直接产品变化，中长期或迎来新一代模型能力，但需警惕高估值下的泡沫与预期透支。",
+  "tools": "想跟进可沿着 Jeff Dean 团队的开源脉络：TensorFlow、JAX、Pathways，以及 MapReduce、BigTable 等经典论文；关注 Discovery Loop 官网与招聘页、Radical Ventures 与 Khosla Ventures 的技术博客；动手实践可用 JAX 配合 TPU 云资源，复现小规模分布式训练实验。"
+ },
+ "lang": "zh"
+}

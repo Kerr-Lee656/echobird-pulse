@@ -1,0 +1,24 @@
+{
+ "id": "25a789b007f5",
+ "url": "https://www.aibase.com/news/32736",
+ "title": "谷歌 DeepMind 开源 Formal Papers，AI 验证 500 年数学论文揪出 1109 篇偏差",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-07T10:42:57.224Z",
+ "fetched_at": "2026-12-07T15:08:09.248142+00:00",
+ "content": "Google DeepMind recently open-sourced the Formal Papers project on GitHub, using an AI system to formally verify about 24,000 mathematics and computer science papers from 1500 to 2026. The generated Lean formalization code, documentation, and per-paper explanations have been uploaded to 43 repositories. Among them, 1,109 papers were marked as “key conclusions falsified,” meaning their theorem statements deviate from the original texts.\nThe project uses the Lean 4 tool released by Microsoft Research to convert mathematical theorems into code for compilation and rigorously check correctness. DeepMind modified configuration files to turn placeholders representing incomplete proofs into compilation errors, thereby screening out papers whose key conclusions do not hold up.\nDependence on theorems may trigger cascading misjudgments\nDuring verification, some famous theorems were directly declared as axioms and given special tags, skipping falsification checks on themselves. This means that if an upstream foundational theorem contains errors, downstream papers citing it may also be judged as falsified.\nPassing formalization does not mean completely error-free\nDeepMind warns in its documentation that although passing the check can prove that the proof term itself is valid, it cannot guarantee that the theorem statement is completely faithful to the original paper. Formal transcription may still contain incorrect statements, oversimplifications, or deviations from the original meaning. The detailed verification report for each paper has been made publicly available for external review.",
+ "report": {
+  "summary": "DeepMind 开源 Formal Papers，AI 验证 2.4 万篇论文揪出 1109 篇偏差",
+  "background": "过去两年，AI 与形式化数学的结合进展迅速：DeepMind 的 AlphaProof 在 IMO 拿到接近金牌的成绩，数学家陶哲轩也用 Lean 组织大规模协作证明。形式化验证的核心思路是把定理写成代码，交由编译器逐行“验算”，一旦通过就几乎不可能出错。但人工形式化成本极高，历史上积累的数学文献几乎从未被系统核查。DeepMind 这次把矛头对准存量文献，用微软研究院的 Lean 4 对 1500—2026 年约 2.4 万篇数学与计算机论文批量形式化，等于给五百年的数学成果做一次“机器体检”。",
+  "key_points": [
+   "项目把约 2.4 万篇横跨 1500—2026 年的数学与计算机论文转成 Lean 4 可编译代码，生成的证明代码、文档和逐篇解释分装在 43 个 GitHub 仓库中公开。",
+   "其中 1109 篇被标注为“关键结论被证伪”，意思是论文里的定理陈述与原论文对不上——可能是笔误、遗漏前提条件，也可能是过度简化。",
+   "筛选技巧很巧妙：DeepMind 改写配置文件，把代表“未完成证明”的占位符变成编译错误，于是那些靠含糊表述撑着的结论会被直接拦下。",
+   "第一重局限是依赖链风险。部分著名定理被直接声明为公理并打上特殊标记，跳过对它们自身的检查；一旦上游基础定理有错，引用它的下游论文可能被连带误判。",
+   "第二重局限是“通过≠忠实”。文档明确警告：编译通过只能证明证明项本身有效，无法保证陈述与原论文完全一致，逐篇验证报告已公开，等待外部复核。"
+  ],
+  "impact": "对 AI 行业，这确立了“形式化验证”作为大模型可靠性评估的新范式，也把 AI 从解题工具推向知识审计工具；对开发者，Lean、Mathlib 及相关工具链的价值明显上升，43 个仓库还是难得的训练与评测语料；对普通用户，教材与论文的引用可信度会成为新话题，但需注意 1109 篇不等于“推翻千年数学”，多数是表述偏差，必须人工复核，避免被标题党带偏。",
+  "tools": "想跟进的读者可以从 Lean 4 + Mathlib 入手，配合 LeanDojo 做证明检索与交互式实验；DeepMind 的 AlphaProof 相关论文与 Formal Papers 的 43 个开源仓库值得直接阅读。对比学习还可关注 Isabelle/HOL 与 Coq，理解不同证明助理在自动化程度上的差异。"
+ },
+ "lang": "zh"
+}

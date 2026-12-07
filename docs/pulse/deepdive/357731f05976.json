@@ -1,0 +1,24 @@
+{
+ "id": "357731f05976",
+ "url": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work",
+ "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-07T15:07:29.182812+00:00",
+ "content": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work (msn.com) 31\n\t\t\t\n\t\t \t\n\t\t\t\tAmerica's National Security Agency \"is weighing sweeping restrictions on AI-powered cryptography research by AI companies,\" reports Reuters, citing two people \"familiar with the matter\".\nThe potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity.  As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said... \nIf the US government does attempt to require security clearances for AI-backed code-breaking work, it would represent the most stringent US restriction on cryptographic technology since the 1990s, when the American government tried and ultimately failed to impose controls on the use and export of many advanced encryption programs...  Independent cybersecurity expert Christopher Soghoian said the NSA's effort is doomed to failure because foreign AI companies would freely carry out the research Americans could not... \"There is no way to maintain a monopoly over math....\"\nThe NSA's proposal under which AI cryptographic research advances would be routed through the agency also has caused disquiet, the sources said. Although the NSA plays an important role in protecting American networks, its espionage focus has historically led to worries that the agency would use its knowledge of cryptographic weaknesses to spy on others rather than fix or replace unsafe algorithms. \"The problem with the NSA is you never know whether it is the sword or the shield calling the shots,\" Soghoian said. \nThe article notes that Google, OpenAI, and Anthropic \"already have paused AI-powered cryptography research at the request of the NSA, the sources said.\"\n Google effectively brought its cryptography research to a standstill in November, the sources said. Anthropic has been in a holding pattern on such work since October, according to one of the sources. The NSA has shared its proposed rules with AI companies, the sources said...    The pause has cost nearly two months at Anthropic, one of the sources said, noting that some estimates put the power and abilities of China's AI models at only 90 days behind their American counterparts...  OpenAI and Anthropic issued a statement on Saturday that provided a hint of the tensions playing out behind the scenes. They noted that while they have put restrictions on both their internal and public-facing models to prevent them from finding new weaknesses in cryptography, that would not prevent other nations from racing ahead.",
+ "report": {
+  "summary": "NSA拟对AI密码学研究设安全许可与审查",
+  "background": "AI大模型正被用于密码分析与漏洞发现，可能加速破解现有加密算法。美国NSA担忧敏感能力外流，考虑要求AI从业者获得安全许可、限制商业AI用户寻找算法弱点，并让NSA优先审查重大发现。这让人联想到1990年代美国政府推动加密出口管制和Clipper芯片的失败。当前谷歌、OpenAI、Anthropic据称已应NSA要求暂停相关研究，反映国家安全与开放科研的紧张关系。",
+  "key_points": [
+   "安全许可门槛：NSA拟要求从事敏感密码学研究的AI人员获得美国政府安全许可，这将是1990年代以来最严格的密码技术限制。",
+   "限制商业AI找漏洞：规则可能限制商业AI用户利用模型发现加密算法弱点，并要求重大破译发现先交NSA审查。",
+   "三家公司暂停研究：谷歌、OpenAI、Anthropic据称应NSA请求暂停AI密码学研究，Anthropic已停约两个月，显示企业配合与合规压力。",
+   "专家质疑不可行：安全专家Soghoian称无法垄断数学，外国AI公司会继续研究，限制只会削弱美国自身竞争力。",
+   "NSA角色争议：NSA既是网络防御者又有情报监听职能，外界担心其掌握弱点后用于间谍活动而非修复算法。"
+  ],
+  "impact": "对AI行业，前沿模型的密码分析研究可能转入受控渠道，开源与商业创新受抑制，企业需评估合规风险。对开发者，涉及密码学与安全研究可能面临许可、审查和披露限制，跨国协作更敏感。对普通用户，短期或降低算法弱点被滥用风险，但长期若研究不透明，加密安全更新可能变慢，政府集中审查也引发隐私担忧。",
+  "tools": "可关注NIST后量子密码标准、OpenAI与Anthropic的安全政策更新，以及开源密码分析工具如angr、Z3、hashcat和AI安全评测框架；使用时需注意合规与披露边界。"
+ },
+ "lang": "zh"
+}

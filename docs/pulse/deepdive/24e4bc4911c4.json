@@ -1,0 +1,24 @@
+{
+ "id": "24e4bc4911c4",
+ "url": "https://www.aibase.com/news/32729",
+ "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-07T10:15:57.224Z",
+ "fetched_at": "2026-12-07T15:08:40.246006+00:00",
+ "content": "After Character.AI, an AI companion company once as well known as ChatGPT, filed for bankruptcy, it planned to dispose of its platform and data through an asset auction, triggering intense regulatory controversy. Documents show that the data up for sale involves more than 21.6 million U.S. accounts, including more than 2.1 million accounts belonging to minors, and contains a large amount of highly sensitive private conversations about mental health, self-harm, and other matters.\nA bipartisan coalition of 42 attorneys general then filed an objection with the bankruptcy court, seeking to block the auction of sensitive data. The attorneys general noted that Character.AI had promised not to sell personal information, but the original sale terms did not require the new buyer to comply with its privacy policy or restrict secondary transfers of data.\nBuyer Background and Transaction Terms Questioned\nThe initial $10 million stalking-horse bidder, Smirks and Pangs Acquisition LLC, was selected the day after it was formed, but has been widely criticized for opaque ownership and funding sources. In addition, the contract required the buyer to send a job offer to Character.AI’s general counsel before closing, raising questions about a related-party transaction.\nUnder pressure from the court and regulators, Character.AI withdrew some confidentiality requests and disclosed information about its parent company. In the December 1 auction, Smirks and Pangs raised its cash bid to $24.7 million, with total consideration exceeding $32 million, to respond to competition, and the company also announced that it would no longer sell data from accounts belonging to minors.",
+ "report": {
+  "summary": "AI陪伴公司破产卖数据，42州检察长联手阻击",
+  "background": "Character.AI 曾是AI陪伴赛道的头部产品，知名度一度与ChatGPT并列，用户以青少年为主。近年它因未成年人心理健康争议、相关诉讼与监管压力陷入困境，最终申请破产，并计划通过资产拍卖处置平台与数据资产。这一事件把AI陪伴应用长期积累的极敏感对话数据推到聚光灯下：当公司倒闭，用户隐私究竟算不算可出售的资产？这也成为AI行业数据资产化与隐私保护正面冲突的标志性案例。",
+  "key_points": [
+   "这次拍卖涉及超2160万个美国账户，其中超210万个属于未成年人；数据中还包含大量关于心理健康、自残等高度敏感的私人对话。",
+   "42位来自两党的州检察长联合向破产法院提出异议，要求阻止敏感数据被拍卖，理由是用户数据不应成为破产清算的筹码。",
+   "Character.AI 曾向用户承诺不出售个人信息，但最初的交易条款既不要求买家遵守其隐私政策，也不限制数据被二次转卖，所以承诺几乎落空。",
+   "首个1000万美元的“假马”竞标方 Smirks and Pangs 在成立次日即被选中，股权与资金来源不透明，合同还要求给公司总法律顾问发录用通知，外界质疑这是关联交易。",
+   "在法院与监管压力下，公司撤回部分保密申请，12月1日拍卖中该买家将现金报价提高到2470万美元、总对价超3200万美元，并宣布不再出售未成年人账户数据。"
+  ],
+  "impact": "对AI行业而言，这是用户数据作为破产资产被处置的首个高风险判例，将重新界定隐私承诺的法律效力与数据交易中的尽职调查标准。对开发者而言，合规边界明显收紧：未成年人数据几乎不可交易，产品需在架构层面支持数据隔离、导出与彻底删除。对普通用户而言，与AI倾诉的内容并非绝对安全，公司一旦倒闭或易主，数据可能转手，提醒人们谨慎分享敏感信息。",
+  "tools": "想跟进可关注：Have I Been Pwned 做账户泄露监测；Character.AI 的隐私设置、数据导出与删除入口；用 Ollama + Open WebUI 在本地跑开源模型，实现数据自主可控；企业侧可用 OneTrust 等隐私合规平台做数据盘点与同意管理。"
+ },
+ "lang": "zh"
+}
