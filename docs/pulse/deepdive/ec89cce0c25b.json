@@ -1,0 +1,23 @@
+{
+ "id": "ec89cce0c25b",
+ "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord",
+ "title": "AI labs agree to hire external safety auditors by 31 December",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-07T03:25:16.596329+00:00",
+ "content": "The six companies that signed the White House’s AI accord have agreed to hire external safety auditors by 31 December. SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic also set deadlines for safety teams, internal controls, and board reviews.\nSemafor’s Ashley Gold reported the deadlines on Thursday, citing a Trump administration official. Later that evening, the White House published the commitments in a statement on its Rapid Response 47 account on X.\nThe dates came out of a meeting between the companies and the administration’s AI task force, which the government calls the Super Intelligence (SI) Force. Director of National Intelligence Jay Clayton chairs it. Vice chairs Emil Michael, Scott Kupor, and Andrew Ferguson attended. So did Michael Kratsios, who directs the White House Office of Science and Technology Policy.\nThe deadlines\nThe September accord set out four commitments but gave no dates for them. Here is what each company has now committed to, per the White House statement:\nThe White House described the controls in its statement:\n“Internal technical controls that monitor the alignment of models around critical areas, including cybersecurity and biosecurity, to ensure models do not access digital or technical systems in unexpected ways.” (White House statement)\nThe companies will coordinate their compliance through the Frontier Model Forum, an industry group, the statement said. They also noted the importance of developing standards for auditing the controls.\nThe meeting also covered cryptography. On Wednesday, the NSA, CISA, and the Office of the National Cyber Director released a joint statement after OpenAI and Anthropic disclosed cryptography flaws their AI had found. The task force shared it with the companies, and the group repeated the government’s assessment:\nThe discoveries “do not present an immediate and widespread threat to that cryptography.” (White House statement)\nWhat the deadlines leave open\nThe accord is still voluntary. Semafor reported that it still has no clear repercussions for a company that misses a date. It also said the full definition of the “critical areas” the controls will monitor remains unclear.\nBloomberg’s Jennifer A Dlouhy reported that the companies set no deadline to fully implement the safeguards. Nothing binds them to the board committee pledge, and no date was set for any audit to be completed, according to Bloomberg.\nMiles Brundage, a former OpenAI policy researcher who now runs the AI auditing nonprofit AVERI, published a Substack post on Friday on the state of frontier AI audits:\n“Besides audits not being required under US law, there’s nothing to really audit companies against.” (Miles Brundage)\nBrundage called for federal standards on what counts as safe and secure enough, and on how third-party audits should work. He noted that the task force announced its intent to develop auditing standards as he was finishing the post.\nThe task force held its first meeting in October, when it told labs to report rogue behaviour. In November, its members discussed how to get critical sectors to report AI-powered cyberattacks.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "六家AI公司承诺年底前聘请外部安全审计方",
+  "background": "今年9月，白宫与SpaceX、谷歌、Meta、英伟达、OpenAI和Anthropic达成自愿性AI协议，提出四项安全承诺但未设期限。此后，这些公司与白宫“超级智能工作组”开会，确定安全团队、内部控制、董事会审查及外部审计的时间表。此事发生在AI安全监管呼声上升、前沿模型风险与密码学漏洞引发关注的背景下，但协议仍缺乏法律强制力。",
+  "key_points": [
+   "签署白宫AI协议的六家公司承诺在12月31日前聘请外部安全审计方，并设定安全团队、内部控制和董事会审查期限。",
+   "公司将通过行业组织Frontier Model Forum协调合规，并参与制定审计控制标准。",
+   "协议仍属自愿，错过期限没有明确后果；“关键领域”定义、全面落地和审计完成时间均未确定。",
+   "前OpenAI政策研究员Brundage指出，美国法律不要求审计，也缺乏可审计的安全标准；工作组称将制定审计标准。"
+  ],
+  "impact": "对AI行业而言，这是从自愿承诺迈向可核查审计的一步，但缺乏强制力和统一标准，象征意义大于约束力。开发者需更重视模型行为监控、网络安全与生物安全风险记录，为未来第三方审计做准备。普通用户短期感受有限，但若标准落地，模型误用和系统性风险披露会更透明。",
+  "tools": "可关注Frontier Model Forum的审计标准进展、AVERI的AI审计研究；开发者可了解Inspect、Garak、MLCommons AILuminate等模型评估与红队工具，以及内部对齐监控、访问控制和事件记录实践。"
+ },
+ "lang": "zh"
+}

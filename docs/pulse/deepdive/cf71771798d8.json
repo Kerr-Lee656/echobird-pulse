@@ -1,0 +1,23 @@
+{
+ "id": "cf71771798d8",
+ "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+ "title": "FBI warns hackers are using AI agents against government and infrastructure",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-07T03:25:25.463169+00:00",
+ "content": "Hackers are using autonomous AI tools against government, law enforcement and critical infrastructure organisations around the world, the FBI warned on Saturday. The tools automate every step, from the first scan of a target to data theft, the bureau said in a public service announcement. It said the campaigns have run since at least October.\nThe FBI calls the technology super intelligence, or SI, the label US agencies now use for AI. It used the same term in its Countershift campaign. The notice widens the bureau’s 13 November alert on ARTEX from one tool to the whole class.\n“ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks,” the FBI said.\nHow to spot the agents\nAccording to the FBI, AI agents decide faster than people, change failed requests quickly and move straight on to new credentials. ARTEX attacks may show sudden bursts of traffic, automated scanning and rapid calls to several APIs. The word “artex” can appear in user agents, the labels a client sends to a server, or in file names. Attackers may create several accounts within seconds.\nAttackers may also change those labels to friendly words such as “authorized” or “security-scan”. The notice lists 102 IP addresses tied to the activity. The FBI warned that cloud providers reassign addresses, so organisations should check them against current data before blocking any.\nDefending at machine speed\nThese attacks chain several small misconfigurations together until they reach administrator control, the FBI said. It wants basic containment, such as revoking stolen credentials and isolating systems, to run automatically. Staff can review the response afterwards.\nThe bureau also urged companies to replace permanent machine credentials with short-lived tokens that can do only one task. Hidden instructions can trick internal AI tools that read outside material, such as emails, invoices or customer tickets. The FBI said such tools should never make payments, change records or alter settings without a person’s approval.\nThe FBI asks victims to report suspected attacks to a local field office or to its Internet Crime Complaint Center. The FBI wants logs that show connections to AI model services, and signs of several agents overwriting each other’s work.\nWhat the notice leaves out\nThe notice names no victims and gives no count of incidents. The New York Times reported that US officials tie China-linked ARTEX users to recent CIA and FBI breaches. In Europe, CERT-EU found ARTEX in the European Commission attack disclosed in November.\nBrett Leatherman runs operations at the FBI’s Cyber Branch. On Thursday he said the bureau had yet to directly blame ARTEX for an attack on critical infrastructure. He told Nextgov/FCW that what the FBI sees on federal networks looks similar to what security companies track.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "FBI警告黑客用自主AI代理攻击政府与关键基础设施",
+  "background": "FBI此前在11月就ARTEX发出警报，如今将范围扩大到“超级智能”（SI）驱动的整类自动化攻击。通报称相关活动至少自去年10月开始，能自动完成扫描、入侵和数据窃取，标志网络攻防进入机器速度阶段。",
+  "key_points": [
+   "AI代理可自动完成侦察、扫描、窃取数据，失败后快速换目标或凭据，攻击速度远快于人工操作。",
+   "FBI列出识别信号：突发流量、自动扫描、短时间大量API调用、多个账户秒级创建，以及user agent或文件名含“artex”。",
+   "攻击者会把标识伪装成“authorized”“security-scan”等友好词；通报列102个IP，但云地址会重分配，封禁前需核对。",
+   "防御需机器速度：自动撤销凭据、隔离系统，用短时单任务令牌替代永久机器凭据，并让内部AI工具高风险操作必须人工批准。"
+  ],
+  "impact": "对AI行业，AI代理安全与可审计性成刚需；开发者需默认最小权限、短时令牌和人工审批；普通用户将面对更自动化诈骗与数据泄露风险，企业应监控AI模型服务日志并演练自动响应。",
+  "tools": "可关注：SOAR/自动化响应平台、SIEM日志分析、短时令牌与密钥管理（如Vault）、AI代理运行时防护与审计工具，以及CISA/FBI通报和CERT-EU安全公告。"
+ },
+ "lang": "zh"
+}
