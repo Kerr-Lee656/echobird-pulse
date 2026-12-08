@@ -1,0 +1,24 @@
+{
+ "id": "c8d2b55a0403",
+ "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+ "title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-08T04:59:55.938591+00:00",
+ "content": "Fal has launched Alibaba’s HappyWan, which it says is Wan 4.0 and generates up to 45 seconds of video with sound in one pass, up from Wan3.0’s 30 seconds. It takes up to 70 references and costs the same as Wan3.0. Alibaba has not published its own announcement.\nAlibaba’s newest video model, HappyWan, can generate up to 45 seconds of video with sound in one go, according to fal, which made it available on Monday. Fal, a platform that runs AI models for developers, says HappyWan is also known as Wan 4.0.\nThat is 15 seconds longer than Wan3.0, which Alibaba launched in August, and than ByteDance’s Seedance 2.5. Alibaba has not published its own announcement of HappyWan.\nFal says the model can work from up to 70 references in one request, including 50 images, 10 videos and 10 audio clips. It says HappyWan keeps characters and settings consistent across shots. It also generates dialogue and music in more than 30 languages and dialects, fal says.\nUsers can create videos from text, an image or a set of references, and edit or extend existing clips. Fal calls HappyWan the first AI video model to make 45 seconds in one pass. No outside test has checked that claim yet.\nPrices on fal match those of Wan3.0, at $0.05 a second at 480p, $0.10 at 720p and $0.20 at 1080p. Fal is offering 50% off until 14 December. It does not say whether the model’s weights are open, and Wan3.0’s were closed.\nChinese companies lead AI video rankings. In August, nine of the top 10 text-to-video models on the Artificial Analysis arena were Chinese, including two versions each of Alibaba’s Wan and HappyHorse.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "阿里Wan 4.0经Fal平台上线，单次生成45秒带声视频",
+  "background": "阿里巴巴的视频生成模型 Wan 系列一直是中国 AI 视频领域的代表之一，Wan3.0 于今年 8 月发布，单次可生成 30 秒视频。此次新版本由第三方模型托管平台 Fal 首发上线并命名为 HappyWan（即 Wan 4.0），阿里巴巴官方尚未发布正式公告，这种“渠道先于官方”的发布方式颇为少见。背景上，中国厂商在 AI 视频生成榜单中占据主导，Artificial Analysis 文本生视频前十中曾一度有九个来自中国团队，字节 Seedance、阿里 Wan 等竞争激烈，时长与一致性是当前核心比拼维度。",
+  "key_points": [
+   "单次生成时长从 30 秒提升到 45 秒，并同步输出声音，比字节 Seedance 2.5 长出 15 秒，宣称是首个做到这一长度的模型。",
+   "支持最多 70 个参考素材，包括 50 张图、10 段视频和 10 段音频，可在多镜头间保持人物与场景一致。",
+   "可生成 30 多种语言和方言的对白与配乐，支持文生、图生、参考生视频，也能对已有片段进行编辑和延长。",
+   "定价与 Wan3.0 持平：480p 每秒 0.05 美元、720p 0.10 美元、1080p 0.20 美元，12 月 14 日前五折优惠。",
+   "模型权重是否开放未说明，上一代 Wan3.0 为闭源；45 秒的说法尚无第三方实测验证。"
+  ],
+  "impact": "对行业而言，视频生成竞赛的焦点正从“能不能生成”转向“单次能生成多长、多一致”，45 秒意味着可覆盖完整广告片或短剧片段，对字节、快手、Runway 等形成直接压力。对开发者，更长的单次生成和 70 路参考素材显著降低多段拼接的工程成本，但闭源与未经验证的效果仍是风险。对普通用户，带对白和多语言的 45 秒视频让一人完成短片创作更接近现实，但价格与真实画质仍待检验。",
+  "tools": "想跟进可关注 Fal 平台（可直接调用 HappyWan API 并享折扣），对比测试可选字节 Seedance、快手可灵、Runway Gen 系列；本地部署与评测可参考 ComfyUI 工作流、Artificial Analysis 视频模型竞技场榜单。"
+ },
+ "lang": "zh"
+}

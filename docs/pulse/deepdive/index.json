@@ -26935,5 +26935,77 @@
   "site_name": "AIbase",
   "published_at": "2026-12-07T09:43:57.224Z",
   "fetched_at": "2026-12-07T15:08:48.235957+00:00"
+ },
+ "833f21d04afa": {
+  "id": "833f21d04afa",
+  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+  "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "source": "TechCrunch",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-08T04:59:50.017701+00:00"
+ },
+ "c8d2b55a0403": {
+  "id": "c8d2b55a0403",
+  "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+  "title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+  "source": "The Next Web",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-08T04:59:55.938591+00:00"
+ },
+ "3ff90af9b584": {
+  "id": "3ff90af9b584",
+  "url": "https://thenextweb.com/news/ibm-mit-dynamic-short-convolutions-transformers-training-compute",
+  "title": "IBM and MIT say a small tweak could cut AI training compute by up to 37%",
+  "source": "The Next Web",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-08T05:00:04.833058+00:00"
+ },
+ "e1e77586fc56": {
+  "id": "e1e77586fc56",
+  "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china",
+  "title": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
+  "source": "TIME Magazine",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-08T05:00:14.461515+00:00"
+ },
+ "9b4ccc97d631": {
+  "id": "9b4ccc97d631",
+  "url": "https://www.donews.com/news/detail/1/6793313.html",
+  "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-08T05:00:30.924728+00:00"
+ },
+ "0b33f2404a77": {
+  "id": "0b33f2404a77",
+  "url": "https://wallstreetcn.com/articles/3787547",
+  "title": "OpenAI、英伟达等联名发公开信：推动 AI Agent 上下文跨平台共享",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-08T05:00:40.004681+00:00"
+ },
+ "6363d532997f": {
+  "id": "6363d532997f",
+  "url": "https://www.ithome.com/1/038/324.htm",
+  "title": "Anthropic 报告：智能体可推动更多新研究出现，但未必能提升生产力",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-08T05:00:48.686115+00:00"
+ },
+ "553c350bddeb": {
+  "id": "553c350bddeb",
+  "url": "https://www.ithome.com/1/038/316.htm",
+  "title": "阿里巴巴推出 AI 视频生成模型 HappyWan：支持单次直出 45 秒视频，API 价格最低每秒 0.3 元",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-08T05:00:56.989431+00:00"
  }
 }

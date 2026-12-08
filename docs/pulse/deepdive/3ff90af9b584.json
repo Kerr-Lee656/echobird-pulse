@@ -1,0 +1,24 @@
+{
+ "id": "3ff90af9b584",
+ "url": "https://thenextweb.com/news/ibm-mit-dynamic-short-convolutions-transformers-training-compute",
+ "title": "IBM and MIT say a small tweak could cut AI training compute by up to 37%",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-08T05:00:04.833058+00:00",
+ "content": "Researchers from MIT and the MIT-IBM Watson AI Lab say dynamic short convolutions, a small addition to transformer models, need 25% to 37% less training compute to reach the same quality, based on projections from models up to 2B parameters. The bigger saving slows training by 22% to 25%. The code is open source.\nResearchers at MIT and the MIT-IBM Watson AI Lab say a small add-on can cut the computing power needed to train AI language models by up to 37%. It works on the transformer, the design behind most of them. IBM Research described the work on Monday, ahead of NeurIPS.\nThe add-on, called a dynamic short convolution, changes how a model combines each word with the few words next to it. IBM’s example is “the old can opener” and “the old can swim”, where the same first three words group differently depending on the last one.\nStandard models mix nearby words the same way everywhere. The new version lets each word set its own mix, and adds only about 3% to a model’s size in the main setup.\nThe team trained models from 150M to 2B parameters and projected the savings from those runs. To reach the same quality, the models needed about 25% less training compute in the main setup and 37% less in a heavier one, the researchers said.\nThe savings come at a cost. The main setup trained about 8% slower, and the heavier one 22% to 25% slower, according to the paper.\nThe models are far smaller than today’s leading AI systems, and the authors say their tests do not show the savings will hold at that scale. They have released their code as open source so others can try it.\nIt is the second IBM-linked paper in a week on cheaper AI, after CoFrNets, which IBM says can match standard models with 30% to 50% fewer parameters. Stanford’s AI100 panel has said scaling is running out of road.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "MIT与IBM：动态短卷积可省37%训练算力",
+  "background": "Transformer 是当今几乎所有大语言模型的基础架构，但训练算力成本随规模急剧膨胀，「堆参数、堆算力」的路线正遭到质疑——斯坦福 AI100 报告直言 scaling 快走到尽头。业界因此把目光转向「同等效果、更少算力」的架构改良。这项工作在 NeurIPS 前发布，也是 IBM 一周内第二篇降本论文（前一篇 CoFrNets 号称减少 30%-50% 参数），反映大厂研究重心正从「更大」转向「更省」。",
+  "key_points": [
+   "动态短卷积是一个小插件：不改变 Transformer 主干，只调整每个词与相邻几个词的混合方式，参数量仅增加约 3%。",
+   "核心是上下文自适应：面对「the old can opener」和「the old can swim」，同一个词会按后文不同而组合邻居；标准模型则处处使用同一套混合权重。",
+   "省算力但更慢：达到同等质量，主配置少用约 25% 训练算力、重配置少 37%，代价是训练速度分别慢 8% 和 22%-25%。",
+   "结论靠外推：实验仅覆盖 1.5 亿至 20 亿参数模型，远小于当今前沿系统，作者承认无法保证超大规模下依然成立。",
+   "代码已开源，供社区在更大模型上验证，延续了 IBM 近期主打「降本增效」的研究风格。"
+  ],
+  "impact": "对行业：再次证明架构层面的微创新可能比单纯堆卡更划算，为算力受限的团队提供新思路；但省的是算力而非时间，且未在超大规模验证，短期难以撼动主流训练范式。对开发者：开源代码试错成本低，适合在中小模型和微调场景先行验证。对普通用户：短期无明显感知，长期若成本下降，可能带来更便宜、更易获得的模型服务。",
+  "tools": "可关注 MIT-IBM Watson AI Lab 随论文开源的代码，配合 PyTorch、Hugging Face Transformers 在 20 亿参数以下模型复现；也可对照 IBM 的 CoFrNets 与 FlashAttention 等省算力方案比较。"
+ },
+ "lang": "zh"
+}

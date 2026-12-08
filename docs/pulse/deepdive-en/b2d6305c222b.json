@@ -1,0 +1,23 @@
+{
+ "id": "b2d6305c222b",
+ "url": "https://news.ycombinator.com/item?id=50801818",
+ "title": "99.84% browser agent accuracy on WebVoyager (highest to date)",
+ "source": "Hacker News (3pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-07T22:49:08Z",
+ "fetched_at": "2026-12-08T05:04:27.200379+00:00",
+ "content": "For this run we used Gemini 4 and for official judge gpt 5.5. We had submitted a PR to merge our result into steel leadership board https://github.com/steel-dev/leaderboard/pull/85\nFeel free to check out the benchmark and all agent trajectories Link- Github: https://github.com/ComputerUseAgent/Benchmark\nAgent Framework License under MIT: https://github.com/ComputerUseAgent/AutoCua",
+ "report": {
+  "summary": "A team reports 99.84% on the WebVoyager browser-agent benchmark using Gemini 4 and GPT-5.5 as judge, submitting results to Steel's leaderboard.",
+  "background": "WebVoyager is a widely cited benchmark for AI browser agents: models must complete real tasks in live websites, such as searching, filling forms, and navigating dynamic pages. Browser automation is difficult because pages change, interfaces are ambiguous, and agents must recover from errors. Leaderboards like Steel-dev's aim to compare agents, but submissions can vary in prompting, tooling, judge models, and task selection. A near-perfect score is notable because it suggests benchmark saturation rather than automatic real-world reliability. The poster links benchmark code, agent trajectories, and an MIT-licensed framework called AutoCua, allowing others to inspect methodology and attempt replication. Independent verification and leaderboard acceptance are still pending.",
+  "key_points": [
+   "The claim is 99.84% accuracy on WebVoyager, reportedly using Gemini 4 as the agent model and GPT-5.5 as the official judge. The team submitted a pull request to Steel-dev's leaderboard, so the result should be treated as self-reported until merged or independently reproduced.",
+   "The post links a GitHub benchmark repository with agent trajectories and an MIT-licensed framework, AutoCua. That transparency is useful: researchers can inspect task runs, prompts, and failure cases rather than relying only on a headline number.",
+   "Near-perfect WebVoyager scores raise benchmark-saturation concerns. WebVoyager has known limitations around task coverage, live-web variability, and judge-model dependence; a high score may reflect both agent skill and favorable evaluation setup.",
+   "If reproducible, the result would signal strong progress in browser agents for multi-step web tasks. But production reliability also depends on safety, latency, cost, authentication handling, and resistance to prompt injection, which a benchmark score does not fully capture."
+  ],
+  "impact": "For the AI industry, a 99.84% WebVoyager claim intensifies the shift from chatbot demos to autonomous browser agents that can operate websites. It also puts pressure on leaderboards to verify submissions, standardize judge models, and report costs and safety failures alongside accuracy. For developers, the linked trajectories and MIT-licensed AutoCua framework are valuable for debugging and benchmarking, but teams should not treat the score as proof of production readiness. For regular users, better browser agents could automate bookings, forms, shopping, and research, but account permissions, privacy, and prompt-injection risks remain serious. The real test is independent replication and performance on messy, adversarial real-world sites.",
+  "tools": "Follow AutoCua (MIT) and the ComputerUseAgent/Benchmark repository for trajectories and evaluation code; watch Steel-dev's leaderboard for verification status. Compare with WebVoyager's original benchmark, and use Playwright or browser-use for building and testing browser agents. Check judge configuration, task subsets, and safety evaluations before trusting headline accuracy."
+ },
+ "lang": "en"
+}

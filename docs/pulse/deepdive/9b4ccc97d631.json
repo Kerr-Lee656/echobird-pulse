@@ -1,0 +1,24 @@
+{
+ "id": "9b4ccc97d631",
+ "url": "https://www.donews.com/news/detail/1/6793313.html",
+ "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-08T05:00:30.924728+00:00",
+ "content": "12月8日消息，MiniMax 正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。\n据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完整的生产级解决方案，在 PD 分离架构的基础上实现了 Decoding 侧基于 SSD 的动态 KV 加载，既增大了总 KV 缓存容量，也大幅减少了每个请求的平均 HBM 占用量。\n在高并发的 Agentic 对话场景中，通过更大的运行时请求容量上限，将 Decoding 节点的输出 Token 吞吐上限推至更高。\nMiniMax 开源 MFlashKV 方案中为长上下文推理开发的远端 NVMe SSD 读写引擎。MFlashKV 利用 MSA2 提前两层选出的 KV 块，在模型继续计算的同时，由加速器从 SSD 池中批量取回所需数据。\n在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。全国产 SSD 的方案可以降低约 99.4% 的成本，大大降低行业对 HBM 以及 DRAM 的依赖。\n官方表示，MFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写。",
+ "report": {
+  "summary": "MiniMax开源MFlashKV：国产SSD降KV缓存成本99%",
+  "background": "长上下文与Agentic应用推高KV Cache需求，HBM/DRAM昂贵且供应紧张。稀疏注意力使KV出现冷热分层，PD分离架构又把Decoding与Prefill拆开。MiniMax此前推出M4，此次开源其依赖的MFlashKV，并选择国产NVMe SSD与昇腾生态，试图用存储层级扩展替代显存堆叠。",
+  "key_points": [
+   "MFlashKV让加速器直接异步读写远端NVMe SSD中的KV块，冷KV下沉到SSD池，显存只保留热数据。",
+   "基于PD分离架构，在Decoding侧按需动态加载KV，既扩大总缓存容量，又降低每请求平均HBM占用。",
+   "利用MSA2提前两层选出KV块，模型继续计算时由加速器批量从SSD取数，实现计算与IO重叠。",
+   "在MiniMax M4实验中，SSD方案与全显存方案的每输出Token耗时一致，全国产SSD成本降约99.4%。",
+   "已适配华为昇腾950DT，开源实现支持昇腾AIV通过UDMA直接发起本机NVMe SSD批量读写。"
+  ],
+  "impact": "对行业，MFlashKV证明SSD可承接冷KV，降低对HBM/DRAM的依赖，缓解长上下文推理的显存瓶颈，并强化国产SSD与昇腾生态。对开发者，可用更便宜SSD扩大KV容量、提升Agent高并发吞吐，但需适配PD分离与SSD IO。对普通用户，长上下文和多轮Agent服务可能更便宜、更稳定。",
+  "tools": "可关注 MiniMax 开源的 MFlashKV 代码库，结合 PD 分离推理框架、MSA2 稀疏注意力与华为昇腾 950DT/AIV UDMA 环境做验证；同时跟踪 MiniMax M4 的部署实践。"
+ },
+ "lang": "zh"
+}
