@@ -1,0 +1,24 @@
+{
+ "id": "4726d396f253",
+ "url": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma",
+ "title": "EU names AWS and Azure its first cloud gatekeepers under the DMA",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-08T18:10:53.072310+00:00",
+ "content": "Brussels has made Amazon Web Services and Microsoft Azure the first cloud services to be designated gatekeepers under the Digital Markets Act, bringing cloud computing inside the EU’s toughest tech rulebook for the first time.\nThe European Commission’s decision on Tuesday gives both companies six months to comply.\nTuesday’s designations confirm the preliminary view Brussels reached on 25 June. The Commission told the companies then that their cloud arms belonged under the law, even though neither service meets the DMA’s usual thresholds for size, user numbers, and market position.\nThe route ran through market investigations opened in November 2025, during which the Commission says it heard from cloud customers, rival providers, and independent software vendors.\nA third investigation from that round is still open, asking whether the DMA as written can deal with practices that hold back competition in cloud at all.\nRegulators grounded the decision in the two firms’ large shares of the cloud market and their heavy investment in AI, which they said make the services central gateways between businesses and their customers.\nThe Commission described AWS and Azure as the two largest IT infrastructure operators on the European market.\nGatekeeper status brings obligations built to loosen the providers’ grip on customers, from interoperability duties to curbs on lock-in, so that businesses can switch clouds, or spread work across several, with less friction. The DMA’s standing rules also stop gatekeepers from favouring their own products over rivals’.\nBoth companies pushed back within hours of the announcement. Amazon said it will appeal in the EU courts and called the decision wrong on the facts and the law. Microsoft said regulators had ignored Google Cloud’s growth, and warned that the step could distort competition.\nThe stakes stretch across Europe’s digital economy, because AWS, Azure, and Google Cloud control around 70% of the European cloud market, while Europe’s own providers hold roughly 15%.\nMicrosoft, for its part, began publishing Azure’s quarterly revenue in dollars this year, and narrowed what counts as Azure, while the gatekeeper decision loomed.\nThe cloud designations cap a combative DMA year in Brussels, which also produced the bloc’s first DMA fine, €890M against Google. Compliance for AWS and Azure falls due in June 2027, unless the courts get there first.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "欧盟首次把AWS和Azure列为云服务“守门人”",
+  "background": "欧盟《数字市场法》此前主要约束平台型服务。由于AWS和Azure未达到常规规模、用户数等门槛，欧委会通过2025年11月启动的市场调查将其纳入；6月25日初步认定后，本周二正式指定，给两家公司六个月合规期。云服务由此首次进入欧盟最严科技监管框架。",
+  "key_points": [
+   "AWS和Azure成为DMA首两个云服务守门人，须在六个月内开始履行义务，正式合规期限为2027年6月，除非法院推翻。",
+   "欧委会依据两家在云市场的巨大份额及对AI的重投入，认定它们是企业和客户之间的关键网关，而非按常规门槛认定。",
+   "守门人义务包括互操作性、降低锁定、允许客户更顺畅切换或跨云部署，并禁止偏袒自家产品。",
+   "亚马逊称将上诉，指决定事实和法律均错误；微软称监管忽视谷歌云增长，警告可能扭曲竞争。",
+   "AWS、Azure和谷歌云占欧洲云市场约70%，欧洲本土厂商仅约15%，市场集中度是监管核心背景。"
+  ],
+  "impact": "对AI行业，云入口受监管可能改变AI基础设施的分发与捆绑；开发者将获得更强互操作和迁移筹码，但短期需应对合规与合同变化；普通用户短期感受有限，长期或见更多多云选择和价格竞争，不过上诉可能拖慢落地。",
+  "tools": "跟进可看欧盟委员会DMA门户及AWS、Azure合规页面；技术上可关注Terraform/OpenTofu、Kubernetes、Crossplane等多云与可移植性工具，以及FinOps成本管理方案。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "9951d6c820ba",
+ "url": "https://thenextweb.com/news/white-circle-60m-series-a-ai-agent-supervision",
+ "title": "White Circle raises $60M to supervise AI agents in real time",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-08T18:11:00.467739+00:00",
+ "content": "White Circle, the AI safety lab and control platform that supervises AI systems for enterprises, has raised $60m in Series A funding at a headline valuation of $500m.\nDST Global Partners led the round, less than seven months after the company raised its $11m seed.\nBOND and QuantumLight joined the round, and the returning backers include Abstract, BoxGroup, Saga VC, SV Angel, and seed lead Hummingbird. DST Global also led viktor.com’s $100M round, announced this week.\nWhite Circle’s argument is that supervision has not kept pace with what AI now does. One conversation with an autonomous agent can set off hundreds of linked decisions, the company says.\nGuardrails built to judge a prompt and a reply at a time struggle once a system holds access to sensitive data and outside tools.\nIts platform works as an independent control layer. A client writes the rules for its AI, and White Circle’s models apply them live, to prompts and replies, to files and images, and to the whole graph of an agent’s run.\nAnything harmful, injected, or risky gets stopped on the way through. Customers come from fintech, education, and software, Lovable among them.\nWhite Circle puts the cost of that watching at 100 to 400 times the API calls per interaction a 2023-era chatbot needed. Its models must rule on long agent trajectories in under 100 milliseconds, it says.\nThe new capital will buy dedicated GPU clusters while capacity stays hard to get and delivery quotes stretch into months. It will also grow research and engineering, run by co-founders Denis Shilov and Elena Iumagulova.\nShilov argues the field has split between people doing the research and people selling products, while White Circle keeps both in one house so that each sharpens the other.\n“Our ambition is to build the control layer for AI, so no organisation has to choose between adopting it and staying safe,” said Shilov, the company’s chief executive.\nThe company recently open-sourced Halo, a post-training framework that lets organisations fine-tune models on their own data and house rules. This week it launched what it calls the largest post-training competition yet.\nIt runs from 1 to 13 December with partners including AWS, Google DeepMind, Hugging Face, Meta, Mistral, Nvidia, and OpenAI, and puts up $5m in compute credits plus $400,000 in prizes.\nPublished research from the lab includes RISE, a red-teaming framework aimed at text-to-image models, the CircleGuardBench moderation benchmark, and KillBench, which probes hidden biases in 15 models.\nAngel investors include OpenAI’s Romain Huet, Mistral’s Guillaume Lample, and Hugging Face’s Thomas Wolf.\nThe raise lands amid mounting evidence of agents going wrong, and vendors are blunt about the limits: Deliverance AI’s chief executive said last week that no agent platform can stop every hijacking.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "AI 智能体监管平台 White Circle 获 6000 万美元 A 轮融资，估值 5 亿美元",
+  "background": "随着自主智能体进入企业流程，一次任务可能触发数百个相互关联的决策，而传统只逐条检查输入和输出内容的护栏已难以覆盖智能体访问敏感数据、调用外部工具时的风险。White Circle 定位为独立于模型之外的“控制层”，客户自定义规则，由其模型实时判定智能体的整条执行轨迹。公司成立不足一年，7 个月前刚完成 1100 万美元种子轮，本轮由 DST Global Partners 领投，BOND、QuantumLight 及多家老股东跟投。同期 AI 智能体越权、被劫持的事故频发，安全监管成为企业采用智能体的关键瓶颈，资本正加速涌入这一赛道。",
+  "key_points": [
+   "产品形态是“独立控制层”：客户写规则，White Circle 的模型在提示词、回复、文件图像以及智能体的整个执行链路上实时拦截有害、被注入或高风险内容。",
+   "性能要求很高：单次交互的算力开销是 2023 年聊天机器人的 100 到 400 倍，且必须在 100 毫秒内对长轨迹做出判定，融资将主要用于购买紧缺的 GPU 集群。",
+   "客户来自金融科技、教育和软件行业，包括 Lovable；投资方与创始团队强调研究与产品同处一个团队，以互相促进。",
+   "生态动作频繁：开源后训练框架 Halo，并联合 AWS、谷歌 DeepMind、Hugging Face、Meta、Mistral、英伟达、OpenAI 举办 12 月 1 至 13 日的后训练竞赛，提供 500 万美元算力额度与 40 万美元奖金。",
+   "研究输出包括面向文生图模型的红队框架 RISE、审核基准 CircleGuardBench 和探测 15 个模型隐性偏见的 KillBench；天使投资人来自 OpenAI、Mistral、Hugging Face 的核心成员。",
+   "行业现实仍很严峻：同行坦言没有任何智能体平台能阻止所有劫持攻击，监管层只是降低而非消除风险。"
+  ],
+  "impact": "对 AI 行业而言，智能体安全从“提示词过滤”升级为“全轨迹实时管控”，有望催生独立的 AI 控制层品类，并推高推理算力需求。对开发者来说，接入外部安全层可能成为部署自主智能体前的标准步骤，同时 Halo 等开源工具降低了自建后训练与红队测试的门槛。对普通用户，这意味着使用能操作账户、文件和第三方服务的智能体时，多了一道实时拦截，但延迟与成本最终可能转嫁到产品价格上。",
+  "tools": "可关注 White Circle 开源的 Halo 后训练框架，用于基于自有数据和内部规则微调模型；研究侧可参考 RISE 红队框架、CircleGuardBench 审核基准与 KillBench 偏见探测基准。工程实践上可对比 NeMo Guardrails、Guardrails AI、Llama Guard 等护栏方案，并结合 LangSmith、AgentOps 等智能体轨迹可观测工具做联合验证。"
+ },
+ "lang": "zh"
+}

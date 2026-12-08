@@ -1,0 +1,24 @@
+{
+ "id": "e84d7ab23838",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+ "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-08T18:10:33.292488+00:00",
+ "content": "The New York Times is suing Elon Musk’s SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.\nNew York Times sues SpaceX over Grok copyright infringement\nThe paper’s latest legal challenge against AI firms follows lawsuits against OpenAI, Microsoft, and Perplexity.\nThe lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or “closely paraphrase[s]” Times content. It includes examples of Grok producing verbatim extracts from Times articles, which it says diverts web traffic from the Times and reduces demand for subscriptions.\nIf individuals can access its content without having to pay or visit the website directly, “many will do so,” the lawsuit claims.\nDespite there being a “well-established market” for licensing content that generates millions of dollars of revenue for the media company each year, the Times said SpaceX has neither sought permission nor compensated it for the use of its media. The “systemic infringement threatens The Times and the entire news publishing industry,” the lawsuit says.\nThe lawsuit is the latest in a series of legal challenges brought by The New York Times against AI companies over the use of its copyrighted material to train and run AI models. In 2023 it sued Microsoft and OpenAI for copyright infringement and a year ago sued Perplexity for producing “verbatim” copies of its work. Alongside a group of other publications, it sued the company that makes the Brave web browser for AI scraping and bypassing paywalls last month.\nThe case fits within a broader wave of challenges from copyright owners, including authors, music publishers, and news publishers, against AI companies using their material to train AI models. Most cases are ongoing, though Anthropic agreed to pay out $1.5 billion to authors in a landmark deal last year, without admitting wrongdoing.",
+ "report": {
+  "summary": "纽约时报起诉SpaceX，指Grok侵权使用其新闻内容",
+  "background": "纽约时报此前已就AI训练数据版权问题起诉OpenAI、微软，并于一年前起诉Perplexity，上月又联合多家媒体起诉Brave。此次把矛头指向马斯克旗下SpaceX，称其推广Grok作为新闻来源，却未经授权使用纽约时报文章训练和运行聊天机器人。这属于版权方对AI公司集体维权浪潮的一部分，多数案件仍在审理中。",
+  "key_points": [
+   "诉讼在旧金山联邦法院提起，纽约时报指控SpaceX未经许可使用其新闻文章训练和运行AI聊天机器人Grok。",
+   "纽约时报称Grok会逐字复制或密切改写其报道，导致网站流量被分流，并削弱读者付费订阅意愿。",
+   "纽约时报强调新闻内容授权市场成熟且收入可观，但SpaceX既未申请许可，也未支付任何补偿。",
+   "这是纽约时报针对AI公司的最新诉讼，此前已起诉OpenAI、微软、Perplexity及Brave等。",
+   "案件反映版权方对AI训练数据的维权潮扩大，去年Anthropic曾以15亿美元与作者和解但未认错。"
+  ],
+  "impact": "对AI行业而言，训练数据版权风险进一步上升，更多公司可能转向授权合作；对开发者来说，需重视数据来源、许可证和内容抓取合规；对普通用户，新闻类AI回答可能更谨慎地引用来源，免费获取全文的体验或受影响。",
+  "tools": "想跟进可关注Hugging Face Datasets的数据卡、RAIL许可证、Common Crawl合规抓取文档，以及新闻RSS聚合与内容授权管理工具。"
+ },
+ "lang": "zh"
+}

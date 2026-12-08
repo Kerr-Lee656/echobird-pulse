@@ -1,0 +1,24 @@
+{
+ "id": "317c1bb4ca86",
+ "url": "https://thenextweb.com/news/anthropic-index-entry-delay-state-treasurers",
+ "title": "US state officials ask Nasdaq to delay Anthropic’s index entry",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-08T18:10:44.715843+00:00",
+ "content": "Financial officials from five US states want Nasdaq and FTSE Russell to wait before adding Anthropic to their stock indexes this month, Reuters reports. SpaceX’s volatile trading, they argue, shows what fast-tracked listings can do to the index funds that must buy them.\nThe officials, who oversee public retirement funds, sent two letters to the index providers’ committees on Monday. Reuters has seen the letters, which are not public, and we could not independently verify them.\nThe signatories are the treasurers of Massachusetts, New Mexico, Illinois, and Washington state, plus Maryland’s comptroller, all from Democratic-run states. New York City’s comptroller added his name to the FTSE Russell letter.\nThe officials are up against a tight calendar. FTSE Russell means to fold the stock into its Russell US indexes when trading ends on 11 December, and Nasdaq intends to put the company into the Nasdaq-100 before markets open on 21 December.\nAnthropic chose Nasdaq partly because only companies listed there can join that index, which pulls passive money in behind a stock automatically.\nThe officials wrote that accelerated timelines “can require index-tracking funds to purchase highly volatile, insufficiently seasoned securities” before the market has digested a company’s performance and the supply of insider shares.\n“Everyday Americans’ hard-earned dollars, pensions, and retirement gains are placed at undue risk,” New Mexico treasurer Laura Montoya said of rushing volatile AI firms into major indexes.\nThe letters also take aim at Anthropic itself, describing a governance set-up that keeps power in the hands of the company’s co-founders, alongside heavy spending commitments on computing infrastructure.\nBeyond a pause this month, the officials want both providers to revisit how quickly, and after how much trading history, very large IPOs can join their benchmarks.\nSpaceX supplied the officials with their cautionary example. The rocket maker listed at $135 in June, after Nasdaq changed its rules this year to admit big companies 15 trading days after an IPO, with FTSE Russell following suit. The stock has since swung between an intraday low of $104.83 and a high of $225.64.\nThe S&P 500 still demands 12 months of trading, profitability under US accounting rules, and a public float of 10% or more.\nAnthropic went public on 19 November, around six months after a confidential filing started its run on Wall Street.\nThe IPO raised $81.3bn, the largest on record, and valued the Claude maker at roughly $1.5tn; the shares opened at $111.50 against an $83 offer price and closed their first day at $97.17.\nNasdaq, Anthropic, and FTSE Russell’s owner, the London Stock Exchange Group, all declined to comment to Reuters. OpenAI, whose ChatGPT advertising business just hit a $3bn run rate, may attempt a listing of its own next year, Reuters notes.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "五州财政官员促纳斯达克与富时罗素推迟纳入Anthropic",
+  "background": "Anthropic于11月19日上市，募资813亿美元创纪录，估值约1.5万亿美元，并选择纳斯达克以争取进入纳斯达克100指数。此前纳斯达克和富时罗素缩短大型IPO纳入指数的等待期，SpaceX上市后股价剧烈波动，引发州财政官员对养老金等被动资金被迫买入高波动新股的担忧。",
+  "key_points": [
+   "五州财政官员致信纳斯达克和富时罗素，要求暂缓将Anthropic纳入指数，担心养老金等被动资金被迫买入波动过大的新股。",
+   "时间表很紧：富时罗素计划12月11日收盘纳入，纳斯达克计划12月21日开盘前将Anthropic纳入纳斯达克100。",
+   "官员以SpaceX为例：纳斯达克新规允许大公司IPO后15个交易日入选，SpaceX股价随后大幅震荡，暴露快速纳入风险。",
+   "信件还质疑Anthropic治理结构由联合创始人掌握权力，以及其高额算力基础设施支出承诺。",
+   "Anthropic上市首日开盘111.50美元，较83美元发行价上涨，但收盘回落至97.17美元；官员呼吁重审大型IPO纳入指数的速度与交易历史要求。"
+  ],
+  "impact": "若监管施压奏效，AI巨型IPO进入指数的门槛将提高，被动资金流入放缓，可能压低Anthropic等公司的估值与算力扩张节奏，并影响OpenAI明年上市安排。对开发者，模型与工具迭代未必立即受冲击，但融资和算力供给更受资本市场周期约束。对普通用户，养老金风险被摆上台面，AI服务价格与可用性也可能随公司财务策略波动。",
+  "tools": "可关注纳斯达克100与罗素美国指数的纳入规则，用SEC EDGAR、公司招股书和指数供应商公告跟踪进展；开源工具如OpenBB、yfinance可查看指数成分与股价波动。"
+ },
+ "lang": "zh"
+}
