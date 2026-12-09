@@ -1,0 +1,24 @@
+{
+ "id": "8a2bc6316fb4",
+ "url": "https://thenextweb.com/news/nsa-ai-labs-foreign-spies-actively-targeting-denies-slowdown",
+ "title": "NSA says foreign spies are targeting AI labs, denies slowing their work",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-09T17:52:24.174699+00:00",
+ "content": "Foreign intelligence services are “actively targeting” US AI labs, the National Security Agency said on Tuesday. The spies are after the labs’ models, research and people, it added. In a statement provided to Axios, the agency said it is working with the labs to fend off that threat. It also denied that it is holding them back.\n“The NSA is not slowing down advances in technology, contrary to reports,” the agency said.\nThe joint work lets the labs and the NSA defend against foreign spies. At the same time, the agency is advancing research that improves national security, the statement said.\n“These companies are building the most consequential technology of this era; our collaboration ensures that the technology American companies are building stays secure and can be developed at full speed with confidence,” the NSA said.\nA spokesperson told Nextgov/FCW that the US must stay at the forefront of research and capabilities. The NSA will keep sharing information with industry and other agencies as the threats change, the spokesperson added. The agency did not say whether it had asked the labs to pause or narrow their cryptography research, Nextgov/FCW reported.\nThe reports it answers\nReuters said the statement appeared to respond to media reports, including its own. On Sunday, Reuters reported that the NSA was weighing security clearances for AI cryptography work. The agency was also considering a first look at major findings, Reuters said.\nThe NSA had asked OpenAI and Anthropic to pause cryptography research. People familiar with the request said so to the Financial Times last week. Any further work was to stay with small teams that work closely with the agency, they said. The New York Times reported the same request. Axios then reported that the labs had told the NSA they could plausibly break encryption.\nThe reports followed a warning on 2 December. The NSA told operators of national security systems to make an immediate encryption switch. Disclosures from OpenAI and Anthropic prompted that warning, which sent cryptocurrencies such as Bitcoin into a tailspin, the FT reported. On the same day as the NSA statement, Anthropic banned code-breaking with Claude.\nCalls for clarity\nSome in the AI industry now want answers from the government, several people in the sector told the FT. They want it to explain the threat and detail the labs’ disclosures to calm fears. Others argue that holding back advanced models could weaken cybersecurity. Foreign adversaries could then find and exploit flaws before anyone patches them, they say.\n“China won’t stop trying to find weaknesses and if we find them first we have a chance at fixing them,” a person close to one of the leading AI companies told the FT.\nThe labs’ own defences are also in question. OpenAI and Anthropic both sit at or just below Security Level 3 out of five, the FT reported last week. The scale comes from standards written by the Rand Corporation. That level deters cybercriminals, but it offers too little protection against sophisticated state hackers.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "NSA称外国间谍正瞄准美国AI实验室，否认拖慢技术研发",
+  "background": "美国AI实验室在密码学等前沿能力上的突破，引发国家安全机构关注。此前有报道称，NSA要求OpenAI和Anthropic暂停密码学研究、考虑安全许可与成果预审；12月2日NSA又要求国家安全系统立即更换加密。NSA最新声明承认外国情报机构正瞄准AI实验室的模型、研究和人才，并称正与实验室合作防御，同时否认阻碍创新。事件凸显前沿AI与国家安全、开放研究之间的紧张关系。",
+  "key_points": [
+   "NSA明确承认，外国情报机构正积极瞄准美国AI实验室，目标包括模型、研究成果和人才，并称正与实验室合作防御。",
+   "多家媒体报道，NSA曾要求OpenAI和Anthropic暂停密码学研究，还考虑安全许可和对重大发现的预审；Axios称实验室告诉NSA他们有可能破解加密。",
+   "相关披露促使NSA在12月2日要求国家安全系统立即更换加密，引发比特币等加密货币下跌；同日Anthropic禁止用Claude进行代码破解。",
+   "行业出现分歧：有人要求政府说明威胁和实验室披露内容以平息恐慌，也有人警告限制先进模型可能削弱网络安全，让对手先发现漏洞。",
+   "FT称OpenAI和Anthropic安全等级约为Rand标准的3/5，能威慑网络犯罪，却不足以抵御高级国家黑客。 "
+  ],
+  "impact": "对AI行业，前沿实验室正被纳入国家安全与情报协作体系，密码学等敏感研究可能面临许可、预审和小团队限制，开放研究文化受挤压。对开发者，代码破解、加密分析类能力可能被平台政策封禁，API与模型安全审核更严。对普通用户，加密迁移和加密货币波动将更受关注，AI安全信任与隐私保障成为焦点。",
+  "tools": "可关注：后量子密码迁移工具Open Quantum Safe、AI红队与安全评测框架Garak/PyRIT，以及OpenAI、Anthropic的安全政策更新和Rand安全等级框架。"
+ },
+ "lang": "zh"
+}

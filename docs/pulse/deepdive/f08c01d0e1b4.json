@@ -1,0 +1,24 @@
+{
+ "id": "f08c01d0e1b4",
+ "url": "https://www.aibase.com/news/32803",
+ "title": "开发者转向中国开放模型，编程支出占比从4%飙升至34%",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-09T13:54:31.694Z",
+ "fetched_at": "2026-12-09T17:53:20.114515+00:00",
+ "content": "According to The Wall Street Journal, as enterprises and developers expand their use of Chinese open models, OpenAI and Anthropic are facing pressure from diverted user demand. Although both companies’ own businesses are still growing, their models’ token usage share on the model aggregation platform OpenRouter has already declined.\nOpenRouter currently serves more than 15 million developers and enterprise users worldwide, and lets users compare and switch between models from multiple providers in a single interface. Its usage data has become an important barometer for tracking how developers are migrating in their model choices. Platform data shows that in early 2025, about 80% of tokens went to closed-source models such as Claude, ChatGPT, and Grok, while open models accounted for only about 20%.\nIn 2026, this pattern reversed. OpenRouter’s annual report shows that in February this year, the token share of open models exceeded 50% for the first time, and among the top ten open-model vendors by token usage, Chinese vendors took seven spots.\nCoding workflows have become the core engine behind the surge in Chinese models. In the week of November 9 this year, Moonshot AI, Z.ai under Zhipu, and DeepSeek together captured 34% of OpenRouter’s coding-model spending, up sharply from about 4% in early December 2025. This shift reflects developers’ growing preference for strong cost-effectiveness and open weights in code generation and engineering deployment, putting leading closed-source vendors under more direct competitive pressure on model pricing, openness strategy, and developer ecosystem.",
+ "report": {
+  "summary": "中国开放模型编程支出份额从4%升至34%，闭源厂商承压",
+  "background": "OpenRouter 是覆盖超1500万开发者的模型聚合平台，用户可在同一界面比对、切换不同厂商模型，其 token 流向被视为开发者选型的风向标。2025年初，约80% token 流向 Claude、ChatGPT、Grok 等闭源模型，开源模型仅约20%。随着 DeepSeek、Kimi、智谱 GLM 等中国厂商以开放权重、低价、强代码能力切入，格局开始反转，OpenAI 与 Anthropic 自身业务仍在增长，但平台份额被分流。",
+  "key_points": [
+   "OpenRouter 数据显示，2026年2月开源模型 token 份额首次突破50%，而2025年初这一比例仅约20%，模型选型出现结构性反转。",
+   "在 token 用量前十的开源模型厂商中，中国厂商占据七席，集中度明显，说明迁移并非零散个案而是群体性趋势。",
+   "编程场景是主引擎：11月9日当周，月之暗面、智谱 Z.ai 与 DeepSeek 合计拿下平台编程模型支出的34%，2025年12月初仅约4%。",
+   "驱动力是性价比与开放权重：代码生成与工程化部署中，开发者更看重可自托管、可微调、单位成本低，而不只是榜单分数。",
+   "闭源巨头增长未停但份额被稀释，竞争焦点从“模型能力”转向价格、开放策略与开发者生态的综合比拼。"
+  ],
+  "impact": "对 AI 行业，闭源厂商在定价与开放策略上被迫回应，可能引发价格战与“开放权重”竞赛，模型层利润空间被压缩；对开发者，可选方案显著增多，多模型路由、自托管与微调成为常态，成本可控性提升，但需自行承担评测与合规责任；对普通用户，AI 编程工具与相关产品价格有望下降、迭代加快，同时模型来源与数据合规问题值得关注。",
+  "tools": "想跟进可关注 OpenRouter（多模型比价与路由）、DeepSeek、Kimi 系列、智谱 GLM（Z.ai）等开放权重模型，以及 Cline、Roo Code、Continue 等支持自由切换模型的编程助手；如需私有化部署，可配合 vLLM、SGLang 等推理框架自托管。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "75cabb4fc286",
+ "url": "https://www.aibase.com/news/32799",
+ "title": "算力狂飙踩刹车？SemiAnalysis 砍掉 2028 年 12.5GW 需求，OpenAI 被削 6GW",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-09T13:54:31.694Z",
+ "fetched_at": "2026-12-09T17:53:27.848351+00:00",
+ "content": "SemiAnalysis has released a new report sharply lowering its 2028 forecast for global AI compute deployments, excluding China, mainly because new revenue growth at AI labs is slowing and can no longer support the previously aggressive infrastructure expansion. The report cuts 2028 new AI compute deployments from 50.5GW to 38GW, a reduction of about 12.5GW, or roughly 25%, and lowers the corresponding accelerator capex forecast from $758 billion to $590 billion.\nThe report estimates that net new annualized recurring revenue at AI labs has fallen from $35 billion in Q2 to $33 billion in Q3, and may decline further to $20 billion to $25 billion in Q4. Although token consumption is still rising, lower prices are weakening new revenue, and model upgrades may not consistently translate into higher commercial returns.\nOpenAI sees the largest cut, while Meta may slash spending\nBy company, OpenAI-related compute demand was revised down by 6GW, comprising 2GW of NVIDIA GPUs, 1GW of TPUs, 1GW of Trainium, and 2GW of custom ASICs. Meta’s demand was cut by 2GW, mainly involving NVIDIA, with some reductions in AMD and its in-house MTIA deployments. Google’s direct demand was lowered by about 1GW, and another 3.5GW reduction came from neoclouds and other buyers.\nThe report expresses concerns about OpenAI’s financial sustainability, saying that if its operating trends do not improve significantly, it could face solvency pressure in 2028 and may even become a net seller of compute by then. Meanwhile, Meta is considering cutting its 2028 capex by nearly 40%, and excess compute supply could also push down spot GPU prices, prompting large customers such as SpaceX to scale back deployments.\nAnthropic is stable for now, but future still hinges on revenue\nUnlike OpenAI and Meta, the report keeps its Anthropic compute demand forecast unchanged, believing that after going public it will have relatively ample capital and that profits from its inference business are expected to support R&D investment. However, if OpenAI can launch significantly stronger models and regain share, the outlook could still reverse.\nSemiAnalysis warns that if AI service revenue growth fails to reaccelerate, its 2029 and 2030 compute demand forecasts also face the risk of further downward revisions. The pace of future compute expansion will still depend on whether monetization can keep up with the pace of investment.",
+ "report": {
+  "summary": "SemiAnalysis 下调 2028 年全球 AI 算力预测 12.5GW，其中 OpenAI 算力预测下调最多",
+  "background": "过去两年，AI 数据中心和 GPU 部署被视为“新石油”，各大 AI 实验室与云厂商以每年翻倍的规模扩张基础设施，2028 年 50GW 级别的预测正是这一乐观叙事的产物。SemiAnalysis 作为半导体与算力供应链领域影响力较大的独立研究机构，其预测常被投资者当作风向标。此次下调的核心逻辑是：token 消耗量仍在增长，但单价持续走低，模型升级未必转化为商业收入，AI 实验室的新增年化经常性收入（ARR）已从二季度 350 亿美元降至三季度 330 亿美元，四季度可能进一步跌至 200-250 亿美元，收入增速已经跟不上资本开支的扩张速度。",
+  "key_points": [
+   "SemiAnalysis 将 2028 年（除中国外）新增 AI 算力部署从 50.5GW 下调至 38GW，降幅约 25%，对应加速器资本开支从 7580 亿美元砍到 5900 亿美元。",
+   "各公司中，OpenAI 算力预测下调最多，减少 6GW，包括 2GW 英伟达 GPU、1GW TPU、1GW Trainium 和 2GW 自研 ASIC；Meta 减少 2GW，并考虑将 2028 年资本开支削减近 40%。",
+   "报告首次公开质疑 OpenAI 的财务可持续性：若经营趋势无明显改善，2028 年可能面临偿债压力，甚至从算力买家变成净卖家。",
+   "AI 实验室新增 ARR 从二季度 350 亿美元降至三季度 330 亿美元，四季度可能只有 200-250 亿美元；token 用量在涨，但降价侵蚀了收入。",
+   "Anthropic 是唯一未下调预测的公司，报告认为其上市后资金相对充裕、推理业务有利润，但若 OpenAI 推出显著更强的模型并夺回份额，这一判断仍可能反转。"
+  ],
+  "impact": "对 AI 行业而言，这意味着“算力无限扩张”的叙事第一次被主流研究机构正式修正，资本开支与收入之间的缺口成为核心矛盾，2029 至 2030 年的预测也面临继续下修的风险。对开发者来说，短期是利好：GPU 现货价格可能因供给过剩而下降，租卡和推理成本有望进一步走低，中小团队能用更少的钱跑更大的模型。对普通用户而言，模型能力升级仍会继续，但免费额度和价格战的可持续性存疑，一旦资本收缩，补贴式低价可能收敛，同时也要警惕部分 AI 公司融资或偿付能力带来的服务稳定性风险。",
+  "tools": "想跟进可关注 SemiAnalysis 的付费报告与 GPU 租赁价格指数，作为判断算力供需的先行指标；追踪宏观算力趋势可用 Epoch AI 的数据集；想降低自家推理成本，可对比 Lambda、Together AI、SF Compute 等按需 GPU 平台与现货价格，并评估开源模型（如 Llama、Qwen、DeepSeek 系列）自托管替代 API 的性价比。"
+ },
+ "lang": "zh"
+}

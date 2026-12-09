@@ -1,0 +1,23 @@
+{
+ "id": "e615fdf15331",
+ "url": "https://thenextweb.com/news/un-rights-chief-ai-regulation-tech-companies",
+ "title": "UN rights chief calls for AI regulation as tech companies plead for rules",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-09T17:52:13.150146+00:00",
+ "content": "The United Nations’ top human rights official has called for regulation of how artificial intelligence is designed, developed, and used. His appeal adds the world body’s voice to a week in which the industry itself has been pleading for rules.\n“We need effective safeguards, rooted in the protection of human rights, ensured by states, and required from companies,” Volker Türk told reporters in Geneva on Wednesday, Reuters reported.\nThe timing gives an old message new weight, as a day earlier, Microsoft president Brad Smith had asked the US Congress to pass a binding federal AI law, coupling the request with a pledge that Microsoft would vet who runs AI on its cloud.\nThe UK’s business secretary rejected a British AI law last week, arguing that no single country can regulate frontier models alone. OpenAI chief scientist Jakub Pachocki, meanwhile, wants the leading labs to agree on a stopping point for model capability.\n“Human rights should become the quality-control test for every product before its release, and they must be the benchmarks for assessing AI systems’ impacts throughout their operation,” Türk said.\nBeyond that test, he called for far greater transparency in how AI systems are built and deployed, and for people to stay in control of the systems they build. Some European startups have started selling that promise directly, marketing privacy-first personal AI as an alternative to attention-driven products.\nWednesday’s appeal is at least the fourth Türk has made since September. He told the Human Rights Council then that voluntary self-regulation by frontier AI companies fell far short of what existing harms demand. His office followed with a statement urging states and the leading labs to act before governance loses touch with the technology.\nIn October he warned that time to put guardrails on AI was running out. In November, he told a Geneva summit that most of the computing power behind AI sits in the hands of a few men, with no common rules yet to steer its development, Euronews reported.\nWhat none of the calls has yet produced is law. The EU’s AI Act remains the only comprehensive statute in force anywhere, and the UN General Assembly’s 2024 resolution on safe and trustworthy AI binds nobody. Türk’s remarks came on the eve of Human Rights Day, which the UN marks on Thursday.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "联合国人权高官再吁AI监管，科技公司也求规则",
+  "background": "联合国人权高专Volker Türk呼吁对AI设计、开发和使用加强监管，强调以人权为基础、由国家保障、企业负责。同一周，微软总裁Brad Smith促美国国会通过有约束力联邦AI法并承诺审查云端AI使用者；英国商业大臣拒绝英国AI法，称单国难监管前沿模型；OpenAI首席科学家希望领先实验室就模型能力停止点达成一致。Türk自9月以来已多次呼吁，但EU AI Act仍是唯一全面生效法规，UN大会2024决议不具约束力。",
+  "key_points": [
+   "Türk主张把人权作为AI产品发布前质量控制和运行影响评估基准，并要求更高透明度和人类保持控制。",
+   "微软总裁Brad Smith要求美国国会通过有约束力联邦AI法，并承诺审查谁在其云上运行AI，显示行业态度转向。",
+   "英国商业大臣拒绝英国AI法，认为单国无法监管前沿模型；OpenAI首席科学家则希望领先实验室就能力停止点达成协议。",
+   "现实是缺乏硬法：EU AI Act是唯一全面生效法规，UN 2024决议不具约束力，Türk的呼吁尚未转化为法律。"
+  ],
+  "impact": "对AI行业，监管与合规压力上升，透明度、审计和人权影响评估或成竞争要素；对开发者，需在模型设计、数据治理和部署环节加入风险评估与可追溯机制；对普通用户，隐私优先、可控制的AI产品会增多，但实质保护仍取决于各国立法与执法，短期全球规则仍碎片化。",
+  "tools": "可关注NIST AI RMF、EU AI Act合规清单、Microsoft Responsible AI Toolbox、IBM AI Fairness 360、Hugging Face Model Cards等评估与透明度工具。"
+ },
+ "lang": "zh"
+}
