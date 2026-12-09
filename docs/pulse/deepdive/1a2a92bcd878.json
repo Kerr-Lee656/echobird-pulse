@@ -1,0 +1,24 @@
+{
+ "id": "1a2a92bcd878",
+ "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+ "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-09T03:42:07.393245+00:00",
+ "content": "AI robotics data startup Mecka has raised an $126 million Series C that values it at $1.4 billion led by Lightspeed Ventures, the company announced Tuesday. The newest funding has come just about two months after it closed a $60 million series B led by Sequoia.\nMecka hopes to serve a critical function in the blossoming field of humanoid robotics and industrial machinery, which is to supply large tranches of data used to train the models that operate robots. That data is culled from countless hours of so-called egocentric videos — recordings that show humans doing various physical tasks that machines may hope to emulate. The data is then sold to major AI labs.\nThe goal is to one day have a robot trained so widely, it can do just about any task. “We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever,” Josh Gao, the company’s CEO, wrote.\nMecka, which was founded in April, 2025, said that it had recently surpassed $100 million in annualized run-rate revenue. The company believes it is “on track to hit $300M by year-end” in terms of ARR.\nThe AI industry continues to infuse large amounts of cash into new companies, ballooning their values in exceedingly short periods of time. But even by AI standards, two months is a notably short time for back-to-back large rounds. Broader anxiety about the stability of the AI market doesn’t seem to have trickled down to startups who are showcasing fast revenue growth — as Mecka’s fundraising success would appear to demonstrate.",
+ "report": {
+  "summary": "Mecka两月内再融1.26亿美元，估值14亿美元。",
+  "background": "人形机器人和具身智能热潮下，训练机器人需要大量真实物理任务数据。Mecka成立于2025年4月，通过采集第一视角视频记录人类操作，再出售给大型AI实验室。其上一轮6000万美元B轮由红杉领投，仅两个月后Lightspeed又领投C轮，反映资本对能快速创收的AI数据公司极度追捧，尽管市场对AI泡沫仍有担忧。",
+  "key_points": [
+   "融资节奏极快：C轮1.26亿美元由Lightspeed领投，估值14亿美元，距红杉领投的6000万美元B轮仅两个月。",
+   "核心业务是卖数据：采集人类做物理任务的第一视角视频，加工成训练机器人模型的数据集，客户是大型AI实验室。",
+   "收入增长惊人：公司称年化收入已超1亿美元，并预计年底达到3亿美元ARR，成立仅约一年半。",
+   "目标通用机器人：CEO称正加速迈向通用机器人未来，数据规模被视作实现任意任务机器人的关键瓶颈。",
+   "资本信号明确：即使AI市场稳定性受质疑，展示高增长的初创仍能短时间连续大额融资并推高估值。"
+  ],
+  "impact": "对AI行业，具身智能的数据瓶颈被资本定价，机器人数据供应链可能成为独立赛道；对开发者，高质量真实操作数据更易商业化获取，但成本和依赖度上升，数据采集、标注与仿真工具更受关注；对普通用户，通用机器人落地有望加速，但第一视角视频采集也带来隐私与数据治理问题。",
+  "tools": "可关注Ego4D、Open X-Embodiment等机器人/第一视角数据集，Hugging Face LeRobot做策略训练，NVIDIA Isaac Sim与MuJoCo做仿真验证。"
+ },
+ "lang": "zh"
+}

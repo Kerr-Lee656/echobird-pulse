@@ -1,0 +1,24 @@
+{
+ "id": "237ae7b9f394",
+ "url": "https://yro.slashdot.org/story/26/12/08/1925259/doj-charges-exec-tied-to-megaspeed-with-smuggling-nvidia-chips",
+ "title": "DOJ Charges Exec Tied To Megaspeed With Smuggling Nvidia Chips",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-09T03:41:39.690560+00:00",
+ "content": "DOJ Charges Exec Tied To Megaspeed With Smuggling Nvidia Chips (pbs.org) 21\n\t\t\t\n\t\t \t\n\t\t\t\tThe U.S. Justice Department has indicted Chinese electronics executive Shuwei \"Sam\" Shao, alleging that he worked on behalf of Singapore-based Megaspeed to illegally divert servers containing advanced Nvidia AI chips to China as part of a $2.5 billion smuggling scheme. Prosecutors allege that the defendants used dummy servers to deceive auditors and pass-through companies to conceal the equipment's true destination. The Associated Press reports:  The updated indictment contains the Trump administration's most definitive allegation to date that Megaspeed, a Singapore-based cloud computing company previously led by a businesswoman with whom Nvidia CEO Jensen Huang was having an affair, has facilitated the smuggling of Nvidia chips to China. [...] The indictment accuses Shuwei \"Sam\" Shao, the CEO and owner of a Chinese electronics company, of working with Megaspeed to finance its procurement of computer servers and coordinate their shipment to China. Court papers do not identify the electronics company but say it is affiliated with Megaspeed and the Chinese military. Shao is believed to be in China and is not in U.S. custody. It was unclear if he had a lawyer who could speak on his behalf.\nShao is indicted alongside two defendants charged in March in connection with an alleged diversion of $2.5 billion in Nvidia technology. Both men, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, were affiliated with Super Micro Computer Inc., a San Jose, California-based company that manufactures high-performance AI servers. Chang, a citizen of Taiwan, remains a fugitive. Liaw has pleaded not guilty. Another man who was initially charged, Ting-Wei \"Willy\" Sun, a third-party broker, pleaded guilty in October in federal court in New York City.\nAuthorities allege Shao worked on behalf of Megaspeed with Liaw and Chang to buy Super Micro servers containing Nvidia chips to divert them to China. The defendants are accused of staging bogus equipment to pass inventory audits and utilizing a pass-through company to conceal their misconduct and true clientele list. As part of the scheme, prosecutors allege, Liaw pressured members of Super Micro's compliance team who questioned suspicious purchases to \"speed up their compliance review.\" The defendants, prosecutors say, misled Super Micro about the ultimate destinations for orders, and some even staged \"dummy\" servers that could pass inspections even though the actual servers had already been illegally shipped to China.\n[...] While the indictment does not mention Alice Huang or allege any wrongdoing by her, it includes multiple references to an \"Owner-1,\" who appears to match her description. In April 2025, according to the indictment, Liaw texted Shao, \"I want a picture of the beautiful boss!\" Shao, the indictment said, responded by sending a group photo, to which Liaw replied, \"WOW ... This is the home of the beautiful Megaspeed boss?\" \"Mm-hmm,\" Shao responded. A few months later, Liaw texted Shao a screenshot of an October 2025 New York Times article about Alice Huang with the headline: \"A Mystery C.E.O. and Billions in Sales: Is China Buying Banned Nvidia Chips?\"",
+ "report": {
+  "summary": "美司法部起诉涉嫌走私25亿美元英伟达芯片的高管",
+  "background": "自2022年起，美国不断收紧对华先进AI芯片（如H100/H200/B200等）的出口管制，新加坡等地由此成为热门中转站。2025年以来，美方加大对经由第三方国家转口的调查力度，服务器厂商超微（Super Micro）和新加坡云公司Megaspeed均被置于聚光灯下。本次追加起诉是特朗普政府迄今最明确的一次指控，直接把Megaspeed与“英伟达芯片流入中国”联系起来，也把出口管制的执法对象从芯片买家延伸到服务器集成、物流和合规审核等多个环节。",
+  "key_points": [
+   "司法部指控中国电子业高管邵树伟（Sam Shao）代表Megaspeed筹措资金，采购搭载英伟达芯片的超微服务器，并安排运往中国，涉案金额约25亿美元。",
+   "作案手法是“障眼法”：用假服务器应付库存审计，再通过空壳中转公司隐瞒真实收货方，连超微的合规团队也被施压要求“加快审核”。",
+   "案件已有其他被告：超微相关人士廖奕贤（Wally Liaw）不认罪，台籍张瑞仓（Steven Chang）在逃，中间人孙廷威（Willy Sun）已认罪。",
+   "起诉书多次提到未点名的“Owner-1”（Megaspeed前负责人Alice Huang），但未对其提出任何指控，也未提及英伟达CEO黄仁勋。",
+   "邵树伟据信身在中国、未在美被拘押，起诉书还称其公司与中国军方有关联；整案目前仍处于指控阶段，尚未定罪。"
+  ],
+  "impact": "对AI行业而言，这意味着出口管制执法已从“卡芯片”扩展到“查服务器、查审计、查物流”，超微等整机厂商和云服务商的合规成本与法律风险显著上升，新加坡等中转地的审查将更严。对开发者来说，灰色渠道的高端算力会变得更贵、更难获得，云端GPU价格与供给稳定性受影响，使用来源不明的算力还可能出现服务中断的合规风险。对普通用户的影响则间接体现在AI产品价格和可用模型的能力上限上。",
+  "tools": "想跟进合规动态，可关注美国BIS实体清单与出口管制公告、英伟达和超微的财报及合规披露、路透社和AP的相关追踪报道。若担心算力受限，可研究vLLM、SGLang等推理优化框架，以及GPTQ、AWQ量化工具，用更少显卡跑出同等吞吐。"
+ },
+ "lang": "zh"
+}

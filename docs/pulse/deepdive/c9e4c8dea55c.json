@@ -1,0 +1,24 @@
+{
+ "id": "c9e4c8dea55c",
+ "url": "https://slashdot.org/story/26/12/08/1745235/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation",
+ "title": "Microsoft President Says AI Is 'Slipping Beyond Our Control,' Calls For Safety Regulation",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-09T03:41:49.068422+00:00",
+ "content": "Microsoft President Says AI Is 'Slipping Beyond Our Control,' Calls For Safety Regulation 81\n\t\t\t\n\t\t \t\n\t\t\t\tMicrosoft President Brad Smith warned that AI is \"slipping beyond our control,\" urging Congress to pass safety legislation in the first half of 2027 that would give the federal government authority to block the release of advanced AI models deemed too dangerous. \"We believe that at the true frontier, there should be government evaluations as well as self-regulatory controls prior to release,\" Smith wrote in a blog post on Tuesday. \"This should include explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous and to require additional safety improvements before a model's public availability.\" CNBC reports:  Speaking to CNBC's \"Squawk Box\" on Tuesday, Smith said models that can break encryption safeguards need to be held back. \"Our entire world in the year 2026 is based on digital services and infrastructure that rely on encryption,\" Smith told CNBC. \"If people can break it, then the first thing we put at risk is everybody's bank accounts, the security of our water system, our electrical grid.\" Smith suggested the AI industry could take cues from regulatory efforts in other \"frontier\" industries like the nuclear and biological sectors. \"If we think about what AI may look like in 2029 or 2030, maybe that compute should be in a national lab rather than at a company like Microsoft, or AWS or Anthropic,\" Smith said.\n[...] Smith wrote that Microsoft is proposing five steps for the industry. They are: Placing legal limits on development and use of \"dangerous AI,\" adopting safety regulations for advanced models, getting the AI ecosystem to focus on preventing misuse, building response capabilities in society for AI incidents, and strengthening international collaboration. \"We're sounding more of an alarm bell right now,\" Smith told CNBC. He said the company is urging Congress and the industry not to \"wait for an accident\" as gains in AI capability outpace safety measures. \"Whether it's a carton of milk or the electrical lamp that you might buy at Walmart this weekend, there are more safety requirements for those aspects of everyday life than the most powerful AI model on the planet. This just doesn't make sense.\"\nIt's inevitable that governments worldwide will step in and protect their citizens from unsafe AI, Smith wrote in Microsoft's blog post. Regulators can take a step forward by insisting that cloud providers adhere to know-your-customer rules, as banks do, while serving the most powerful models, Smith wrote. \"When it comes to launching illegal and harmful AI agents, the greatest risk comes from bad actors accessing compute at data centers, either by purchasing compute from a cloud service provider or hacking their way into someone else's account,\" he wrote. \"Guarding against this is harder in practice than in theory. But it is not more difficult than preventing money laundering, and the same tools can help.\"",
+ "report": {
+  "summary": "微软总裁警告AI正失控，呼吁国会在2027年上半年立法监管前沿模型。",
+  "background": "微软总裁布拉德·史密斯发表博客，并在CNBC节目上表示，前沿AI\"正在滑出我们的控制\"。他呼吁美国国会在2027年上半年通过立法，赋予联邦政府在模型发布前进行评估、并叫停\"过于危险\"模型的权力。过去几年，微软在AI治理上更倾向行业自律，还曾公开反对过于严格的暂停开发主张。如今它转向支持强制性的政府前置审查，与欧盟《人工智能法案》落地、美国联邦立法反复摇摆、外界对前沿能力增速超过安全措施这一担忧形成呼应。史密斯还以核能与生物等\"前沿行业\"的监管为类比，暗示AI可能需要类似的国家级管控。",
+  "key_points": [
+   "发布前先审查：微软主张旗舰级前沿模型在公开发布前，必须先通过政府评估和企业自律检查，政府要拥有明确法律权力叫停或推迟危险模型。",
+   "加密红线：能突破加密防护的模型必须扣留，否则银行账户、供水系统和电网等基础数字设施会首当其冲，风险超出普通人的想象。",
+   "算力像核设施：史密斯设想2029至2030年最强的训练算力也许应放在国家实验室，而不是微软、AWS或Anthropic这样的公司。",
+   "五步路线图：法律限制危险AI、为先进模型设安全法规、全行业防滥用、建立社会应急响应能力、加强国际合作。",
+   "云厂商要像银行一样核查客户：用反洗钱式技术监管算力买家，因为最大风险是坏人购买算力或盗用他人账号来运行有害AI代理。"
+  ],
+  "impact": "对AI行业，这意味着\"先发布再修补\"的惯例可能被强制前置审查取代，头部实验室的发布节奏和合规成本都会上升；对开发者，前沿模型访问门槛、云算力实名审核会更严格，但中小团队反而可能在安全评估、红队测试和合规工具上获得新机会；对普通用户，短期可能见到模型上线变慢、部分能力被限制，换来的是金融、能源等关键基础设施的加密安全底线。",
+  "tools": "想跟进AI安全与合规，可关注微软开源的LLM风险识别工具PyRIT、模型漏洞扫描器Garak、英国AI安全研究所的评测框架Inspect、独立评估机构METR的前沿模型测试，以及NIST AI风险管理框架和欧盟AI法案合规清单，它们覆盖从红队测试到发布前评估的主要环节。"
+ },
+ "lang": "zh"
+}

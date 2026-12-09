@@ -1,0 +1,24 @@
+{
+ "id": "0b9d43594c10",
+ "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+ "title": "Anthropic 更新使用政策：禁止用 Claude 破解加密或解决其依赖的数学难题",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-09T03:42:31.921264+00:00",
+ "content": "8th December 2026\nStarting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n— Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis\nRecent articles\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\n- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026\n- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026\n- Three LLM inflection points in twelve months - 24th November 2026",
+ "report": {
+  "summary": "Anthropic新规：禁止用Claude破解加密或攻克其依赖的数学难题",
+  "background": "随着前沿大模型的数学推理与代码能力快速提升，AI 辅助密码分析正从科幻走入现实讨论——大整数分解、离散对数、格密码攻击等原本需要顶尖专家数月攻坚的问题，理论上可能被 AI 加速。Anthropic 此前已发布多轮「网络能力保障」（cyber safeguards），限制模型在攻击性网络安全场景中的使用。此次更新将限制从「攻击行为」前移到「方法研究」层面，即在政策上禁止模型参与创造新的密码破译方法，属于 AI 实验室在监管落地前的主动自我约束，也呼应了各国对前沿模型双重用途风险日益增长的审查。",
+  "key_points": [
+   "新政策明确禁止两类用途：一是开发新颖或改进的方法来破解广泛使用的加密体系；二是求解这些加密体系安全所依赖的数学难题，如大整数分解、离散对数等。",
+   "政策与「网络安全保障措施」同步发布，说明限制不是孤立条款，而是 Anthropic 整体 cyber safeguards 框架的一部分，配套还有检测与拦截机制。",
+   "限制的关键词是「novel or improved」，即针对研发新攻击方法；常规密码学教学、CTF 练习、已公开算法的复现是否仍被允许，政策边界并未完全清晰。",
+   "这背后的技术前提是模型数学能力跃升：当 LLM 从「帮你写代码」进化到「帮你证明定理」，同一能力既可防御也可攻击，实验室被迫提前划线。",
+   "这是 AI 公司首次把「密码学基础数学难题」写进使用政策，把内容治理从有害文本扩展到具有战略意义的基础科学研究领域。"
+  ],
+  "impact": "对 AI 行业而言，这是一次先例设定：能力越强的模型越可能被要求对特定知识领域「自我设限」，其他实验室大概率跟进，形成事实上的行业规范。对开发者与研究者，涉及密码学、数论、安全研究的工作流需重新评估合规边界，教学与开源复现场景可能出现灰色地带，也有人担心会抑制正当的学术探索。对普通用户，日常体验几乎无变化，但长期看，这意味着「AI 能否帮人类提前攻破现有加密」这一问题被交由其商业公司而非公开学术共同体裁决，加密安全假设的演进路径因此多了一层商业变量。",
+  "tools": "想跟进可关注 Anthropic 官方 Usage Policy 与 cyber safeguards 页面原文；密码学学习可用 CryptoHack、SageMath 做合规练习；追踪政策动态可订阅 Simon Willison 博客、Stanford AI Index 与 AI Incident Database。"
+ },
+ "lang": "zh"
+}

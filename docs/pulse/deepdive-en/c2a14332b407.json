@@ -1,0 +1,23 @@
+{
+ "id": "c2a14332b407",
+ "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
+ "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
+ "source": "公众号：MiniMax",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-08T23:30:00.000Z",
+ "fetched_at": "2026-12-09T03:45:53.171767+00:00",
+ "content": "公众号：MiniMax·\nMiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源\nMiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。\n原文给出盲测数据与上下文优化的具体机制，读者可对照评估 Agent 成本与注意力开销的优化思路。\n来源：公众号：MiniMax · mp.weixin.qq.com",
+ "report": {
+  "summary": "MiniMax 开源其 Agent 产品 MiniMax Code：在 230 项任务上盲测，与 Claude Code 效果相当，单任务 Token 消耗降低 57.1%、加权成本下降 55.1%。",
+  "background": "Agent（智能体）产品的实际体验由“模型 + Harness（外壳：上下文管理、工具调用、循环控制）”共同决定，而 Token 消耗直接决定使用成本。长任务中，上下文膨胀会让模型注意力分散、成本上升，因此上下文工程与缓存复用成为工程竞争焦点。此前 Claude Code 凭借成熟的 Harness 长期领先，但它不开放，成本也不透明。MiniMax 作为国内模型厂商，近一年主打高性价比模型与 Agent 场景。这次它直接与 8 款主流 Harness 做盲测对比，并把 Harness 开源，意在证明“同等质量下成本可大幅下降”，同时借社区复现与二次开发来扩大生态影响力。",
+  "key_points": [
+   "盲测设计较为严格：覆盖软件工程、终端操作、浏览器与桌面操作、深度检索等 230 个综合任务，对比 8 款主流 Agent Harness。MiniMax Code 得分 57.59%，与最高分 Claude Code 的 58.18% 在统计上无显著差异。",
+   "效率提升是其核心卖点：在同等质量下，单任务 Token 消耗减少 57.1%，按价格加权后成本下降 55.1%。对需要长链条执行的高频 Agent 场景，这意味着实际支出可能减半。",
+   "官方强调，这些收益来自上下文优化机制，例如精简上下文、控制注意力开销和复用历史信息，而不只是靠模型更强。这给开发者提供了可借鉴的 Agent 工程思路。",
+   "MiniMax Code 以开源方式发布，任务与评测细节可被社区复现和检验。开源也降低了自托管与企业定制的门槛，但盲测使用单一基准，实际效果仍需在真实业务中验证。"
+  ],
+  "impact": "对 AI 行业而言，竞争焦点正从“谁的模型更聪明”转向“谁能用更少的 Token 达到同样的效果”；成本效率会成为 Agent 产品的新评分维度，并给按调用量计费的闭源厂商带来定价压力。对开发者来说，开源的 Harness 加上更低的单任务成本，让长时间自动运行的 Agent 工作流变得更易承受；同时，上下文管理技巧可以直接借鉴到自建流程中。对普通用户，短期内会看到更多“便宜但够用”的编程与办公助手；长期看，Agent 使用门槛与订阅价格有望下降。需要留意的是，统计不显著差异并不等于全面领先，在复杂边缘场景与工具生态兼容性上仍需实测。",
+  "tools": "建议关注 MiniMax Code 的开源仓库（可直接本地部署与二次开发）、MiniMax M2 系列模型 API、以及用于横向对比的 Claude Code、OpenHands、Aider、Cline 等 Agent 框架；评测可参考 SWE-bench 与 Terminal-Bench 这类公开基准，自行在不同 Harness 上复测 Token 与成本曲线。"
+ },
+ "lang": "en"
+}

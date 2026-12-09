@@ -1,0 +1,24 @@
+{
+ "id": "198abb103a46",
+ "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
+ "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+ "source": "Ars Technica",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-09T03:42:21.441912+00:00",
+ "content": "Google’s summer AI drought is well and truly over. After releasing a spate of text and audio models, the company is now returning to images following its early 2026 Nano Banana 2 release. Nano Banana 3 is rolling out today, and Google says it incorporates much of the feedback it has gotten on image generation over the past year. The new model promises better accuracy thanks to Gemini’s real-world knowledge, plus better multi-turn editing and support for transparency and layers.\nThe new model is just called Nano Banana 3—Google is dropping the more specific Gemini lineage naming, for example, Gemini 3.1 Flash Image for Nano Banana 2.1. The company won’t even confirm if this model is part of the Gemini 4 family, saying only that it’s “built on Gemini’s core intelligence.”\nConsistency is a big focus of Nano Banana 3. Whether you’re uploading a reference image or making multiple edits to a piece of content, the model’s outputs should be more accurate. So if you’re giving it an image of a person, the results should look more like them and less like typical AI slop. Likewise, Nano Banana 3 preserves details across multiple editing steps, allowing you to refine an image without the slippage common in earlier image models.\nYou don’t need to edit the entire image to make changes, either. Enhanced object recognition is one of Nano Banana 3’s core upgrades. You can tap or prompt the image to focus on a single element to make changes while leaving the other pixels untouched. The new model also lets you color objects with specific color hex codes and change the look of lettering simply by naming a different font.",
+ "report": {
+  "summary": "谷歌发布Nano Banana 3图像模型，新增透明通道与图层支持",
+  "background": "Nano Banana是谷歌去年推出的图像生成模型（正式名Gemini 2.5 Flash Image），凭角色一致性和“一句话修图”走红网络；2026年初的Nano Banana 2进一步强化多轮编辑。此次第三代发布前，谷歌刚密集推出多款文本与音频模型，图像线一度沉寂。行业层面，OpenAI的GPT Image、Midjourney、Adobe Firefly都在争夺“可控编辑”，而图层与透明背景一直是设计工作流的刚需，也是AI生图长期缺失的一环。谷歌此次还刻意淡化Gemini版本号命名，只称“基于Gemini核心智能”，被外界视为模型品牌与Gemini家族解耦的信号。",
+  "key_points": [
+   "一致性与保真度大幅提升：上传参考图或连续多轮修图时，人物长相和细节不再明显漂移，减少“AI味”失真。",
+   "支持局部精准编辑：模型识别能力增强，可只针对图中某一元素改动，其余像素原样保留，无需整图重绘。",
+   "新增透明通道与图层输出：生成的素材可直接进入设计、网页、游戏工作流，省去手动抠图与分层步骤。",
+   "可控性接口更细：支持用十六进制色值精确指定物体颜色，也能通过说出字体名称直接更换画面中的文字样式。",
+   "命名去Gemini化：官方未确认是否属于Gemini 4系列，只强调继承Gemini的世界知识与推理能力。"
+  ],
+  "impact": "对AI行业而言，图像模型的竞争重心正从“画得好看”转向“改得准、能直接用于生产”，图层和透明输出让AI生图正式进入专业设计流水线，和Adobe等传统工具正面相撞。对开发者，透明PNG与分层结果意味着生成的素材可直接用于游戏、前端和电商模板，减少后处理代码。对普通用户，修图从“反复重生成”变成“点选对象、说句话”，门槛进一步降低，但也放大了对图像真实性与版权的持续争议。",
+  "tools": "可通过Gemini应用、Google AI Studio或Vertex AI调用Nano Banana 3；想接入本地流程可关注ComfyUI节点与Krita AI Diffusion，对比测试可选FLUX、Qwen-Image等支持局部编辑的开源模型；用Figma、Photoshop验证分层与透明输出效果。"
+ },
+ "lang": "zh"
+}

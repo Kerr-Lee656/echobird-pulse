@@ -1,0 +1,24 @@
+{
+ "id": "d52ecee2b6c8",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+ "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-09T03:41:56.510232+00:00",
+ "content": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography — the backbone of internet security. In its announcement, Anthropic says it’s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography.\nAnthropic blocks Claude from cybersecurity research that could crack encryption\nThe safeguards prevent people from using Claude to find new ways to break cryptography.\nThe safeguards will prevent users from using Claude to research “new ways to break widely used cryptography, such as attacks on today’s standard algorithms, their post-quantum replacements, or the design of secure communication protocols,” according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2.\nCryptography involves using math and algorithms to secure information on the web, underpinning technologies like encrypted messaging and cryptocurrency. Last week, major players in tech, including Google, Microsoft, Amazon, Apple, OpenAI, and Anthropic, announced their support for the US government’s push to move to post-quantum cryptography standards. OpenAI and Anthropic later shared that their unreleased AI models each found flaws in current cryptographic systems, but added that they don’t pose an “immediate threat to the public.”\nAnthropic says its new safeguards aren’t meant to prevent users from adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code. It also notes that the policy may block some “non-violative” work, like the design of new cryptography or certain math research, but the company plans to continue refining its safeguards in response to feedback.",
+ "report": {
+  "summary": "Anthropic 更新政策，禁止 Claude 研发破解加密的新方法",
+  "background": "密码学是互联网安全的基础，涵盖加密通讯、加密货币、TLS 等。随着量子计算逼近，美国政府在推动向后量子密码（PQC）标准迁移，谷歌、微软、亚马逊、苹果、OpenAI 和 Anthropic 均表态支持。更关键的是，OpenAI 和 Anthropic 近期透露，各自未发布的模型都在现有密码体系中找到了弱点，虽称\"无即时公共威胁\"，却让\"AI 自主攻破加密\"从科幻变成工程问题。Anthropic 因此提前在模型层面设置使用边界，属于\"能力越强、约束越前置\"的行业趋势。",
+  "key_points": [
+   "Anthropic 修改使用政策，禁止用户借 Claude 研究\"破解广泛使用密码算法的新方法\"，覆盖现有标准算法、其后量子替代方案以及安全通讯协议设计。",
+   "限制针对 Claude Opus 5.5、Fable 5.2、Mythos 5.2 等具体模型落地，属于模型层面的硬性防护，而非仅靠条款约束。",
+   "政策留有余地：给应用加加密、开发非密码学的量子算法、在密码代码里找 bug 均被允许，但承认可能误伤新密码方案设计与部分数学研究。",
+   "背景是各大厂刚宣布支持美国政府的后量子密码迁移，而 OpenAI 与 Anthropic 的未发布模型均已发现现有密码系统缺陷。",
+   "公司表示会依据反馈持续调整防护边界，暗示\"能力限制\"与\"研究自由\"之间的拉锯仍将继续。"
+  ],
+  "impact": "对 AI 行业，这是前沿实验室首次明确把\"AI 安全\"延伸到\"密码学攻防能力\"，可能引发其他厂商跟进类似使用政策，形成事实上的行业自律标准。对开发者，正常的产品加密、协议实现和代码审计不受影响，但从事密码分析、协议设计的研究者可能遭遇误判和请求被拒，需要准备替代方案。对普通用户，短期体验无变化，长期看这意味着 AI 攻破加密的门槛被人为抬高，但也把\"谁来审核研究\"的信任问题交给了厂商。",
+  "tools": "想跟进可关注：Open Quantum Safe 的 liboqs 与 PQClean（后量子算法实现）、OpenSSL 3.5+ 与 OpenSSH 的 ML-KEM 支持、NIST 已标准化的 ML-KEM/ML-DSA、谷歌 Tink 加密库。也可直接查阅 Anthropic 最新 Usage Policy 原文，了解合规边界。"
+ },
+ "lang": "zh"
+}
