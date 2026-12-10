@@ -1,0 +1,24 @@
+{
+ "id": "f76a63afa827",
+ "url": "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle",
+ "title": "ByteDance CEO Liang Rubo takes direct control of its Seed AI lab",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-10T07:35:40.769267+00:00",
+ "content": "ByteDance CEO Liang Rubo has taken direct charge of Seed, the company’s AI model lab. Teams working on foundation and multimedia models, data, and benchmarking now report straight to him, according to an internal memo reviewed by Bloomberg.\nThe Information first reported the memo on Monday. Claudia Chong wrote that ByteDance is trying to catch up with Chinese rivals such as Moonshot AI and DeepSeek. TNW has not seen the memo.\nBloomberg called it ByteDance’s biggest shake-up since its 2021 push into gaming and education, two businesses it later left. The company also set up a new group to incubate AI-native businesses. Han Shangyou, the former head of Douyin, TikTok’s Chinese sister app, will run it.\nIn the memo, Liang said ByteDance is returning to a more focused structure organised by function, after years of compromises as it grew. The company will reorganise around shared technology and more efficient computing, he wrote.\nShared teams across the apps\nThe reshuffle also pulls product, engineering, and algorithm teams out of individual apps, TechNode reported. The change covers Douyin, TikTok, Toutiao, Tomato Novel, and Hongguo Short Drama.\nZhi Ying, TikTok’s head of product and operations, will oversee product strategy. Liang Yuming will lead central engineering and research, and Liu Zuotao will head a shared algorithm team. Tan Dai, who runs the unit that sells AI to businesses, will also report to Liang Rubo.\nThe model gap\nByteDance runs Doubao, China’s most popular chatbot, and Seedance, one of the most commercially successful video models, Bloomberg wrote. Its underlying models still trail those of Anthropic and OpenAI.\nFounder Zhang Yiming has said ByteDance could match those labs, but not before 2029 or 2030. In a speech on 3 December, Seed executive Zhu Wenjia also admitted a gap with the top labs, TechNode reported.\nZhu defended ByteDance’s choice not to distill rival models, which means training on their outputs. He said that shortcut can lift scores quickly but hide weaknesses in Seed’s own pretraining. Moonshot, by contrast, has reportedly turned to Google and Meta models for distillation.\nByteDance also buys outside models. In November, it was in talks over a $500m Azure deal to use OpenAI’s models through Microsoft.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "字节CEO梁汝波直管Seed实验室，启动大规模组织重组",
+  "background": "字节旗下豆包是中国用户量最大的聊天机器人，Seedance是商业化最成功的视频模型之一，但底层基础模型仍落后于Anthropic与OpenAI。张一鸣曾称要到2029至2030年才可能追平，Seed负责人朱文佳也公开承认差距，并解释为何不走蒸馏对手输出的捷径。与此同时，DeepSeek、月之暗面等国内对手快速迭代。字节选择在此时收拢权力、按职能重组，把筹码压回研究与模型本身。",
+  "key_points": [
+   "梁汝波直接接管基础模型、多模态模型、数据与评测团队，原本分散的汇报线被压缩到CEO一层，决策链条明显缩短。",
+   "产品、工程、算法团队从抖音、TikTok、今日头条、番茄小说等各App中抽出，组建共享中台，由支颖、梁宇明、刘作涛分别负责产品策略、中心工程与统一算法。",
+   "新设AI原生业务孵化组，由原抖音负责人韩尚佑挂帅；火山引擎负责人谭待也直接向梁汝波汇报，C端创新与AI to B并行推进。",
+   "官方承认与OpenAI、Anthropic存在代差，但拒绝靠蒸馏对手输出“刷榜”，坚持自研预训练；同时也在通过微软洽谈约5亿美元的Azure算力与OpenAI模型采购。",
+   "这是字节自2021年进军游戏与教育以来最大的一次架构调整，标志其从“App工厂”转向按职能组织的技术公司。"
+  ],
+  "impact": "对AI行业，字节把资源集中到Seed，意味着国内大模型竞争从多线试错转为举全公司之力的攻坚战，与DeepSeek、月之暗面的追赶会更胶着。对开发者，统一的算法与工程中台可能带来更一致的模型API和更低调用成本，但各App团队自研模型的空间被压缩。对普通用户，豆包、即梦等产品的迭代会更快，功能整合更统一。",
+  "tools": "想跟进可关注字节Seed开源的Seed-OSS系列模型与论文，以及豆包、火山方舟API；横向对比可上手DeepSeek、Qwen、Kimi；评测与蒸馏研究可用OpenCompass、lm-evaluation-harness等开源框架。"
+ },
+ "lang": "zh"
+}

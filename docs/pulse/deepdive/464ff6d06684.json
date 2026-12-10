@@ -1,0 +1,23 @@
+{
+ "id": "464ff6d06684",
+ "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months",
+ "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-10T07:35:10.399324+00:00",
+ "content": "Exa Labs, an early player in the growing cadre of startups building search capabilities for AI agents, has raised a whopping $500 million Series D at a $7 billion valuation, the startup announced on Wednesday. The round was led by Menlo Ventures.\nThis round comes just seven months after the startup raised a $250 million Series C at a $2.2 billion valuation led by Andreessen Horowitz.\n“Exa has grown over 10x each of the last three years, recently surpassing $100M of ARR,” Menlo’s team, led by partner Matt Murphy, wrote in a blog post about the investment.\nAs TechCrunch reported back in 2024 when the startup announced its $17 million Series A led by Lightspeed, Exa’s original idea was to be a Google for AI models and agents, essentially scraping the web and organizing it so agents could find the info they needed. “Knowledge work is primarily a data/search problem,” Menlo wrote. “We believe tremendous value will accrue to the search engine built for agents.”\nExa is now also mimicking Google’s early days in another way. Google’s early stated mission was to organize the world’s information and make it universally accessible and useful. With this round, Exa says its mission has moved past the Web and is now to “organize all of the world’s information.” Ergo, it now offers agents access to other data sources through APIs, including flight status information, financial documents, transit data, business directories, and more.\nThe startup was founded by two best friends from Harvard — Will Bryk and Jeff Wang — about a year before ChatGPT was launched. It now counts a million developers and 8,000 companies as users, it says, including companies like Factory, Cursor, Cognition, Legora, and Lovable, as well as unnamed AI labs. Its technology is alos used by personal agents.",
+ "report": {
+  "summary": "Exa获5亿美元D轮，估值70亿美元",
+  "background": "AI代理需要实时、可编程的搜索与数据接入，Exa正是这一赛道的早期玩家。它由哈佛好友创立，最初定位为“给AI模型和代理用的Google”，通过抓取和整理网页供代理检索。就在7个月前，公司刚完成2.2亿美元估值的2.5亿美元C轮；如今估值升至70亿美元，由Menlo Ventures领投，反映资本市场对代理搜索基础设施的强烈押注。",
+  "key_points": [
+   "Exa完成5亿美元D轮，Menlo Ventures领投，估值达70亿美元，较7个月前2.2亿美元估值涨约3倍。",
+   "公司称连续三年增长超10倍，ARR已突破1亿美元，拥有100万开发者和8000家企业客户。",
+   "定位从网页搜索升级为“组织世界上所有信息”，通过API接入航班、金融文档、公交、企业目录等数据源。",
+   "客户包括Cursor、Cognition、Factory、Legora、Lovable等AI编程与代理产品，也有个人代理使用其搜索能力。"
+  ],
+  "impact": "对AI行业，代理搜索被视为关键基础设施，估值快速抬升可能带动更多资本进入。对开发者，更丰富的搜索API能降低构建代理应用的门槛，但也会带来成本、数据依赖和供应商锁定问题。对普通用户，个人代理有望给出更实时、更准确的答案，但信息入口进一步集中于少数平台，需关注透明性与可靠性。",
+  "tools": "可关注Exa Search API；同类有Tavily、Brave Search API、SerpAPI；网页抓取可用Firecrawl、Jina Reader；结合LangChain或LlamaIndex可快速接入代理检索流程。"
+ },
+ "lang": "zh"
+}

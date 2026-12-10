@@ -1,0 +1,24 @@
+{
+ "id": "adce0734059e",
+ "url": "https://it.slashdot.org/story/26/12/08/2318231/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+ "title": "Anthropic Bans Use of Claude To Research Vulnerabilities In Widely Used Encryption",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-10T07:35:02.429677+00:00",
+ "content": "Anthropic Bans Use of Claude To Research Vulnerabilities In Widely Used Encryption 56\n\t\t\t\n\t\t \t\n\t\t\t\tAnthropic has banned all Claude users from using its latest models to discover vulnerabilities in widely used cryptographic algorithms, their post-quantum replacements and secure communication protocols. The restrictions extend even to verified cybersecurity researchers. The restrictions follow reports that Anthropic and OpenAI independently identified a vulnerability in elliptic curve cryptography, prompting federal agencies to raise alarms and the NSA to urge an immediate transition to post-quantum cryptography. TechCrunch reports:  The company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, and will apply to all users. The block will even extend to users in Anthropic's Cyber Verification Program -- the elite group of verified security professionals that are allowed liberal access to Anthropic's models for the purposes of security research. \"These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" the company said in an update to its website.\nAnthropic also warned that the changes might block \"some non-violative work\" -- including certain kinds of mathematical research that overlaps with cryptography -- but that the company would continue working to make sure that this happened less frequently. The new restrictions are not designed to block other kinds of work involving encryption that is not directed at breaking widely used algorithms.",
+ "report": {
+  "summary": "Anthropic禁止用Claude研究主流加密算法漏洞",
+  "background": "前沿大模型在数学与代码推理上的能力提升，使其开始具备发现密码学弱点的潜力。据报道，Anthropic 与 OpenAI 各自独立发现了椭圆曲线加密中的一个漏洞，随后美国联邦机构发出警报，NSA 甚至呼吁立即向后量子密码迁移。在此背景下，Anthropic 选择对自家最新模型加装硬性护栏，禁止一切用户借助 Claude 寻找主流加密算法、其后量子替代方案以及安全通信协议中的漏洞。值得注意的是，这一禁令连经过审核的白名单安全研究者也一并覆盖，这在商业大模型的安全政策中较为罕见。",
+  "key_points": [
+   "禁令已在 Mythos 5.2、Opus 5.5、Fable 5.2 三个最新模型上生效，对所有用户一视同仁，没有豁免通道。",
+   "连 Anthropic「网络安全验证计划」成员也被禁止。这些人是经过审核、原本可宽松使用模型做安全研究的专业人士。",
+   "触发原因是 Anthropic 与 OpenAI 各自发现椭圆曲线加密漏洞，惊动联邦机构，NSA 直接呼吁尽快转向后量子密码。",
+   "禁令只针对「攻破广泛使用算法」的研究，普通加密工程开发不受限，但公司承认可能误伤部分与密码学重叠的数学研究。",
+   "这本质上是「AI 双用途」治理的又一案例：同一能力既能修补安全，也能击穿安全，厂商选择在源头收窄可用范围。"
+  ],
+  "impact": "对 AI 行业而言，这是模型能力被主动「自我限速」的信号，可能引发其他厂商跟进，形成事实上的能力红线，同时也把「谁来审计 AI 的攻防能力」这一问题推上台面。对开发者来说，涉及密码学测评、协议审计的工作流需要重新设计，不能依赖头部模型，漏洞挖掘类自动化工具链会受明显影响。对普通用户，短期是保护，长期则意味着加密迁移（尤其是后量子迁移）的紧迫性被官方侧面确认。",
+  "tools": "想跟进密码学迁移，可关注 NIST 后量子标准 ML-KEM/ML-DSA、OpenSSL 3.x 的 oqs-provider、liboqs 与 PQClean 开源实现、BoringSSL，以及 Anthropic 官网的使用政策与 Cyber Verification Program 说明页，及时了解哪些研究被限制。"
+ },
+ "lang": "zh"
+}

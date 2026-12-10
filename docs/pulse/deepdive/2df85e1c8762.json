@@ -1,0 +1,24 @@
+{
+ "id": "2df85e1c8762",
+ "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp",
+ "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-10T07:35:29.864531+00:00",
+ "content": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp\nThe CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.\nThe UK's antitrust regulator has opened an investigation into Meta over whether the company broke competition laws by preventing people from accessing third-party AI agents via WhatsApp. The Competition and Markets Authority added that \"it is minded to impose interim measures\" and force the company to grant rival AI assistants and agents access to WhatsApp before the investigation wraps up.\nThe regulator said in a statement it was \"concerned that Meta is abusing its dominant position.\" The company brought its own AI agent, Muse, to WhatsApp in the UK in November. The CMA claimed it did so \"while taking steps to reverse and prohibit access to WhatsApp for a number of competing agents.\" The regulator said this could limit the ability of UK users to pick the agents they want to use.\nIf the CMA decides to impose interim measures (pending the outcome of the investigation), it would force the company to let other AI agents run on WhatsApp under terms and conditions that were previously in place. The regulator said it will consider evidence from third parties as well as what Meta has to say before determining whether to impose those.\n\"AI agents are evolving fast, with a range of products becoming available in the UK, including Meta's Muse,\" Sarah Cardell, chief executive of the CMA, said. \"We're concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp, reducing consumer choice and weakening competition at the critical moment these services first come to market.\"\nUnsurprisingly, Meta disagrees with this characterization. \"The facts are that there is no reason for the CMA to intervene in the WhatsApp Business API,\" a spokesperson told Engadget. \"There are many AI options and people can use them from app stores, operating systems, devices, websites, and industry partnerships. This logic incorrectly assumes the WhatsApp Business API is a key distribution channel for these chatbots.\"\nThe company has faced similar scrutiny from European Union regulators. In June, the European Commission ordered Meta to open WhatsApp up to third-party AI chatbots at no charge while it investigated the company over a potential violation of antitrust law. Meanwhile, Meta just shoved Muse into Facebook and Messenger.\nUpdate, December 9, 7:30PM ET: This story was updated after publish to include a comment from a Meta spokesperson.",
+ "report": {
+  "summary": "英国CMA调查Meta在WhatsApp封杀第三方AI代理",
+  "background": "WhatsApp 的 Business API 长期被第三方开发者用作让 AI 聊天机器人接入数十亿用户的通道。Meta 今年 11 月在英国上线自研 AI 代理 Muse，同时开始封禁部分竞品代理，引发监管关注。英国竞争与市场管理局（CMA）此前已多次针对科技巨头在 AI 领域的市场地位表态；欧盟委员会则在今年 6 月先行要求 Meta 免费开放 WhatsApp 给第三方 AI 聊天机器人。此事本质是「AI 时代分发入口」之争，与当年浏览器、应用商店的反垄断逻辑一脉相承。",
+  "key_points": [
+   "CMA 已正式立案，并倾向在调查结束前先下达临时措施，强制 Meta 恢复第三方 AI 代理按原有条款接入 WhatsApp。",
+   "CMA 的核心指控是 Meta 滥用市场支配地位：自家 Muse 11 月进入英国 WhatsApp，同时封禁或限制了一批竞品代理。",
+   "Meta 反驳称，应用商店、操作系统、设备、网站和行业合作都是 AI 的分发渠道，WhatsApp API 并非关键入口，因此无需干预。",
+   "这并非孤立事件：欧盟 6 月已要求 Meta 免费开放 WhatsApp，而 Meta 同期又把 Muse 推向 Facebook 和 Messenger。",
+   "监管机构担心，在 AI 代理刚开始进入市场的关键节点限制用户选择，可能固化入口垄断，削弱长期竞争。"
+  ],
+  "impact": "对 AI 行业而言，这意味着「超级 App 是否必须中立开放」将成为继应用商店之后新的监管战场，WhatsApp、微信、Telegram 等通讯平台都可能被纳入审视。对开发者来说，短期有望恢复一条触达海量用户的低成本分发渠道，但依赖单一平台的风险也被彻底暴露，多端部署成为必然选择。对普通用户，最直接的好处是可在熟悉的聊天软件里自由选择不同厂商的 AI 助手，而不被默认绑定。",
+  "tools": "想跟进可关注 WhatsApp Business API 与 Twilio 等消息网关；开源代理框架可用 LangGraph、CrewAI、Dify、n8n 做多平台适配；同时布局 Telegram Bot API、Slack、Discord 等备选渠道，避免把分发押在单一平台上。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "ccbc913a2f36",
+ "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
+ "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-10T07:35:21.726102+00:00",
+ "content": "Missouri senator proposes a one-year moratorium on AI data center construction\nIt’s the first Republican-led federal proposal to limit new builds.\nLawmakers have once again got data centers in their sights. Senator Josh Hawley (R-MO) has proposed a measure that would prevent the construction of any new data centers or upgrades to existing ones in the US for one year. Under the Moratorium on AI Data Centers Act, a facility would have to meet requirements related to minimizing the impact on residents in order to build during the construction pause.\n\"We have seen a massive buildout of AI data centers in communities across the nation. Yet American families bear the burden of high utility bills,\" Hawley said. \"We need a federal AI data center moratorium until Congress passes a bill of rights giving taxpayers guarantees of no rate increases.\"\nThe requirements for new data centers include ratepayer protections for utility use by the facility, landowner compensation at 150 percent of fair market rate for needed real estate acquisitions, collecting community input from residents, publicly disclosing all financial incentives around the project and a ban on non-disclosure agreements that could keep locals from properly examining the plans.\nEarlier this year, similar bills were proposed by Representative Alexandria Ocasio-Cortez (D-NY) and Senator Bernie Sanders (I-VT), although those efforts haven't gone farther. Hawley's bill is the first to be introduced by a Republican Congress member, which may be a reflection of the recent midterm election results, where ballot measure results showed strong voter opposition to the data center building boom. While there hasn't been a federal move to slow these projects for powering AI use, some states have placed their own restrictions on constructing the facilities.",
+ "report": {
+  "summary": "美共和党参议员霍利提议暂停AI数据中心建设一年。",
+  "background": "美国AI数据中心快速扩张，推高社区电价与土地压力。此前民主党议员提出类似限制但未推进；中期选举多地公投显示选民反对数据中心热潮，部分州已自行设限。霍利提案是首个共和党联邦层面暂停新建的尝试，反映数据中心议题正加速政治化。",
+  "key_points": [
+   "法案要求全美暂停新建和升级AI数据中心一年，除非项目满足一系列社区与成本保护条件。",
+   "豁免条件包括保护电费缴纳者、土地征收按公平市价150%补偿、征求社区意见、公开激励并禁用保密协议。",
+   "霍利称美国家庭承担高电费，要求国会先通过“权利法案”保证不涨电价，再恢复数据中心建设。",
+   "这是首个共和党联邦提案，与AOC和桑德斯此前的民主党提案呼应，显示两党均关注数据中心扩张成本。"
+  ],
+  "impact": "对AI行业，若推进将拖慢算力扩张、增加建设与融资不确定性，并促使企业转向政策友好地区；对开发者，短期云算力价格未必突变，但长期扩容节奏受政策博弈影响；对普通用户，核心争议是电价与社区负担，法案把AI基础设施成本转嫁问题摆上台面，可能影响未来电费与地方就业。",
+  "tools": "跟进可看Congress.gov法案页、州公共事业委员会电价听证和地方规划会议记录；公开数据可参考Data Center Map、PeeringDB等，暂无专门开源工具。"
+ },
+ "lang": "zh"
+}

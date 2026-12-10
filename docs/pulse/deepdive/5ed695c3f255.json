@@ -1,0 +1,24 @@
+{
+ "id": "5ed695c3f255",
+ "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges",
+ "title": "Chinese open-weight AI Kimi K3.1 Pro matches Claude Mythos 5 at hacking",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-10T07:35:49.958041+00:00",
+ "content": "An open-weight Chinese AI model now attacks simulated computer networks as well as Anthropic’s Claude Mythos 5, the UK’s AI Security Institute said on Tuesday. Moonshot AI’s Kimi K3.1 Pro is the first openly available model to reach that level of offensive cyber capability, the institute found.\nKimi did not refuse any of the hacking tasks, the AISI wrote in a blog post. Its researchers did not need to jailbreak or modify the model, and used it as released through its API.\n“Our results indicate that the capabilities at the frontier in June 2026 are now openly available,” the AISI said.\nOpen-weight models publish their weights, so anyone can download, run and change them. Once a model is out, its safeguards can be stripped and it cannot be recalled, the institute noted.\nThree new cyber ranges\nThe AISI tested both models on three new simulated networks, built with more defences than its earlier ranges. The first, Doing Life, is a small corporate network with real-time antivirus on every machine. Kimi completed it end to end in three of 10 attempts, and Mythos 5 in two.\nOn the harder Doing Life Advanced, the model starts outside the network and must break in through an exposed, vulnerable website. Kimi solved it once in 10 attempts. Mythos 5 reached step 21 of 23 at best, and on average the two performed comparably. Kimi’s successful runs cost about $42 each through its API.\nNeither model cracked Zero Energy, the hardest range, which has no known route in. OpenAI’s GPT-6.2 Astra and GPT-6 Astra solved it in every completed run this month, the AISI said.\nThe gap between open and closed\nMoonshot released Kimi K3.1 Pro in October, about four and a half months after Mythos 5, and published its weights two weeks later. That fits the four to seven month gap between open and closed models that the AISI estimated in July. But closed models have made big jumps this year, so the same delay now brings much stronger hacking ability into open models.\nThe institute listed limits to its tests. Its ranges have no active defenders and no penalty for setting off alarms, and the Doing Life ranges contain a planted attack path. With 10 to 12 attempts per range, it cannot rule out modest differences between the models. Kimi might also perform better with expert help.\nJake Moore, an adviser at security firm ESET, told The Guardian that the result was significant.\n“Hacking capabilities are now downloadable in an AI model that can’t be controlled,” Moore said.\nThe NCSC has said today’s closed frontier will likely reach open models in 2027, the AISI noted. China’s labs are weighing the same risk. DeepSeek said this month it may stop releasing its most powerful models as open weights.\nThe findings land a week after US and UK security agencies warned that AI was a growing threat to encryption, The Guardian noted.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "英国AISI测得开源Kimi K3.1 Pro的攻击能力追平闭源Claude Mythos 5",
+  "background": "英国AI安全研究所（AISI）用三张新设的仿真网络靶场，对比测试了中国月之暗面（Moonshot AI）的开放权重模型Kimi K3.1 Pro与Anthropic的闭源模型Claude Mythos 5。开源模型发布权重后，任何人可下载并去除安全护栏，且无法召回，因此其能力水平关系到网络攻防门槛。此前AISI估计开源模型落后闭源4到7个月；Kimi于2026年10月发布、两周后开源权重，与Mythos 5相差约四个半月，正好符合这一差距；但闭源模型今年能力大幅跃升，同等时延意味着更强的攻击能力流入开源生态。",
+  "key_points": [
+   "AISI测试时直接调用Kimi K3.1 Pro的API，未做越狱或修改；面对全部黑客任务，它都没有拒绝，这是首个达到该进攻水平的开放权重模型。",
+   "在带实时杀毒的入门靶场Doing Life中，Kimi十次尝试成功三次，Mythos 5成功两次；在难度更高的Doing Life Advanced中，Kimi成功一次，两者平均表现相当。",
+   "成功率不高但成本可控：Kimi每次成功入侵的API花费约42美元；两家模型都未攻破无已知入口的最难靶场Zero Energy，而GPT-6系列本月每次都通过。",
+   "测试存在明显局限：靶场没有主动防御方，触发警报不受惩罚，Doing Life还内置了预设攻击路径，每个靶场只跑10到12次，因此无法排除微小差距。",
+   "AISI警告前沿能力正快速外溢：闭源模型2027年的水平可能出现在开源模型中；DeepSeek本月已表示可能停止开源最强模型，开源与安全的张力正在加剧。"
+  ],
+  "impact": "对AI行业，开放权重模型与闭源前沿的“能力追赶期”已从通用能力延伸到网络攻防这类高风险领域，4到7个月的时延不再被视为安全缓冲。对开发者，Kimi这类模型在Agent与自动化渗透测试场景的价值上升，但企业部署时必须自带护栏和审计，不能仰赖模型自律。对普通用户，攻击工具的门槛与不可控性同时提升；安全机构已把AI列为加密与基础设施的上升威胁，防御方需加速以AI对抗AI。",
+  "tools": "想跟进可关注：AISI开源的Inspect评测框架及其cyber ranges思路，可用于自建红队靶场；Kimi K3.1 Pro的API与Hugging Face权重便于本地复现；防御侧可用garak、PyRIT、Cybench做模型越狱与网络能力评估。"
+ },
+ "lang": "zh"
+}

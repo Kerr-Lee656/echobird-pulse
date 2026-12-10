@@ -1,0 +1,24 @@
+{
+ "id": "a4610fb1913d",
+ "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
+ "title": "Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-10T07:36:15.843595+00:00",
+ "content": "Anthropic is restricting certain types of mathematical research on its platform in the name of safety.\nAnd mathematicians are not happy about it.\nIn a blog post on Tuesday, the Claude maker said it was updating its usage policy to prevent the model from engaging with users about some relatively common mathematical topics that happen to relate to cryptography.\nThe update came on the heels of a rare NSA disclosure last week urging people to rapidly update cryptographic systems — math-based encryption that underpins private internet communication — or risk a hack.\nAnthropic and OpenAI said their research uncovered the vulnerabilities mentioned in the warning.\nIn the wake of the policy, though, mathematicians — already annoyed that AI labs keep scooping them on long-unsolved problems — and some cybersecurity researchers are grumbling that the measure goes beyond its intended purview, restricting research capabilities to a small cohort working in frontier AI labs.\n\"At the moment, the restrictions are absolutely draconian,\" Stefano Gogioso, a mathematician and computer scientist at Oxford University, said on X.\nTim Sweeney, the CEO of Epic Games, invoked the First Amendment to criticize the policy.\n\"The idea that AI is so powerful that we now need to sacrifice some of our historic freedoms at the altar of government and giant AI companies is the worst kind of folly,\" Sweeney said on X.\nSam McCandlish, a cofounder of Anthropic and the company's chief architect, said the policy will block some benign math research until it can be fine-tuned.\nCase in point: Gogioso said his project documenting vulnerabilities in encryption systems posed by quantum computers was completely blocked by Claude on Wednesday.\n\"Fully migrated this to Gemini Neon, we're back in business,\" he said.\nMadeline Lawrence, cofounder of cybersecurity firm Aikido Security, told Business Insider that the restriction would mostly hamper independent researchers.\n\"If you were like an independent researcher doing dedicated AI research regarding deep math or cryptography topics, you'd be locked out,\" she said.\nAnthropic said the safeguards \"are expected to affect less than 0.006% of sessions on Opus.\"\nThe policy has stoked long-running tensions about the concentration of power within AI companies and about whether AI safeguards are responsible business practices or undemocratic.\nIn April, Anthropic delayed the release of its Mythos model, citing cybersecurity concerns. At the time, tech CEOs and researchers debated the merits of restricting usage for defenders, as well as attackers.",
+ "report": {
+  "summary": "Anthropic限制密码学相关数学研究，引发数学家强烈不满",
+  "background": "Anthropic以安全为由更新使用政策，限制Claude讨论部分与密码学相关的数学话题。此前，Anthropic与OpenAI称其研究发现了加密系统漏洞，美国NSA随即罕见警告应尽快升级加密系统。这一政策延续了AI实验室对前沿能力加强管控的趋势，也再度引发关于AI安全边界、研究自由与权力集中的争论。",
+  "key_points": [
+   "Anthropic更新使用政策，禁止Claude涉及部分与密码学相关的常见数学话题，称目的是防止安全风险。",
+   "政策紧随NSA警告：Anthropic和OpenAI研究揭示加密漏洞，促使官方敦促快速更新加密系统。",
+   "牛津学者Gogioso称其量子计算加密漏洞项目被Claude完全阻断，已转向Gemini Neon继续研究。",
+   "Anthropic联创McCandlish承认会误伤良性数学研究，需后续微调；公司称仅影响Opus约0.006%会话。",
+   "Epic CEO等批评政策“严厉”，认为以安全之名牺牲研究自由，独立研究者受冲击最大。"
+  ],
+  "impact": "对AI行业而言，头部实验室单方面划定安全边界，可能招致监管与学术界的更多审视；对开发者，尤其是独立安全与密码学研究者，API限制会抬高研究门槛，迫使其转向替代模型或本地开源模型；对普通用户，短期直接感知有限，但加密系统漏洞与AI管控方式将影响互联网信任基础。",
+  "tools": "可关注Anthropic官方使用政策更新；替代模型可尝试Gemini、Llama、Qwen、Mistral及本地部署方案；数学与密码学研究可配合SageMath、Lean等工具，并跟踪NSA与NIST的加密升级建议。"
+ },
+ "lang": "zh"
+}
