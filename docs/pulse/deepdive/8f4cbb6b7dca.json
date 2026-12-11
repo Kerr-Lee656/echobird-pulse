@@ -1,0 +1,24 @@
+{
+ "id": "8f4cbb6b7dca",
+ "url": "https://hardware.slashdot.org/story/26/12/10/2027259/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+ "title": "Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-11T01:30:18.387397+00:00",
+ "content": "Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027 14\n\t\t\t\n\t\t \t\n\t\t\t\tAmazon's devices chief Panos Panay says the company plans a \"slew\" of pocketable, agent-style Alexa gadgets starting in 2027 (source paywalled; alternative source) as it chases Meta, OpenAI and Apple into AI hardware. \"There's no question the agentic capabilities that we're bringing -- and the deeper reasoning that are coming to core Alexa in the home -- now need to translate to the deeper reasoning and the agentic capabilities in the pocket,\" Panay said. \"Our customers are asking for it. They want it.\" Bloomberg reports:  Rather than focusing on a single mobile device, Panay said Amazon is pursuing multiple approaches. While Panay stopped short of confirming plans for a smartphone, he discussed the prospect of new devices that users would keep in their pockets. \"I think we're going to have more than one,\" Panay said. \"I think they're going to want different form factors for sure.\"\nThe push represents a new opportunity for Amazon to establish a foothold in personal computing hardware. It comes more than a decade after a failed attempt to compete with Apple and Alphabet Inc.'s Google in the smartphone market with the Fire Phone. \"We're moving to it right now,\" Panay said.\n[...] Amazon has previously sought to move Alexa beyond the home through smart glasses and earbuds, but it hasn't released new versions of those products since 2023. Panay hinted that new glasses may be coming. \"I like glasses. I like the form factor,\" Panay said, adding that the company is evaluating a range of hardware designs. \"I'm not sitting here saying we're not doing glasses.\"\nPanay said the concepts for new devices have been in the works for some time. \"Hardware doesn't get created in a day,\" he said. \"You don't just wake up and say, 'Tomorrow there's a product.' These are concepts that have been worked on for a while.\"",
+ "report": {
+  "summary": "亚马逊2027年起将推多款口袋级Alexa智能体设备，重启移动硬件布局",
+  "background": "亚马逊十年前用Fire Phone挑战苹果、谷歌失败收场，此后把Alexa主要留在智能音箱等家居场景。2023年微软Surface负责人Panos Panay加入亚马逊掌管设备部门，Alexa+也完成了大模型化升级。如今Meta的Ray-Ban眼镜、OpenAI与前苹果设计师合作的硬件、以及苹果自身都在抢占「随身AI入口」，而亚马逊的智能眼镜与耳机自2023年后没有更新。Panay的表态意味着亚马逊要把家居场景的推理与智能体能力延伸到口袋，用多形态产品线重新切入个人计算硬件。",
+  "key_points": [
+   "亚马逊不打算只做一款设备，而是同时推进多种口袋级形态，甚至不排除智能手机，Panay强调「会有不止一款，用户要不同形态」。",
+   "核心卖点是智能体（Agent）能力：把家居Alexa的深度推理搬到随身设备，让AI主动替用户完成跨应用任务，而非只做语音问答。",
+   "智能眼镜被重新提上日程，Panay直言喜欢眼镜这个形态，同时公司还在评估其他可穿戴设计。",
+   "这些产品概念已酝酿多时，Panay强调硬件不是一夜之间做出来的，2027年首发意味着还有约两年打磨期。",
+   "这是继Fire Phone惨败后亚马逊第二次冲击个人计算硬件，但这次赌的是AI智能体而非手机操作系统生态。"
+  ],
+  "impact": "对行业而言，AI硬件的「入口争夺战」再添巨头，Meta、OpenAI、苹果与亚马逊将在随身智能体设备上正面撞车，形态标准尚未定型。对开发者，多形态设备意味着语音+智能体技能（Skills）需要为无屏、小屏、眼镜等场景重新设计交互，新一波适配与插件机会出现。对普通用户，未来两三年可能见到脱离手机、随时待命的AI助手，但隐私、续航与「是否真比手机方便」仍是关键考验。",
+  "tools": "想跟进可关注：Alexa Skills Kit 与 Alexa+ 开发者预览、Home Assistant 的 Assist/Wyoming 语音管线、ESP32-S3 等低功耗语音硬件方案，以及 OpenGlass、Open Interpreter 这类开源可穿戴与智能体项目，用来原型验证口袋级AI交互。"
+ },
+ "lang": "zh"
+}

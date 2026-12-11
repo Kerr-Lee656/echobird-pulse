@@ -1,0 +1,24 @@
+{
+ "id": "2e4caf9854fe",
+ "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
+ "title": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-11T01:30:37.000523+00:00",
+ "content": "OpenAI has given ChatGPT new ways to step in when a user keeps returning to violence: in-chat warnings, closing the conversation and, in some cases, a temporary account pause. The company announced the interventions in a blog post on Wednesday and is rolling them out gradually.\nOpenAI built them with Moonshot, an online safety and violence prevention organisation. Moonshot brought in clinicians, threat assessment specialists and violence prevention workers to test ChatGPT’s responses against real cases, OpenAI said.\nWarnings, closed chats and paused accounts\nThe automated warnings appear in the chat when someone seems fixated on violence. If a conversation raises concerns about the safety of others, ChatGPT may end it and explain why. The user can no longer open that conversation.\nThe closing message points people to a crisis service, a professional or someone they trust. Teens are told to reach out to a parent, teacher, counsellor or another trusted adult. Parents with linked accounts may get a safety notice if their teen’s chat is closed or their account is paused.\nIf the concerning use carries on across conversations, OpenAI may pause the account for 24 hours. The user can sign back in afterwards unless OpenAI takes further action. Accounts can still be deactivated for the most serious breaches of its usage policies.\n“Discussing violence is not, by itself, a reason to end a chat,” OpenAI wrote.\nThe company said the measures target conversations that show a persistent and concerning interest in violence. They let it act even when nothing breaks its rules badly enough to close an account.\nWhat the early numbers show\nOpenAI looked back at accounts its safety experts had reviewed. About 60% of them would have received a warning, a closed chat or a pause before that review, it estimates.\nOpenAI also compared accounts during the rollout. Those with the new protections sent 43% fewer messages that pointed to a possible risk of harm to others, it said.\nThe interventions add to limits OpenAI announced in October on weapons and past attacks. They also sit alongside model refusals, account bans and referrals to law enforcement. OpenAI said it will publish its first Community Safety Report in early 2027.\n“No single technology can reliably predict who will harm someone or prevent every act of violence,” the company wrote.\nPressure from the courts\nThe announcement came a day after a new court filing in the Tumbler Ridge cases. It showed ChatGPT repeatedly generated violent scenarios for the shooter who killed eight people in the British Columbia town in February, CNBC reported. Survivors and families are suing OpenAI and Sam Altman, and OpenAI has moved to dismiss the cases.\nUS states are also suing over ChatGPT’s safety. Eight US states sued in October, followed by a separate Texas lawsuit.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "ChatGPT对持续关注暴力者可暂停账号24小时",
+  "background": "OpenAI此前已限制武器与历史袭击相关内容，此次是在法律压力下加码。Tumbler Ridge枪击案诉讼称ChatGPT曾反复生成暴力场景，美国多州亦起诉OpenAI。公司遂与Moonshot合作，引入临床与暴力预防专家测试，推出分级干预。",
+  "key_points": [
+   "三级干预：先发聊天警告，再结束涉他人安全的对话并禁止重开，跨对话持续则暂停账号24小时。",
+   "并非讨论暴力就触发；OpenAI称目标是有持续且令人担忧的暴力兴趣，严重违规仍可封号。",
+   "与Moonshot合作，由临床医生、威胁评估和暴力预防人员用真实案例测试回应。",
+   "早期估算：约60%被安全团队复查账号此前会收到干预；推广期风险消息少43%。",
+   "法律背景：Tumbler Ridge案新文件称ChatGPT为枪手生成暴力场景，幸存者起诉OpenAI与Altman；八州及德州亦诉讼。"
+  ],
+  "impact": "对行业，AI安全从模型拒答扩展到账号级行为干预，平台需建立风险识别、危机转介和家长通知流程；对开发者，内容审核与对话记忆风控更受重视；对普通用户，暴力话题可能被警告或短暂停号，需注意误伤与言论边界争议，青少年账户更敏感。",
+  "tools": "可关注OpenAI Moderation API、Meta Llama Guard、Google Perspective API做内容风控；Moonshot的暴力预防资源可用于危机转介设计。"
+ },
+ "lang": "zh"
+}

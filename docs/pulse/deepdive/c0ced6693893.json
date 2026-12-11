@@ -1,0 +1,24 @@
+{
+ "id": "c0ced6693893",
+ "url": "https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai",
+ "title": "ZaiNar raises $190M at $3.5B to build the infrastructure physical AI lacks",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-11T01:30:55.196104+00:00",
+ "content": "ZaiNar has raised a $190M Series A2 at a $3.5B valuation, co-led by Steve Jurvetson and IfMagic Ventures. Its software turns 5G and Wi-Fi networks into location sensors for robots, workers and equipment. It says contracts and MOUs grew more than tenfold, with $5B signed in 90 days, but has not split out binding contracts.\nZaiNar, a California startup that turns mobile and Wi-Fi networks into location sensors, has raised $190M at a $3.5B valuation. Steve Jurvetson, who sits on the boards of ZaiNar and SpaceX, co-led the Series A2 round with IfMagic Ventures, the company said on Thursday.\nThe valuation has more than tripled since February, Axios reported. ZaiNar came out of nine years in stealth that month, saying it had raised more than $100M at a valuation above $1B.\nZaiNar says its signed contracts and memorandums of understanding have grown more than tenfold since the round’s terms were agreed, including over $5B in the past 90 days. It has not said how much of that is in binding contracts. In February, it put the total at more than $450M.\nIts software keeps clocks across 5G and Wi-Fi networks in sync to within a billionth of a second. It then works out where devices are from how long signals take to travel, to within 10cm, ZaiNar claims. It says this needs no new network hardware, apps or extra battery use.\n“The robotics conversation has focused on perception: helping one robot see,” said Daniel Jacker, ZaiNar’s chief executive. “The next challenge is coordination.”\nZaiNar says it works with 20 of the world’s largest carriers, which could sell location services on networks they already own. Its software has been built into Nokia’s AI-RAN platform, which runs on Nvidia chips. Nokia and Nvidia are already running robots on T-Mobile’s network at a Los Angeles stadium.\nFor now, ZaiNar sells a positioning system to construction, healthcare and industrial sites, showing operators where people and equipment are. It plans to spend the new money on carrier rollouts and engineering.\nInvestors keep pouring money into physical AI. Paris robotics startup Genesis AI raised $500M at the same $3.5B valuation in November. Jurvetson’s Future Ventures also led a $250M round in October for Xona, which is building a rival to GPS.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "ZaiNar 以35亿美元估值融资1.9亿，把5G/WiFi变成厘米级定位传感器",
+  "background": "过去两年，资本正密集投向“物理AI”：机器人、自动驾驶、无人机等需要与真实世界交互的系统。但行业讨论多集中在“单机感知”，即让一台机器人看清周围；一旦多台机器、人员和设备需要在大范围厂区、园区、城市中协同，高精度定位就成了短板：GPS室外精度只有米级、室内直接失效，UWB等方案又要另建硬件。ZaiNar 隐身研发九年，2025年2月才出山，当时称累计融资超1亿美元、估值超10亿美元；七个月后估值翻了三倍多。同期，Genesis AI 以同样35亿美元估值融资5亿，Xona 融资2.5亿做GPS替代，物理AI基础设施赛道明显升温。",
+  "key_points": [
+   "技术路线是“时间即位置”：把5G和Wi-Fi基站的时钟同步到十亿分之一秒，再用信号飞行时间反推设备坐标，声称精度达10厘米，且不需要新硬件、装App或额外耗电。",
+   "商业模式是不卖硬件、卖定位服务：已与全球20家大型运营商合作，由运营商在既有网络上转售定位能力，软件还被集成进诺基亚的AI-RAN平台（跑在英伟达芯片上）。",
+   "目前收入来自建筑、医疗、工业现场的“人与设备在哪里”，帮助调度人员和车辆；机器人自主导航仍是下一步，而非当下的主要场景。",
+   "订单数字需打折扣看：公司称90天内签约合同与备忘录超50亿美元、总量增长逾十倍，但未披露其中具有法律约束力的比例，2月时的口径仅为4.5亿美元。",
+   "资本层面热度极高：7个月内估值从10亿冲到35亿美元，Steve Jurvetson 亲自共同领投，他同时是SpaceX和ZaiNar的董事，属于典型的“基础设施押注”。"
+  ],
+  "impact": "对AI行业，竞争焦点正从“感知”转向“协调”，定位层有望成为具身智能的公共底座，运营商、芯片厂与设备商组成的联盟模式可能被复制。对开发者，厘米级定位若能以API形式开放，将显著降低多机器人调度和数字孪生的门槛，但能力受制于运营商覆盖，且缺少公开基准测试。对普通用户，工厂、医院、工地的调度效率会提升，同时“人被持续精确定位”带来的隐私与劳资监控争议也会同步放大。",
+  "tools": "想跟进可关注诺基亚 AI-RAN 与英伟达的机器人网络试验、ROS 2 的定位与多机调度栈；做底层实验可用开源 5G 方案 srsRAN、OpenAirInterface 研究信号飞行时间测距；横向对比可参考 GPS 替代方案 Xona 与同估值的 Genesis AI。"
+ },
+ "lang": "zh"
+}

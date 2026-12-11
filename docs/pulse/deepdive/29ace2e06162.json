@@ -1,0 +1,24 @@
+{
+ "id": "29ace2e06162",
+ "url": "https://thenextweb.com/news/nvidia-chip-diversion-huang-house-intelligence-retain-ownership",
+ "title": "Nvidia will own the systems it supplies to stop chip diversion, Huang says",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-11T01:30:45.561795+00:00",
+ "content": "Jensen Huang apologised to the House Intelligence Committee on Thursday for his affair with Alice Huang and for how he handled his devices. In the same written statement, he set out a change to how Nvidia delivers its AI systems, aimed at stopping them from reaching China.\nCNBC obtained a copy of the testimony before the classified session began, and Bloomberg later published the full text. It is Huang’s third appearance before lawmakers in ten days. The committee has said it will release no transcript of the classified House briefing.\n“My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security. So did my handling of my devices,” Huang wrote.\nHe said he had seen no evidence that the devices were compromised, but that this was not the standard. He also confirmed that he held security clearances in the past. His team is now reviewing how he obtained and kept them, he said. Huang held a top-secret clearance until November, Democrat Gregory Meeks said on 4 December, CNBC reported.\nNvidia will own the systems\nHuang wrote that recent reporting appears to confirm that Nvidia chips have reached China. Last week he told the Senate Banking Committee that he did not believe Megaspeed had diverted chips. He also said he did not think Alice Huang was a Chinese intelligence asset.\nHis answer is a new model for regional cloud providers. Nvidia will supply complete, integrated systems and own them for their whole useful life, so it can see where each one is and who uses it. Providers must name their end users to Nvidia and hold any Commerce Department licence they need before giving access.\nNvidia will also carry out periodic physical inspections. Software it calls Fleet Intelligence will check each GPU’s identity and location. Nvidia’s intelligence team will share what it finds with the US government.\n“A cloud provider cannot resell systems it does not own,” Huang wrote.\nHe said the model would have addressed the concerns about Megaspeed, the Singapore company at the centre of the scandal. On Tuesday, US prosecutors charged a Chinese executive with diverting Nvidia servers for it.\nVera Rubin, Nvidia’s newest chip generation, will go to regional cloud providers only under the new framework. That starts now, in coordination with the US government, Huang said.\nIt is a break with how Nvidia sells its hardware today. It sells chips to computer makers, which build servers and sell them outright to cloud providers. In July, chief financial officer Colette Kress announced a financing programme for smaller cloud providers, CNBC reported. Nvidia helps them buy its systems in exchange for a share of revenue.\nNew security roles\nHuang said he has made Nvidia’s chief security officer an executive. He has told him to apply security best practice across the company. That covers cybersecurity, physical security, and corporate intelligence work led by former intelligence officials. These steps add to a board committee on national security, a chief compliance officer and a global intelligence team announced earlier.\nThe statement came a day after Nvidia disclosed SEC, Justice Department and Commerce investigations in its delayed quarterly report. Nvidia shares fell more than 5% on Thursday afternoon to $124.50, their lowest level of the year, CNBC reported. That wiped out the gains the stock made after the board reinstated Huang in November.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "英伟达拟保留AI系统所有权以追踪芯片流向",
+  "background": "美国担忧英伟达高端AI芯片经区域云商转售流入中国，Megaspeed案与相关刑事指控加剧审查。黄仁勋在众议院情报委员会作证，除就个人安全事件道歉外，提出从卖硬件转向保留系统所有权、可追踪可检查的交付模式，以回应出口管制和国会压力。",
+  "key_points": [
+   "英伟达将提供并终身持有完整AI系统，区域云商不能转售不拥有的系统。",
+   "云商须向英伟达申报最终用户，并取得商务部所需许可证，才能提供访问。",
+   "Fleet Intelligence核验每块GPU身份和位置，英伟达定期实地检查并与美政府共享情报。",
+   "新框架先适用于Vera Rubin，标志从卖芯片给OEM再售云商的传统模式转向。",
+   "黄仁勋同时承认个人错误、设备处理不当，并强化CSO为高管、设国家安全委员会等合规体系。"
+  ],
+  "impact": "对AI行业，出口管制从许可证延伸到资产所有权和持续监控，云商采购与转售自由度下降；开发者使用区域云GPU可能面临更严格身份与用途审查；普通用户短期感受是云算力供给和价格受地缘政治影响，Nvidia股价与合规成本上升。",
+  "tools": "可关注NVIDIA Fleet Intelligence、DCGM GPU遥测、NetBox资产追踪、OpenSCAP合规扫描；开源侧可跟踪GPU供应链追踪和云资源审计项目。"
+ },
+ "lang": "zh"
+}
