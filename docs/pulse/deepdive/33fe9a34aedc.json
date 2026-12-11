@@ -1,0 +1,24 @@
+{
+ "id": "33fe9a34aedc",
+ "url": "https://www.aibase.com/news/32856",
+ "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-11T11:14:25.758Z",
+ "fetched_at": "2026-12-11T18:04:42.451317+00:00",
+ "content": "On December 11, Google DeepMind announced the launch of AlphaFold Kinome, a new-generation molecular biology AI model developed based on AlphaFold 3. The model can predict how kinases inside cells regulate protein activity, helping researchers investigate cellular mechanisms and the causes of diseases such as cancer. Google also released more than 150 million predictions across six species for free.\nDecoding “Molecular Switch” Signal Transduction\nIf earlier AlphaFold solved the problem of protein shape, AlphaFold Kinome further reveals signal transmission and mutual regulation between proteins. Kinases regulate protein activity by adding phosphate groups, acting as “molecular switches” for cellular activity. However, for more than 95% of observed serine and threonine phosphorylation sites, it is still unclear which kinase regulates them.\nIn tests across 372 candidate human kinases, the model usually ranked the correct kinase within the top 12, outperforming traditional peptide screening, which ranked it within the top 33, narrowing the validation scope by nearly two-thirds. Even when trained only on human and mouse data, it can predict regulatory relationships in other species and has been validated in live yeast experiments.\nConnecting to an Agent Platform Toward a “Virtual Cell”\nGoogle has integrated AlphaFold Kinome into the agent development platform Antigravity, making it easier to combine structure predictions, genomic data, and disease data to propose testable hypotheses. Google believes that connecting these data will help advance the construction of “virtual cells” that simulate living systems. However, model predictions still require experimental validation, and the real cellular environment is also affected by factors such as tissue and spatiotemporal context.",
+ "report": {
+  "summary": "DeepMind发布AlphaFold Kinome，可预测激酶调控关系",
+  "background": "AlphaFold先解决了蛋白质“长什么样”的结构预测问题，并因此获得2024年诺贝尔化学奖；AlphaFold 3进一步把预测范围扩展到蛋白复合物和小分子修饰。但结构并不等于功能：细胞内的信号传导主要靠激酶给蛋白加磷酸基团，也就是所谓的“分子开关”，而超过95%的丝氨酸、苏氨酸磷酸化位点究竟由哪个激酶调控仍不清楚。这既是基础生物学难题，也是癌症等疾病靶点发现和新药研发中的关键瓶颈。DeepMind因此从“预测结构”转向“预测调控网络”，推出AlphaFold Kinome，并免费开放大规模预测结果，朝着可模拟生命系统的“虚拟细胞”愿景推进。",
+  "key_points": [
+   "模型基于AlphaFold 3，能预测激酶如何通过磷酸化调控蛋白活性，相当于解码细胞内的“分子开关”信号传导。",
+   "在372个人类候选激酶的测试中，正确激酶通常被排进前12名，而传统肽筛选排在前33名，使实验验证范围缩小近三分之二。",
+   "模型仅用人类和小鼠数据训练，也能预测其他物种的调控关系，并已在活酵母实验中获得验证，显示跨物种泛化能力。",
+   "谷歌免费开放六个物种、超过1.5亿条预测结果，研究者无需自建模型即可查询候选激酶，显著降低科研门槛。",
+   "模型被集成进智能体开发平台Antigravity，可与结构、基因组和疾病数据结合，自动提出可检验假设，服务“虚拟细胞”构想。"
+  ],
+  "impact": "对AI行业而言，生物基础模型正从“预测结构”走向“预测功能与相互作用网络”，并与智能体结合，形成“AI提出假设、实验验证”的科研新范式。对开发者来说，开放的海量预测可作为数据底座，催生靶点发现、通路分析和实验设计工具，但模型输出仍需湿实验验证，并需注意许可与数据质量。对普通用户而言，短期不直接改变诊疗，长期有望加速癌症等疾病的机制解析与新药研发；同时也要理性看待，预测并非结论，真实细胞还受组织与时空环境影响。",
+  "tools": "想跟进可关注AlphaFold 3及其开源实现、AlphaFold DB、DeepMind的Antigravity平台；激酶与磷酸化数据可用PhosphoSitePlus、KLIFS、UniProt、PDB；验证环节可结合质谱磷酸化蛋白质组与CRISPR筛选。注意各模型与数据的商用许可限制。"
+ },
+ "lang": "zh"
+}

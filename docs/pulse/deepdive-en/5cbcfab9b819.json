@@ -1,0 +1,24 @@
+{
+ "id": "5cbcfab9b819",
+ "url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic",
+ "title": "商汤开源流式音视频模型 SenseNova-Realita",
+ "source": "商汤 SenseTime",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-11T15:40:58.000Z",
+ "fetched_at": "2026-12-11T18:07:16.430985+00:00",
+ "content": "SenseTime· @SenseTime_AI · X·\n商汤开源流式音视频模型 SenseNova-Realita\n商汤宣布开源流式音视频模型 SenseNova-Realita，可在视频仍在生成时通过文本提示进行导演式干预，约每 0.7 秒改变角色动作、姿态或表情。单次初始化可连续生成 24 小时以上，官方称测试中无画面漂移；基于 LightX2V，在 8×RTX 5090 上实现 768p 25.34 fps，4×RTX 5090 上实现 544p 27.77 fps。\n商汤开源流式音视频模型，读者可以看到交互式生成、长时程稳定性和实测帧率等关键参数。\n🎬 𝟯𝟭 𝗺𝗼𝘃𝗲𝘀 𝗶𝗻 𝟮𝟮.𝟮 𝘀𝗲𝗰𝗼𝗻𝗱𝘀. 𝗢𝗻𝗲 𝗰𝗼𝗻𝘁𝗶𝗻𝘂𝗼𝘂𝘀 𝗰𝗹𝗶𝗽.\n我们正在开源 SenseNova-Realita，这是一个流式音视频模型，让你可以在视频仍在生成时指导接下来发生什么。\n🎮 𝗜𝗻𝘁𝗲𝗿𝗮𝗰𝘁𝗶𝘃𝗲 𝗖𝗼𝗻𝘁𝗿𝗼𝗹. 每隔约 0.7 秒用新的文本提示改变角色的手势、姿态或表情。\n⏱️ 𝗟𝗼𝗻𝗴-𝗛𝗼𝗿𝗶𝘇𝗼𝗻 𝗚𝗲𝗻𝗲𝗿𝗮𝘁𝗶𝗼𝗻. 在我们的测试中，一次初始化即可连续生成 24+ 小时，无视觉漂移。\n⚡ 𝗥𝗲𝗮𝗹-𝗧𝗶𝗺𝗲 𝗦𝘁𝗿𝗲𝗮𝗺𝗶𝗻𝗴. 由 LightX2V 提供支持，我们在 8× RTX 5090 上以 768p 达到 𝟮𝟱.𝟯𝟰 𝗳𝗽𝘀，在 4× RTX 5090 上以 544p 达到 𝟮𝟳.𝟳𝟳 𝗳𝗽𝘀。\n📦权重和代码：github.com/OpenSenseNova/Sens…\n🔌API：nia.sensetime.com\n#SenseNova #Realita\n来源：SenseTime · x.com",
+ "report": {
+  "summary": "SenseTime open-sources SenseNova-Realita, a streaming audio-video model that lets users steer character actions with text prompts during generation and run for 24+ hours without visual drift.",
+  "background": "Generative video has advanced rapidly from short text-to-video clips toward controllable, real-time systems. Most current models generate a fixed clip and only allow edits after completion, which limits use in live avatars, games, and interactive media. Streaming generation is harder because models must maintain temporal consistency, respond to new instructions quickly, and avoid visual degradation over long sessions. SenseTime's release targets these gaps by combining interactive text control with long-horizon stability and real-time throughput. The model builds on LightX2V, an open-source video inference framework, and is offered with open weights, code, and an API. The reported performance on RTX 5090 clusters shows that streaming video generation is moving from research demos toward practical developer infrastructure, though still with significant GPU requirements.",
+  "key_points": [
+   "Director-style control during generation: users can send new text prompts roughly every 0.7 seconds to change a character's gestures, pose, or facial expression while the video is still being produced. This turns generation into an interactive directing process rather than a one-shot prompt followed by post-editing.",
+   "Long-horizon stability: SenseTime says a single initialization can generate more than 24 hours of continuous video with no visual drift in its tests. That addresses a common failure mode in long generations, where color, identity, and scene structure slowly degrade over time.",
+   "Real-time streaming performance: on 8× RTX 5090 GPUs, the model reaches 768p at 25.34 fps; on 4× RTX 5090, it reaches 544p at 27.77 fps. These are strong throughput numbers for streaming video, but they rely on data-center-class multi-GPU setups rather than consumer hardware.",
+   "Open weights, code, and API: SenseTime is releasing the model through GitHub and offering an API at nia.sensetime.com. Open sourcing lowers the barrier for researchers and developers to inspect, fine-tune, and integrate the model into interactive applications.",
+   "Built on LightX2V: the model uses the LightX2V inference framework, which supports efficient video generation. This link matters because it gives developers a known open-source stack to study and potentially optimize for different hardware and latency targets."
+  ],
+  "impact": "SenseNova-Realita signals a shift from clip-based video generation toward interactive, always-on streaming media. For the AI industry, it raises expectations for low-latency control, long-session stability, and open model releases. Developers can prototype live avatars, virtual streamers, game NPCs, and adaptive video agents that respond to text in near real time. Regular users may eventually see more responsive AI characters and personalized live content. However, the multi-GPU requirements mean local use will be limited, and open sourcing brings safety and misuse concerns around impersonation and real-time synthetic media. The model is likely to accelerate competition in streaming video infrastructure rather than immediately replace existing production pipelines.",
+  "tools": "Follow the official GitHub repository OpenSenseNova/SenseNova-Realita for weights and code, and study LightX2V as the underlying streaming inference framework. SenseTime's API at nia.sensetime.com is the quickest way to test hosted behavior without multi-GPU hardware. Developers should also watch for community integrations with ComfyUI and similar video pipelines, plus benchmarks on lower-end GPUs, as these will determine how quickly interactive streaming video becomes practical outside data centers."
+ },
+ "lang": "en"
+}

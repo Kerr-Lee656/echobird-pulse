@@ -1,0 +1,24 @@
+{
+ "id": "3e0350a12890",
+ "url": "https://www.aibase.com/news/32844",
+ "title": "大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-11T10:16:25.758Z",
+ "fetched_at": "2026-12-11T18:05:00.542954+00:00",
+ "content": "According to LatePost AI, Moonshot AI is about to launch Kimi's first Flash lightweight model. This move marks Kimi's official entry into the large-model \"lightweighting\" race, aimed at addressing increasingly high inference costs.\nIt is understood that the new model has significantly reduced activated parameters. While maintaining efficient performance, it has been deeply optimized for domestic chips such as T-Head and older H-series chips. This means Kimi will move away from relying solely on Nvidia's high-end chips and significantly lower the cost of a single inference run.\nThis move is not only intended to improve competitiveness in price-sensitive markets, but also to free up valuable B-series high-end compute resources and concentrate them on R&D for next-generation flagship models. Industry analysts believe that with Kimi entering the fray, \"making large models smaller\" has become an industry consensus, and the domestic compute ecosystem is expected to see more real-world applications deployed.",
+ "report": {
+  "summary": "Kimi将推轻量Flash模型，适配国产芯片降低推理成本",
+  "background": "过去两年大模型竞争集中在参数规模和榜单分数上，但随着用户量增长，推理成本已成为商业化面临的最大瓶颈。DeepSeek、阿里Qwen、字节豆包等已相继推出小参数或稀疏激活（MoE）模型，用更少的激活参数换取接近旗舰模型的效果。与此同时，平头哥、昇腾等国产芯片的软件栈（编译器、算子库、推理引擎）逐步成熟，为非英伟达路线提供了落地可能。Kimi此前以长文本能力和旗舰模型著称，但高昂算力投入叠加行业价格战，使其必须重新平衡成本与性能，轻量化因此成为必然选择。",
+  "key_points": [
+   "Kimi 首款 Flash 轻量模型即将发布，显著降低激活参数：推理时只调用部分网络，单次调用算力大幅下降，效果尽量保持接近旗舰。",
+   "深度适配平头哥、较老 H 系列等国产芯片，不再只依赖英伟达高端卡，单次推理成本因此明显下探。",
+   "战略上是一次算力“腾挪”：把稀缺的 B 系列高端卡释放出来，集中投入下一代旗舰模型的研发。",
+   "行业信号明确，模型“做小”已成为共识，价格敏感市场的竞争将从拼参数转向拼单位 token 成本。",
+   "国产算力生态首次获得头部玩家的真实负载验证，意味着从“能用”走向“好用”的关键一步。"
+  ],
+  "impact": "对 AI 行业而言，竞争焦点从参数规模转向单位推理成本，国产芯片获得实际负载检验，软硬件协同会加速迭代；对开发者来说，低价 API 显著降低试错与产品化门槛，但需关注不同芯片后端的精度差异、算子兼容性和迁移成本；对普通用户，AI 应用价格有望继续下探，免费额度更大、响应更快，低配设备和端侧部署的可能性也在增加。",
+  "tools": "服务化部署可关注 vLLM、SGLang、LMDeploy；本地与量化推理可用 llama.cpp、Ollama；国产卡适配需跟进昇腾 CANN + MindIE 与平头哥 Hanguang 工具链。同时留意 Kimi 开放平台的模型定价与 API 文档更新。"
+ },
+ "lang": "zh"
+}

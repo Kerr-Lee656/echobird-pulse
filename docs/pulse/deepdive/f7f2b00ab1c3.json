@@ -1,0 +1,24 @@
+{
+ "id": "f7f2b00ab1c3",
+ "url": "https://www.aibase.com/news/32857",
+ "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-11T11:14:25.758Z",
+ "fetched_at": "2026-12-11T18:04:32.054035+00:00",
+ "content": "Alibaba Cloud released Qwen-SVG on December 10. It uses pure code representations to unify the generation of vision, language, and audio, directly tackling the challenge of semantic alignment. The team points out that vision and audio often need to be mapped into latent spaces to extract semantics, and such implicit representations are difficult to interpret. Therefore, an explicit and interpretable unified representation is needed. The homepage, technical blog, GitHub, and technical report are open.\nFour types of code can be written into the same SVG file: CodeImage uses <path> and <linearGradient> to draw shapes and apply color, and organizes components with <g>; CodeVideo uses <animateTransform> or CSS @keyframes to control translation, rotation, and scaling; CodeLanguage uses <text> to lay out multilingual text and <path> to outline artistic glyphs, balancing typesetting and calligraphy; CodeAudio uses <cosine> to store quantized cosine coefficients and <band> to describe noise energy envelopes, then reconstructs speech, sound effects, and music through JavaScript decoding. In the Doraemon and teacup cases, the four handle appearance, motion, subtitles, and voice respectively, presenting a complete scene through rendering and audio decoding. There are also cases such as butterfly animation.\nOn the audio side, CodeAudio divides the waveform into overlapping short windows and uses C-DCT encoding based on the modified discrete cosine transform (MDCT) to encode cosine coefficients. The Mandarin sample uses a 16 kHz sampling rate, a 64 ms window length, and a 32 ms hop size. <cosine> records frequency indices and quantized coefficients; the decoder synthesizes the waveform and performs overlap-add. The sample reconstructs 73,168 sample points with 107 lines of code. The weighted combination of control points in CodeImage forms a correspondence with shape and oscillation.\nThe team says that Qwen-SVG transforms the multimodal world from implicit continuous signals into readable, editable, executable structured code. Models no longer generate only pixels and waveforms; instead, they build understandable, runnable descriptions of the world, driving generation from black-box sampling toward semantic unification and controllable creation, and connecting reasoning with tool use. The company acknowledges that, limited by SVG's expressive boundaries, it is not yet enough to capture the complexity of the real world. It is only an initial exploration and continues the path of using structured intermediate representations in exchange for controllable generation.",
+ "report": {
+  "summary": "阿里云发布Qwen-SVG，用纯SVG代码统一生成视觉、语言与音频",
+  "background": "当前多模态生成模型（扩散模型、音频生成模型）普遍把图像、视频、语音压缩进隐空间做采样，表示是连续、隐式、不可读的黑盒，语义对齐困难，也难以局部编辑和溯源。业界一直有「用结构化中间表示换取可控生成」的思路，如用代码、矢量图、场景图作为生成目标。Qwen-SVG 延续这条路线，选择 SVG 这种原生可渲染、可编辑、可执行的格式作为统一载体，试图把视觉、文本、声音都表达成同一份可读代码，从而绕开隐式语义对齐问题。",
+  "key_points": [
+   "同一个SVG文件里可写四类代码：CodeImage用path和渐变画形状上色，CodeVideo用animateTransform或CSS关键帧控制位移旋转缩放，CodeLanguage用text排多语言文字，CodeAudio用cosine和band存音频，各管一块。",
+   "音频走的是MDCT改进离散余弦变换加C-DCT编码：波形切成重叠短窗，中文样本用16kHz采样、64ms窗长、32ms跳步，107行代码就重建出73168个采样点，解码端做重叠相加合成波形。",
+   "在多啦A梦和茶杯案例中，四类代码分别负责外观、运动、字幕和配音，渲染加音频解码后拼成完整场景，说明统一表示能承载一个可运行的多模态片段。",
+   "团队强调核心价值是可解释与可编辑：模型不再只吐像素和波形，而是产出人能读懂、能改、能直接运行的世界描述，把生成从黑盒采样推向语义统一和可控创作。",
+   "官方也承认局限：受SVG表达边界限制，还不足以刻画真实世界的复杂度，目前只是初步探索；主页、技术博客、GitHub和技术报告均已开放。"
+  ],
+  "impact": "对AI行业，这提供了一条与像素/波形生成并行的「结构化中间表示」路线，把多模态统一问题转化成代码生成问题，可能影响后续可控生成与工具调用的研究范式。对开发者，输出是SVG代码，天然可读、可 diff、可版本管理，能直接嵌入前端渲染链路，调试和二次编辑成本大幅降低，但复杂真实场景仍力不从心。对普通用户，生成结果从「重新抽卡」变成「改一行代码」，可精确修改某个形状、某句字幕或某段配音，创作可控性提升。",
+  "tools": "可跟进Qwen-SVG的GitHub仓库与技术报告复现示例；渲染侧用浏览器原生SVG或resvg、sharp处理矢量输出；音频侧用torchaudio、librosa对照实现MDCT/C-DCT编解码；动画可参考SMIL与CSS @keyframes规范。"
+ },
+ "lang": "zh"
+}
