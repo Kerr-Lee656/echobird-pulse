@@ -1,0 +1,24 @@
+{
+ "id": "e42f970a7aea",
+ "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+ "title": "OpenAI eyes early 2027 IPO after Anthropic's successful debut",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-12T09:28:47.249789+00:00",
+ "content": "On the heels of Anthropic's public debut last month, ChatGPT-maker OpenAI is now telling people in the IPO industry that it is optimistic it can go public in the first half of 2027, according to a person who recently discussed the timing plans with company leadership.\nThe company's executives, including Chief Financial Officer Sarah Friar and President Greg Brockman, have said publicly that some point in 2027 is likely for OpenAI to go public. Privately, OpenAI is telling the IPO industry that it aims to be ready as soon as possible, toward the beginning of the year, according to people familiar with the matter.\nAnthropic is now up almost 50% above its $83 IPO price in November. SpaceX is up less than 5% from its June IPO price. Both could be showing OpenAI that the current market environment can digest a trillion-dollar company going public, with enough institutional demand to pull off another potentially record-setting listing.\nIt has yet to be determined how much OpenAI will raise and at what valuation it will go public, but the company would need to exceed the $1.25 trillion valuation at which it recently raised capital to keep investors happy. An IPO would allow OpenAI to tap a larger pool of capital for fundraising than the more limited private markets, and the company has significant capital needs to acquire sufficient compute to scale its business.\nOpenAI declined to comment.\nFour years ago, OpenAI's release of ChatGPT kicked off the current AI boom, spurring investment demand across the entire private capital ecosystem. Despite getting a later start, rival Anthropic beat OpenAI to the public markets, debuting with a $1.5 trillion valuation.\nDespite differences in the business model, OpenAI will be using Anthropic's market cap as a key metric in making its pitch to the public, what is often referred to as a \"comparable.\"\nHowever, Anthropic has a more enterprise-focused business model, while OpenAI is comparatively more consumer-focused. This difference can make OpenAI's revenue growth less predictable, with news reports suggesting that it is not meeting its own expectations. Its recent fundraising round also reportedly didn't go as well as planned.\nAnother potential complication is that public markets have been paying much lower premiums for AI businesses than private markets do.\nSimpson Thacher partner Heidi Mayon, who works on public offerings, could not comment on OpenAI specifically, but she says that in general, the stock market views AI businesses differently than venture capitalists.\n\"We are headed to a reckoning between the valuations that the private market has been offering and what the public markets are willing to value those private companies at. There's a disconnect.\"",
+ "report": {
+  "summary": "OpenAI传拟2027上半年IPO，对标Anthropic上市表现",
+  "background": "ChatGPT发布四年掀起AI投资热潮，私募市场估值一路狂飙。出人意料的是，起步更晚的Anthropic上月抢先登陆公开市场，以83美元发行价、1.5万亿美元估值上市，目前股价较发行价上涨近50%，而SpaceX自6月上市以来涨幅不足5%。这向OpenAI证明：当前市场有足够机构需求承接万亿美元级公司。OpenAI上一轮私募融资估值1.25万亿美元，IPO需高于该数字才能让投资人满意，而算力扩张的资金缺口正逼迫它转向公开市场。",
+  "key_points": [
+   "CFO Friar与总裁Brockman公开称2027年某时点上市，私下则向投行圈透露力争上半年尽早ready。",
+   "Anthropic上市后涨近50%、SpaceX仅涨5%，被视为公开市场能否消化万亿级AI公司的两次压力测试。",
+   "OpenAI IPO估值须超过1.25万亿美元近期融资估值，且需借助公开市场获取私募无法提供的巨额算力资金。",
+   "OpenAI将以Anthropic市值为核心“可比公司”讲故事，但前者偏消费、后者偏企业，营收可预测性更弱。",
+   "有IPO律师警告：私募估值与公开市场愿意支付的价格之间存在“脱节”，AI股在二级市场溢价明显更低。"
+  ],
+  "impact": "对AI行业，Anthropic与OpenAI接连上市意味着AI竞赛从“烧VC的钱”转向“烧股民的钱”，财报透明化将迫使收入质量接受季度审视，估值体系可能重定价。对开发者，算力投入加码短期利好模型能力与API供给，但补贴性低价可能收缩，商业化压力会传导到定价与限流。对普通用户，AI产品会更快商业化，订阅涨价、广告与广告化推荐出现的概率上升，同时上市带来的合规与披露要求也会影响数据使用政策。",
+  "tools": "无直接可用工具。想跟进可关注：SEC EDGAR上的S-1招股书与财务披露、Anthropic与OpenAI的API定价页变动、以及公开市场AI概念股财报电话会（作为估值“可比公司”信号）。"
+ },
+ "lang": "zh"
+}

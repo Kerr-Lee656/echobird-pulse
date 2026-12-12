@@ -1,0 +1,24 @@
+{
+ "id": "828f8b21ba13",
+ "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222",
+ "title": "TensorFlow Enters Maintenance Mode",
+ "source": "Hacker News",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-12T09:28:18.880050+00:00",
+ "content": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub.\nFor this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies:\n- Security and bug fixes: We are increasing efforts to quickly address security vulnerabilities and critical bugs, releasing minor and patch versions as required.\n- Dependency updates: We will release minor versions as required to support dependency updates, including new Python releases.\n- Community contributions: We will continue to review and accept critical bug fixes as relevant from the open source community.\nWhile TensorFlow continues to provide stability for production, we recommend exploring our latest updates for Keras 3, JAX, and TorchTPU for new work in Generative AI. Also, we encourage all users to move from TensorFlow Lite to LiteRT as it provides upgraded capabilities for emerging on-device ML workloads.",
+ "report": {
+  "summary": "谷歌宣布 TensorFlow 进入维护模式，新项目建议转向 JAX 与 Keras 3。",
+  "background": "2015 年开源的 TensorFlow 曾是深度学习的事实标准，但 PyTorch 凭借动态图和易用性在 2019 年后反超，成为研究与模型发布的主流。谷歌内部也逐步把 JAX 作为大模型训练主力，Keras 3 更在 2023 年转为同时支持 JAX、PyTorch、TensorFlow 的多后端方案。此次发布的 2.22 版仅做 Python 3.14 适配、CUDA 13 安装包与 cuDNN、oneDNN 升级，并明确后续只修关键 bug 和依赖；这标志着这个十年老框架正式从功能演进转入稳定维护。",
+  "key_points": [
+   "2.22 版本以适配为主：支持 Python 3.14，新增 NVIDIA CUDA 13 安装包，升级 cuDNN 9.10/9.12 与 Intel oneDNN v3.14.1，没有新功能。",
+   "官方划清了维护边界：只修安全漏洞和关键 bug、按需更新依赖、继续接收社区的关键修复，不再规划新特性。",
+   "谷歌为新项目指了路：生成式 AI 相关开发建议转向 Keras 3、JAX 和 TorchTPU（在 TPU 上运行 PyTorch）。",
+   "端侧也有迁移要求：TensorFlow Lite 用户被建议迁移到 LiteRT，后者针对新兴的端侧机器学习负载提供更强能力。",
+   "这不等于停更：TensorFlow 仍会发布小版本和补丁保障生产稳定，存量线上模型无需立刻重构。"
+  ],
+  "impact": "对行业而言，框架格局从“三足鼎立”收敛为 PyTorch 与 JAX 双雄，竞争焦点转向编译器与硬件后端。对开发者，新项目不必再学 TensorFlow，存量 TensorFlow 模型可暂不重构，但生态、教程和招聘需求会持续萎缩。对普通用户短期无感，长期受益于推理成本更低、端侧模型更新更及时。",
+  "tools": "想跟进可关注 Keras 3（多后端，可在 JAX/PyTorch/TensorFlow 间切换）、JAX + Flax、PyTorch 的 torch.compile 与 TorchTPU；端侧迁移看 LiteRT（原 TensorFlow Lite），模型转换可用 tf2onnx、ONNX Runtime 和 Hugging Face Optimum。"
+ },
+ "lang": "zh"
+}

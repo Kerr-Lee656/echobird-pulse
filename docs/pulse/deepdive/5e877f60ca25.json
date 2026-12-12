@@ -1,0 +1,24 @@
+{
+ "id": "5e877f60ca25",
+ "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+ "title": "Maryland declares a state of emergency over AI-powered cyberattacks",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-12T09:28:55.503296+00:00",
+ "content": "The governor of Maryland declared a state of emergency on Friday in the wake of AI-powered cyberattacks that targeted multiple state unemployment insurance systems.\nMaryland was among 17 states targeted this week in what Gov. Wes Moore described as \"coordinated, AI-driven cybersecurity incidents.\" Maryland's unemployment system was still shut down on Friday.\n\"These events are becoming a daily occurrence,\" Moore said at a news conference. \"Across the country, the rate of cyberattacks have doubled in the last six months.\"\nOnline unemployment portals are also shut down in New Jersey, Texas, and Kansas. Federal officials said on Friday that they're still working to assess the breadth of the damage.\n\"This underscores the need for states to fully utilize the cybersecurity resources and technical assistance provided by the department to protect taxpayer dollars,\" US Secretary of Labor Keith Sonderling said in a statement.\nThe Labor Department said it's conducting a criminal investigation into the matter. New Jersey's Department of Labor said on Thursday that it had notified 112 people that their \"personal information\" had been leaked.\nIt's unclear how many users' data may have been breached in the incident. About 1.5 million people nationwide claimed unemployment benefits in the week ending November 21, according to the Labor Department's latest figures.\nOfficials said they chose to take the systems offline to prevent hackers from continuing to access personal data. Moore said that by declaring a state of emergency, he could more easily marshal resources to secure Maryland's system.\nThe outages come on the heels of an NSA disclosure that certain internet cryptography methods were at risk due to increasingly capable AI models.\nMultiple US federal agencies have also reported cyberattacks in the past few weeks. The State Department said on Monday that some of its diplomat payment systems had been temporarily disrupted, while the Treasury Department took some of its infrastructure offline in late November after reporting unauthorized access.\nSeveral other high-profile tech failures in the US include an issue with air traffic control systems that grounded flights nationwide for over four hours and a massive Microsoft outage in mid-November that took down email, Teams, Copilot, and other Microsoft 365 tools.",
+ "report": {
+  "summary": "美马里兰州因AI驱动网络攻击宣布紧急状态",
+  "background": "美国多州失业保险系统本周遭协调性AI驱动网络攻击，马里兰州宣布紧急状态并下线系统，新泽西、得州、堪萨斯等在线门户也停摆。事件发生前，NSA刚警告AI模型能力提升使部分互联网加密方法面临风险；国务院、财政部及微软等近期也曝出网络或系统故障。联邦劳工部已启动刑事调查，损害范围仍在评估。",
+  "key_points": [
+   "马里兰州失业保险系统遭AI驱动攻击后仍关闭，州长宣布紧急状态以便快速调配安全资源。",
+   "本周共17州被针对，新泽西、得州、堪萨斯在线失业门户也下线；官方称攻击呈协调化、自动化特征。",
+   "新泽西已通知112人个人信息泄露，但全国约150万人申领失业金，总体泄露规模仍未查明。",
+   "美劳工部启动刑事调查，联邦官员敦促各州用好网络安全资源，防止纳税人资金与个人数据受损。",
+   "事件叠加NSA对AI破解加密的警告，以及国务院、财政部和微软近期故障，凸显关键系统风险上升。"
+  ],
+  "impact": "对AI行业，AI攻防将成关键赛道，模型能力与安全护栏需同步治理；对开发者，身份认证、零信任、日志审计和AI辅助检测从可选项变成默认项；对普通用户，失业金等公共服务可能临时中断，个人数据泄露风险上升，应警惕钓鱼并启用多因素认证。",
+  "tools": "可关注CISA网络安全资源、Wazuh、Zeek/Suricata、Sigma、Velociraptor等开源检测与响应工具，以及通行密钥/硬件密钥等抗钓鱼MFA方案。"
+ },
+ "lang": "zh"
+}
