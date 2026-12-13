@@ -1,0 +1,24 @@
+{
+ "id": "308a9dfc7527",
+ "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+ "title": "我们探访了正在重塑美国能源版图的巨型人工智能数据中心",
+ "source": "www.businessinsider.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-13T06:31:46.165Z",
+ "fetched_at": "2026-12-13T15:55:25.725310+00:00",
+ "content": "The giant AI data centers reshaping America's energy map\nBusiness Insider reporters visited Meta's Hyperion data center in Louisiana, likely to become one of the world's largest AI server farms.\nFor some local residents, the vast construction site is so disruptive that it is forcing them out. For others, it's a business opportunity not to be missed.\nAs data center campuses expand across America, their appetite for dependable electricity is reaching staggering levels, occasionally exceeding the energy consumption of entire states.\nOur documentary examines how this growing demand relies heavily on natural gas turbines that let out harmful emissions, while tech companies seek to conserve water by developing new cooling innovations for their critical AI chips.\nThe backlash against data centers was clear in the US midterm elections of 2026. How will big data center builders strike a balance between the demand for AI compute and the mounting wave of opposition?\nThis documentary is a follow-up to the video we produced in 2025, which took a deep dive into the exclusive reporting by Business Insider on data centers' water and power use.\nBusiness Insider reporters visited Meta's Hyperion data center in Louisiana, likely to become one of the world's largest AI server farms.\nFor some local residents, the vast construction site is so disruptive that it is forcing them out. For others, it's a business opportunity not to be missed.\nAs data center campuses expand across America, their appetite for dependable electricity is reaching staggering levels, occasionally exceeding the energy consumption of entire states.\nOur documentary examines how this growing demand relies heavily on natural gas turbines that let out harmful emissions, while tech companies seek to conserve water by developing new cooling innovations for their critical AI chips.\nThe backlash against data centers was clear in the US midterm elections of 2026. How will big data center builders strike a balance between the demand for AI compute and the mounting wave of opposition?\nThis documentary is a follow-up to the video we produced in 2025, which took a deep dive into the exclusive reporting by Business Insider on data centers' water and power use.",
+ "report": {
+  "summary": "探访Meta巨型AI数据中心：算力狂飙撞上能源与民意红线",
+  "background": "AI训练与推理需求爆发，让数据中心从普通机房升级为吉瓦级用电大户。Business Insider 2025年曾独家调查数据中心的用水与耗电，本次纪录片回访Meta在路易斯安那州的Hyperion园区——它有望成为全球最大AI服务器农场之一。在美国中期选举年，选址、电价、排放与噪音正把数据中心变成地方政治议题。",
+  "key_points": [
+   "规模惊人：单个AI数据中心园区的稳定用电需求，有时超过美国一个州的整体用电量，电力已成算力扩张的硬性瓶颈。",
+   "靠天然气救急：为快速拿到稳定电力，运营商大量部署天然气涡轮机组，排放高，与科技公司的碳中和承诺形成张力。",
+   "节水成新赛道：AI芯片散热耗水量巨大，企业正研发新型冷却方案以降低对当地水资源的压力。",
+   "社区态度撕裂：巨型工地让部分居民被迫迁离，也有人把它当作难得的生意机会，支持与反对同样强烈。",
+   "政治化加速：2026年美国中期选举中，反数据中心情绪清晰可见，选址许可正从商业问题变成公共议题。"
+  ],
+  "impact": "对AI行业，电力与地方许可能否获批，将直接决定算力扩张节奏，甚至影响模型迭代速度；对开发者，电费在推理成本中占比上升，能效优化从降低成本的技巧变成项目准入条件；对普通用户，电价、水质和噪音不再是抽象话题，AI服务的隐性环境成本第一次被摆到台面上。",
+  "tools": "想跟进可读IEA《Energy and AI》报告，用Electricity Maps查看实时电网碳强度，用开源工具Cloud Carbon Footprint或CodeCarbon核算训练与推理碳排；软件侧参考Green Software Foundation的SCI规范，硬件侧关注液冷/浸没式冷却方案与MLPerf能效基准。"
+ },
+ "lang": "zh"
+}

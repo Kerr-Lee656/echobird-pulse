@@ -1,0 +1,24 @@
+{
+ "id": "21eebb64651b",
+ "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-193006065.html",
+ "title": "Broadcom首席执行官陈福阳预计，2028年只有60%的AI数据中心将投入运营：AI需求为何会“打折” - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-13T04:55:34.972Z",
+ "fetched_at": "2026-12-13T15:55:34.486085+00:00",
+ "content": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'\nBenzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nQuick Read\n- Broadcom CEO Hock Tan expects only about 60% of the roughly 40 data center sites tracked for 2028 to come online, citing financing, permitting, power and supply-chain constraints.\n- The company builds that uncertainty into its forecasts by applying a haircut to projected demand. Despite the cautious 2028 outlook, Broadcom beat fourth-quarter estimates, raised its fiscal 2027 AI semiconductor revenue guidance to $125 billion and expects first-quarter revenue of about $38.7 billion.\n- Sponsored: Have $1M+ in AI and Tech Stocks? Match With a Financial Advisor for Free to Review Your Portfolio and Understand Your Exposure to the AI Infrastructure Boom.\nBroadcom Inc. raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online.\nA More Cautious View of 2028\nOn Wednesday's fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing, land, power and shell risks.\nHe said Broadcom tracks about 40 data center sites that customers plan to deploy that year, and expects \"maybe 60%\" of them to come online.\nDon't Miss:\n- Want rental income without the 2 a.m. calls about broken pipes? Here's how to invest in real estate without becoming a landlord\n- A single bad hire can set a startup back years. Here are the 5 hires founders most often misjudge — and why\nThe gap, Tan said, comes down to a mix of financing, permitting and supply across sites \"in various stages of development, construction and readiness.\"\nBroadcom accounts for that with \"a judgment, a haircut, call it, to bring down to a level that we feel is more realistic and achievable,\" he added.\nConstraints Beyond Chips\nWafers, memory and substrates are \"so tight and precious,\" Tan explained, that Broadcom does its own diligence on each site \"independent of the customer\" and requires customers to make prepayments.\nBroadcom plans its own prepayments to secure supply in 2027 and 2028, largely offset by customer deposits, CFO Amie Thuener O'Toole said.\nTrending: Trump wants America to dominate crypto. Here are 4 changes that could reshape the market — and what investors should watch\nPower is a constraint across the industry. Brookfield Asset Management CFO Hadley Peer Marshall called it \"really the bottleneck\" for the AI buildout.\nDelays are showing up elsewhere in AI infrastructure. Last month, Nebius Group said the remaining capacity in its New Jersey facility allocated to Microsoft Corp. has been pushed to the second quarter of 2027.",
+ "report": {
+  "summary": "博通预计2028年仅六成AI数据中心上线，并下调需求预期",
+  "background": "在AI基础设施投资热潮下，博通CEO陈福阳在第四季度财报电话会上表示，公司跟踪约40个计划于2028年部署的数据中心站点，但预计仅约60%能按期上线，原因包括融资、许可、电力和供应链。博通因此对2028年需求预测做“打折”，同时上调2027财年AI半导体收入指引至1250亿美元，并给出约387亿美元的一季度收入预期。",
+  "key_points": [
+   "博通跟踪约40个2028年AI数据中心站点，但预计仅约60%能按时投运，其余受融资、许可、建设和配套进度拖累。",
+   "陈福阳称晶圆、内存和基板供应“紧张且珍贵”，博通会独立尽调每个站点，并要求客户预付款以锁定供应。",
+   "博通将这种不确定性写入预测，对2028年需求做“haircut”式下调，而非简单按客户规划全额计入。",
+   "尽管2028年展望谨慎，博通第四季度业绩超预期，并将2027财年AI半导体收入指引上调至1250亿美元。",
+   "电力被行业视为AI扩建真正瓶颈，Brookfield高管称其“就是瓶颈”；Nebius对微软的新泽西容量也延至2027年二季度。"
+  ],
+  "impact": "对AI行业，这意味着算力扩张不再只看芯片订单，电力、许可和融资决定落地节奏，2028年预期可能普遍打折。对开发者，短期高端算力仍紧，需更重视利用率、推理成本和多云/自建组合。对普通用户，AI服务上线和降价速度可能受基础设施约束，但泡沫预期也会被更理性修正。",
+  "tools": "可关注博通财报电话会与IR材料、SemiAnalysis等产业跟踪；用EIA API、Global Power Plant Database和并网排队数据评估电力约束，用OpenStreetMap辅助选址分析。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "99ff6b28ca90",
+ "url": "https://runtimewire.com/article/up-to-303-million-anthropic-shares-can-hit-the-market-tuesday",
+ "title": "Up to 303M Anthropic shares can hit the market Tuesday",
+ "source": "Hacker News (2pts, 1c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-13T07:35:14Z",
+ "fetched_at": "2026-12-13T15:57:58.199918+00:00",
+ "content": "Up to 303 million Anthropic shares can hit the market Tuesday\nAnthropic's final prospectus schedules its first lockup release for Dec. 15th, with far larger tranches tied to its first earnings reports.\nBy Morgan Laning · Published\nAnthropic's first scheduled lockup release lands Tuesday. Up to 303 million shares, 174 million of Class A common stock and 129 million of Class N, become eligible for sale in the public market on Dec. 15th, according to the final prospectus Anthropic filed with the SEC on Nov. 19th.\nDec. 15th is the 27th day after the prospectus date, and it opens a staircase of releases that runs into the new year. The filing lists another 303 million shares on Jan. 5th, the 48th day, then up to 353 million shares each on Jan. 19th and Feb. 2nd.…",
+ "report": {
+  "summary": "Anthropic's first lockup release lets up to 303 million shares become eligible to trade Tuesday, beginning a staggered schedule tied to earnings.",
+  "background": "Lockup periods are contractual bans on insider selling after a company lists shares. They are meant to prevent early investors and employees from dumping stock immediately, but expiration dates often create supply overhangs and volatility. Anthropic’s final prospectus, filed Nov. 19, sets the first release for Dec. 15—the 27th day after the filing—and then schedules further tranches into early next year. The structure matters because AI companies have relied heavily on equity compensation and large private fundraising rounds; a public listing turns those paper gains into tradable stock. The schedule also gives the market a series of dates to watch, rather than a single unlock event.",
+  "key_points": [
+   "Dec. 15 is the first unlock: up to 303 million Anthropic shares become eligible for sale, split between 174 million Class A common stock and 129 million Class N, according to the final prospectus. Eligibility does not mean all will be sold.",
+   "The filing lays out a staircase: another 303 million shares on Jan. 5 (the 48th day), then up to 353 million shares each on Jan. 19 and Feb. 2. The article says far larger tranches are tied to Anthropic’s first earnings reports.",
+   "Lockup expirations expand the tradable float, but actual selling depends on insiders’ decisions, demand, and any trading plans. Investors typically watch Form 144 and Form 4 filings for signals of real sales rather than treating eligibility as guaranteed supply.",
+   "The release covers two share classes, Class A and Class N. That structure can affect voting rights and liquidity, so market participants will compare the classes and watch whether one class trades at a discount or absorbs more selling. The prospectus is the primary source for terms."
+  ],
+  "impact": "For the AI industry, the unlock is a public-market test of how investors value a leading AI lab and whether employee equity can convert into liquidity without destabilizing the stock. It may influence how other AI startups design lockups and compensation. For developers, near-term share supply and price volatility can affect hiring offers and retention, because equity is a major part of AI-lab pay. For regular users, the effect is indirect: a sharp repricing could shape funding, product investment, and pricing decisions across AI services. Expect volatility around unlock dates, but eligibility alone is not selling. The staggered calendar means several potential pressure points rather than one clean event.",
+  "tools": "Watch SEC EDGAR for the final prospectus and Form 144/Form 4 insider-sale filings; use OpenBB or Yahoo Finance for price and volume; track IPO lockup calendars and secondary-market data. Open-source options include OpenBB and sec-edgar-downloader for monitoring filings. Focus on actual sale disclosures and float changes, not just unlock headlines."
+ },
+ "lang": "en"
+}
