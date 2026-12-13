@@ -1,0 +1,24 @@
+{
+ "id": "ef7d0739a1be",
+ "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+ "title": "Huawei says it shipped more than 1 million Ascend AI products in 2026",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-13T01:59:38.552087+00:00",
+ "content": "Huawei shipped more than 1 million of its Ascend AI computing products in 2026, beating expectations, rotating chairman Eric Xu said. He spoke at the company’s annual conference for its core suppliers, Bloomberg reported on Saturday. Ann Cao also covered the speech for the SCMP, which said it was posted on Huawei’s intranet on Friday.\nXu said in his speech that Ascend sales will grow tenfold over the next five years. He also said the computing power of each new generation of chips would roughly double.\n“The main bottleneck restricting our development over the next few years is still insufficient supply,” Xu said, according to the SCMP.\nHe urged suppliers to get production capacity ready and to develop local alternatives.\nHuawei also expects its business to pass a record 1 trillion yuan ($150bn) this year, Xu said. That would beat its previous revenue record of 891bn yuan in 2020, the SCMP reported. Huawei made more than 880bn yuan in 2025.\nXu admitted China’s chipmaking technology will trail world leaders for a long time. He blamed limits on access to advanced processes, key equipment and raw materials. Huawei and its suppliers can still make gains through new designs, materials and chip structures, he said.\nHe also warned that HarmonyOS, Huawei’s operating system, may face short-term problems over the next two years. Memory prices are rising sharply and global consumer demand is weak, he said.\nSupply has been a problem for some time. In September, Xu said Huawei could not make enough AI computing gear to meet demand in China and was limiting sales abroad.\nAt the same event, Huawei laid out new Ascend SuperPoD systems designed to link huge numbers of its chips together.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "华为昇腾AI产品2026年出货破百万，产能仍是最大瓶颈",
+  "background": "自美国收紧先进制程、设备与材料出口以来，英伟达高端GPU在中国供给受限，昇腾系列成为国产算力替代的核心选择。2025年9月，轮值董事长徐直军曾公开承认华为AI算力产品供不应求，甚至限制海外销售。此次供应商大会上，华为首次披露昇腾年出货超100万台，并发布可互联大量芯片的Ascend SuperPoD超节点方案，直接对标英伟达NVL72机架级系统，标志国产算力从“单卡追赶”转向“系统级规模化”路线。",
+  "key_points": [
+   "2026年昇腾AI计算产品出货超100万台，高于华为内部预期，说明国产AI芯片已进入规模化量产阶段，不再只是样品和小批量交付。",
+   "徐直军预计未来五年昇腾销售额增长十倍，且每代新芯片算力大约翻倍，走的是“制程受限、靠架构与互联补性能”的路线。",
+   "华为预计今年营收将突破1万亿元人民币（约1500亿美元），超过2020年8910亿元的历史峰值，2025年营收已超8800亿元。",
+   "徐直军坦承中国芯片制造在先进工艺、关键设备和原材料上长期落后，但可通过新设计、新材料和芯片结构创新取得进展。",
+   "瓶颈从需求转向供给：华为要求供应商提前备产、扶持本土替代，同时警告鸿蒙系统未来两年可能因存储涨价和消费需求疲软承压。"
+  ],
+  "impact": "对AI行业而言，国产算力供给正在从“有没有”转为“够不够”，全球AI芯片格局出现第二套规模化生态；对开发者，昇腾的CANN软件栈与迁移成本仍是主要门槛，但超节点方案让大规模训练在国产硬件上更可行，适配与调优岗位需求上升；对普通用户，算力供给增加有望压低国内大模型推理价格，但存储涨价可能在明后年推高手机与终端售价。",
+  "tools": "想上手的读者可关注：昇腾社区与CANN算子开发套件、MindSpore框架及MindFormers大模型套件、vLLM-Ascend推理后端、ms-swift微调工具、Triton-Ascend编译器，以及ModelArts云端昇腾算力；硬件侧可研究Atlas系列与SuperPoD超节点架构文档。"
+ },
+ "lang": "zh"
+}

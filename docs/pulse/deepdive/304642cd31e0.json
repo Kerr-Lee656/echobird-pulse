@@ -1,0 +1,24 @@
+{
+ "id": "304642cd31e0",
+ "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
+ "title": "OpenAI missed its enterprise sales target by 42%, WSJ reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-13T01:59:22.928130+00:00",
+ "content": "OpenAI has fallen short of its fourth-quarter revenue goals for many parts of its business, the Wall Street Journal reported. Its enterprise product missed its sales target by 42%, according to the Journal. Bloomberg reported the findings on Friday.\nSales to key customers also fell sharply in November, the Journal said. At the same time, OpenAI struggled to grow advertising sales with major clients. TNW has not independently verified the report.\nThe report follows an earlier Journal story this month. That one said OpenAI ended November about 20% below its target for annualised revenue, which had stalled at about $50bn.\nMeanwhile, OpenAI released a new model, GPT-6.3 Astra, on Friday, Bloomberg reported. It is meant to make up for the slow start of the previous Astra model last month. Some early users called that model uneven and frustrating to work with.\nThe weak response complicates OpenAI’s push to keep up with rival Anthropic ahead of its planned stock market listing next year, according to Bloomberg.\nOpenAI is also working to complete a new funding round, after lowering its funding and valuation targets, Bloomberg reported.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "OpenAI企业产品四季度销售仅达目标58%，年化收入停滞于500亿美元",
+  "background": "OpenAI 此前凭借 ChatGPT 的消费级爆发式增长获得极高估值，但企业级（API、ChatGPT Enterprise、广告位）变现一直被视为下一增长曲线。据《华尔街日报》报道，其企业产品第四季度销售比目标低 42%，11 月大客户销售额明显下滑，广告业务拓展也不及预期；更早的报道称其 11 月末年化收入约 500 亿美元，比目标低约 20%。与此同时，OpenAI 正与 Anthropic 争夺企业市场，并计划明年上市、正在推进新一轮融资（已下调融资额与估值目标），收入失速直接动摇了这套叙事。",
+  "key_points": [
+   "企业产品季度销售比目标低 42%，11 月大客户销售额大幅下滑，广告变现同样未达预期，说明问题并非单一产品线。",
+   "11 月末年化收入约 500 亿美元、低于目标约 20%，意味着收入曲线已从高速增长转入平台期，而非短期波动。",
+   "OpenAI 同日发布 GPT-6.3 Astra，明显是为了挽回上一版 Astra 口碑不佳（用户称其表现忽好忽坏、难用）带来的信任流失。",
+   "报道将此与明年 IPO 计划挂钩：要在上市前追平 Anthropic，收入失速与融资目标下调形成双重压力。",
+   "需要留意信源单一：《华尔街日报》报道经彭博转述，TNW 未独立核实，具体口径（目标如何设定）尚不透明。"
+  ],
+  "impact": "对 AI 行业：头部公司收入不及预期，会压制“算力投入必然换来收入”的估值逻辑，资本将更看重毛利与续费率，而非单纯的模型跑分。对开发者：OpenAI 可能加大降价、额度和企业功能补贴来抢单，短期是红利；但频繁发版救场也意味着模型行为不稳定，锁定单一供应商的风险上升。对普通用户：C 端订阅短期难涨价，甚至可能促销，但免费额度与模型质量波动会更明显，广告进入回答界面的可能性也在增加。",
+  "tools": "想跟进可关注：企业选型做多模型横评（LMArena、Artificial Analysis），以 Claude、Gemini 及开源 Qwen、DeepSeek、Llama 作为备选以降风险；成本与用量监控用 Helicone、Langfuse；若担心单一供应商，可用 LiteLLM、OpenRouter 做统一路由与一键切换。"
+ },
+ "lang": "zh"
+}

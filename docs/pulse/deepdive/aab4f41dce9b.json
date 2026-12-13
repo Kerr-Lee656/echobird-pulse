@@ -1,0 +1,24 @@
+{
+ "id": "aab4f41dce9b",
+ "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+ "title": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-13T01:59:44.676892+00:00",
+ "content": "A coalition of cryptography experts and academics is slamming Anthropic's decision to limit types of cryptography research on its AI platforms.\nIn an open letter, the group said the restrictions have hamstrung their ability to test the encryption systems that underpin private communication on the internet.\nNow, they said, AI labs — and only AI labs — are capable of doing the kind of cryptography work that was once handled by a sprawling industry of researchers.\n\"Right at that moment when we need new cryptography most urgently, they've stripped cryptographers of the tools to design those new systems,\" Henry Corrigan-Gibbs, an associate professor at the University of California, Berkeley, told Business Insider.\n\"Many of us are in a sort of panic,\" he added.\nOn Wednesday, Anthropic updated Claude's user policy to prevent the model from answering inquiries about mathematical topics related to cryptography.\nOpenAI, the maker of ChatGPT, also added similar restrictions, researchers said.\nIn an X post announcing the changes, Anthropic cofounder Sam McCandlish said the frontier AI lab intends to \"make Claude as hard as possible to misuse\" while \"putting increasingly powerful AI in the hands of defenders.\"\nBut the restrictions apply to all users of Claude — even those in the company's cyberverification program, which includes many in the cybersecurity space.\n\"It requires hundreds of people over many years to design these crypto systems and gain confidence in their security,\" Corrigan-Gibbs said. \"One company, even a large company, is not going to be able to do this on its own.\"\nAnthropic and OpenAI did not immediately respond to requests for comment sent on Saturday.\nAmong the letter's most prominent signees are the lead cryptographer for the Bank of New York, the head of security engineering solutions for Microsoft Specialized Clouds, and a handful of researchers behind the internet's current cryptography systems.\nThe group, which numbered about 200 on Saturday, wants OpenAI and Anthropic to restore access to cryptography for qualified researchers, not the general public.\nThe worst-case scenario, Corrigan-Gibbs said, is that bad actors use open-source AI models to exploit vulnerabilities that researchers are currently unable to detect and patch.\n\"I think we should all be worried,\" he said.",
+ "report": {
+  "summary": "200余名密码学专家联名抗议Anthropic限制安全研究",
+  "background": "2025年底，Anthropic更新Claude使用政策，禁止模型回答与密码学相关的数学问题，OpenAI据称也做了类似限制，理由是防止模型被滥用于攻击。但限制同样落在通过安全验证的网络安全从业者身上。密码学界认为，随着量子计算威胁逼近，正是最需要设计新加密体系的时刻，而前沿AI实验室成了唯一有能力做这类研究的机构。学界担心关键研究能力被少数公司垄断，约200名学者与业界人士因此联名要求恢复合格研究者的访问权限。",
+  "key_points": [
+   "Anthropic以“防止滥用”为由，禁止Claude回答密码学相关数学问题，OpenAI据称也采取了类似限制。",
+   "限制不区分用户身份：即便通过网络安全验证的从业者和研究者，也失去了研究通道。",
+   "联名信签署者包括纽约梅隆银行首席密码学家、微软云安全工程负责人，以及现行互联网加密体系的缔造者。",
+   "专家警告：密码系统设计需要数百人多年协作验证，单靠一家公司无法独立完成。",
+   "最坏情形是攻击者转而用开源AI模型找漏洞，而防守方却因工具被禁无法发现和修补。"
+  ],
+  "impact": "对AI行业而言，这是“安全对齐”与“开放研究”冲突的升级案例，可能引发监管与学术界的持续对抗；对开发者，尤其是安全从业者，闭源前沿模型在专业场景的可用性下降，倒逼其转向开源权重模型和自建工具链；对普通用户，短期无感，但长期若新加密标准研发放缓，互联网隐私基础设施的升级节奏可能被拖慢。",
+  "tools": "想跟进可关注开源权重模型（Llama、Qwen、DeepSeek）配合vLLM、Ollama本地部署；密码学侧可研究NIST后量子密码标准、OpenSSL与libsodium实现，以及密码学形式化验证工具（如CryptoVerif、ProVerif）。"
+ },
+ "lang": "zh"
+}

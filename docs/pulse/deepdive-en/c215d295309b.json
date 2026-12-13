@@ -1,0 +1,24 @@
+{
+ "id": "c215d295309b",
+ "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
+ "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+ "source": "Arena",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-12T22:48:08.000Z",
+ "fetched_at": "2026-12-13T02:01:18.515143+00:00",
+ "content": "Arena.ai· @arena · X·\nGPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个\nArena 发布 Agent Arena Index 数据，GPT-6.3 Astra (Max) 排名第 2（前代 6.2 为第 13），使 OpenAI 成为仅次于 Anthropic 的第 2 名实验室。\nArena 用自家 Agent Arena 数据测算订阅性价比，给出 GPT-6.3 Astra 排名与每任务成本的具体变化，可作选购参考。\nGPT-6.3 Astra 让 @OpenAI 在每月 200 美元订阅计划下，在性能与任务量的帕累托前沿上稳稳立足。为进一步推进，结合真实世界的 Agent Arena 数据和 @SemiAnalysis_ 对 API 等效用量的估算，我们估计 200 美元的 ChatGPT Pro 订阅每月可获得 2,650 个任务，而 GPT-6.2 Astra 为 982 个。\n- GPT-6.3 Astra 在 Agent Arena Index 上排名第 2，而 6.2 排名第 13\n- 每任务 API 成本中位数上涨 11%，从 3.60 美元升至 4.00 美元\n- @OpenAI 将包含用量提升至三倍，使每任务的有效订阅成本下降 63%\n来源：Arena.ai · x.com",
+ "report": {
+  "summary": "Arena 数据显示，GPT-6.3 Astra 在 Agent Arena Index 中升至第 2 名，200 美元 ChatGPT Pro 订阅每月可用任务量升至约 2,650 个，订阅性价比显著改善。",
+  "background": "过去一年，AI 评测重点从静态问答基准转向“能完成多少真实任务”的 Agent 评测。Arena 的 Agent Arena Index 依据真实任务完成情况打分，SemiAnalysis 则把订阅额度折算成 API 等效用量的货币价值。两者结合后，模型竞争不再只是“谁更聪明”，还要看用户在固定月费下能完成多少任务，即性能与任务量之间的帕累托前沿。OpenAI 前代 GPT-6.2 Astra 仅排第 13，落后于 Anthropic 的模型；这次 6.3 版本在能力和包含用量上同时加码，使 OpenAI 在该前沿上重新站稳，也给按月订阅的专业用户和 Agent 开发者提供了新的性价比参照。",
+  "key_points": [
+   "排名从第 13 跃升至第 2：GPT-6.3 Astra (Max) 在 Agent Arena Index 上升至第 2，仅次于 Anthropic，使 OpenAI 成为该榜单第 2 名实验室，说明其在多步骤真实任务上的完成率有较大提升。",
+   "任务量提升近三倍：Arena 估算 200 美元 ChatGPT Pro 订阅每月可执行约 2,650 个任务，而 6.2 时代只有 982 个，提升幅度约 2.7 倍，主要来自包含用量提高到三倍。",
+   "单任务 API 成本反而上涨：每任务 API 成本中位数上涨 11%，从 3.60 美元升至 4.00 美元，说明新模型单次推理更贵、消耗更多算力，涨价被订阅额度抵消。",
+   "有效订阅成本大降 63%：由于包含用量扩容，订阅用户摊到每个任务上的实际成本下降约 63%，这是其在“性能—任务量”帕累托前沿上立足的关键。",
+   "选购参考价值明确：Arena 强调数据来自真实 Agent 任务而非合成测试，并结合 SemiAnalysis 的 API 等效用估算，可作为团队选择 200 美元档订阅还是按量调用 API 的量化依据。"
+  ],
+  "impact": "对 AI 行业而言，这标志着竞争焦点从“模型跑分”转向“单位成本能完成多少任务”，订阅额度本身成为产品力的一部分，Anthropic 与 OpenAI 的价格与配额博弈会进一步加剧。对开发者，Agent 工作流的成本模型需要重算：单任务 API 价格上升意味着高频调用仍应考虑订阅或混合路由，而 2,650 个任务的额度让中等规模自动化（如批量文档处理、代码修复、数据抓取）更可行。对普通用户，200 美元档的“每任务价格”更划算，但门槛仍在，且榜单排名不等于具体场景表现，需按自身任务类型验证。同时需注意，任务计数与成本估算依赖 Arena 与 SemiAnalysis 的假设，存在被厂商“配额营销”放大的可能。",
+  "tools": "若想跟进，可关注 Arena.ai 的 Agent Arena Index 榜单与任务口径说明、SemiAnalysis 的 API 等效用与成本分析；横向比价可用 Artificial Analysis、OpenRouter 的模型价格与用量面板；自建评测可参考 SWE-bench Verified、τ-bench 等 Agent 任务集，并用 LangSmith、Langfuse 等观测工具统计真实任务数与单任务成本，形成自己的性价比曲线。"
+ },
+ "lang": "en"
+}

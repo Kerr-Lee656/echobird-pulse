@@ -1,0 +1,23 @@
+{
+ "id": "02592788b837",
+ "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+ "title": "OpenAI 证明了 abc 猜想 [pdf]",
+ "source": "github.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-12T18:47:32.193Z",
+ "fetched_at": "2026-12-13T02:00:22.583702+00:00",
+ "content": "Skip to content\nNavigation Menu\nSign in\nProducts\nPlatform\nGitHub\nRepository hosting, code review, and collaboration\nCopilot\nAI coding agent for tasks, projects, and automated work\nBuild & Ship\nActions\nCI/CD and automation\nCode Quality\nQuality analysis, fixes, and enforcement\nCodespaces\nCloud development environments\nSecure\nCode Security\nVulnerability detection and remediation\nSecret Protection\nSecret scanning and leak prevention\nAll Features\nDevelopers\nLearn\nDocumentation\nTraining\nCertifications\nBuild\nBuild with Copilot\nCustomize Copilot\nIntegrations\nExplore\nTrending repos\nGitHub Sponsors\nDeveloper articles\nChangelog\nChangelog\nYour source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses\nBy Stage\nEnterprises\nSmall and medium teams\nStartups\nNonprofits\nBy Industry\nHealthcare\nFinancial services\nManufacturing\nGovernment\nSee all industries\nEvaluate GitHub\nWhy GitHub\nCustomer Stories\nBusiness insights\nTrust Center\nAdd-ons\nGitHub Advanced Security\nEnterprise-grade code security\nCopilot for business\nEnterprise-grade AI features\nPremium Support\nEnterprise-grade 24/7 support\nResources\nLearn & Connect\nDocumentation\nResource center\nBlog\nEvents & webinars\nCommunity Forum\nCustomer Stories\nIntegrations\nSupport\nCustomer support\nTraining\nGitHub Status\nCompany\nAbout\nPartners\nChangelog\nGitHub Universe\nGitHub Universe\nThe event for developers, by developers — talks, workshops, and what’s next for GitHub.\nPricing\nSearch\n/\nSign in\nSign up\nAppearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nopenai\nmath\nRepository navigation\nCode\nPull requests\nOnly collaborators can create PRs\nActions\nSecurity and quality\nInsights\nMore\nitems\nFiles\nExpand file tree\nmain\nBreadcrumbs\nmath\n/\npreprints\n/\nThe-abc-conjecture-December-11-2026\n/\npaper.pdf\nCopy path\nMore file actions\nMore file actions\nLatest commit\nHistory\nHistory\nHistory\n997 KB\nmain\nBreadcrumbs\nmath\n/\npreprints\n/\nThe-abc-conjecture-December-11-2026\n/\npaper.pdf\nCopy path\nTop\nFile metadata and controls\n997 KB\nDownload raw file\nEdit and raw actions\nLoading\nViewer requires iframe.\nYou can’t perform that action at this time.",
+ "report": {
+  "summary": "OpenAI预印本宣称证明abc猜想",
+  "background": "abc猜想是数论核心难题，关注互素整数a+b=c时，a、b、c的质因数乘积与c的大小关系，1985年提出，若成立将深刻影响丢番图方程等领域。OpenAI在GitHub的math仓库发布预印本PDF，路径日期为2026年12月11日，标题称已证明；但当前页面只显示GitHub仓库界面，论文正文未加载，结论需下载PDF并独立核验。",
+  "key_points": [
+   "事件形式是预印本而非正式同行评议，GitHub页面未展示论文内容，不能仅凭标题直接采信结论。",
+   "abc猜想连接整数加法与乘法结构，被视为数论“大定理”，证明若成立将震动数学界。",
+   "OpenAI以AI机构身份发布数学预印本，延续AI辅助数学研究热度，但作者、方法与AI参与度仍待查。",
+   "需核验PDF中的定义、引理和完整证明链，并等待独立专家复核；标题“证明”不等于数学界公认。"
+  ],
+  "impact": "对AI行业，若属实则显示AI与形式化数学的潜力，但也会引发炒作和可信度讨论；对开发者，数学验证与代码工具链更受关注；对普通用户，短期无直接产品影响，应等待同行评议和专家解读，避免把预印本标题当定论。",
+  "tools": "可关注Lean、Coq、Isabelle等形式化证明工具，arXiv与GitHub预印本追踪，以及Mathlib、AlphaProof相关公开资料；先下载PDF并用专家评论交叉验证。"
+ },
+ "lang": "zh"
+}

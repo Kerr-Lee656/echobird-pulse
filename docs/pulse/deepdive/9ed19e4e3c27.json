@@ -1,0 +1,23 @@
+{
+ "id": "9ed19e4e3c27",
+ "url": "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+ "title": "OpenAI releases GPT-6.3 Astra",
+ "source": "Mashable",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-13T01:59:15.364868+00:00",
+ "content": "OpenAI releases GPT-6.3 Astra\nLast month, OpenAI rolled out GPT-6.2 Astra. The model was criticized by its users for its alleged mediocre performance.\nNow, just weeks later, OpenAI has addressed the critics by releasing its latest model, GPT-6.3 Astra.\nOpenAI released the new model late on Friday and says that GPT-6.3 Astra \"sets a new frontier across coding, visual design, and professional work.\" In addition, OpenAI says that for the first time the model can \"perceive motion and sound directly.\"\nYou May Also Like\n\"This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss,\" OpenAI explained in its post about the model's launch.\nOpenAI provided benchmarks for GPT-6.3 Astra, which show the model outperforming Claude Opus 5.5, Claude Fable 5.2, and Gemini 4 Neon in all but two benchmark tests.\nNot only did GPT-6.3 Astra perform better than other models, but OpenAI also noted it did so at a lower cost. For example, in Terminal-Bench 4.1, GPT‑6.3 Astra scored 67.3 percent, which was multiple percentage points better than the competing models. In addition to that, GPT-6.3 Astra did so at a cost that was only one-tenth of Claude Fable’s cost per task.\nGPT‑6.3 Astra is now available for all paying subscribers of ChatGPT and Codex. This includes Plus, Pro, Business, Edu, and Enterprise users.\nIn the API, GPT-6.3 Astra costs the same as GPT-6.2 Astra, with a pricing of $8 per million input tokens, $40 per million output tokens, and $0.40 per million cached input tokens.\nDisclosure: Ziff Davis, Mashable’s parent company, in April 2025 filed a lawsuit against OpenAI, alleging it infringed Ziff Davis copyrights in training and operating its AI systems.\nTopics Artificial Intelligence ChatGPT OpenAI",
+ "report": {
+  "summary": "OpenAI发布GPT-6.3 Astra，主打多模态与低成本",
+  "background": "上月底OpenAI刚推出GPT-6.2 Astra，因性能被用户吐槽“平庸”，口碑承压。仅数周后，OpenAI便以6.3版本回应质疑，延续“小步快跑”的迭代节奏。当前前沿模型竞争聚焦编码、视觉设计与专业办公场景，Anthropic的Claude Opus 5.5、Claude Fable 5.2和谷歌Gemini 4 Neon是主要对手，价格与单任务成本正成为除跑分外的第二战场。",
+  "key_points": [
+   "官方称6.3在编码、视觉设计和专业工作三大场景“树立新前沿”，并在多数基准上超过Claude Opus 5.5、Claude Fable 5.2和Gemini 4 Neon，仅两项测试落后。",
+   "首次支持直接感知运动与声音：模型能理解语音、音频与动作如何对应，捕捉文字稿或静态画面容易遗漏的细节。",
+   "成本优势明显：Terminal-Bench 4.1得分67.3%，领先对手数个百分点的同时，单任务成本仅为Claude Fable的十分之一。",
+   "ChatGPT付费用户（Plus、Pro、Business、Edu、Enterprise）及Codex均可使用；API定价与6.2持平：输入8美元/百万tokens、输出40美元、缓存输入0.4美元。"
+  ],
+  "impact": "对行业而言，模型迭代周期被压缩到数周，跑分之外“单位任务成本”成为新竞争维度，价格战可能进一步挤压二线厂商。对开发者，同等API价格换来更强的编码与音视频理解能力，Agent与多模态应用门槛降低，但需尽快做回归测试与迁移评估。对普通用户，付费版ChatGPT即可直接体验，语音、视频类交互会更自然，不过榜单成绩仍需真实场景检验。",
+  "tools": "想跟进可先用ChatGPT Plus/Pro或Codex实测编码与视觉任务；开发者通过OpenAI API接入，重点跑Terminal-Bench类编码基准和自有音视频用例；对比测试可同时调用Claude Opus 5.5、Gemini 4 Neon做A/B；也可用SWE-bench、Terminal-Bench等公开评测框架自建复现。"
+ },
+ "lang": "zh"
+}
