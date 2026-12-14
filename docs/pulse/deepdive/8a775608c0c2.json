@@ -1,0 +1,24 @@
+{
+ "id": "8a775608c0c2",
+ "url": "https://www.aibase.com/news/32862",
+ "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-14T01:27:03.341Z",
+ "fetched_at": "2026-12-14T06:23:59.903428+00:00",
+ "content": "According to media reports including The Wall Street Journal, after the release of GPT-6.2 Astra, some of OpenAI's large customers significantly reduced their purchases of the model. This shift has raised market concerns about OpenAI's revenue growth and the quality of Oracle-related orders.\nThe report noted that nearly two weeks after GPT-6.2 Astra went live, GitHub, Jane Street, and OpenRouter cut their spending on the model by 95% compared with the same period for the previous generation, accounting for roughly half of the model's revenue shortfall. However, the sample covers only three customers and a single model, so it is not enough to show that they have cut all their OpenAI spending, nor to prove that Microsoft is exiting OpenAI.\nOpenAI's Slowing Growth and Compute Commitments\nOpenAI's own revenue performance is also facing challenges. The report said that in the quarter containing November, OpenAI missed internal targets across almost all business lines: revenue from commercial products was 42% below its quarterly target; from October to November, enterprise revenue grew 1%, consumer revenue grew 6%, and advertising revenue was nearly 20% below expectations.\nMeanwhile, OpenRouter data showed that OpenAI's market share slipped after Alphabet released Gemini Neon. As of the end of November, OpenAI's annualized revenue hovered around $50 billion, while it had signed about $750 billion in compute delivery commitments and planned to launch an IPO as early as the first half of 2027.\nOn December 11, OpenAI launched GPT-6.3 Astra, and CEO Sam Altman acknowledged that the older model had some frustrating shortcomings. Currently, ChatGPT Plus, Pro, and Business users can get three times the usage of the older version for free, while API pricing remains unchanged at $8 per million input tokens and $40 per million output tokens. But if developers who left do not return, future price cuts could further squeeze the revenue available to cover compute spending.\nOracle Earnings Focus and Stock Price Risks\nThe bigger knock-on risk falls on Oracle. As of August 31, Oracle's remaining performance obligations reached $664 billion, up $209 billion year over year. Total revenue for the same period rose 30% to $19.3 billion, while cloud infrastructure revenue grew 121% to $7.4 billion.\nIn July, S&P Global Ratings estimated that OpenAI accounted for about half of Oracle's $638 billion backlog at the end of May, but neither company's financial reports directly confirmed that link. Oracle expects second-quarter revenue growth of 30% to 34%, with non-GAAP earnings per share of $1.85 to $1.93.",
+ "report": {
+  "summary": "GPT-6.2 Astra遭三家大客户砍单95%，OpenAI增速与甲骨文订单齐承压",
+  "background": "OpenAI 近两年以超大规模算力承诺（约 7500 亿美元）支撑增长叙事，并计划最早 2027 年上半年 IPO；甲骨文则凭借与 OpenAI 的云合约把剩余履约义务推到 6640 亿美元，标普估算其中约一半来自 OpenAI。在 Alphabet 发布 Gemini Neon 后，OpenAI 市场份额出现松动，企业客户开始用多模型路由压低成本。GPT-6.2 Astra 上线后体验未达预期，随即被大客户削减预算，而 12 月 11 日推出的 GPT-6.3 Astra 与降价让利，正是对这一信号的直接回应。",
+  "key_points": [
+   "GitHub、Jane Street、OpenRouter 在 Astra 上线两周内把该模型支出砍掉 95%，三家合计占该模型收入缺口的约一半，说明旗舰模型并非不可替代。",
+   "OpenAI 内部季度目标几乎全线未达标：商业产品收入低于目标 42%，10-11 月企业收入仅增 1%、消费端增 6%，广告收入低于预期约 20%。",
+   "9000 亿美元级别的算力承诺与约 5000 亿美元年化收入形成巨大缺口，一旦开发者流失，降价换量会进一步压缩覆盖算力开支的现金流。",
+   "甲骨文 6640 亿美元剩余履约义务中约一半被估算来自 OpenAI，Q2 营收指引增长 30%-34%，财报稍有不慎就会引发订单质量质疑。",
+   "需注意样本仅三家客户、单一模型，既不能证明客户全面撤离 OpenAI，也不能证明微软退出，但足以放大市场对增长叙事的怀疑。"
+  ],
+  "impact": "对 AI 行业，旗舰模型“发布即被抢购”的默认假设被打破，估值逻辑将从算力承诺转向真实付费留存；对开发者，多模型路由与可替换架构成为刚需，单一供应商锁定的风险被显性化，议价空间反而扩大；对普通用户，短期是利好——免费额度提升、价格战延续、模型迭代加快，但长期需警惕厂商为保收入而收紧免费层或降低模型规格。对甲骨文等“算力中间商”，订单集中度风险被重新定价。",
+  "tools": "想跟进可关注多模型路由与成本观测方案：OpenRouter（已在文中作为客户与数据源出现，可做跨模型比价与切换）、LiteLLM 代理统一 API 与回退、Helicone/Langfuse 做 token 成本与质量追踪；企业侧可搭建 A/B 评测管线（如 promptfoo）在 Astra 各版本间按任务实测，避免被单次发布节奏牵着走。"
+ },
+ "lang": "zh"
+}

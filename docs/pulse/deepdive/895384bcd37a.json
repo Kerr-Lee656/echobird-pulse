@@ -1,0 +1,24 @@
+{
+ "id": "895384bcd37a",
+ "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-raises-red-flag-weeks-003700970.html",
+ "title": "Anthropic 在训练下一个模型前几周拉响红色警报 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-13T23:03:49.758Z",
+ "fetched_at": "2026-12-14T06:24:26.682812+00:00",
+ "content": "Anthropic (ANT) raised its own warning on a catastrophic AI risk on Dec. 10, weeks before it plans to start training its next frontier model.\nThe risk is easy to describe and hard to measure: AI helping build the AI that comes after it. Anthropic now rates that risk \"uncertain,\" up from \"low\" in August, according to the company's risk report update.\nThat is an unusual admission for a company to make about its product. Anthropic said it can no longer confidently call the risk low, though it added that medium or high would overstate it. Put simply, the company is less sure than it was in August that this risk is small.\nAlso read: Anthropic's $1.5 trillion debut raises new retirement concern\nThe same day, CEO Dario Amodei took aim at Nvidia (NVDA) CEO Jensen Huang and Meta Platforms (META) CEO Mark Zuckerberg. \"I don't think they understand the nature of these systems,\" he said in a CBS \"60 Minutes\" interview set to air Dec. 13, Reuters reported.\nSmarter models and security gaps drove the change\nAnthropic pointed to two causes. The first is what its newest models can do. The company said AI research is not fully automated, and no model has built its successor from scratch. Still, it has seen cases where a model built an improvement from start to finish that was good enough to put into production.\nThat matters because progress can compound, pushing capabilities ahead faster than safety checks can follow. Anthropic said that without deliberate efforts to pace that progress, AI development could accelerate much further.\nThe second is security, which the company called a central reason. Anthropic said it doesn't think any frontier AI developer has defenses strong enough to stop the most sophisticated, well-funded attackers from stealing model weights. That covers its rivals too.\nAnthropic is responding in three ways:\n- Pretraining for its next frontier model has been pushed to January 2027. It will wait longer if security and alignment progress falls short.\n- New frontier models face a trial 14-day waiting period before use in capabilities research.\n- Highly restricted computing clusters are now required to train and run its most capable models.\nAmodei says Huang and Zuckerberg misread the risk\nAmodei's argument is that AI does not break like ordinary software. When something goes wrong, he said, there is no one bug to find and fix. He called AI a more complex and unpredictable technology and said biotech and drug company leaders show greater concern for safety.\nThe targets are what stand out. Nvidia agreed in November 2025 to invest up to $10 billion in Anthropic, according to Anthropic's announcement. As part of the same deal, Anthropic committed to up to one gigawatt of Nvidia computing power.",
+ "report": {
+  "summary": "Anthropic将「AI自我加速」风险从低上调为不确定，推迟下一代模型训练",
+  "background": "前沿实验室通常用「负责任扩展政策」（RSP）这类框架来给模型风险分级，并承诺到达某一等级就暂停训练。「AI 帮助造出更强的 AI」是最经典的失控路径：能力提升越快，安全评估越跟不上。Anthropic 今年 8 月还把这项风险评为「低」，如今在计划启动下一代前沿模型预训练前几周改口，说明内部评估发现模型已能端到端完成某些可投产的改进工作，同时各家实验室都挡不住顶级攻击者窃取模型权重。这一表态也把公司与英伟达、Meta 等「加速派」的分歧摆到了台面上。",
+  "key_points": [
+   "风险等级从「低」上调为「不确定」：Anthropic 承认已无法确信该风险很小，但认为说成中或高也不准确。",
+   "两大成因：自家模型已能从头到尾完成可投入生产的改进；同时没有哪家前沿实验室的安全防护足以挡住资金充足的顶级攻击者窃取模型权重。",
+   "三项应对：下一代模型预训练推迟到 2027 年 1 月；新模型用于能力研究前须先经 14 天试用观察期；训练与运行最强模型必须在高度受限的计算集群上。",
+   "CEO Amodei 公开点名英伟达黄仁勋与 Meta 扎克伯格「不理解这些系统的本质」，强调 AI 出错不像普通软件那样能找到并修掉某一个 bug。",
+   "微妙之处：英伟达刚在 2025 年 11 月承诺向 Anthropic 投资最多 100 亿美元，Anthropic 则承诺采购最多 1 吉瓦英伟达算力，两家既是伙伴又是公开争论的对手。"
+  ],
+  "impact": "对 AI 行业，这等于头部实验室承认「递归自我改进」不再是科幻议题，可能推动各家把安全暂停条款和算力隔离写进正式政策，也让监管有了现实抓手。对开发者，短期看是前沿模型发布节奏可能放缓、能力研究申请门槛变高；长期看，模型权重安全、评测工具和可审计的训练流程会成为硬需求。对普通用户，直接感受不强，但意味着更强的模型可能来得更慢一些，换来的是更少的失控风险。",
+  "tools": "想跟进可看 Anthropic 的 Responsible Scaling Policy 与风险报告原文，理解分级与暂停机制；关注 METR 的自动化 AI 研发评估、英国 AISI 开源的 Inspect 评测框架、EleutherAI 的 lm-evaluation-harness；工程侧则值得了解模型权重保密与受限计算集群的实践。"
+ },
+ "lang": "zh"
+}

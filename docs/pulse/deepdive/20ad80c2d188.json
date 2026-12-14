@@ -1,0 +1,24 @@
+{
+ "id": "20ad80c2d188",
+ "url": "https://www.aibase.com/news/32861",
+ "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-14T01:27:03.341Z",
+ "fetched_at": "2026-12-14T06:24:09.343709+00:00",
+ "content": "On December 13, AI company Anthropic released the findings of a qualitative study covering 180 countries worldwide and a total of 490,074 users of Claude and Claude Code. Although the sample came from existing platform users and was subject to selection bias from 15-minute voluntary interviews, it still revealed the core demands and regional divisions in the current spread of AI applications. In the survey on directions for enterprise improvement, 32% of respondents listed \"developing AI more safely\" as their top priority, while 27% called for \"improving access to AI.\"\nThe survey data showed marked geographic and occupational disparities. In economically developed regions such as North America, Western Europe, and Oceania, respondents were more inclined to strengthen safety regulation or even slow the pace of R&D (in North America, 5.9% supported slowing or pausing, higher than the 4.0% who supported acceleration); in Central Asia, East Asia, and less economically developed regions, lowering the cost of use and accelerating technological progress were the mainstream demands (in East Asia, 8.0% supported acceleration, far higher than the 2.3% who supported slowing). This echoes Anthropic CEO Dario Amodei's long-advocated strategy of \"keeping pace at the frontier,\" while also testing how the company can achieve inclusive commercialization amid huge losses.\nAt the level of economic impact and industry disruption, 70% of respondents held a positive attitude toward AI in the October 2026 survey (slightly higher than 67% in December 2025), contrasting with the increasingly negative overall public opinion in the United States. However, respondents generally displayed a cognitive split of \"benefiting themselves while harming others\"—although they recognized AI's positive value for their personal lives, more than 80% of descriptions believed AI had caused negative economic effects on people around them.\nBy industry, manual labor and service workers gave the most positive feedback (positive evaluations exceeded negative ones by 79%); the net positive rate in software and IT was only 5%, with freelancers' negative feedback exceeding positive by 3%; media, design, and arts were hit hardest, with an overall net negative rate of 14%, and the net negative rate among freelancers in this field reached as high as 39%.\nIn addition, respondents showed ambivalence about setting boundaries for AI: education/learning (29%), work/economy (29%), and government/politics (27%) were the areas the public most wanted AI to transform, while work (12%), art (10%), and socializing (12%) also ranked among the top three \"least want changed by AI.\" The report also noted that \"overreliance\" on AI has become a common concern across regions. This large-scale, first-hand user portrait provides an important reference for the industry in balancing strategy among commercial expansion, model safety alignment, and penetration into vertical domains.",
+ "report": {
+  "summary": "Anthropic调研49万用户：安全开发成首要诉求，地域与职业态度分化明显",
+  "background": "随着生成式AI快速渗透，安全监管与商业扩张之间的矛盾日益突出。Anthropic长期主张\"保持在技术前沿的同时重视安全对齐\"，其CEO Dario Amodei多次呼吁行业审慎推进。与此同时，Claude与Claude Code用户量激增，公司在巨额亏损下亟需明确商业化路径。此次覆盖180个国家、49万用户的自愿访谈式调研，是少见的、来自一线用户的大规模画像，为公司在安全策略、定价普惠与垂直领域渗透之间寻找平衡提供参考，也折射出美国公众舆论转负背景下的全球差异。",
+  "key_points": [
+   "32%的受访者把\"更安全地开发AI\"列为最希望改进的方向，27%呼吁\"提升AI可及性\"，安全与普惠并列成为两大核心诉求。",
+   "地域分化显著：北美、西欧、大洋洲更倾向加强监管甚至放缓研发（北美5.9%支持放缓，高于4.0%支持加速）；东亚、中亚等地区更希望降低使用成本、加快进步（东亚8.0%支持加速，仅2.3%支持放缓）。",
+   "存在\"利己不利他\"的认知割裂：70%对AI整体持正面态度（高于上一年的67%），但超过80%的描述认为AI已给身边人带来负面经济影响。",
+   "职业差异悬殊：体力与服务业的净正面评价高达79%，软件和IT仅5%，自由职业者为-3%；媒体、设计、艺术净负面达14%，该领域自由职业者更达-39%。",
+   "对AI边界的期待相互矛盾：教育学习、工作经济、政府政治最希望被AI改变（29%、29%、27%），但工作、艺术、社交同时位列\"最不希望被改变\"前三，\"过度依赖\"成为跨地区共同担忧。"
+  ],
+  "impact": "对AI行业而言，安全与普惠的双重诉求将直接影响模型发布节奏、定价策略与合规叙事，头部厂商需在全球不同监管偏好间做差异化运营。对开发者来说，软件与创意岗位的焦虑最重，编码类工具红利与替代压力并存，转向\"AI协作+领域深耕\"成为务实选择。对普通用户，教育、政务等高频场景可能率先被重塑，而\"过度依赖\"与就业冲击将被更严肃地讨论。",
+  "tools": "想跟进可关注Claude与Claude Code、Anthropic Economic Index及使用报告、Model Spec与Constitutional AI相关公开资料；也可对比OpenAI、Google的用户调研与LMArena等评测平台，观察不同地区的使用差异。"
+ },
+ "lang": "zh"
+}
