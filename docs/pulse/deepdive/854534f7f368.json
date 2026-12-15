@@ -1,0 +1,25 @@
+{
+ "id": "854534f7f368",
+ "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis",
+ "title": "AI-powered hackers hit NASA and dozens of US agencies, Reuters reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-15T05:00:09.511689+00:00",
+ "content": "A new wave of AI-assisted hacks has hit NASA, the US Department of Energy, and the Patent Office, Reuters reported.\nNearly 80 other federal, state, and local government bodies were caught in the same campaign, which followed the disclosure of a weakness in Microsoft’s IIS web server software.\nThe intrusions surfaced because the two hackers behind them accidentally exposed their own data online, where security firms SocRadar, Hudson Rock, and Infrawatch found it over the past few days.\nReuters reviewed the exposed data, which itemised victims and the AI tools used.\nMicrosoft has since confirmed how the attackers worked. It says they used ARTEX, an open-source AI attack framework, against the flaw, named NemesIIS and patched on 8 December. Applying the patch alone will not evict intruders already inside, Microsoft warned, and a second critical IIS flaw is being actively exploited too.\nThe victim list runs from Oak Ridge National Laboratory, a nuclear research site in Tennessee, to the Nevada National Security Site. Federal courts and Kentucky’s state government appear too, and at NASA the data suggests the attackers obtained credentials and mailbox files.\n“AI is enabling attackers to operate up to 100 times faster than before,” SocRadar chief executive Huzeyfe Onal told Reuters.\nWith a hole in software as widespread as IIS, he said, “the scale and speed of exploitation become unprecedented.”\nThe security firms’ blog posts put the pair’s potential victim count above 300 organisations. Infrawatch’s own tally says 81 government servers fell in under 13 hours, 31 of them fully. The company pins the campaign on Chinese-speaking attackers, without official confirmation.\n“How many other attackers were doing exactly the same thing without leaving their infrastructure exposed?” said Hudson Rock CTO Alon Gal, who called the flaw “almost tailor-made for mass exploitation”.\nThe Department of Energy said it had secured its systems, and Kentucky said it isolated an affected server. NASA said it does not generally comment on vulnerability reports, the FBI declined to comment, and most other named victims did not respond to Reuters.\nThe campaign caps a bruising season for government security as President Donald Trump has just ordered US federal agencies to use AI to hunt for their own cyber weak spots, and his pick for national cyber director faced senators over AI threat levels last week.\nAustralia’s prime minister, meanwhile, is demanding a global response to AI-assisted attacks.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "AI攻击框架ARTEX被用于大规模入侵NASA等近80家美国政府机构",
+  "background": "微软IIS服务器软件中存在一个被命名为NemesIIS的漏洞，并于12月8日发布补丁。漏洞被披露后，攻击者利用开源AI攻击框架ARTEX对其发起自动化利用攻击，这一系列入侵之所以被曝光，是因为两名黑客在攻击过程中不慎把包含受害机构名单和所用AI工具的攻击数据暴露在公开网络上，被安全公司SocRadar、Hudson Rock和Infrawatch发现，路透社随后核查了这些数据并得到微软证实。",
+  "key_points": [
+   "受害范围横跨NASA、能源部、专利局、橡树岭国家实验室、内华达国家安全试验场、联邦法院以及肯塔基州政府等约80个联邦、州和地方机构。",
+   "攻击者使用名为ARTEX的开源AI攻击框架批量扫描并利用NemesIIS漏洞；安全公司统计称，81台政府服务器在不到13小时内被攻陷，其中31台被完全控制。",
+   "微软警告称，仅打补丁无法清除已潜入的攻击者，且另有一个严重级别的IIS漏洞正在被积极利用，意味着这些机构的实际风险仍未解除。",
+   "在NASA，泄露数据暗示攻击者获取了登录凭证和邮箱文件；能源部称已加固系统，肯塔基州隔离了一台受影响服务器。",
+   "SocRadar首席执行官称AI让攻击者的行动速度提升最高100倍，大规模漏洞被利用的规模和速度前所未有；Infrawatch将攻击者归因于中文使用者，但尚无官方确认。",
+   "事件恰好发生在特朗普要求联邦机构用AI自查网络弱点、澳大利亚总理呼吁全球应对AI辅助攻击的时点上，政治层面的紧迫性显著上升。"
+  ],
+  "impact": "对AI行业而言，这是首个有明确证据的“智能体化攻击框架”实战案例，说明开源AI安全工具正被双向使用；对开发者而言，意味着像IIS这样覆盖面极广的基础软件一旦出现漏洞，AI会让“从漏洞公开到大规模入侵”的窗口从数周压缩到十余小时；对普通用户而言，政务邮箱、法院系统等公共数据面临更快的泄露风险，也提示企业必须把“清除驻留”而非“打补丁”作为响应标准。",
+  "tools": "想跟进这类风险，可关注开源攻击框架ARTEX的公开分析，进行防御性研究；网络安全团队可参考微软IIS补丁公告与NemesIIS漏洞细节，以及SocRadar、Hudson Rock、Infrawatch的公开报告；同时可借助自动化漏洞扫描和AI辅助威胁狩猎工具，做自查与对抗演练。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "c86f5bfb266c",
+ "url": "https://thenextweb.com/news/g20-ai-rules-without-us-china",
+ "title": "Europe and allies start writing AI rules while the US and China stall",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-15T05:00:03.327895+00:00",
+ "content": "The world’s two AI superpowers arrived at the G20 in Miami with little to offer each other on AI safety. Yet, the rest of the table has decided to write the rules anyway, and the vehicle is the UK’s year at the head of the G20, which begins when this summit closes.\nThe G20 is the world’s main economic coordination table: 19 countries plus the EU and the African Union, together covering around 85% of global economic output and two-thirds of its population.\nAnd, because the group has no permanent secretariat, the rotating presidency sets each year’s agenda, and the UK’s turn, its first since 2009, starts now.\nWashington has made its position clear as chip export controls are a domestic matter and will not be negotiated with China at the summit, US officials said.\nThe White House also expects no announcements from Donald Trump’s private dinner with Xi Jinping. The two leaders’ four meetings this year have yielded an AI incident channel with few published details, and little else on safety.\nThe queue of governments that want more is long, starting with the EU, which has secure and trustworthy AI on the agenda of the summit’s innovation session, and continuing with Canada, which said last week it would use Miami to seek cooperation on frontier AI risks.\nAustralia’s Anthony Albanese, for his part, spent the weekend asking the chiefs of OpenAI, Anthropic, and Google for help with a wave of hacks at home.\nAndy Burnham, the British prime minister, wants a single set of global principles: human control at every level, transparency from developers, independent verification, and AI used “for good”.\nThe destination is the global AI agreement he has chased since September: a proposed “Manchester Compact” at next November’s summit.\nThe host is pulling in the other direction, as the US presidency built its G20 year around deregulation and faster AI deployment, promoting what it calls the Carolina Principles. A draft of the Miami declaration reportedly even renames AI as “SI”, for superintelligence, while avoiding new rules.\nRecent days have handed the rule-writers their argument. AI-assisted hackers compromised NASA and nearly 80 other US government bodies through a single Microsoft flaw. Britain blamed Russia’s FSB for a June attack on its energy sector, while Australia’s breach wave is the reason Albanese came asking for help.\n“Current safety techniques have significant limitations, and there is no reliable evidence they will be adequate for substantially more capable systems,” the UK’s own AI Security Institute warned in a letter last month.\nAndy Burnham has argued his plan is compatible with Washington’s approach, a case he has made since his first UN speech.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "美中AI安全谈判停滞，英国接任G20主席国后将推动全球AI规则落地",
+  "background": "G20峰会（迈阿密）上，美中两大AI强国在AI安全议题上几乎没有可交换的成果：华盛顿明确把芯片出口管制视为内政、不在峰会上与中国谈判，特朗普与习近平的私人晚宴也预计无新公告，两国领导人今年四次会面仅产出一个细节极少的AI事件通报渠道。与此同时，其余国家决定继续推进规则制定。G20没有常设秘书处，轮值主席国决定议程，英国接任（自2009年以来首次）后，将推动一套全球AI原则，并计划在明年11月峰会提出\"曼彻斯特契约\"；而主办方美国的G20年度议程则围绕放松监管与加速部署展开。",
+  "key_points": [
+   "美中安全合作停滞：美国把芯片管制定义为内政、拒绝在G20谈，两国领导人四次会面只换来一个缺乏公开细节的AI事件沟通渠道。",
+   "英国掌握议程杠杆：G20无常设秘书处，轮值主席国定调年度议题，英国接任后可把\"人类控制、开发者透明、独立验证\"写进全球原则。",
+   "多国排队加码：欧盟在创新议题推进\"安全可信AI\"，加拿大寻求前沿AI风险合作，澳大利亚总理直接向OpenAI、Anthropic、谷歌高层求援应对国内连环入侵。",
+   "对手议程明确：美国任内主打放松监管和快速部署，提出\"卡罗来纳原则\"，迈阿密宣言草案甚至把AI改称\"超级智能（SI）\"来回避新规则。",
+   "现实事件助推规则派：单一微软漏洞被AI辅助黑客用来攻破NASA及近80个美国政府机构，英国将6月能源行业攻击归因于俄FSB，英国AI安全研究所也承认现有安全技术对更强系统可能远远不够。"
+  ],
+  "impact": "对AI行业而言，规则制定权正从美中双中心转向\"多方联盟\"模式：英国、欧盟、加拿大、澳大利亚可能先行拼出一套原则与验证机制，形成事实上的合规门槛，企业需同时应对美国放松监管和欧洲严格监管两套逻辑。对开发者来说，透明度、独立第三方验证、事件上报可能从自愿变默认，模型评测与可追溯文档将进入产品周期。对普通用户，短期看不到统一保护，但AI驱动的攻击已波及政府系统与能源设施，安全短板比规则谈判更贴近日常风险。",
+  "tools": "想跟进可关注：英国AI安全研究所的开源评测框架Inspect及其AI安全报告；模型透明度与风险评测机构METR的公开研究；欧盟AI行为准则与AI法案合规清单；以及各国CERT关于AI辅助攻击的事件通报，用来搭建自身的AI红队与事件响应流程。"
+ },
+ "lang": "zh"
+}

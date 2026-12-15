@@ -1,0 +1,24 @@
+{
+ "id": "e75f0416be41",
+ "url": "https://thenextweb.com/news/google-suspends-mercor-ai-training-data-forbes",
+ "title": "Google suspends work with $20bn data startup Mercor, Forbes reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-15T04:59:54.167861+00:00",
+ "content": "Google has suspended work with Mercor, the $20bn startup that sells expert training data to AI labs, Forbes reported on Friday, citing two people familiar with the decision. Rashi Shrivastava and Richard Nieva wrote that Google is one of Mercor’s largest customers.\nThe pause comes after two weeks of public attacks from rivals. They accused Mercor of selling the same kind of data to Chinese AI labs. One source told Forbes that Google’s decision had nothing to do with Mercor’s business in China. Google declined to comment. Mercor said it does not comment on its customer relationships.\nMercor is also closing its China business. On Thursday, it told The Economist that it is winding down its work with Chinese customers.\n“This decision is part of a larger review of the implications of that work on national security and the trust that our customers grant us,” Mercor said in a statement to The Economist.\nHow the fight started\nMercor pays experts such as lawyers, engineers, and bankers to write tasks and grade answers. AI labs use that work to train their models. It raised money at a $20bn valuation in November, and Forbes puts its annualised revenue at $3bn.\nThe row began on 1 December with a policy brief from rival micro1. It argued that China’s six biggest labs spend about $500m a year on expert data from US vendors. The brief named no vendor. Then an anonymous X account, claiming to belong to a Mercor employee, accused the company of helping Chinese labs copy OpenAI and Anthropic models, Forbes reported on 2 December.\nThe method in question is distillation, where one lab trains its model on the outputs of another. US agencies warned in September that Chinese firms were running such campaigns in a joint distillation advisory.\nMercor chief executive Brendan Foody denied the accusation on X the same day.\n“These allegations are false. Mercor has a strict policy against distillation,” Foody wrote. “Sales to China account for less than 1% of our revenue.”\nAt $3bn of annual revenue, that still means China sales in the tens of millions of dollars, Forbes calculated.\nRival founders pile in\nmicro1 chief executive Ali Ansari answered Foody directly on X. He said Mercor was exporting proprietary US data built with American labs. He asked at what share of revenue the company would “draw the line”.\nAlexandr Wang, who built Scale AI before becoming Meta’s chief AI officer, called the claims “pretty concerning”. Scale’s current chief executive, Francis deSouza, said his company does not sell data to Chinese labs.\nOn the day of the Forbes report, micro1 published a second post. It quotes a Chinese lab that micro1 once worked for. The lab, which micro1 did not name, asked for experts who had worked on OpenAI and Anthropic projects, according to micro1’s account. It also asked micro1 to share Gemini’s answers and the model’s reasoning, or chain of thought. micro1 says it refused and ended the contract.\nThe post did not name Mercor.\nForbes reporter Rashi Shrivastava announced the scoop on X late on Friday. Wang quoted her post the next morning with a four-word taunt.\nA second customer setback\nThis is not the first time a big lab has stepped back from Mercor this year. In April, Meta froze its data work with the company after a breach through a poisoned open-source library.\nNone of the reports say how long Google’s pause will last or how much revenue it involves. TNW has not independently confirmed the suspension.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "谷歌暂停与200亿美元训练数据商Mercor合作",
+  "background": "Mercor 雇佣律师、工程师、银行家等专家撰写任务并批改答案，为 AI 实验室提供高质量训练数据，11 月估值达 200 亿美元、年化收入约 30 亿美元，谷歌是其最大客户之一。12 月 1 日，竞争对手 micro1 发布政策简报，指中国六大实验室每年向美国供应商采购约 5 亿美元的专家数据；随后一个自称 Mercor 员工的匿名 X 账号指责其帮中国实验室蒸馏 OpenAI、Anthropic 模型。Mercor 否认，并宣布关停中国业务，称此举是国家安全与客户信任审查的一部分。",
+  "key_points": [
+   "谷歌暂停与 Mercor 的合作，但消息人士称这一决定与 Mercor 的中国业务无关；谷歌与 Mercor 均拒绝置评，暂停时长和涉及金额未知。",
+   "Mercor CEO 辩称对华销售不足营收 1%，但按 30 亿美元年化收入计算，绝对金额仍有数千万美元规模。",
+   "本轮争议的核心是「蒸馏」——用一个模型的输出去训练另一个模型；美国监管机构 9 月已就此发出联合警示。",
+   "竞争者在其中明显发力：micro1 连续发布简报与披露，Scale AI 现任 CEO 公开表态自家不向中国实验室出售数据。",
+   "这已是 Mercor 今年第二次被大客户收缩合作；4 月 Meta 曾因其供应链遭投毒开源库攻击而冻结数据工作。"
+  ],
+  "impact": "对 AI 行业而言，数据供应链的「地缘合规」正从软性自律变成硬性门槛，训练数据商需提供来源与流向证明；对开发者来说，专家数据采购价格可能进一步上涨且交付周期拉长，小团队更需要自建或混合合成数据；对普通用户，头部模型的数据来源审计会更严格，但短期内模型迭代速度可能受影响。",
+  "tools": "可关注 micro1、Scale AI、Surge AI 的公开行业报告以跟踪市场格局；数据合规方向可了解 Data Provenance Initiative 的数据溯源清单、MLCommons 的 Croissant 数据集元数据格式，用于自建数据的来源标注与授权审计。"
+ },
+ "lang": "zh"
+}
