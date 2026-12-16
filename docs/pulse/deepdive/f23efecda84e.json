@@ -1,0 +1,24 @@
+{
+ "id": "f23efecda84e",
+ "url": "https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem",
+ "title": "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T22:11:23.246954+00:00",
+ "content": "OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem (officechai.com) 60\n\t\t\t\n\t\t \t\n\t\t\t\tjoshuark shares a report from OfficeChai:  OpenAI's run of headline-grabbing math results now includes one of the best-known unsolved problems in number theory. On December 14, the company added four new manuscripts to its public openai/math repository on GitHub. The lead paper, titled \"Beal's conjecture and primes of order three\" and credited only to \"OpenAI,\" opens with [four] words: \"We prove Beal's conjecture.\"\nThis time the paper does not stand alone. According to the repository, OpenAI has also formalized a proof of Beal's conjecture in Lean, the programming language and proof assistant mathematicians use to have computers check every step of an argument. The same Lean development also derives Fermat's Last Theorem. If it holds up, the result settles a question that has been open since 1993. It is also tied to one of the best-known cash prizes in mathematics: since 2013 the American Mathematical Society has held $1 million for whoever proves the conjecture or finds a counterexample.\nBeal's conjecture is easy to state. Take the equation x^i + y^j = z^k where x, y and z are positive whole numbers and the exponents i, j and k are all 3 or more. The conjecture says that whenever this equation has a solution, x, y and z must share a prime factor. Solutions with a shared factor are easy to build. For example, 2^3 + 2^3 = 2^4, and every term there is a power of 2. What nobody had been able to rule out was a solution where the three bases have nothing in common. A single such \"primitive\" solution would disprove the conjecture. Proving that none can exist is the hard part.\n[...] Beal's conjecture is a direct generalization of Fermat's Last Theorem, which says that x^n + y^n = z^n has no positive whole-number solutions when n is 3 or more. Set all three exponents in Beal's equation equal and you get Fermat's equation back. Fermat's Last Theorem took about 350 years to prove. Andrew Wiles, with help from Richard Taylor, finally did it in 1994 using deep machinery about elliptic curves and modular forms. Beal's conjecture is a much stronger statement, because it lets the three exponents differ. For that reason it has long been regarded as harder than Fermat.\nThe OpenAI paper says that the equal-exponent case of its result \"gives a new proof of Fermat's Last Theorem.\" The Lean formalization makes that concrete: it proves Fermat's Last Theorem as a corollary of Beal. That stands out because formalizing Fermat's Last Theorem has been treated as a major multi-year project in the formal mathematics community. Imperial College London mathematician Kevin Buzzard has led a large effort to formalize Wiles's route in Lean.",
+ "report": {
+  "summary": "OpenAI宣称证明比尔猜想并完成Lean形式化，或解30年悬案",
+  "background": "比尔猜想由银行家兼数学爱好者 Andrew Beal 于1993年提出：方程 x^i+y^j=z^k（x、y、z为正整数，指数 i、j、k 均≥3）若有解，则三个底数必共享某个质因子。它是费马大定理的直接推广；由于允许三个指数不同，它比费马大定理更强，但费马大定理已由 Wiles 和 Taylor 在1994年用椭圆曲线与模形式证明，而比尔猜想至今悬置。美国数学会（AMS）自2013年起为证明者或反例发现者设100万美元奖金。OpenAI 于12月14日向其 GitHub 仓库 openai/math 上传四篇手稿，首篇标题为《Beal's conjecture and primes of order three》，署名仅“OpenAI”。",
+  "key_points": [
+   "猜想本身很好懂：x^i+y^j=z^k，指数都不小于3。若存在三个底数没有公共质因子的正整数解，猜想立刻被推翻；要证明它不成立，就必须排除所有这类解。",
+   "这次不止有论文：仓库称已在 Lean 中完成形式化证明，机器可以逐步核查论证。与纯文字论文相比，形式化部分是更难作假、也更易被社区验证的关键凭证。",
+   "如果成立，比尔猜想会把费马大定理变成特例。论文称其等指数情形“给出了费马大定理的新证明”，而 Lean 代码直接从比尔猜想推导出了费马大定理。",
+   "形式化费马大定理本是公认的多年工程，Kevin Buzzard 等人在帝国理工推进了大型项目；若 OpenAI 一行代码就顺带证出，其意义不亚于猜想本身。",
+   "最大疑点仍是可信度：论文没有具名作者，尚未经同行评议，奖金也只发给被数学界认可的解答。在独立专家复核前，应把“已解决”看作待验证的宣称。"
+  ],
+  "impact": "若结果被认可，意味着 AI 已从做奥赛题、写辅助引理，跨到能独立攻克公开难题并产出机器可核查证明；数学研究的分工和奖金归属规则都可能被重写。对开发者来说，Lean 形式化流程和 openai/math 仓库提供了可复用模板，“AI 生成证明 + 机器校验”或成新工作流。对普通用户，短期内不会有直接产品变化，但它提示：往后的科学新闻里，“谁提出了宣称”和“谁能用代码复核”会比“标题说什么”更重要。",
+  "tools": "想跟进结果，可阅读 GitHub 上的 openai/math 仓库原始手稿与 Lean 代码；入门形式化数学推荐 Lean 4 与 mathlib，参考 Buzzard 团队的费马大定理形式化项目（FLT project）；关注 AI 数学方向的 AlphaProof、Harmonic 的 Aristotle 等形式化证明系统。至少先学会用 Lean 独立跑一遍证明，别只读新闻标题。"
+ },
+ "lang": "zh"
+}
