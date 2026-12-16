@@ -1,0 +1,24 @@
+{
+ "id": "2c8bc5157456",
+ "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+ "title": "The free Gemini Agent begins rolling out in Gemini app today",
+ "source": "Ars Technica",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T02:15:47.341940+00:00",
+ "content": "Every AI provider has a couple of chatbot options, but agents are the next frontier of allegedly helpful AI. Meta has Muse, OpenAI has Dots, and now Google has the Gemini Agent. This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea.\nThis is something of a do-over for Google, which already tried to launch an agent earlier this year called Spark. However, that bot seemed fairly limited and was revamped into a “Tasks” header in the Gemini app a couple of months later. Google says that chat and tasks will eventually merge, and the AI will understand from context if you want it to do something. The Gemini Agent is influenced more by the agent products that have launched in the second half of 2026, with a focus on working across apps and multi-step operations.\nNone of these agent tools will work well without being plugged in to the services you already use, which is a big advantage for Gemini. Since this agent operates inside the Google bubble, it has access to all the Personal Intelligence connections that the rest of the Gemini app does.\nGoogle is pushing Personal Intelligence across its AI products. This is optional, and you can choose which services to connect, but the prompts to enable it can be pervasive and not always terribly clear. Google notes that all agent processing happens in secure virtual machines using its Agent Compute Engine, and privacy is governed by the recently updated controls that let you opt out of AI training.\nWith your permission, the Gemini Agent can use Personal Intelligence to read and send email, access your Drive files, and manage your calendar without additional setup. Android users will also be able to connect the agent to Google Messages (in beta), allowing Gemini to get additional context from your texts and send messages for you. If the agent encounters a login screen while handling a task, it can (after checking with you) plug in credentials from Google Password Manager. It can even use Google Pay to buy things for you when directed or when a price drops to a set level.",
+ "report": {
+  "summary": "谷歌免费Gemini Agent在四国上线，主打跨应用多步任务执行",
+  "background": "智能体（Agent）正成为各家AI厂商竞争的下一个重点。Meta有Muse，OpenAI有Dots，谷歌则在今年早些时候试水过名为Spark的智能体，但功能受限，几个月后被改成Gemini应用里的“Tasks”入口。谷歌表示，聊天与任务最终会合并。此次推出的Gemini Agent更多参考了2026年下半年出现的智能体产品，重点放在跨应用协同和多步操作上。它最大的优势是原生运行在谷歌自有生态里，可直接调用个人智能（Personal Intelligence）连接。",
+  "key_points": [
+   "首批开放美国、加拿大、澳大利亚和韩国，在Gemini应用内免费使用，用户不需要额外付费或申请。",
+   "最大优势是原生接入谷歌生态：在授权后，它能读写邮件、访问Drive文件并管理日历，安卓用户还可连接Google Messages（测试版）。",
+   "执行任务时如果遇到登录界面，它会先征得用户同意，再从Google Password Manager填入凭据；它还能在用户指示下或价格降到设定值时，用Google Pay完成购物。",
+   "所有智能体的处理都在基于Agent Compute Engine的安全虚拟机中进行；隐私设置沿用近期更新的控制项，用户可以关闭用于AI训练的数据。",
+   "Personal Intelligence是可选功能，用户能自行选择连接哪些服务，但谷歌在应用内推广它的提示较频繁，且表述并不总是清楚。Spark的失败和Tasks的整合表明，这次是一次有失败先例后的重新尝试。"
+  ],
+  "impact": "对行业而言，谷歌把智能体做成免费默认功能，这会迫使其他厂商更快把智能体从付费附加项变成基础能力，竞争重点也从“能不能聊天”转向“能不能代办”。对开发者来说，这既是压力也是机遇：谷歌生态内跨应用调用的接口和授权模型将成为事实标准，第三方Agent接入Workspace的需求会上升。对普通用户来说，AI助手从“回答问题”变成“替你干活”，但代价是更深的数据授权和更频繁的开启引导，隐私与授权可见性会成为最大争议点；凭据自动填充和代付能力尤其值得关注。",
+  "tools": "想跟进可关注：Gemini应用内的Agent与Tasks入口、Personal Intelligence的授权设置页、Google AI Studio与Gemini API（做自定义工具调用）、Google Workspace API（邮件、日历、Drive集成）、Google Messages的beta接口；开源侧可参考LangGraph、browser-use等智能体框架自建类似工作流。"
+ },
+ "lang": "zh"
+}

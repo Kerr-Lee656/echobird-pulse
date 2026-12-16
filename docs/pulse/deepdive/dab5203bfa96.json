@@ -1,0 +1,24 @@
+{
+ "id": "dab5203bfa96",
+ "url": "https://tech.slashdot.org/story/26/12/14/211249/google-overhauls-its-gemini-ai-agent-to-better-compete-with-muse-and-dots",
+ "title": "Google Overhauls Its Gemini AI Agent to Better Compete With Muse and Dots",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T02:14:43.333167+00:00",
+ "content": "Google Overhauls Its Gemini AI Agent to Better Compete With Muse and Dots 27\n\t\t\t\n\t\t \t\n\t\t\t\tGoogle has unveiled its third major overhaul of its consumer AI agent in seven months to help it better compete against Meta's Muse and OpenAI's Dots personal assistants. The new redesign consolidates its previously branded Spark and Tasks offerings into a dedicated Gemini Agent tab that can make phone calls, shop online, monitor prices, sign into websites and proactively manage users' schedules and inboxes through a single, persistent conversation. \"The new agent is rolling out for free in the U.S., Canada, Australia and South Korea, with plans to expand to more countries early next year,\" reports CNBC. \"Google is also bringing new agent capabilities to its conversational voice product, Gemini Live, across more than 70 languages.\" CNBC reports:  Josh Woodward, Google's vice president overseeing the Gemini app, acknowledged that the company has experimented with different approaches as its technology has evolved. He also said advances in Google's Gemini 4 family of AI models, particularly Hydrogen and Neon, have also enabled the company to build agents capable of handling more complex tasks over longer periods.\nGoogle isn't getting rid of its traditional chatbot. Users will still be able to start individual conversations for research, coding and other more involved projects. The company is betting that a separate, persistent conversation will become the default destination for everyday errands. \"Other companies are choosing different names and fanciful things for their agent,\" Woodward said. \"We want people to think Gemini can help me know stuff and do stuff.\"\n[...] In a demonstration on Friday, Woodward showed how Gemini had retrieved information about his family's minivan and placed five simultaneous phone calls to tire shops near Google's headquarters to compare prices and availability for replacement tires. The agent identified itself as an AI calling on behalf of a customer, and Woodward was able to review transcripts of the conversations.\nIn another demonstration, Woodward showed how he had used his phone's camera to scan a box of Cheerios in his pantry, prompting Gemini to identify the product and add it to his family's Instacart shopping cart. Gemini will also anticipate users' needs without waiting for a prompt, preparing personalized morning briefings, flagging scheduling conflicts and unpaid bills, and suggesting things users may have overlooked ahead of a trip. With Gemini already reaching more than 1 billion monthly active users, Woodward sees the redesign as key to further growth. \"We think this is the path to the next few billion users over time,\" he said.",
+ "report": {
+  "summary": "谷歌七个月内三度改版 Gemini 代理，整合 Spark 与 Tasks 迎战竞品",
+  "background": "在消费级 AI 助手赛道，谷歌正面临 Meta 的 Muse 与 OpenAI 的 Dots 的夹击，七个月内第三次对 Gemini 智能体重塑。此前 Spark 和 Tasks 等功能各自独立，入口分散、体验割裂。另一方面，Gemini 4 系列模型（尤其是 Hydrogen 与 Neon）在长时程任务上的进步，让“能持续执行复杂任务”的代理成为可能。Gemini 应用月活已超 10 亿，谷歌希望这次改版成为通往下一个十亿级用户的路径。",
+  "key_points": [
+   "全新独立的“Gemini Agent”标签页，把打电话、网购、盯价格、登录网站、管理日程和收件箱，都整合到同一个持续会话中。",
+   "演示中，代理查到了他家用车的信息，并同时向五家轮胎店电话比价；通话中它自报 AI 身份，用户还能查看通话文字记录。",
+   "更主动、多模态：用手机摄像头扫一盒麦片就加入 Instacart 购物车；无需提示就生成早间简报、标记日程冲突与未付账单、提醒出行遗漏。",
+   "传统聊天机器人保留：研究、写代码等深度任务仍在单独会话中进行；代理会话则被定位为日常琐事的默认入口。",
+   "先在美国、加拿大、澳大利亚、韩国免费上线，明年初扩至更多国家；语音产品 Gemini Live 的代理能力覆盖 70 多种语言。"
+  ],
+  "impact": "对行业：消费级助手从“问答”转向“代办”，电话代拨、跨站登录成为新竞争维度，身份披露、授权边界与责任归属也被摆上台面。对开发者：代理编排、通话转录、浏览器自动化等能力将加速 API 化，但平台方可能吞掉原本由第三方工具完成的功能。对普通用户：跑腿更省事，但需权衡账号授权、被代理代打电话带来的隐私与信任成本。",
+  "tools": "想跟进可关注 Gemini App 的 Agent 标签页与 Gemini Live 语音代理，开发者留意 Google AI Studio / Gemini API 的代理与工具调用能力；自建类似功能可用浏览器自动化框架 Playwright，语音代理开源项目 LiveKit Agents、Pipecat。"
+ },
+ "lang": "zh"
+}

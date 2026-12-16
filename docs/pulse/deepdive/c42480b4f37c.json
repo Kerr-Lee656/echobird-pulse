@@ -1,0 +1,23 @@
+{
+ "id": "c42480b4f37c",
+ "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training",
+ "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T02:14:57.777307+00:00",
+ "content": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training\nProject Vellum shows the company’s wide-ranging efforts to buy and scan published works.\nRecently unsealed court documents shed new light on Meta's plans to harvest data from millions of books through an effort known inside the company as \"Project Vellum.\" After a judge ruled last year that training AI models on pirated books was likely illegal, Meta changed its strategy to instead legally buy vast quantities of published works, according to documents reported by Politico.\nThe documents detail the company's efforts to acquire millions of books and remove their spines to facilitate scanning. In one exchange, Meta employees raise the possibility of spending up to $80 million on 1 million books over a two-week period. It's unclear if they were able to achieve those numbers.\nThe company considered other ways to ramp up their scanning efforts, including hiring an \"army of contractors\" to do the work. And, as 404 Media points out, Meta workers also discussed possibly buying book stores or acquiring private libraries to build out its collection.\nDetails about Project Vellum surfaced in unsealed court records related to a lawsuit against Meta brought by book publishers who have accused the company of copyright infringement. The documents also make clear that Meta turned to this strategy following a ruling last year in a class action lawsuit brought by publishers against Anthropic. In that case, the judge ruled that training on copyrighted material is \"fair use\" but that Anthropic should not have trained on pirated material. The company later reached a settlement with authors over the piracy claims.\nA slide from an internal presentation published by 404 Media sums up Meta's interpretation of the case. \"Training on books from piracy sites: Not okay,\" it says. \"Buying a book, cutting off the spine, scanning the pages: Fine.\"\nIn a statement provided to Engadget, a Meta spokesperson also pointed to the Anthropic lawsuit, but didn't address questions about whether Project Vellum was still active. \"Courts have found this practice to be fair use, as we've seen with Anthropic,\" the spokesperson said. \"Open-source AI models are powering transformative innovations, productivity and creativity for individuals and companies, and fair use of copyright material is a vital legal framework for building this transformative technology.\"",
+ "report": {
+  "summary": "Meta被曝拟斥资数百万美元购书扫描用于AI训练",
+  "background": "近期解封的法院文件显示，Meta 内部曾推进代号“Project Vellum”的计划，大规模购买并扫描已出版书籍以训练 AI。此前，Anthropic 案法官裁定用受版权保护材料训练属于“合理使用”，但使用盗版材料不合法。Meta 随后调整策略，转向合法购书、拆脊扫描。相关文件源于出版商对 Meta 提起的版权侵权诉讼。",
+  "key_points": [
+   "内部文件显示，Meta 曾讨论在两周内花最多 8000 万美元购买 100 万本书，用于扫描并训练 AI 模型。",
+   "为加快数字化，Meta 计划拆除书脊逐页扫描，甚至考虑雇佣“承包商大军”、收购书店或私人图书馆。",
+   "内部幻灯片把法律边界概括为：从盗版网站获取书籍“不行”，买书、拆脊、扫描则“没问题”。",
+   "Meta 回应称法院已认可 Anthropic 案中的合理使用，但未说明“Project Vellum”是否仍在进行。"
+  ],
+  "impact": "对 AI 行业，这意味着版权数据获取从“抓取”转向“合法采购+扫描”，可能推高图书授权价格并催生数据合规市场；开发者需更重视数据来源与许可证审计；普通用户短期不受直接影响，但未来模型训练透明度与版权争议会更受关注。",
+  "tools": "可关注 CourtListener/PACER 查阅案卷，Open Library、Project Gutenberg 获取公版书，Hugging Face Datasets 查看数据集许可证；企业可用 SPDX 等许可证元数据做数据合规审计。"
+ },
+ "lang": "zh"
+}

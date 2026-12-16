@@ -1,0 +1,24 @@
+{
+ "id": "6e162ab535a0",
+ "url": "https://thenextweb.com/news/pope-leo-ban-autonomous-weapons-ai-rules",
+ "title": "Pope Leo calls for a ban on autonomous weapons and binding AI rules",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T02:15:10.188901+00:00",
+ "content": "Pope Leo has called for a ban on lethal autonomous weapons and for binding international rules on AI, warning that systems which choose their own targets could drag the world into unending war. The appeal came on Tuesday in his message for the Catholic Church’s World Day of Peace on 1 January, Reuters reported.\n“It is a matter of considerable concern that tools capable of autonomously selecting and striking targets may come to decide whether people live or die … in flagrant violation of the fundamental principles of international humanitarian law,” the pope wrote.\nHe warned that the likelihood of error, manipulation, and unpredictable chain reactions grows as such tools spread through military decision-making.\nCountries must therefore put AI development under a global accord with limits that are binding and mutually agreed, he argued. The call lands a day after G20 leaders in Miami warned of AI risks while leaning towards the light-touch rules Washington favours.\nLeo also aimed a line at the AI industry itself, because in his view no state can regulate on its own companies whose financial resources and technological abilities exceed those of many governments.\nThat gap between national rules and global firms is the same one pushing Europe and its allies to write their own rules while the US and China stall.\nThe message, titled Disarming Technology, Serving Peace, extends a theme Leo has carried through his 19-month papacy, since the first US-born pope raised AI publicly on his third day in office. He went furthest in May with his encyclical Magnifica Humanitas, which declared it impermissible to entrust lethal decisions to AI.\n“No algorithm can make war morally acceptable,” he wrote in that document, a line the Vatican placed at the heart of this year’s peace message too.\nThe Vatican’s alarm increasingly echoes what the industry says about itself, after Anthropic chief executive Dario Amodei told 60 Minutes that researchers do not know how their models work.\nTuesday’s text marks the 60th World Day of Peace, a tradition Paul VI began in 1968, and it is the second year running that Leo has used the occasion to warn against autonomous weapons.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "教宗良十四世呼吁禁止致命自主武器，并制定有约束力的全球AI规则。",
+  "background": "教宗良十四世在2026年1月1日第60届世界和平日文告《解除技术武装，服务和平》中发出上述呼吁，这已是他连续第二年借该场合警示自主武器。其立场延续了2025年5月通谕《伟大的博爱》中“不可将致命决策交给AI”的表态。此时，G20刚在迈阿密峰会警告AI风险，却倾向美国主张的宽松监管；欧盟则因科技巨头财力与技术超越多国政府，被迫自行立法，而美中在具有约束力的国际AI条约谈判上进展缓慢。",
+  "key_points": [
+   "教宗明确要求禁止“能自主选择并打击目标”的致命武器系统，认为这会让人机共同决定生死，违反国际人道法基本原则。",
+   "他警告这类工具在军事决策中扩散后，出错、被操纵以及引发不可预测连锁反应的概率会同步上升。",
+   "他主张由全球性协议约束AI研发，且限制条款必须“有约束力、各方共同商定”，不能停留在自愿承诺。",
+   "他指出监管难题的根源是国家与企业的力量失衡：部分AI公司的财力和技术已超过许多政府，单一国家难以有效约束。",
+   "梵蒂冈的担忧与业界自我承认不谋而合。Anthropic CEO 阿莫代伊称，研究人员并不真正理解自家模型如何运作。"
+  ],
+  "impact": "对AI行业而言，这是继联合国自主武器谈判之后，宗教道德权威的又一轮施压，可能推动军贸与国防AI采购合同附加人工控制条款；对开发者来说，这意味着目标识别、自主交战与决策链相关的算法将面临更严格的出口管制与合规审查，可解释性与人类监督（human-in-the-loop）从最佳实践变成硬性前提；对普通用户而言，短期内直接影响有限，但长期看，这关乎战争门槛是否被技术拉低，以及谁在无人问责的情况下决定生死。",
+  "tools": "可关注联合国LAWS政府专家组（GGE）文件、SIPRI自主武器年度数据库、Stop Killer Robots联盟立场报告、红十字国际委员会（ICRC）AI与武装冲突指南，以及OECD AI政策观察站用于追踪各国立法进展；技术侧可参考Anthropic、OpenAI的模型安全与可解释性研究，以及开源的人类监督（human-in-the-loop）框架。"
+ },
+ "lang": "zh"
+}

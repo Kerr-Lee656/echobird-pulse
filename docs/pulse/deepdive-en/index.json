@@ -16054,5 +16054,68 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-14T23:30:46Z",
   "fetched_at": "2026-12-15T05:03:24.415997+00:00"
+ },
+ "af3bb6386f65": {
+  "id": "af3bb6386f65",
+  "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+  "title": "AI-assisted attacker stole vCenter's SSO signing key in 69 seconds",
+  "source": "Hacker News (6pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-16T01:12:41Z",
+  "fetched_at": "2026-12-16T02:16:06.866708+00:00"
+ },
+ "210921403214": {
+  "id": "210921403214",
+  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-15T23:48:41.000Z",
+  "fetched_at": "2026-12-16T02:16:17.699750+00:00"
+ },
+ "806193fe1593": {
+  "id": "806193fe1593",
+  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-15T23:35:00.000Z",
+  "fetched_at": "2026-12-16T02:17:24.587991+00:00"
+ },
+ "dbe3e58ab684": {
+  "id": "dbe3e58ab684",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+  "title": "Agentic offensive framework used in supply chain attack affecting hundreds",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-15T23:11:00Z",
+  "fetched_at": "2026-12-16T02:18:34.991714+00:00"
+ },
+ "e84190327c98": {
+  "id": "e84190327c98",
+  "url": "https://www.fightforthefuture.org/actions/trace-act",
+  "title": "Tell Congress: Don't Help Big AI Kill Open Source, Stop the Trace Act",
+  "source": "Hacker News (4pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-15T21:34:41Z",
+  "fetched_at": "2026-12-16T02:18:46.297906+00:00"
+ },
+ "eecd25eb3c4a": {
+  "id": "eecd25eb3c4a",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-15T21:34:10.000Z",
+  "fetched_at": "2026-12-16T02:18:54.200267+00:00"
+ },
+ "2c445d3a13e0": {
+  "id": "2c445d3a13e0",
+  "url": "https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html",
+  "title": "Nvidia pulls the plug on $35B in China AI chip orders",
+  "source": "Hacker News (5pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-15T21:33:13Z",
+  "fetched_at": "2026-12-16T02:19:04.831781+00:00"
  }
 }

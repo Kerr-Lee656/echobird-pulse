@@ -1,0 +1,23 @@
+{
+ "id": "d16f0b329ff6",
+ "url": "https://slashdot.org/story/26/12/14/1958229/openais-skydive-feature-lets-users-control-a-computer-by-talking-to-it",
+ "title": "OpenAI's 'Skydive' Feature Lets Users Control a Computer By Talking To It",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T02:14:50.768432+00:00",
+ "content": "OpenAI's 'Skydive' Feature Lets Users Control a Computer By Talking To It 67\n\t\t\t\n\t\t \t\n\t\t\t\tOpenAI is rolling out Skydive, a new ChatGPT feature that allows users to control their computers through conversational voice commands at speeds intended to match or exceed those of a human. \"You can work with your computer in a totally new way,\" OpenAI CEO Sam Altman said in a recorded video. \"I feel way more productive, way more creative, and I can do things that I just didn't think a computer was ever going to be able to do.\" The feature is initially available to ChatGPT Pro subscribers on macOS, with Plus access planned for later this month and Windows support coming soon. CNBC reports:  Skydive can see what's on a user's computer screen, and can click, type and navigate across different apps and software on their desktop. The interface is more than 10 times faster than OpenAI's existing computer use capabilities, according to a blog post, and users can give it feedback and make changes in real time.",
+ "report": {
+  "summary": "OpenAI推Skydive：语音直接操控电脑",
+  "background": "ChatGPT 正从对话助手转向能直接操作电脑的智能体。OpenAI 此前已有 Computer Use 类能力，但速度与跨应用操作仍受限；此次推出 Skydive，意在把语音交互和桌面自动化结合，抢占 GUI Agent 入口，并与 Anthropic、微软等桌面智能体竞争。",
+  "key_points": [
+   "Skydive 可读取屏幕内容，并通过语音指令点击、输入、跨应用导航，用户能实时反馈和修改。",
+   "官方称其界面速度比现有 computer use 能力快 10 倍以上，目标是追平或超过人类操作速度。",
+   "首发仅面向 macOS 的 ChatGPT Pro 订阅用户，Plus 本月晚些时候开放，Windows 支持随后推出。",
+   "Altman 称这是与电脑协作的全新方式，可提升生产力和创造力，并完成过去认为电脑做不到的事。"
+  ],
+  "impact": "对 AI 行业，桌面 GUI Agent 竞争从“能操作”转向“实时、自然交互”，语音加屏幕理解或成新入口；对开发者，应用需适配屏幕读取、自动化点击和权限安全，也带来新集成机会；对普通用户，电脑操作门槛下降，但隐私、误操作和责任边界仍是落地关键。",
+  "tools": "可关注 ChatGPT macOS 客户端（Skydive 首发入口）、OpenAI Computer Use/Agent 相关 API，以及 UI-TARS、Open Interpreter 等开源 GUI 代理项目做对照实验。"
+ },
+ "lang": "zh"
+}

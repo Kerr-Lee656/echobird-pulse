@@ -1,0 +1,24 @@
+{
+ "id": "c8db94476043",
+ "url": "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie",
+ "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T02:15:37.184434+00:00",
+ "content": "Anthropic has signed a 15-year lease to become the sole tenant of a Sydney data centre expected to cost about A$1.1bn ($709.5mn) to build, Reuters reports.\nThe announcement on Tuesday sent shares in the facility’s owner, Macquarie Technology, up as much as 26%, towards their biggest intraday gain in nearly 18 years.\nUnder the deal, the Claude maker becomes the only occupant of IC3 Super West, the flagship building at Macquarie’s campus in Sydney’s north, with options to renew when the 15 years run out. For Macquarie Technology, the contract is worth about A$230mn a year in earnings before interest, taxes, depreciation, and amortisation.\nIC3 Super West opened this year, built for the power density and liquid cooling that new AI hardware demands. Macquarie, which has run data centres in Australia for more than 20 years, calls it the only site adding new AI capacity to Sydney’s north zone in 2026.\nIts sites all carry the federal government’s Certified Strategic designation for sensitive workloads, and the company has a further pipeline of roughly 200MW of AI and cloud capacity planned for Sydney. For Anthropic, meanwhile, this is a second Australian data centre commitment in four months.\nBack in September, the company agreed to take the first stage of Queensland’s Western Downs Digital Park, developed by a consortium that includes Dexus-backed Australian Data Centres. Reporting at the time described that campus as set to become one of Australia’s largest, with Singapore-based developer Zerra DC lining up renewable power deals to feed it.\nBoth agreements follow an April memorandum of understanding with the Australian government, in which Anthropic said it would explore data centre and energy investment in the country.\nAnthropic’s spending also runs through a different, unrelated Macquarie. In August, it formed Theseus Infrastructure, a data centre platform with Singapore’s sovereign fund GIC and Macquarie Asset Management, an arm of investment bank Macquarie Group that has no connection to Macquarie Technology.\nThe Sydney lease caps a busy quarter for AI infrastructure more broadly. Cloudflare signed an $8.6bn CPU deal with an unnamed AI company, and Karman Industries raised $320mn to cool data centres without water.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Anthropic 签下悉尼 11 亿澳元数据中心 15 年独家租约",
+  "background": "这是 Anthropic 全球算力扩张的一环。今年 4 月，Anthropic 与澳大利亚政府签署谅解备忘录，承诺探索本地数据中心与能源投资；9 月又拿下昆士兰 Western Downs 数字园区一期。此次租下悉尼北区 Macquarie Technology 的 IC3 Super West 整栋楼，是其四个月内在澳洲的第二笔数据中心承诺。该楼今年启用，专为新一代 AI 芯片的高功率密度与液冷需求设计，并持有澳联邦政府颁发的「认证战略设施」资质，可承载敏感工作负载。公告当日，Macquarie Technology 股价盘中一度暴涨 26%，创近 18 年最大单日涨幅。",
+  "key_points": [
+   "15 年独家租约，Anthropic 成为悉尼 IC3 Super West 唯一租户，锁定整栋楼约 11 亿澳元造价对应的算力容量。",
+   "对房东 Macquarie Technology 而言，合同每年贡献约 2.3 亿澳元 EBITDA，消息刺激其股价盘中一度上涨 26%。",
+   "该数据中心专为 AI 硬件的高功率密度和液冷设计。Macquarie 称它是悉尼北区 2026 年唯一新增的 AI 算力站点，另有约 200MW 管道项目。",
+   "设施持有澳联邦「认证战略设施」资质，可承接政府与敏感行业负载，意味着 Anthropic 在争取澳洲政企客户上有合规先手。",
+   "这是 Anthropic 四个月内在澳的第二笔投入，此前 9 月已拿下昆士兰 Western Downs 园区一期，并与 GIC、麦格理资产管理合建 Theseus 数据中心平台。"
+  ],
+  "impact": "对 AI 行业：前沿模型公司正从「租 GPU」转向「长期锁楼锁电」，算力竞争变成能源与地产竞争，Anthropic 也在为「主权 AI」需求铺路。对开发者：澳洲及亚太用户有望获得更低的推理延迟和更明确的数据本地化合规路径，但企业级 API 的区域定价和可用性仍待明确。对普通用户：Claude 在澳新地区的响应会更快，且当地数据托管更可能符合隐私与政府合规要求，服务可用性也更稳定。",
+  "tools": "想跟进可关注：Macquarie Technology（ASX: MAQ）财报与 IC3 Super West 交付进度；Anthropic 官方关于区域可用性（region availability）和主权部署的文档；液冷与高密度机柜方案（如 Karman Industries 的无水冷却技术）；以及 Theseus Infrastructure、昆士兰 Western Downs 项目的可再生电力配套进展。"
+ },
+ "lang": "zh"
+}
