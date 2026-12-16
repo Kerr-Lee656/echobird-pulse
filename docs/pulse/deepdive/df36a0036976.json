@@ -1,0 +1,24 @@
+{
+ "id": "df36a0036976",
+ "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+ "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T13:28:43.568527+00:00",
+ "content": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA.\nInvestors valued the company at $2.1 billion, Semafor reports.\nAlthough major labs are the creators of powerful AI models, the behavior of these models isn’t always predictable (or desirable). This startup was founded in June 2024 to help labs understand their models better. Goodfire embeds inside the labs and audits areas like model composition and behavior, with the hope of shedding light on why an AI behaves the ways that it does. The desired end result is better alignment, meaning models that execute human commands and guardrails more accurately.\nIn November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures. (OpenAI is also working with safety organizations Apollo Research, METR, and Transluce, the AI lab said.) Both OpenAI and Anthropic, who have published report after report on AI safety incidents, have proposed embedded auditors as one part of their solutions.\nOther investors participating in the round include Zanbato, Battery Ventures, and Sound Ventures, as well as previous supporters like Lightspeed, Juniper Ventures, Menlo Park Ventures, and Salesforce.\n“Assuming our research continues to go well, solving interpretability will let us monitor for undesired behavior by reading a model’s internal signals, comprehensively debug misalignment at its source during training, and intentionally design models that are aligned with our values,” Eric Ho, the company’s co-founder and CEO, wrote Tuesday.",
+ "report": {
+  "summary": "AI安全审计公司Goodfire获2亿美元融资，估值21亿美元",
+  "background": "Goodfire成立于2024年6月，专注AI可解释性，帮助实验室理解模型内部行为。随着大模型能力提升，行为不可预测与对齐问题凸显；OpenAI、Anthropic等提出引入“嵌入式审计员”，让外部团队进入实验室审计模型组成与行为。Goodfire于2025年11月被OpenAI纳入新安全流程，与Apollo Research、METR、Transluce等并列。此次C轮由NEA领投。",
+  "key_points": [
+   "Goodfire完成2亿美元C轮融资，NEA领投，估值达21亿美元，Lightspeed、Salesforce等老股东跟投。",
+   "公司主攻AI可解释性审计，嵌入实验室检查模型组成与行为，目标是提升对齐与护栏准确性。",
+   "OpenAI已将其纳入新安全流程，与Apollo Research、METR、Transluce等外部审计机构并列。",
+   "CEO称若研究顺利，可读取模型内部信号监控异常、在训练中调试错位，并按价值观设计模型。",
+   "AI安全审计正从学术研究走向商业化，外部独立审计或成为大模型发布与部署的重要环节。"
+  ],
+  "impact": "对AI行业而言，安全审计与可解释性正从研究走向商业化基础设施，外部独立审计可能成为模型发布标配，带动安全预算与标准建设。对开发者，模型调试、对齐评测和可解释性工具链需求上升，但需关注审计成本与依赖。对普通用户，模型行为更可追溯、护栏或更可靠，但安全性仍取决于第三方审计的有效性与透明度。",
+  "tools": "若想跟进可解释性研究，可关注TransformerLens、SAELens、nnsight、Neuronpedia、Captum和CircuitsVis等开源工具，用于分析模型内部特征与机制；Goodfire本身偏企业服务，可关注其API与实验室合作。"
+ },
+ "lang": "zh"
+}

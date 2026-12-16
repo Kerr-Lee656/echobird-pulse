@@ -1,0 +1,24 @@
+{
+ "id": "ab546075fe29",
+ "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+ "title": "The New York Times reaches AI licensing deal with Google",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T13:28:25.385575+00:00",
+ "content": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT’s articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nThe New York Times reaches AI licensing deal with Google\nThe deal will allow Google to use the NYT’s articles across its AI features.\nThis marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It’s also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies’ AI models produce “verbatim” copies of the NYT’s work.\nIn October, Google announced that its News AI pilot program — which pays publishers to license and use their content to develop new AI features — now has over 400 members, including Axios, CNN, The Financial Times, and Forbes. Apple has also struck AI licensing deals with several major publications, allowing Siri AI to provide more up-to-date information from across the web.",
+ "report": {
+  "summary": "纽约时报与谷歌达成多年期AI内容授权协议，允许谷歌用其文章训练模型并展示摘要。",
+  "background": "这是纽约时报的第二份AI授权协议，此前它已与亚马逊签约，同时仍在起诉OpenAI、微软、Perplexity和SpaceX，指控它们生成逐字复制的新闻内容。谷歌去年10月推出的News AI试点项目已有400多家出版商参与，包括CNN、金融时报和福布斯。苹果也与多家主流媒体达成类似授权。传统媒体从「被爬取」转向「授权变现」，但诉讼与合作的边界仍在拉扯。",
+  "key_points": [
+   "协议为多年期，谷歌可拿纽约时报文章训练AI模型，还能在自家AI产品里展示摘要和节选片段。",
+   "这是纽约时报第二份AI授权合同，去年它已与亚马逊签过内容与训练合作，说明媒体正主动把内容变现。",
+   "纽约时报同时仍在起诉OpenAI、微软、Perplexity和SpaceX，理由是这些模型的输出出现逐字照搬的原文。",
+   "谷歌的News AI试点已有400多家出版商成员，苹果也在与主流媒体谈授权，行业正形成「付费拿内容」的默认路径。",
+   "同一家公司同时出现在被告席和签约桌上，反映出内容授权费与版权诉讼正在成为媒体谈判的两手策略。"
+  ],
+  "impact": "对AI行业，高质量新闻语料正在从免费爬取变成明码标价的授权资产，训练成本进一步上升，也让「数据合规」成为模型厂商的门槛。对开发者而言，公开抓取新闻用于训练的风险变大，未来更可能依赖授权数据集或合成数据。对普通用户，AI搜索和聊天里的新闻摘要会更准确、更正式，但免费获取原文的通道可能更窄，部分内容走向付费墙或授权产品。",
+  "tools": "想跟进可关注谷歌News AI试点计划（面向出版商的授权项目）、Google News API与Gemini新闻展示形式；媒体侧可研究亚马逊与纽约时报的授权模式，以及RSS、Common Crawl等公开语料的合规边界。开发新闻类AI应用时，建议优先查看Content Credentials、robots.txt与各站点授权条款。"
+ },
+ "lang": "zh"
+}

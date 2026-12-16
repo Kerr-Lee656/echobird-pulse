@@ -1,0 +1,23 @@
+{
+ "id": "9bf55253b8e9",
+ "url": "https://news.slashdot.org/story/26/12/15/0338233/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents",
+ "title": "UK Orders Meta To Open WhatsApp To Third-Party AI Agents",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-16T13:28:19.954081+00:00",
+ "content": "UK Orders Meta To Open WhatsApp To Third-Party AI Agents (engadget.com) 21\n\t\t\t\n\t\t \t\n\t\t\t\tAn anonymous reader quotes a report from Engadget: The UK's Competition and Markets Authority (CMA) has ordered Meta to allow AI agents other than Muse to operate on WhatsApp in the region, while it assesses whether the company violated competition rules. It's an interim measure the regulator is imposing on the company after launching an antitrust investigation against it earlier this month. In its announcement, the CMA explained that its probe will focus on looking into whether Meta abused its dominant position by blocking third-party AI chatbots from being able to access WhatsApp and interact with their users through the messaging application.\nSince Meta's own Muse is \"readily accessible\" on the app, the CMA says it's concerned that the company is \"limiting the ability of UK users to choose which AI agents to use.\"Further, the inability of Muse's rivals to access the biggest chat app in the world \"risks hindering the creation and growth of a competitive market for AI agents at a critical moment of launch and adoption,\" the regulator wrote. Giving developers the chance to compete with Muse could lead to improvements in AI services as a whole. The UK regulator will gather evidence to determine if Meta broke any competition laws and will publish updates on its website.",
+ "report": {
+  "summary": "英国CMA下令Meta向第三方AI代理开放WhatsApp",
+  "background": "英国竞争与市场管理局（CMA）本月对Meta启动反垄断调查，关注其是否滥用主导地位，阻止第三方AI聊天机器人接入WhatsApp。Meta自家AI代理Muse可在WhatsApp使用，CMA担心用户选择受限、AI代理市场早期竞争被扼杀。作为临时措施，CMA要求Meta在调查期间向第三方AI代理开放WhatsApp，并继续收集证据。",
+  "key_points": [
+   "CMA已对Meta启动反垄断调查，核心是Meta是否通过封锁第三方AI代理接入WhatsApp来滥用市场支配地位。",
+   "临时措施要求Meta在调查期间允许非Muse的AI代理在WhatsApp运行，这是监管抢先防止竞争受损。",
+   "CMA认为Muse可无障碍使用而竞品不能，限制英国用户选择，并可能阻碍AI代理市场在关键采用期成长。",
+   "调查结果未定，CMA将收集证据并更新进展；若认定违法，后续可能带来更正式救济或处罚。"
+  ],
+  "impact": "对AI行业，此举可能迫使超级平台开放通信入口，降低AI代理分发门槛，利好初创公司；对开发者，WhatsApp成为潜在新渠道，但需应对合规、审核和接口标准；对普通用户，未来可在WhatsApp选择多家AI助手，体验和竞争提升，但隐私与数据安全仍需关注。",
+  "tools": "可关注CMA官网调查更新、WhatsApp Business Platform/Cloud API的接入政策，以及LangGraph、AutoGen等开源代理框架，便于评估多代理接入与客服场景。"
+ },
+ "lang": "zh"
+}
