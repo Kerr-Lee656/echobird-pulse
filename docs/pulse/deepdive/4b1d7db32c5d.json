@@ -1,0 +1,24 @@
+{
+ "id": "4b1d7db32c5d",
+ "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html",
+ "title": "埃隆·马斯克曾全力押注英伟达，但据报道，SpaceX 现在正与博通合作开发 AI 芯片 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-17T13:35:48.169Z",
+ "fetched_at": "2026-12-17T17:55:03.974008+00:00",
+ "content": "Space Exploration Technologies Corp. (NASDAQ:SPCX) is reportedly teaming up with Broadcom Inc. (NASDAQ:AVGO) on an in-house artificial intelligence chip, raising questions about its exclusive reliance on Nvidia Corp. (NASDAQ:NVDA).\nChip Plans Are Early-Stage\nThe Elon Musk-led company plans to make the chip as early as mid-2028, but the design may not be ready for manufacturing until 2029, according to a Reuters report, citing two people briefed on the plans.\nThe chip would run in data centers on Earth and be made by Taiwan Semiconductor Manufacturing Co. (NYSE:TSM), not at Terafab, the Texas chip plant that Tesla and SpaceX are building.\nThe plan is in its early stages and could change, the report added.\nSpaceX, Broadcom, TSMC and Nvidia did not immediately respond to Benzinga's request for comment.\nA Shift From NVDA\nSpaceX had committed to using Nvidia GPUs exclusively because they are the \"best,\" Musk said in August, and JPMorgan noted the company has decided to deploy only Nvidia's Vera Rubin GPUs across its data centers and expects a \"very significant percentage\" of Nvidia's 2027 GPU shipments.\nEarlier this month, SpaceX agreed to lease GPU pods and related equipment from an entity managed by an affiliate of Apollo Global Management, which will buy the hardware for up to about $51.3 billion, according to an SEC filing.\nAVGO's Custom-Chip Push\nBroadcom is engaged with five frontier AI model builders, CEO Hock Tan said on last week's earnings call.\nIt has shipped custom chips in volume to three customers in fiscal 2026 and expects to ship to four in fiscal 2027, as XPUs rapidly gain share from merchant GPUs among those customers.\nBy fiscal 2028, Broadcom expects to ship at least five next-generation XPUs to four customers, and its roadmaps for 2029 and beyond are already in the works with all five builders.\nPrice Action: SpaceX shares fell 1.37% to $147.21 on Wednesday but edged up 0.095% in after-hours trading. Broadcom gained 3.07% to $360.68 and added another 1.09% after hours to $364.60.\nAccording to Benzinga Edge rankings, SpaceX's stock has a positive price trend across the short, medium, and long term.\nSee More:Top Value Stocks\nDisclaimer: This content was partially produced with the help of AI tools and was reviewed and published by Benzinga editors.\nPhoto: USA TODAY Network via Reuters Connect\nUp Next: Transform your trading with Benzinga Edge's one-of-a-kind market trade ideas and tools. Click now to access unique insights that can set you ahead in today's competitive market.",
+ "report": {
+  "summary": "SpaceX传联手博通自研AI芯片，英伟达独家供应地位或生变",
+  "background": "马斯克8月曾公开表示，英伟达GPU是\"最好的\"，SpaceX因此决定在全线数据中心只用英伟达Vera Rubin GPU，摩根大通还提到SpaceX预计将占用英伟达2027年GPU出货量的\"很大比例\"，同时公司通过Apollo关联方管理的实体租赁GPU集群，硬件采购规模最高约513亿美元。但路透社报道称，SpaceX正与博通合作设计自研AI芯片，最早2028年中流片、2029年才可能量产，由台积电代工，而非特斯拉与SpaceX在得州自建的Terafab厂。此举延续了超大规模客户\"去单一供应商化\"、转向定制XPU的行业趋势。",
+  "key_points": [
+   "SpaceX与博通合作的自研AI芯片仍处早期，最早2028年中产出、2029年才能量产，方案随时可能调整，且不排除最终仍以英伟达为主。",
+   "该芯片面向地面数据中心，由台积电代工，而非马斯克力推的得州Terafab自建晶圆厂，说明自建制造能力短期仍难承接高端AI芯片。",
+   "博通CEO陈福阳称已与五家前沿AI模型公司合作定制芯片，2026财年三家客户量产出货，2027财年将增至四家，定制XPU正快速蚕食通用GPU份额。",
+   "就在转向消息前，SpaceX刚通过Apollo关联实体锁定最高约513亿美元的GPU租赁，说明短期内对英伟达硬件的依赖仍非常刚性。",
+   "市场反应分化：SpaceX股价当日跌1.37%，博通涨3.07%，投资者把定制芯片订单视为博通的新增长点。"
+  ],
+  "impact": "对AI行业而言，这是继谷歌TPU、亚马逊Trainium之后，又一家超级客户尝试用定制ASIC替代通用GPU，将进一步强化博通、Marvell等定制芯片厂商与台积电的议价能力，也让英伟达\"卖铲人\"的份额故事面临长期考验。对开发者和基础设施团队意味着，未来算力形态不再只有CUDA一种，编译与算子适配层、多后端推理框架的价值上升。对普通用户来说，短期内AI服务价格与体验不会突变；长期看，定制芯片若降低成本，或推动推理价格下探。",
+  "tools": "想跟进可关注：博通Custom Accelerator/XPU相关财报与路线图、谷歌TPU与AWS Trainium的开源实践；开发者可上手OpenXLA、Triton等跨后端编译工具，以及vLLM、TensorRT-LLM等多硬件推理框架，提前做算力可移植性适配。"
+ },
+ "lang": "zh"
+}

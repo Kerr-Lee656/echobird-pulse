@@ -1,0 +1,24 @@
+{
+ "id": "d412df191eac",
+ "url": "https://finance.yahoo.com/technology/ai/articles/openai-fires-back-anthropic-skydive-050300313.html",
+ "title": "OpenAI推出大胆的新工具Skydive，回击Anthropic - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-17T11:59:51.229Z",
+ "fetched_at": "2026-12-17T17:56:25.039968+00:00",
+ "content": "Think about the small computer chores that fill your day. You open an email, copy a date, switch to your calendar, type it in, and then write a reply. Each step takes seconds, but together they can use up your morning.\nAI companies want to do those chores for you. Anthropic (ANT), the maker of Claude, and OpenAI, the maker of ChatGPT, already have some early tools that fit this role. But recently, OpenAI released a new tool to compete better with its rival. This tool could change how many people work. Here's what it costs and what it can do.\nWhat OpenAI's Skydive can do on your computer\nThe tool OpenAI just released is called Skydive. It launched on Dec. 14 in the ChatGPT app for Mac. You just need to say or type what you want, and the tool performs the task for you. \"You can work with your computer in a totally new way,\" OpenAI CEO Sam Altman said about the tool, according to a CNBC report.\nAlso read: 5-star analyst resets Micron stock price target before earnings\nSkydive is also faster than OpenAI's older tool, which takes a picture of your screen before each step. It watches your screen live, so it keeps working in real time. Test jobs that took 11 minutes with the old tool now take about two minutes with Skydive, according to OpenAI.\nFederico Viticci, who founded the Apple-focused site MacStories, saw a demo of the tool and called it \"the single most impressive AI computer use demo I've ever seen.\" Daily use may differ, though, so it is a good idea to wait for more reviews.\nHow Skydive compares with Anthropic's Claude\nClaude can already control a computer. Anthropic added that feature in October 2024, three months before OpenAI released its first version of a similar tool, Decrypt reported.\nRelated: Stellantis stock sinks to a new low after a drastic move\nThe two tools also work differently. Claude takes screenshots and runs on Mac and Windows, Anthropic's support page shows. Its subscription plans that include the feature start at $20 a month, according to its pricing page. Skydive uses live video, but it only works on Macs for now.\nWhat Skydive costs and what it can see\nSkydive costs more than Claude. It requires a ChatGPT Pro or Business Premium plan, and the $100 Pro plan covers about 5 hours of Skydive per week, Decrypt noted. If you use that allowance for nothing else at one hour every workday, you would use it all by Friday.\nThe cheaper Plus plan should get it later this month, according to Yahoo Finance. However, Pro users in the UK, Switzerland and the European Economic Area can't use it yet.",
+ "report": {
+  "summary": "OpenAI推Mac工具Skydive，实时看屏代操作电脑，正面回击Claude",
+  "background": "让 AI 代替人操作电脑，正成为大模型厂商的新战场。Anthropic 早在 2024 年 10 月就给 Claude 加上「电脑使用」能力，2025 年 1 月 OpenAI 才推出首个同类工具。早期的方案是「截图—识别—点击」，每一步都要截屏，速度慢、流程中断。OpenAI 在 12 月 14 日为 Mac 版 ChatGPT 应用上线 Skydive，用实时视频流取代截图，把原来需要 11 分钟的测试任务压缩到约 2 分钟。CEO Sam Altman 称这是「与电脑协作的全新方式」。这既是产品升级，也是被 Claude 抢占企业办公自动化份额后的一次正面回击。",
+  "key_points": [
+   "Skydive 用实时观看屏幕取代逐步截图，测试任务耗时从约 11 分钟降到约 2 分钟，操作更快、流程更连贯。",
+   "用户只需说出或输入需求，AI 就代为完成复制日期、填日历、写回复等零碎电脑操作；目前仅支持 Mac。",
+   "使用门槛不低：需要 ChatGPT Pro（每月 100 美元）或 Business Premium，Pro 套餐每周约 5 小时额度，重度使用很快用完。",
+   "对比 Claude：Claude 支持 Mac 和 Windows，订阅 20 美元起；Skydive 更贵但仅限 Mac，英国、瑞士和欧洲经济区的 Pro 用户暂不可用。",
+   "口碑分化：MacStories 创始人 Federico Viticci 称其为「见过最惊艳的 AI 电脑使用演示」，但日常表现仍待更多实测。"
+  ],
+  "impact": "对 AI 行业而言，电脑操作代理（computer-use agent）从技术演示进入实际产品收费阶段，「按小时计费的 AI 工时」可能成为新的定价维度。对开发者，实时视频理解取代截图轮询，能显著降低延迟和 token 消耗，但也提升了多模态实时处理的工程门槛；围绕 Mac 自动化、权限与隐私的工具生态会被带动。对普通用户，办公机械劳动有望被自动完成，但先要承担每月 100 美元的成本，并接受 AI 能看到屏幕内容带来的隐私顾虑和操作失误风险。",
+  "tools": "想跟进可关注 Anthropic 的 Computer Use API（官方文档有参考实现）、OpenAI 的 Computer-Using Agent 思路；开源侧可看 UI-TARS（字节跳动桌面代理）、ByteBot、Open Interpreter、Browser Use（Web 自动化）；若在 Mac 上自建，可结合 Playwright MCP、AppleScript 与无障碍（Accessibility）API 做本地自动化。"
+ },
+ "lang": "zh"
+}
