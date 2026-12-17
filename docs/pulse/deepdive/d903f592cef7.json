@@ -1,0 +1,24 @@
+{
+ "id": "d903f592cef7",
+ "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
+ "title": "FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-17T22:00:31.558391+00:00",
+ "content": "FERC voted 5-0 on Thursday to approve Energy Transfer’s 17.8-mile Green Chile pipeline, which will fuel Project Jupiter, the up-to-$165B data centre Oracle is building for OpenAI in New Mexico. Its chair dismissed calls to count the data centre’s emissions. An air permit for the site’s Bloom fuel cells is still under review into 2027.\nUS regulators have approved a gas pipeline needed to power Project Jupiter, the data centre Oracle is building for OpenAI in New Mexico, Bloomberg reported on Thursday. The Federal Energy Regulatory Commission (FERC) voted 5-0 to authorise the 17.8-mile (28.7km) line.\nEnergy Transfer, the pipeline’s developer, calls it the Green Chile Project. It told FERC earlier this month that it already had every state and local approval it needed.\nProject Jupiter is part of Stargate, the $500B AI infrastructure push backed by OpenAI, Oracle and SoftBank. Oracle has said the site represents an investment of up to $165B in Doña Ana County. The gas will feed Bloom Energy fuel cells that turn it into electricity.\nOpponents, including New Mexico Attorney General Raúl Torrez, argued that FERC should weigh the emissions of the data centre the pipeline will serve. FERC chair Laura Swett dismissed that before the vote.\n“Arguments that the Commission must analyze the emissions from power plants or industrial downstream users of jurisdictional pipelines are a relic,” Swett said. She added that the era of using environmental law to delay projects had passed: “That time is over.”\nNew Mexico’s land office twice refused to let the pipeline cross state land, forcing Energy Transfer onto federal land. That pushed its start date from 15 August to 1 February. Jefferies analysts said last week that April is more realistic.\nThe next hurdle is an air-quality permit for the fuel cells, which New Mexico’s Environment Department will keep reviewing into 2027. The FERC approval weakens opponents’ case against that permit, analysts at Capstone said.\nOracle has already sent a force majeure notice over the project, so it can delay payments if the campus misses its 2028 start. Its shares rose 6.2% on Thursday, while Bloom’s climbed 12.1%, according to Bloomberg.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "FERC以5-0批准Oracle为OpenAI建造的天然气管道，1650亿美元数据中心供能获批",
+  "background": "Project Jupiter 是 Oracle 为 OpenAI 在新墨西哥州 Doña Ana 郡建设的巨型数据中心，属于 OpenAI、Oracle 和软银共同推动的 5000 亿美元 Stargate AI 基建计划，Oracle 称该站点投资最高可达 1650 亿美元。数据中心自身的耗电规模太大，需要用天然气驱动的 Bloom Energy 燃料电池供电，全长 17.8 英里的 Green Chile 管道是输送天然气的关键一环。由于新墨西哥州土地办公室两次拒绝管道穿越州属土地，项目被迫改道联邦土地，开工时间已从 8 月 15 日推迟到 2 月 1 日，分析师认为 4 月更现实。",
+  "key_points": [
+   "FERC 以 5 比 0 全票批准 Energy Transfer 的 Green Chile 管道，为 Oracle 的数据中心提供天然气燃料，被视为美国 AI 基建审批加速的信号。",
+   "FERC 主席 Laura Swett 明确拒绝把数据中心等下游用户的排放纳入审查，称这类主张是“遗物”，并说用环保诉讼拖延项目的时代“已经结束”。",
+   "该数据中心的供电方式是用天然气燃料电池现场发电，而不是直接接入电网；这反映了 AI 算力扩张下短期电力短缺所采取的现实方案。",
+   "项目仍面临新墨西哥州环境部门对 Bloom 燃料电池空气质量许可的审查，该审查将持续到 2027 年；管道改道联邦土地后，工期已多次推迟。",
+   "Oracle 已发出不可抗力通知，若园区无法在 2028 年按期投产，它作为承租方可延迟付款；消息公布当天 Oracle 股价涨 6.2%，Bloom 涨 12.1%。"
+  ],
+  "impact": "对 AI 行业而言，这是超大规模算力项目供能模式的一个强烈信号：在电网接入排队漫长的情况下，自建天然气发电正成为“新常态”，监管对相关排放的审查也在明显放松。对开发者来说，算力供给的确定性提高，但长期 AI 成本仍会受能源价格与地方环保政策影响。对普通用户和当地居民而言，好处是算力供给和就业，代价是新增碳排放被排除在联邦审查之外，环保团体今后推动审查时将更加困难，公共卫生与气候影响持续受到质疑。",
+  "tools": "可关注：Bloom Energy 的燃料电池发电方案、Energy Transfer 的管道基建项目，以及追踪 Stargate 项目进展的公开资料（OpenAI、Oracle、软银公告）；监管侧可查 FERC 的 docket 系统追踪 Green Chile Project 文件，新墨西哥州环境部门负责 NWQ 空气质量许可公告。国内读者可关注液冷与现场发电相关方案。"
+ },
+ "lang": "zh"
+}

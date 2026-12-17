@@ -1,0 +1,24 @@
+{
+ "id": "711fed9e2601",
+ "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout",
+ "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-17T22:00:25.682545+00:00",
+ "content": "With demand for electricity rising for the first time in a generation, it’s a good time to be in the energy business.\n“We have to build an extraordinary amount — trillions of dollars of infrastructure in order to meet rising power demand,” Alfred Johnson, co-founder and CEO of Crux, told TechCrunch.\nJohnson has something of a window into the scale of that demand. He and his co-founder, Allen Kramer, at Crux have built an energy financing platform that started dealing in transferrable tax credits but has since expanded into other parts of the capital stack.\nTo reach deeper into the capital stack, Crux has raised $100 million in a Series C, the company exclusively told TechCrunch. The round was led by G2 Venture Partners and the California State Teachers Retirement System (CalSTRS) with participation from Acrew Capital, Andreessen Horowitz, Ardent Venture Partners, Broadhaven Ventures, CIV, Liberty Mutual Strategic Ventures, Lowercarbon Capital, MassMutual Ventures, New System Ventures, Three Cairns Group, The Westly Group, and WovenEarth Ventures.\nThe new funding comes as tech companies fret over access to power. Demand in the U.S. was stagnant from the 2000s up until a few years ago. Then, two trends collided: the growing electrification of the economy and the AI data center construction boom.\nAs hyperscalers and other data center developers soaked up existing excess capacity, they started building their own generating sources. While much of the attention recently has focused on AI’s seemingly insatiable appetite for natural gas, plenty of wind, solar, and battery projects are being underwritten by the industry.\nJohnson doesn’t see it slowing down. If anything, carbon-free energy sources will likely diversify. “As you look out two, three, four years, categories like geothermal, nuclear, and others are going to start to come online at larger scale,” he said. “Those categories are all supported by the tax credits, all require accompanying finance.”\nCrux has built an “AI native” platform to facilitate deals between project developers and manufacturers with financiers, including private lenders, later-stage venture investors, and banks. The software ingests public and proprietary data about projects, technologies, and financial instruments, and it uses agents to keep platform users up to date as they navigate deals. The company says its agents are three times more accurate than frontier models at financial modeling and score 40% higher at diligence review.\n“We find that deals that transact on Crux close about 30% faster than industry averages,” Johnson said.\nWho transacts those deals is also changing, as is the technology that investors are backing. Technologies like geothermal have the potential to generate terawatts’ worth of electricity, but many investors shy away from them out of a lack of understanding. Part of Crux’s platform includes a risk score to help bring more investors to the table.\n“In terms of energy infrastructure and manufacturing, we have historically done that in the United States off of the largest balance sheets in the United States,” he said. Now, those new technologies are being kickstarted by a wider variety of financing, and investing, options.\nThose technologies have the potential to build energy infrastructure in a new, more flexible way. “We’re in a new moment,” Johnson said. “We need a system that is efficient and can allocate capital to projects and assets that are going to be foundational in order to scale the power system.”",
+ "report": {
+  "summary": "能源融资平台Crux获1亿美元C轮，押注AI电力基建",
+  "background": "美国用电需求在多年停滞后重新上升，经济电气化与AI数据中心建设潮叠加，超大规模云厂商开始自建发电资源。Crux最初做可转让税收抵免交易，后扩展至能源项目资本栈融资。本轮由G2 Venture Partners和CalSTRS领投，a16z等跟投，资金用于深化能源融资平台。",
+  "key_points": [
+   "Crux完成1亿美元C轮融资，G2 Venture Partners与CalSTRS领投，a16z、Lowercarbon等跟投，资金用于深入能源资本栈。",
+   "平台从可转让税收抵免起步，扩展至连接项目开发商、制造商与私人贷款、创投、银行等融资方。",
+   "Crux称其AI原生平台用代理跟踪交易，金融建模准确率是前沿模型3倍，尽调评分高40%。",
+   "公司称在Crux成交的项目关闭速度比行业平均快约30%，并用风险评分帮助投资者理解地热等新技术。",
+   "CEO预计未来两到四年地热、核能等零碳能源将更大规模上线，这些品类依赖税收抵免和配套融资。"
+  ],
+  "impact": "对AI行业，电力获取正成为算力扩张的关键瓶颈，融资平台有助于把资本更快引向发电项目；对开发者，地热、核能、储能等项目获得更多融资渠道和风险评估工具；对普通用户，短期影响体现在AI服务供给与成本，长期可能影响电价结构和清洁能源占比。",
+  "tools": "可关注Crux的能源交易与风险评分平台；研究电力需求可参考NREL REopt、OpenEI、PLEXOS等电网与项目建模工具；若想复现AI代理尽调，可试用LangGraph、CrewAI等开源代理框架。"
+ },
+ "lang": "zh"
+}

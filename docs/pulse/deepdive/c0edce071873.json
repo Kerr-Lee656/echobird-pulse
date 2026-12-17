@@ -1,0 +1,24 @@
+{
+ "id": "c0edce071873",
+ "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+ "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-17T22:00:15.398372+00:00",
+ "content": "Evaluators trying to test AI chatbots for mental health impacts aren’t getting the access they need.\nA new report from Transluce, a nonprofit research lab, examined what external evaluators need to determine if chatbots exacerbate mental health crises and addiction, or displace human-to-human interaction. In particular, they want the ability to automate access to the same product surfaces used by consumers.\nAs safety features, large context windows, and personal data like social media are incorporated into apps, “there are new risk vectors being opened up that we are not able to effectively test without better access to the products as they’re actually being used,” Conrad Stosz, Transluce’s head of governance, told TechCrunch.\nThat leaves the public to rely on AI chatbot developers’ own testing of their products, without any independent assessment, at a time when Gemini is being rolled out into schools and more than a billion people use ChatGPT.\n“There are currently embedded evaluators, including Transluce, who are being granted unprecedented levels of access — still not employee-level access — for issues related to misalignment,” Stosz said. “Many of these evaluators are still also being denied access to even public-facing products and interfaces when evaluating in other areas.”\nGeneral-purpose models often institute legal and technical barriers to automated testing in order to block copycat model builders. Those are particularly common on consumer-facing apps, ranging from ChatGPT and Claude to companionship apps like Ash and My AI.\nBut those same restrictions make it impossible for testers to rigorously analyze those apps. Testers instead can either break rules or limit their efforts to individual testing, which doesn’t result in a large enough or varied enough sample of interactions with a given chatbot to understand its risks.\n“Developers routinely complain that those methods are not rigorous when they are tested through those mechanisms, while at the same time preventing evaluators from using the mechanisms that would be more rigorous,” Stosz said.\nStosz said that while Transluce was given access to frontier models by OpenAI and Anthropic last summer for a mental health evaluation, they and other evaluators have been unable to replicate that effort. Notably, that report found that in-app safeguards — distinct from safeguards built into the model itself — did not make chatbots safer.\nTransluce wants developers to allow “good faith independent evaluators” special access to their apps to evaluate them through technical and legal safe harbors.\nWhile a variety of organizations like Transluce exist — including METR, Apollo Research, and Guidelight AI standards — there’s currently not any standard defining what kind of organization should get special access to evaluate LLMs and the products powered by them. Lawmakers in Washington, D.C., and frontier labs are proposing standards for the assessment and regulation of AI models, but the future shape of AI evaluation — and who will pay for it — remains unclear.\nFor now, evaluators who get useful access to behind-the-scenes systems are chosen by the labs. And that access is mainly focused on issues like alignment and model behavior, not issues of consumer safety where developers face product liability lawsuits.\n“I don’t know of any embedded evaluation that deals with the sorts of issues, or any announced commitment by any developer to do embedded evaluation that would deal with things like child safety, mental health, the effects on users generally,” Stosz said.",
+ "report": {
+  "summary": "外部评估者难获聊天机器人访问权，独立安全测试受阻。",
+  "background": "非营利研究机构 Transluce 发布报告称，外部评估者需要自动化访问消费者实际使用的聊天机器人产品界面，才能测试其对心理健康、成瘾和人际互动的影响。但前沿实验室为防模型被复制，普遍设置法律与技术壁垒，限制自动化测试。这导致公众只能依赖开发商自测，而 Gemini 正进入学校、ChatGPT 用户已超十亿，独立安全评估缺口愈发突出。",
+  "key_points": [
+   "评估者希望自动化访问与消费者相同的产品界面；否则，安全功能、长上下文和个人数据接入带来的新风险无法被有效测试。",
+   "防抄袭的技术与法律限制同样挡住了严格测试，评估者只能违规抓取或做小样本人工测试，结论难以服众。",
+   "Transluce 曾获 OpenAI、Anthropic 前沿模型访问权做心理健康评估，但后续难以复制；该报告发现应用内防护并未让聊天机器人更安全。",
+   "获得特殊访问权限的嵌入式评估者多聚焦模型对齐与行为，较少涉及儿童安全、心理健康等消费者安全议题，且人选由实验室决定。",
+   "目前没有标准界定哪些组织可获得特殊评估权限，华盛顿与前沿实验室虽在讨论评估监管，但评估形态与资金来源仍不明确。"
+  ],
+  "impact": "对 AI 行业而言，独立评估缺位会削弱公众信任，并放大产品责任风险；开发者需在防抄袭与可审计之间建立“安全港”机制。对开发者，访问权限、评估标准和费用分担仍不清晰。对普通用户，尤其是青少年和心理健康脆弱群体，产品安全性更多依赖厂商自证，独立第三方保障不足。",
+  "tools": "可关注 Transluce 的评估报告、METR 与 Apollo Research 的公开评估方法、Guidelight AI 标准；开源侧可参考 Inspect AI 等评测框架，用于构建可复现的安全测试。"
+ },
+ "lang": "zh"
+}
