@@ -1,0 +1,25 @@
+{
+ "id": "d4dad0a641c2",
+ "url": "https://www.aibase.com/news/32956",
+ "title": "Replit 收购开源 AI 编程智能体 Cline：约 1.1 亿美元买下 17 人团队",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-17T07:53:56.799Z",
+ "fetched_at": "2026-12-17T10:56:03.564112+00:00",
+ "content": "Cline is an open-source AI programming agent released as a VS Code extension, licensed under Apache 2.0, with approximately 6.25 million installs in the VS Code Marketplace and more than 100,000 developers using it every day. Now, the company behind this tool has been acquired by AI programming unicorn Replit.\nAccording to a December 17 report by The Information, Replit President Michele Catasta has confirmed the acquisition to the outlet and called it the company's largest deal to date. The transaction value is close to Cline's most recent valuation of $110 million (about 738 million yuan).\nConsideration of $6.5 million per person\nThe Cline team has only 17 engineers and researchers. Based on the $110 million valuation, Replit effectively paid about $6.5 million (about 43.627 million yuan) in stock per person. The term \"consideration per person\" here refers to the total price paid by the acquirer divided evenly among each employee.\nReplit itself is no small player: as an unlisted unicorn valued at more than $1 billion (about 6.712 billion yuan), it claims that teams at 86% of Fortune 500 companies use it to build websites.",
+ "report": {
+  "summary": "Replit 以近1.1亿美元收购开源 AI 编程智能体 Cline，仅17人团队",
+  "background": "Cline 是一款以 Apache 2.0 协议开源的 VS Code 扩展式 AI 编程智能体，在 VS Code 市场累计安装约625万次，日活开发者超10万，是开源 AI 编程助手领域最有影响力的项目之一。收购方 Replit 是估值超10亿美元的 AI 编程独角兽，宣称86%的财富500强企业团队用它构建网站。据 The Information 12月17日报道，Replit 总裁 Michele Catasta 已确认这笔收购，并称其为公司迄今最大交易；交易金额接近 Cline 最近一轮1.1亿美元估值。按17名工程师与研究人员计算，相当于每人约650万美元的“人头对价”。这延续了大厂通过收购小型高密度团队获取 AI 编程 agent 能力的趋势。",
+  "key_points": [
+   "收购价格接近 Cline 最近一轮1.1亿美元估值，是 Replit 迄今最大一笔交易，主要由股票构成。",
+   "Cline 团队仅17人，平均每人约650万美元对价，凸显顶尖 AI 工程人才的稀缺与溢价。",
+   "Cline 是 Apache 2.0 开源的 VS Code 扩展，装机约625万次、日活超10万，拥有强开发者口碑。",
+   "Replit 已服务86%财富500强团队，收购意在补齐 agent 能力、深化从个人到企业的 AI 编程链条。",
+   "开源项目被商业公司收购后，社区普遍关注许可证是否会变更、路线图是否转向闭源或商业化。",
+   "AI 编程赛道竞争加剧，代码补全已成熟，竞争焦点转向能自主执行多步骤任务的 agent。"
+  ],
+  "impact": "对行业而言，这是 AI 编程从“补全工具”走向“自主 agent”的标志性并购，小团队+高估值+开源分发成为可复制的收购范式，后续可能引发同类开源编程项目的抢购。对开发者，短期可继续免费用 Cline，但需留意未来许可证与插件生态变化，也提醒开源维护者思考商业化与社区治理的平衡。对普通用户，Replit 整合 Cline 能力后，有望在浏览器里实现更自动化的“一句话生成并调试应用”，但企业级定价与闭源趋势也可能抬升使用成本。",
+  "tools": "想跟进可上手 Cline（VS Code 内安装，Apache 2.0，支持接入 Claude、GPT 等模型）、同类开源替代 Roo Code、Continue、Aider 与 OpenHands；对比商业产品可试 Replit Agent、Cursor、GitHub Copilot Workspace，观察它们在多步骤自动执行上的差异。"
+ },
+ "lang": "zh"
+}

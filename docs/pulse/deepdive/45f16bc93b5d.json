@@ -1,0 +1,24 @@
+{
+ "id": "45f16bc93b5d",
+ "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+ "title": "微软和亚马逊加入特朗普的自愿性人工智能安全协议 - CNBC",
+ "source": "www.cnbc.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-17T03:43:33.191Z",
+ "fetched_at": "2026-12-17T10:56:34.123727+00:00",
+ "content": "Amazon and Microsoft have joined a voluntary White House AI safety pact that six other tech companies signed in September after President Donald Trump said that he had given both companies the go-ahead to do so.\n\"The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World's most important Technology Companies in September, has been a resounding success,\" Trump said in a Truth Social post.\nTrump directed executive branch agencies in September to use \"super intelligence\" in place of \"artificial intelligence\" in official communications.\nAmazon said it supports the accord and plans to work with other signatories through the Frontier Model Forum to develop industry safety standards. Microsoft President and Vice Chair Brad Smith said that Microsoft had been added as a signatory and was committed to implementing the accord.\nDavid Zapolsky, Amazon's chief global affairs and legal officer, said in a statement to CNBC that the accord's focus on \"strong internal controls, independent assessment, and oversight builds on how we already work.\"\nGoogle, Anthropic, Meta, OpenAI and Nvidia signed the accord on Sept. 29, along with Elon Musk, who signed for SpaceX's AI unit. Trump described the pact at the time as \"morally binding.\"\nThe pact calls on companies developing advanced AI models to monitor them for safety risks during training and deployment, and set up internal teams to address problems.\nThe six original signatories agreed on Dec. 3 to set up internal safety teams, hire outside auditors and publish plans for implementing internal controls by Dec. 31, the White House said. They also committed to putting minimum internal control standards in place by Jan. 31 and said they would aim to have independent board committees meet by then to review compliance.\nTrump on Wednesday did not say whether Amazon and Microsoft would follow the same timetable.\nMicrosoft's Smith called on Congress on Dec. 8 to pass AI safety legislation in the first half of 2027. He proposed giving the federal government authority to delay the release of advanced AI models deemed too dangerous and said government testing should complement the safeguards outlined in the White House accord.\n\"This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence,\" said Trump on Truth Social.\nThe Super Intelligence Force, a federal AI task force chaired by Director of National Intelligence Jay Clayton, met with the accord's original signatories on Dec. 3 to discuss how they would carry out their safety commitments.",
+ "report": {
+  "summary": "微软、亚马逊加入白宫自愿性AI安全协议",
+  "background": "特朗普政府9月29日与谷歌、Anthropic、Meta、OpenAI、英伟达及马斯克的SpaceX AI部门签署《超级智能白宫协定》，属“道德约束力”的自愿承诺：企业在模型训练和部署中监控安全风险并设立内部安全团队。特朗普还要求联邦机构在官方通信中以“超级智能”替代“人工智能”。12月初原签署方已同意聘请外部审计、公布内控计划；12月17日亚马逊和微软获批加入。",
+  "key_points": [
+   "协议为自愿性质，无法律强制力，但被白宫当作美国AI领导力的政治招牌，并计划继续扩大签署方名单。",
+   "亚马逊称协议的内部管控、独立评估与监督机制与其既有做法一致，并将通过前沿模型论坛与其他签署方共建行业安全标准。",
+   "原六家签署方须在12月31日前公布内控实施计划、1月31日前落地最低内控标准并由独立董事委员会审查；新加入两家是否适用同一时间表白宫未明确。",
+   "微软总裁布拉德·史密斯12月8日呼吁国会在2027年上半年通过AI安全立法，主张赋予联邦政府延迟发布“过于危险”模型的权力。",
+   "由国家情报总监克莱顿主持的联邦“超级智能部队”工作组负责对接签署企业，推动承诺落地执行。"
+  ],
+  "impact": "对AI行业，这是“自愿承诺+立法威慑”的组合，短期靠企业自律、长期或成美国AI监管蓝本，头部公司以合规换取政策话语权；对开发者，前沿模型的发布节奏、审计与内控门槛上升，中小团队合规成本承压；对普通用户，风险监控更严密，但协议不透明、缺少强制第三方核查，“道德约束力”难以形成实质问责。",
+  "tools": "可关注前沿模型论坛（Frontier Model Forum）发布的行业安全标准、NIST AI风险管理框架及生成式AI Profile，以及OpenAI、Anthropic等公开的系统卡（System Card）与红队评估模板，用作合规对标与自测。"
+ },
+ "lang": "zh"
+}

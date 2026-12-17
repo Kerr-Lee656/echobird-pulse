@@ -16333,5 +16333,104 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-16T23:13:47Z",
   "fetched_at": "2026-12-17T02:24:02.284868+00:00"
+ },
+ "511237dd3721": {
+  "id": "511237dd3721",
+  "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+  "title": "Google to pay $1B and allow US schools to turn off AI mode as part of FTC deal",
+  "source": "Hacker News (4pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-17T10:17:38Z",
+  "fetched_at": "2026-12-17T10:56:56.020752+00:00"
+ },
+ "8ba796a98495": {
+  "id": "8ba796a98495",
+  "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+  "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+  "source": "IT之家·人工智能",
+  "site_name": "AI HOT 精选",
+  "published_at": "2026-12-17T09:29:15.000Z",
+  "fetched_at": "2026-12-17T10:57:16.078457+00:00"
+ },
+ "804030a3651c": {
+  "id": "804030a3651c",
+  "url": "https://riag.ri.gov/ai",
+  "title": "The State of Rhode Island et al. vs. OpenAI et al.",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-17T09:22:30Z",
+  "fetched_at": "2026-12-17T10:57:23.206277+00:00"
+ },
+ "4349cfd98b6c": {
+  "id": "4349cfd98b6c",
+  "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
+  "title": "Sabi-Noema-1.5: open 27B beats GPT-6 Luna and Claude Haiku 5.5 on 8 of 11",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-17T09:15:48Z",
+  "fetched_at": "2026-12-17T10:57:33.014805+00:00"
+ },
+ "33fc79bcfade": {
+  "id": "33fc79bcfade",
+  "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+  "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+  "source": "Latent Space",
+  "site_name": "Latent Space",
+  "published_at": "2026-12-17T08:45:17.000Z",
+  "fetched_at": "2026-12-17T10:57:41.487404+00:00"
+ },
+ "87ed4a75b8d0": {
+  "id": "87ed4a75b8d0",
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+  "title": "AI Exposure and the Rise of Labor Market Pessimism",
+  "source": "Hacker News (1pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-17T08:02:55Z",
+  "fetched_at": "2026-12-17T10:57:53.522903+00:00"
+ },
+ "8b90a6661457": {
+  "id": "8b90a6661457",
+  "url": "https://tobiaszander.de/agent-gates/public-repos/",
+  "title": "I linted 1,901 public Claude Code repos for over-broad permissions",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-17T07:46:02Z",
+  "fetched_at": "2026-12-17T10:58:02.194135+00:00"
+ },
+ "3e189194fb45": {
+  "id": "3e189194fb45",
+  "url": "https://arxiv.org/abs/2612.25217",
+  "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-17T05:00:00.000Z",
+  "fetched_at": "2026-12-17T10:59:10.473114+00:00"
+ },
+ "9c75ea7ffcb7": {
+  "id": "9c75ea7ffcb7",
+  "url": "https://arxiv.org/abs/2612.25603",
+  "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-17T05:00:00.000Z",
+  "fetched_at": "2026-12-17T10:59:17.350941+00:00"
+ },
+ "74275d97fac3": {
+  "id": "74275d97fac3",
+  "url": "https://arxiv.org/abs/2612.25636",
+  "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-17T05:00:00.000Z",
+  "fetched_at": "2026-12-17T10:59:27.757557+00:00"
+ },
+ "778ea1a5bdc6": {
+  "id": "778ea1a5bdc6",
+  "url": "https://arxiv.org/abs/2612.26010",
+  "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-17T05:00:00.000Z",
+  "fetched_at": "2026-12-17T10:59:38.619285+00:00"
  }
 }
