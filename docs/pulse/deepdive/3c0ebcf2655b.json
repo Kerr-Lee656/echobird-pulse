@@ -1,0 +1,24 @@
+{
+ "id": "3c0ebcf2655b",
+ "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-mulls-rev-sharing-non-192112006.html",
+ "title": "Nvidia考虑与美国以外的数据中心分成收入，以避免芯片转运 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-18T11:59:40.451Z",
+ "fetched_at": "2026-12-18T14:59:25.362228+00:00",
+ "content": "Investing.com -- Nvidia has begun presenting pricing terms for a new business model in which it would retain ownership of data center servers outside the United States and share revenue with cloud computing companies, according to a Bloomberg report Thursday.\nUnder the proposed arrangement, Nvidia is said to be seeking multi-year commitments from cloud providers to use its latest Vera Rubin 200 chips. The revenue split would be tied to the hourly rate that cloud providers charge their customers for renting graphics processing units, or GPUs.\nAccording to the report, Nvidia has proposed keeping roughly the first $5 per hour. The cloud provider would retain revenue above that threshold up to approximately $8 per hour, with any amount beyond that split between both parties.\nChief Executive Jensen Huang announced the shift last week, telling US lawmakers the change would make it harder for companies to divert Nvidia chips to China. Huang said the policy would apply to regional cloud providers, or businesses that rent out AI computing power based on Nvidia's technology.\nThe move comes as Nvidia works to address a crisis involving chip smuggling allegations and personal misconduct by Huang, who has acknowledged multiple extramarital affairs. At the center of the controversy is Huang's relationship with a former executive at Megaspeed International, a company that US officials have investigated for allegedly spying on behalf of China. The Department of Justice has also linked Megaspeed to alleged chip smugglers.\nThe proposed model is primarily intended for non-US shipments of Vera Rubin chips, though Nvidia is also exploring applying it to some US deployments. In certain cases, Nvidia may reserve the right to rent back servers from cloud providers when those servers are sitting idle.\nThe details of the arrangement are reportedly still being finalized and could change.\nNvidia's GPU chips are the leading technology for training and running artificial intelligence models. US export controls, imposed on national security grounds, restrict the sale of these processors to China. The chips can cost tens of thousands of dollars each.\nOriginal Article\nNvidia mulls rev-sharing for non-U.S. data centers to avoid chip diversions\nGoldman Sachs names three airline stocks to buy for 2027 as fuel costs ease\nJapan's Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
+ "report": {
+  "summary": "英伟达拟保留海外服务器所有权，与云厂商按GPU租金分成",
+  "background": "美国对华芯片出口管制持续收紧，AI芯片仍可通过第三方转运流入中国。近期英伟达又卷入芯片走私指控与CEO黄仁勋个人行为风波，被调查的云服务商Megaspeed既被指替中国 spies，也与走私案相关。为此，英伟达推出新模式：芯片出售后仍由自己保留所有权，再按云厂商出租GPU的时薪分成，从而掌握芯片最终流向。该模式主要针对美国以外的“区域云”部署，采用最新的Vera Rubin 200平台。",
+  "key_points": [
+   "英伟达不卖断芯片，改为自己保留服务器所有权，按小时租金分成，从而可直接追踪芯片去向，减少被转卖到中国等受限地区的风险。",
+   "分成阶梯：每小时前约5美元归英伟达，5至8美元归云厂商，超过8美元的部分双方再分，并要求云厂商签多年承诺采购最新Vera Rubin 200。",
+   "此举重点面向美国以外的中小型区域云（neocloud），但英伟达也在探索部分美国部署，并在服务器闲置时保留回租的权利。",
+   "背景压力来自美国司法部对Megaspeed等公司的调查，以及黄仁勋承认个人行为问题；监管与舆论压力正促使英伟达从“卖硬件”转向“控运营”。",
+   "细节仍在敲定中，条款可能变化；这相当于把芯片业务部分变成“算力租赁分成”，商业模式和会计确认方式都将改变。"
+  ],
+  "impact": "对AI行业而言，如果这一模式成功推广，英伟达在产业链中的话语权会进一步扩大：它不再只卖一次硬件，而是能持续获得算力租赁收入，区域云的盈利空间也会被重新压缩，并可能引发类似的“设备即服务”效仿。对开发者来说，GPU供给会更集中在少数大型云厂商手中，价格更透明但议价空间更小；同时，合规要求会被纳入算力合同。对普通用户，短期体验变化不大，但AI服务定价可能因算力成本结构改变而波动。",
+  "tools": "跟进这些动态时，可以关注Vera Rubin平台、负责集群调度的NVIDIA AI Enterprise/Run:ai、Kubernetes GPU Operator，以及CoreWeave、Lambda等区域云的价格对比；想了解走私与合规风险，可关注BIS实体清单与出口管制公告。"
+ },
+ "lang": "zh"
+}

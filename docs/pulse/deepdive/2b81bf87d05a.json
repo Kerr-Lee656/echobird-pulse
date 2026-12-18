@@ -1,0 +1,24 @@
+{
+ "id": "2b81bf87d05a",
+ "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries",
+ "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T14:58:21.784330+00:00",
+ "content": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries\nThe company published hundreds of potential discoveries for researchers to look into, including possible new smell receptors in sharks.\nAnthropic has released a catalog of hundreds of possible scientific discoveries unearthed by an in-house team of molecular biologists and, of course, Claude. Thousands of AI agents looked at publicly available data on genomes and protein structures to pull out \"tens of thousands of candidate discoveries,\" the company said.\nIt's looking for help to test and validate a curated set of potential discoveries, which it dubbed Claude Conjectures. To that end, it's putting up as much as $100 million in grants for researchers to run experiments on the ideas.\nThe company said these conjectures are specific claims that are \"more developed than hypotheses\" and are backed by \"strong evidence,\" but haven't been put fully to the test through experiments yet. It added that its team of scientists refined the conjectures, each of which includes suggestions for additional research.\nThese conjectures cover bacteria, archaea, viruses, fungi, plants and animals. They include notions about a previously overlooked gene that's active in the brain and a type of \"RNA splicing in human cells that might contribute to some postviral autoimmune diseases.\" Claude agents identified a potential new family of smell receptors in sharks, Anthropic said. They also made a conjecture about genetic codes that are read eight letters at a time instead of three, \"challenging one of biology's most basic rules,\" the company claimed.\nAnthropic has been testing some of the ideas in its own lab. The company said it had preliminary evidence to back four of them, including what it said may be the first described \"self-splicing\" proteins in animals and a previously unknown family of RNA-guided enzymes that are able to cut DNA.\nResearchers who successfully apply for a grant to study a conjecture will initially receive $20,000 for indirect costs and $100,000 in Claude credits. Those who share progress publicly in a paper, preprint or data set (for instance) can ask for additional funding. Anthropic said researchers will design and undertake their own experiments, the results of which will belong to them.\nThe company will start reviewing applications in the beginning of January. It plans to respond to them quickly, so we could see scientists start to share their progress on conjectures as soon as the spring. At a time when the Trump administration has slashed federal funding for scientific projects, Anthropic's program could be a welcome way for researchers to land some financial backing.\nUnearthing scientific findings from large reams of data is one of the best use cases for AI. To some, Claude Conjectures might have an air of Anthropic throwing ideas at the wall to see what sticks and have third-party experts validate its technology's capacity to make scientific discoveries. Still, the company backed up the claims with evidence, so there's more to this program than relying purely on outsiders to do all the legwork.\nAnthropic has been making waves in other fields. Last month, one of the company's employees claimed to have used Claude to prove the Riemann Hypothesis, a math problem that had remained unsolved since Bernhard Riemann proposed it in 1859.",
+ "report": {
+  "summary": "Anthropic悬赏1亿美元验证AI提出的生物学猜想",
+  "background": "Anthropic推出“Claude Conjectures”计划：其内部分子生物学家团队与Claude驱动的数千个AI智能体，分析公开基因组和蛋白质结构数据，筛选出数万条候选发现，并整理出数百条“比假设更成熟、有较强证据但尚未实验验证”的具体猜想。公司设立最高1亿美元资助，邀请外部研究者设计实验验证，结果归研究者所有。此时美国联邦科研经费正被大幅削减，该计划为科研人员提供了新的资金渠道，也反映出AI辅助科学发现正从论文演示走向系统化验证。",
+  "key_points": [
+   "Anthropic发布数百条“Claude猜想”，覆盖细菌、古菌、病毒、真菌、植物和动物，每条都附有证据和后续研究建议，等待实验检验。",
+   "猜想包括鲨鱼中可能的新嗅觉受体家族、人类细胞中与病毒后自身免疫病相关的RNA剪接、大脑中曾被忽视的活跃基因，以及“八字母而非三字母”阅读的遗传密码。",
+   "资助方案为每项获批研究先给2万美元间接费用和10万美元Claude额度，公开分享论文、预印本或数据集后可申请追加，总盘子最高1亿美元。",
+   "Anthropic称自家实验室已有4条猜想的初步证据，包括动物中可能的首个“自剪接”蛋白，以及未知的RNA引导DNA切割酶家族。",
+   "申请将于1月初开始评审，进展最快春季公开；但外界也提醒，这仍带有“AI抛想法、第三方验证”的色彩，需防止过度宣传。"
+  ],
+  "impact": "对AI行业，这是把“AI做科学发现”从演示推进到外部实验验证的重要尝试，可能形成“AI提猜想—科学家验证—公共数据反馈”的新范式。对开发者，生物信息学、智能体编排和可验证推理工作流将出现新机会。对普通用户，若猜想被证实，可能带来疾病机制、基因编辑和感官生物学的新认知，但现阶段应视为待验证线索，而非既定突破。",
+  "tools": "可关注Claude API/Claude Code及额度计划、AlphaFold/ESMFold蛋白结构预测、NCBI/UniProt公共数据库、Galaxy与Jupyter生信流程，以及开源多智能体框架用于文献挖掘和实验设计。"
+ },
+ "lang": "zh"
+}

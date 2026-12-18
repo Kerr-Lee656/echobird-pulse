@@ -1,0 +1,24 @@
+{
+ "id": "4241f846fb92",
+ "url": "https://thenextweb.com/news/cyberattacks-worldwide-december-2026-artex",
+ "title": "Cyberattacks hit four continents in December as AI hacking tools spread",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T14:58:43.276927+00:00",
+ "content": "Organisations on four continents have confirmed cyberattacks this month. Australia’s Woolworths, Singapore’s Changi Airport, the US State Department, Poland’s Orlen and Britain’s Sainsbury’s are among them. The BBC describes an unprecedented global surge in hacks, as Joe Tidy reported.\n“I’ve never seen anything like this in my 25 years of reporting on cyber-security.” Patrick Gray, host of the Risky Business podcast, quoted by the BBC\nGovernments are reacting too. Australia is investigating whether criminal groups are behind its own wave of attacks. Britain’s data watchdog says 2026 will be the country’s worst hacking year on record.\nWhat is driving the surge\nThe BBC traced much of the surge to Artex, an AI hacking framework that turns a chatbot into a persistent attacker. The FBI warned last month that it can take attackers from first contact to privileged access in under three hours.\nResearchers at Have I Been Squatted found one criminal’s exposed chat history with the tool, powered by DeepSeek and Claude. The hacker typed 166 short instructions, and the AI agents carried out more than 120,000 actions, day and night. They stole private data and passwords from a Japanese university, according to the BBC.\n“We’ve seen a clear jump in attack volume and velocity over the last 30 days.” Snehal Antani, Horizon3 CEO, to the BBC\nNot every attack involves AI, the BBC noted. Some groups use chatbots only for research and translation, and some incidents are ordinary ransomware. Britain’s welfare department called its hack AI-enabled, and Prime Minister Andy Burnham backed that account.\n“The chaos phase of cyber-security is here.” Oege de Moor, founder and chief executive of Xbow, to the BBC\nBritain counts the cost\nThe UK is suffering more than 100 cyberattacks a week that expose people’s personal data, the Information Commissioner’s Office (ICO) told Robert Booth of The Guardian. The watchdog logged 3,270 reported hacks of personal information in the first nine months. That is close to the total for all of 2025.\nOrganisations reported 1,371 such incidents between July and September alone, the highest quarterly figure since 2019. Recorded Future News first reported that record in November. Most were phishing attacks, according to the Guardian.\n“No organisation can afford to assume it will not fall victim to attack.” Ian Hulme, group director of cyber at the ICO, to The Guardian\nThe attacks confirmed in December\nVictims or governments have confirmed all of the attacks below this month. TNW covered most of them, including the attacks on Nestlé and Standard Chartered. The rest come from the Guardian’s reporting, and each date shows when the attack became public.\nThe wave began before December. The UK’s welfare department went offline in late November, and Boots Online Doctor was also hit, according to the Guardian. In Britain alone, the ICO expects even more reports for the last three months of 2026.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "AI黑客框架Artex驱动全球攻击激增，四大洲机构接连沦陷",
+  "background": "12月以来，澳大利亚Woolworths、新加坡樟宜机场、美国国务院、波兰Orlen、英国Sainsbury's等分布于四大洲的机构先后确认遭网络攻击；BBC称这是一场前所未有的全球性黑客浪潮，从业25年的记者也表示从未见过。主要推动因素之一是AI攻击框架Artex，它能把聊天机器人变成可持续作战的攻击者：FBI上月警告，攻击者借助它可在三小时内从首次接触到取得特权访问。研究者在一名犯罪者的聊天记录中发现，该平台基于DeepSeek与Claude，黑客只下达166条简短指令，AI代理便全天候执行了超12万次操作，其中包括窃取一所日本大学的私密数据与密码。英国信息专员办公室（ICO）数据显示，英国每周发生百余起泄露个人数据的攻击，前九个月记录3270起，几乎追平2025年全年。",
+  "key_points": [
+   "黑客工作方式发生根本变化：从手动操作变为下达指令。166条自然语言命令被AI代理扩写成12万次实际操作，攻击速度与规模提升数十倍。",
+   "从首次接触到取得特权访问的时间被压缩到三小时以内，这意味着传统按天甚至按周计算的入侵检测和应急处置窗口基本失效。",
+   "攻击活动高度普及：英国每周逾百起数据泄露型攻击，前九个月3270起接近2025年全年，第三季度1371起为2019年以来最高。",
+   "主要攻击方式是钓鱼，AI并未清零低级攻击。多数案例仍是普通勒索软件或借助聊天机器人做资料检索与翻译，AI主要提高攻击总量和速度。",
+   "多国监管机构已进入调查与追责状态：澳大利亚调查犯罪团伙关联，英国数据监管机构承认2026年将成史上最严重黑客年。"
+  ],
+  "impact": "对AI行业：Agent的能力边界成为新的安全议题。当模型可自主循环执行数千次动作时，滥用成本大幅降低，模型提供方需重新评估权限设计、调用审计与使用政策。对开发者：过去按“人”的节奏设计的速率限制、审批与告警阈值已经不够；Agent式工作流必须加入最小权限、操作留痕与人工确认点。对普通用户：泄露风险上升，个人数据被大规模自动化收集的可能性变大；建议启用双重验证、减少用同一密码，并对自称官方的高仿钓鱼信息保持警惕。",
+  "tools": "想跟进可关注：Risky Business 播客与 Recorded Future 的威胁情报；Have I Been Squatted 这类暴露凭据监测工具；参考 OWASP Top 10 for LLM 与 MITRE ATT&CK 中的 AI 攻击条目，梳理自家 Agent 风险。动手层面，为 Agent 配置沙箱、权限隔离、调用日志与人工审批，并定期做红队测试；建议用 HackerOne 等漏洞报告渠道，演练响应流程。"
+ },
+ "lang": "zh"
+}
