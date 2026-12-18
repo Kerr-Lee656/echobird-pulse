@@ -1,0 +1,24 @@
+{
+ "id": "bc19a3c39323",
+ "url": "https://stencil.so/blog/joining-fal",
+ "title": "Stencil (creators of Oh-My-Pi coding agent) Is Joining fal",
+ "source": "Hacker News (1pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-18T19:47:04Z",
+ "fetched_at": "2026-12-18T20:31:52.486296+00:00",
+ "content": "Stencil Is Joining fal\nStencil+\nStencil Labs has been acquired by fal. Same work, at a scale we couldn't reach alone.\nWe started Stencil to take the friction out of working with generative models. We built the tools we wanted ourselves, omp and Tern, and published what we learned along the way. Now we get to keep building at fal alongside a team we genuinely love, and support their creative engineering efforts with our tools.\nHuge thanks to everyone using our tools, filing issues and sending patches, and to the omp crowd on X keeping it loud with the memes. Everything we've shipped so far is just the warm-up. With fal behind us, we're going after the much larger things we've wanted to build.\nAnd yes, we're hiring.",
+ "report": {
+  "summary": "Stencil Labs, creator of the open-source omp coding agent and Tern tools, has been acquired by generative media platform fal to scale its work.",
+  "background": "Stencil Labs was founded to remove friction from working with generative models, shipping developer tools it wanted for itself — most visibly the omp (Oh-My-Pi) coding agent and Tern — and publishing lessons learned in public. fal is a fast-inference platform for generative media (image, video, audio) that many developer-facing creative apps run on, and it has been steadily investing in creative engineering and agentic workflows. The deal fits a broader 2025-2026 pattern: small, highly respected developer-tool teams being acqui-hired by inference and infrastructure companies that want both talent and the developer mindshare those tools command. Terms of the acquisition were not disclosed, and the announcement emphasized continuity rather than a wind-down.",
+  "key_points": [
+   "Acquisition, not a shutdown: Stencil Labs says the same work continues at fal, with the team 'going after the much larger things' it could not reach alone. Users should expect continuity of mission — reducing friction with generative models — but with fal's infrastructure, distribution and headcount behind it.",
+   "Existing open-source tools stay in the picture: omp (Oh-My-Pi) and Tern are explicitly acknowledged, along with thanks to users filing issues and sending patches. The post frames past releases as 'just the warm-up,' implying continued development, though it stops short of detailing maintenance or licensing plans.",
+   "The stated rationale is scale: Stencil argues it could not build its larger ambitions independently. fal provides inference capacity, a creator and developer customer base, and capital — the classic acqui-hire logic where tooling talent meets platform distribution.",
+   "fal is absorbing creative engineering: the post says Stencil will 'support their creative engineering efforts with our tools,' hinting that coding agents and generative media pipelines are being merged into one workflow story rather than kept separate.",
+   "Hiring signal: 'And yes, we're hiring' is the post's other concrete news, suggesting the combined team is expanding rather than consolidating — a useful signal for developers watching where the media-generation stack is investing."
+  ],
+  "impact": "For the AI industry, this is another data point in consolidation around inference platforms: the companies selling GPU-backed generative media are buying up developer-tool and agent teams to own the workflow layer, not just the model-serving layer. It also nudges two previously separate worlds — coding agents and creative media generation — closer together, which could make agent-driven video, image and audio pipelines a first-class product category. For developers, the immediate risks are roadmap drift, governance and licensing questions for omp and Tern, and the familiar tension of a beloved open-source project becoming tied to a single commercial platform; the upside is better funded maintenance and tighter integration with fal's APIs. For regular users, expect more polished creative tooling with agentic automation baked in, but also fewer independent options as small teams get absorbed.",
+  "tools": "Follow the omp (Oh-My-Pi) coding agent and Tern repositories to see whether development continues in the open, and watch fal.ai's model APIs and client SDKs for the first integrations. Adjacent tools worth trying for agent-plus-media pipelines: ComfyUI for node-based generative workflows, and fal's hosted models for image, video and audio generation. If you care about the governance question, track the projects' licenses and commit activity over the next few months."
+ },
+ "lang": "en"
+}

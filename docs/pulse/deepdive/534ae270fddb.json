@@ -1,0 +1,24 @@
+{
+ "id": "534ae270fddb",
+ "url": "https://www.techradar.com/pro/nearly-all-firms-are-failing-to-properly-govern-their-ai-agents-experts-warn-you-are-handing-over-the-keys-to-the-kingdom-without-any-supervision",
+ "title": "Nearly all firms are failing to properly govern their AI agents — experts warn 'you are handing over the keys to the kingdom without any supervision'",
+ "source": "TechRadar",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T20:30:20.009356+00:00",
+ "content": "Nearly all firms are failing to properly govern their AI agents — experts warn 'you are handing over the keys to the kingdom without any supervision'\nAI agents need to be treated as identities, not software\n- AI agents can now do the same type of work as humans, but 24/7\n- Traditional cybersecurity is still treating them as dumb software\n- Agents need to be treated with zero-trust, least-privilege approaches\nMore than four in five (81%) organizations don't have continuous, automated threat detection and response capabilities for non-human identities – or AI agents – despite recent research revealing that around four in five are piloting or deploying AI agents.\nThis comes during a time when AI agents are being granted more severe permissions, such as modifying source code, making data transfers and interacting with other critical infrastructure.\nThe report from Keeper Security claims that traditional cybersecurity tools have ultimately struggled to keep pace with the AI transition, insisting that new types of solutions are ultimately required to handle emerging threats.\nTraditional security isn't keeping up with agentic AI\n\"When you allow an agent to modify source code or query a production database without strict controls, you are handing over the keys to the kingdom without any supervision,\" Keeper CEO Darren Guccione explained, stressing the importance and relevance of identities in an agentic environment.\nKeeper's biggest suggestion is for companies to go all-in on a zero trust principle, denying everything by default and authorizing certain activity on a case-by-case, agent-by-agent basis. Least-privilege access goes hand-in-hand, removing admin privileges wherever possible and granting them temporarily when required.\n\"If you aren't holding machine identities to the same strict zero-trust standards as your human employees, you are leaving your environment completely exposed,\" Guccione added.\nThe report also calls for an autonomous, always-on approach to security to monitor real-time behavior given that AI agents can now work tirelessly around the clock.\nSign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed!\nUltimately, with AI agents capable of operating both autonomously and independently of any human workers, they now need to be seen much more as members of the workforce than just other pieces of software.\nFollow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds.\nWith several years’ experience freelancing in tech and automotive circles, Craig’s specific interests lie in technology that is designed to better our lives, including AI and ML, productivity aids, and smart fitness. He is also passionate about cars and the decarbonisation of personal transportation. As an avid bargain-hunter, you can be sure that any deal Craig finds is top value!\nYou must confirm your public display name before commenting\nPlease logout and then login again, you will then be prompted to enter your display name.",
+ "report": {
+  "summary": "81%企业缺乏对AI智能体的持续威胁监控，专家警告权限失控",
+  "background": "Keeper Security最新报告指出，约八成企业正在试点或部署AI智能体，但其中81%的组织对这类\"非人类身份\"没有持续、自动化的威胁检测与响应能力。随着智能体被授予修改源代码、查询生产数据库、跨系统传输数据等高级权限，传统安全工具仍把它们当作普通软件处理，缺少凭证管理、行为基线和权限收敛机制。这一矛盾在Agentic AI从演示快速走向生产的当下尤为突出，专家形容这相当于\"把王国的钥匙交出去却毫无监管\"。",
+  "key_points": [
+   "81%的组织缺乏针对AI智能体的持续自动化威胁检测与响应能力，却同时有约八成企业在上线智能体，安全能力与部署速度严重脱节。",
+   "智能体权限正在急剧升级：可修改源代码、查询生产数据库、执行数据转移，一旦被攻破或被提示注入操控，破坏力等同内部人员。",
+   "核心建议是零信任：默认拒绝一切行为，按单个智能体逐个授权，并配合最小权限原则，管理员权限仅在需要时临时授予。",
+   "智能体可7×24自主运行，安全监控必须同样全天候、自动化，以实时行为分析而非静态规则为基准。",
+   "智能体应被视为\"数字员工身份\"而非普通软件，纳入与人类员工同等严格的身份治理、审计与生命周期管理。"
+  ],
+  "impact": "对AI行业而言，非人类身份（NHI）治理正成为新的安全赛道，IAM、密钥管理与可观测性厂商将迎来需求爆发。对开发者而言，凭证隔离、最小作用域、沙箱执行和全量审计日志必须成为智能体设计的默认选项，而非事后补丁。对普通用户而言，你的数据可能已被交给一个无人监督的代理处理，选择产品时应关注其权限披露与操作可追溯性。",
+  "tools": "可关注SPIFFE/SPIRE做工作负载身份、HashiCorp Vault做动态短期密钥、OWASP LLM与Agentic Top 10安全清单、OpenAI与Anthropic的沙箱和权限策略、Okta/Auth0的非人类身份治理，以及LangChain等框架的审计回调机制。"
+ },
+ "lang": "zh"
+}

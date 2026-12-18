@@ -1,0 +1,24 @@
+{
+ "id": "de66d8ba739d",
+ "url": "https://thenextweb.com/news/lutnick-chip-location-verification-rule-china-huang-investigation",
+ "title": "Lutnick says a rule will make chips shut down if they reach China",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T20:30:11.993557+00:00",
+ "content": "The US will soon make chipmakers build location checks into their chips. Chips that reach China would then have to shut down, Commerce Secretary Howard Lutnick told senators on Thursday.\n“I think we have a rule coming out within the next couple of weeks that will require a chipmaker to put location verification software on their chips,” Lutnick told the Senate Banking Committee.\nHe made the pledge during more than three hours of testimony, which C-SPAN carried in full. Senators wanted to know how Nvidia’s restricted AI chips reached China.\nLutnick compared the software to a GPS that “bricks and shuts down” a chip taken to China. He said the rule would cover every chipmaker, not only Nvidia.\nWhat chipmakers already do\nNvidia will require some customers outside the US to verify where their chips are and which chips they hold, Reuters reported. It had earlier said it was building location software that customers could install.\nChris McGuire, a former US official, told Reuters that chip tracking is not fully reliable. It has to work alongside export controls, he said. Congress put a similar requirement in the Chip Security Act, then folded it into a defence bill that has since stalled.\nHuang ‘worthy of investigation’\nMost of the hearing turned on Megaspeed, the Singapore company accused of moving Nvidia chips into China. Senators asked why Commerce took so long to act against it. TNW covered the hearing’s first hours as they happened.\nLater, Republican Senator Jim Banks asked about Nvidia chief executive Jensen Huang. Huang had a relationship with Alice Huang, a former Megaspeed executive. Banks asked why the Justice Department would not investigate him.\n“Sounds suspicious and worthy of investigation,” Lutnick replied.\nEarlier in the session, Lutnick said he did not think Huang should face charges. When committee chairman Tim Scott asked, he also agreed to make his messages with Huang and Nvidia public.\nBlame spread across the cabinet\nLutnick called himself the implementer of China policy set by Treasury Secretary Scott Bessent. He blamed Bessent and US Trade Representative Jamieson Greer for delays in enforcement. He said Commerce cleared Alibaba for AI chip exports with the Pentagon’s approval. He also dismissed several reports that senators cited as “fake news”.\nSenator Elizabeth Warren asked why he was still in the job. Democrat Andy Kim called on him to resign. Scott closed the hearing by saying the committee would call more administration and Nvidia officials.\nThe hearing follows weeks of pressure on Nvidia. Huang gave his own testimony to the same committee on 3 December, and Nvidia’s board now faces a Senate summons.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "美拟强制芯片内置定位验证，流入中国即远程锁死",
+  "background": "美国商务部正收紧 AI 芯片对华出口管控。此前有报道称 Nvidia 受限芯片经新加坡公司 Megaspeed 流入中国，参议员在听证会上追问商务部为何迟迟不行动。Nvidia 已要求部分海外客户自行核实芯片所在地与持有情况，并开发可供客户安装的定位软件。国会曾在《芯片安全法案》中写入类似追踪要求，但相关条款被并入国防法案后搁置。此次表态意味着芯片出口管制正从「文件审批、事后追查」升级为「芯片内嵌技术强制约束」。",
+  "key_points": [
+   "商务部长 Lutnick 称未来几周将出台规则，要求所有芯片厂商在芯片内嵌入位置验证软件，不只针对 Nvidia。",
+   "Lutnick 把该软件比作 GPS：芯片一旦被运到中国，就会被远程锁死、失效，等于给芯片装了可远程断开的开关。",
+   "听证会焦点是新加坡公司 Megaspeed 涉嫌把 Nvidia 芯片转运进中国；参议员质疑商务部执法迟缓，Lutnick 则把责任推给财政部与贸易代表办公室。",
+   "Lutnick 一边说黄仁勋不该被起诉，一边在回应其与 Megaspeed 前高管关系时称「可疑、值得调查」；并同意公开与黄仁勋、Nvidia 的通讯记录。",
+   "前官员提醒芯片定位追踪并非完全可靠，必须与出口管制配合；Nvidia 董事会已被参议院传唤，后续还会有更多官员被叫去作证。"
+  ],
+  "impact": "对 AI 行业而言，硬件级地理围栏会成为高端 GPU 的新合规门槛，可能改变算力租赁与跨境部署模式，也会推高合规成本并加剧中美算力割裂。对开发者，云端算力供应、模型训练地点的选择将受地缘政治约束，跨境团队需重新评估算力合规。对普通用户，短期影响有限，但长期可能影响 AI 服务的价格、可用性与区域功能差异。对芯片厂商，这是「要么内置遥测、要么失去市场」的两难。",
+  "tools": "可关注 Nvidia 的客户位置验证与机架级遥测方案、GPU 序列号与资产追踪系统，以及 DCGM、Node Feature Discovery 等开源 GPU 清点/遥测工具；合规侧建议跟踪 BIS 出口管制新规原文、《芯片安全法案》立法进展，以及第三方供应链合规审计平台。"
+ },
+ "lang": "zh"
+}
