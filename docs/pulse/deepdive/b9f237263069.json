@@ -1,0 +1,24 @@
+{
+ "id": "b9f237263069",
+ "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-h200-most-advanced-chip-093331368.html",
+ "title": "贝森特称，英伟达 H200 是美国将向中国出售的最先进芯片，但限制将放宽 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-17T19:43:43.539Z",
+ "fetched_at": "2026-12-18T01:29:15.198832+00:00",
+ "content": "Dec 17 (Reuters) - The United States will not sell China artificial intelligence chips more advanced than Nvidia's H200, US Treasury Secretary Scott Bessent ‌said on Wednesday.\nBut that ceiling is expected to rise as Nvidia and ‌Advanced Micro Devices introduce newer generations of processors, he added.\nUS President Donald Trump \"has repeatedly said they can't have our best things. They can't have our crown jewels,\" Bessent said during an on-stage conversation at the America Business Forum in Miami.\nTrump has drawn \"a very hard line\" at the H200, while less capable chips were \"far behind,\" he added.\nThe US could maintain ‌its technological lead by selling lower-end chips to China and reinvesting the profits in developing more advanced processors, Bessent said.\nWashington has sought to restrict China's access to advanced semiconductors since 2022, citing concerns that the technology could bolster Beijing's military capabilities.\nThe Trump administration formally approved exports of Nvidia's H200 chips to China in January, subject to conditions including restrictions on their use for military purposes.\nBut Nvidia has since said it ‌is no longer shipping H200 chips to China, and Beijing has discouraged Chinese companies from buying them.\nONSHORING CHIP PRODUCTION FROM TAIWAN\nBessent said that Taiwan produces 97% of the world's high-value chips and that Trump was committed to bringing 30% to 50% of that production to the US, adding that large chip plants in Arizona ‌would create jobs and also strengthen economic security.\nTaiwan has pushed back against Washington's efforts to shift a substantial share of its semiconductor manufacturing capacity to the United States, with its top tariff ‌negotiator saying in February that moving 40% of the island's chip production would be \"impossible\".\nTaiwan Semiconductor Manufacturing Co, the world's largest contract chipmaker and a major supplier to Nvidia, confirmed on Thursday it would spend $22.6 billion on a new factory in ‌Texas to make advanced 2-nanometer chips, adding to its existing $265 billion investment in Arizona.\n(Reporting by Bipasha Dey in Bengaluru; Additional reporting by Chandni Shah in Bengaluru; Editing by Conor Humphries)",
+ "report": {
+  "summary": "美财长贝森特称，H200 是对华可售最先进 AI 芯片，且这一上限将随新芯片问世而上移。",
+  "background": "自 2022 年起，美国以担心相关技术增强中国军力为由，限制中国获取先进半导体。特朗普政府今年 1 月正式批准英伟达 H200 对华出口（附带不得用于军事等条件），但英伟达随后表示已不再向中国出货 H200，北京方面也劝阻中国企业采购。贝森特在迈阿密一场论坛上重申“中国拿不到皇冠上的明珠”，同时透露美方可通过对华出售低端芯片、再用利润投资研发更高端产品来维持代差。此外，他还谈到把台湾的高价值芯片产能部分迁回美国，台积电已确认在得州投资 226 亿美元建 2 纳米工厂。",
+  "key_points": [
+   "H200 被设为对华出口“天花板”：贝森特说特朗普在此画下硬线，更弱、更落后的芯片才有机会获准出售。",
+   "天花板会动态上移：随着英伟达、AMD 推出新一代处理器，允许出口的“最先进”标准也会水涨船高，政策本质是维持代差。",
+   "批准了却卖不动：尽管 1 月已获批出口，英伟达称不再向中国出货 H200，中国官方也劝阻本土企业采购，出口限制和订单限制两边的政策同时挤占了市场空间。",
+   "政策逻辑是“卖低端养高端”：用对华低端芯片的利润反哺美国研发更先进的处理器，以维持技术领先。",
+   "台积电加码美国产能：台湾生产全球 97% 的高价值芯片，美国想拿走 30%–50%，台积电已确认投资 226 亿美元建得州 2 纳米工厂，此前在亚利桑那已投 2650 亿美元。"
+  ],
+  "impact": "对 AI 行业而言，这意味着高端算力的地缘分割会长期化：全球最强芯片基本不会进入中国市场，中美两条技术路线（英伟达生态与中国国产算力）将加速分叉，同时也让“特供版”芯片成为常态，规格每次都要重新谈判。对开发者，跨境训练或部署的硬件选型更不确定，H200 这类既有合规许可、又缺乏实际供应，或中方不愿购买的尴尬处境，会迫使团队多元化算力来源、重视可迁移的推理框架与国产芯片适配。对普通用户，短期直接影响有限，但长期可能体现为中文 AI 产品的成本、性能曲线与国际版本出现差异；台湾产能外移也会影响全球供应链价格与交付节奏。",
+  "tools": "若想跟踪，可关注英伟达 H200／H20 的规格与出口清单变化、vLLM 与 SGLang 等多后端推理框架（便于国产芯片适配）、DeepSeek／Qwen 等可降低对顶级 GPU 依赖的开放权重模型，以及 CoreWeave、Lambda 等海外算力租赁平台与美商务部 BIS 出口管制规则更新。"
+ },
+ "lang": "zh"
+}

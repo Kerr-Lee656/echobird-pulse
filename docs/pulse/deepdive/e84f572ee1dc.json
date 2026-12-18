@@ -1,0 +1,24 @@
+{
+ "id": "e84f572ee1dc",
+ "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-smuggling-happens-ai-chips-nvidia-huang-2026-12",
+ "title": "Howard Lutnick grilled by Senate over Nvidia chips flowing to China: 'Look, smuggling happens'",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T01:28:49.324568+00:00",
+ "content": "Commerce Secretary Howard Lutnick says his department could only do so much to stop the flow of advanced AI chips to China.\n\"Look, smuggling happens. That's what I have the BIS enforcement. This is the FBI. It's like saying drugs don't come into America. Smuggling happens, OK?\"\nLutnick is testifying before the Senate Banking Committee, the same panel that Nvidia CEO Jensen Huang appeared before earlier this month.\nSenators grilled Lutnick on Thursday on why the Commerce Department appeared slow to deploy its full powers to stop the flow of AI chips to China.\nOne of the focuses of their questioning was why Megaspeed, where Alice Huang was a top executive, was able to obtain so many of Nvidia's advanced chips despite US export controls. Jensen Huang has said he had an affair with Alice Huang.\nDuring his Senate testimony, Lutnick also said that Alice Huang and her husband Kang Wei would likely be indicted \"very soon.\"\nIn his opening statement, Lutnick lashed out at his critics who have suggested the Commerce Department did not take national security concerns seriously enough.\n\"I want to be clear: I will not sit quietly while I am called soft on national security,\" Lutnick said, invoking his experience losing friends and family members at Cantor Fitzgerald on September 11.\nAfter the Nvidia scandal broke, the Commerce Department added Megaspeed to its entity list, essentially a trade black list, on November 23. Lawmakers have pressed Lutnick on why the department waited so long to take such action, after months of questioning Megaspeed before the Nvidia CEO's affair came to light.\nIn a statement on November 12, Megaspeed CEO James Tan Yong Pong said the company \"takes its compliance obligations under US export control laws extremely seriously.\"\n\"Megaspeed welcomes appropriate government scrutiny and is committed to demonstrating through concrete actions that it operates responsibly, transparently, and in accordance with applicable US laws,\" Tan said in a statement posted on the company's website.",
+ "report": {
+  "summary": "美商务部长卢特尼克在参议院作证，承认难以阻止AI芯片走私流入中国",
+  "background": "美国自2022年起对华高端AI芯片实施出口管制并多次收紧，但英伟达先进芯片仍通过新加坡、马来西亚等第三地转运流入中国。参议院银行委员会此前刚质询过英伟达CEO黄仁勋，本月又就商务部执法不力质询商务部长卢特尼克。争议焦点是Megaspeed公司：该公司在管制下仍获得大量英伟达芯片，其高管Alice Huang与黄仁勋的私人关系曝光后引发丑闻，商务部直到11月23日才将其列入实体清单，议员质疑为何拖延数月。",
+  "key_points": [
+   "卢特尼克用毒品类比为执法辩护，称\"走私总会发生\"，商务部BIS与FBI能力有限，无法完全切断芯片流向。",
+   "参议员集中追问：为何Megaspeed在出口管制之下仍能拿到大量英伟达先进芯片，以及商务部为何拖到11月23日才将其列入实体清单。",
+   "卢特尼克预告，Megaspeed高管Alice Huang及其丈夫Kang Wei很可能\"很快\"被起诉，暗示刑事追责即将落地。",
+   "卢特尼克反击\"对国家安全软弱\"的批评，援引自己在9·11中失去亲友的经历，强调立场强硬。",
+   "Megaspeed CEO James Tan公开声明称认真履行出口管制合规义务，欢迎政府审查，试图与丑闻保持距离。"
+  ],
+  "impact": "对AI行业而言，出口管制的执法可信度受到质疑，转口贸易与灰色渠道将面临更严审查，芯片合规尽调成本上升；对开发者与企业来说，采购高端GPU的不确定性和价格波动加大，部分需求可能加速转向国产算力；对普通用户，硬件供应紧张与算力成本上行，可能间接推高AI服务的定价与可获得性门槛。",
+  "tools": "想跟进可关注美国商务部BIS的实体清单与Consolidated Screening List（提供API可做贸易合规筛查）、OFAC SDN名单，以及开源合规脚本用于供应商尽调；行业侧可参考SemiAnalysis、Bloomberg芯片供应链追踪等公开数据源。"
+ },
+ "lang": "zh"
+}
