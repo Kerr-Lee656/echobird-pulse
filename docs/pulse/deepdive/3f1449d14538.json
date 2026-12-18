@@ -1,0 +1,24 @@
+{
+ "id": "3f1449d14538",
+ "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai",
+ "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T08:08:17.214281+00:00",
+ "content": "Faraday Future is selling its EV business to focus on 'Physical AI'\nThe company chased EV hype for 12 years with few results.\nFaraday Future, an electric car company that feels like it's been fighting for survival since its conception, is giving up on EVs entirely. The company announced it was seeking buyers for its \"automotive business and related assets\" on December 13, capping off 12 years of work and nearly $4 billion in investment that only translated to \"15 or 16\" actual car sales by January 2025.\nThe company says that it has entered into an agreement with a US investment bank and has already received \"expressions of interest\" from \"several companies\" who want its brand assets, vehicle technology platforms or other parts of its business. Faraday Future says it will also \"coordinate ongoing service for previously delivered vehicles,\" though to be clear, there aren't that many vehicles to service in the first place.\nSelling the business could \"significantly improve\" Faraday Future's liquidity — a long-term issue for the company — and allow it to focus on its \"Physical AI robotics-related business,\" like the robots it introduced earlier this year, according to the announcement. Like Tesla, Faraday Future is focusing on robotics and automation. Unlike Tesla, the company is technically already selling a humanoid robot to the tune of $89,900.\nAfter debuting its first Tesla automotive competitor in 2017, Faraday Future has spent much of the last decade fighting for funding, dealing with lawsuits and furloughing its employees. The introduction of an EV minivan was supposed to be the company's chance at a fresh start, but, according to its most recent quarterly report to the Securities and Exchange Commission, the production lines for Faraday Future's original FF 91 \"slowed and stopped\" during the third quarter and preparations to sell the FX Super One minivan have been paused.\nBetting on \"Physical AI\" could be the right move for Faraday Future, but as Electrek notes, it is in a pretty different position than Elon Musk's EV-turned-robotics company. Namely, even in a diminished state, Tesla still sells thousands of EVs a quarter to help fund its robotics and AI work.",
+ "report": {
+  "summary": "法拉第未来拟出售电动车业务，转向“具身AI”机器人赛道。",
+  "background": "法拉第未来（FF）自2014年成立后长期受困于资金链断裂、诉讼与裁员，累计投入近40亿美元，2017年发布首款对标特斯拉的FF 91，但截至2025年1月仅交付“15或16”辆车。最新财报显示，FF 91产线在第三季度“放缓并停摆”，第二款车型FX Super One MPV的量产准备也已暂停。12月13日，公司宣布为汽车业务及关联资产寻找买家，已与一家美国投行签约并收到多家企业意向，同时承诺继续服务已交付车辆。出售所得将改善其长期存在的流动性问题，并支撑其转型“具身AI机器人”业务——公司今年已推出一款售价89,900美元的人形机器人。",
+  "key_points": [
+   "12年造车只卖出15-16辆，投入近40亿美元，FF的电动车故事以出售资产收场。",
+   "买家兴趣集中在品牌资产、整车技术平台等分块标的，而非整体接盘，公司承诺继续为少量已交付车主提供售后。",
+   "转型方向是“Physical AI（具身AI）”：机器人、自动化，且已有一台标价89,900美元的人形机器人在售。",
+   "与特斯拉的关键差异是现金流：特斯拉每季仍卖数万辆电动车为AI和机器人业务供血，FF没有这样的“现金牛”。",
+   "公告未给交易时间表与价格，FF 91产线已停滞、FX Super One量产准备暂停，转型窗口相当紧迫。"
+  ],
+  "impact": "对AI行业而言，这是“具身智能”叙事吸引力的又一例证——连造车公司都把机器人当救命稻草，也会进一步推高赛道热度与估值泡沫风险。对开发者来说，硬件载体与机器人本体的供给会增加，但FF技术积累薄弱、资金紧张，其SDK与生态的可信度需要打折看待。对普通用户，已购车主的维修与配件保障存在不确定性；而“人形机器人9万美元”的定价也提示，家用机器人离普及还很远，目前更多是展示与工业场景的试水。",
+  "tools": "想跟进具身智能，可关注开源机器人栈：ROS 2（机器人中间件）、MuJoCo 与 Isaac Sim/Isaac Lab（仿真与训练）、LeRobot（低成本机械臂学习框架）、OpenVLA、π0 等视觉-语言-动作模型，以及 Unitree、宇树G1、Agility Digit 等硬件平台作为落地参照。"
+ },
+ "lang": "zh"
+}

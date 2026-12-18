@@ -16621,5 +16621,68 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-17T21:34:12Z",
   "fetched_at": "2026-12-18T01:31:17.071001+00:00"
+ },
+ "6fda9bfb6b98": {
+  "id": "6fda9bfb6b98",
+  "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+  "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+  "source": "Hacker News (5pts, 3c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-18T06:47:35Z",
+  "fetched_at": "2026-12-18T08:08:42.841693+00:00"
+ },
+ "2c8ae5905fe6": {
+  "id": "2c8ae5905fe6",
+  "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+  "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+  "source": "Rohan Paul",
+  "site_name": "AI HOT 精选",
+  "published_at": "2026-12-18T04:31:31.000Z",
+  "fetched_at": "2026-12-18T08:08:57.650973+00:00"
+ },
+ "ac486d6f4144": {
+  "id": "ac486d6f4144",
+  "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+  "title": "ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-18T03:40:42Z",
+  "fetched_at": "2026-12-18T08:09:07.337591+00:00"
+ },
+ "93a2f522ecf6": {
+  "id": "93a2f522ecf6",
+  "url": "https://latent.space/p/ainews-claude-conjectures/",
+  "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+  "source": "Latent Space",
+  "site_name": "Latent Space",
+  "published_at": "2026-12-18T03:39:31.000Z",
+  "fetched_at": "2026-12-18T08:09:19.926812+00:00"
+ },
+ "9f85da13e937": {
+  "id": "9f85da13e937",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "source": "The Verge",
+  "site_name": "The Verge",
+  "published_at": "2026-12-18T02:01:55.000Z",
+  "fetched_at": "2026-12-18T08:09:29.393900+00:00"
+ },
+ "be6c457c6b40": {
+  "id": "be6c457c6b40",
+  "url": "https://f.aa.com.tr/en/science-technology/openai-says-ai-model-has-proved-decades-old-math-conjecture-carrying-1-million-prize/4162607",
+  "title": "OpenAI claims proof of Beal's conjecture, a $1M math prize",
+  "source": "Hacker News (3pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-18T01:59:48Z",
+  "fetched_at": "2026-12-18T08:09:41.973572+00:00"
+ },
+ "7746de6878ba": {
+  "id": "7746de6878ba",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-18T01:32:25.000Z",
+  "fetched_at": "2026-12-18T08:09:52.362990+00:00"
  }
 }

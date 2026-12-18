@@ -1,0 +1,24 @@
+{
+ "id": "98e36d900689",
+ "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+ "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T08:08:11.447516+00:00",
+ "content": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says\nThe backlash to the company’s AI rollout was previewed in internal research.\nGoogle knew that parents and schools wouldn't like Gemini being deployed to kids, according to a report from The New York Times looking at documents cited in the recently settled FTC complaint against the company. You didn't have to be a corporate strategist to predict strong-arming schools might blow up in Google's face, but the report suggests the company knew the risks and was focused on growth.\nParents first raised concerns about the effects of generative AI in interviews conducted by Google in 2023 as it worked on plans to introduce its AI to younger users, The New York Times writes. Parents worried AI could hurt children's critical thinking and that replacing search results with AI summaries might discourage them from looking at multiple sources or perspectives. A Google VP of education also reportedly warned that pushing Gemini on so much of K-12 carried \"a lot of risk potential.\"\nGoogle eventually enabled Gemini by default in May 2025 for children under 13 with parent-supervised accounts, and began rolling out Gemini to users of all ages with education accounts in August 2025. According to the report, the company knew internally that delivering these decisions by email would mean that few parents would notice. Only around a quarter of school administrators opened the email at all, based on Google tracking metrics cited in the FTC complaint, according to The New York Times.\nThe reported source of the company's hard-charging attitude was a sense inside of Google that it had been \"too boy scout/girl scout\" in the past and should instead be \"hardcore\" as it expanded Gemini. The ultimatum the company gave schools in November 2026, letting them control AI features but cutting off Search if they turned them off completely, seems to fit that strategy.\nWhen asked to comment on The New York Times' report, a Google spokesperson told Engadget that the FTC complaint took quotes out of context, and that the company disagrees with how it was characterized in the complaint. The spokesperson also said that the Gemini app is now off by default for supervised under-13 accounts, and that Google announced the same change for education accounts.\nGoogle's proposal to schools prompted the Los Angeles Unified School District to disable AI Overviews and parents to file a class action suit against the company. Google has now agreed to pay $1 billion to settle with the FTC, and has promised a version of Search without AI. Based on its own research, though, the company had plenty of reasons to see this backlash coming in advance.",
+ "report": {
+  "summary": "谷歌内部早知家长学校反对强推Gemini",
+  "background": "《纽约时报》依据已和解的FTC投诉文件报道，谷歌在2023年调研中已听到家长担忧：生成式AI可能削弱孩子批判性思维，AI摘要会减少多源查证。谷歌教育副总裁也曾警告，把Gemini强推到K-12风险很大。但公司仍于2025年默认开启相关功能，并以邮件通知学校家长，内部追踪显示仅约四分之一管理员打开邮件。",
+  "key_points": [
+   "谷歌2023年访谈已发现家长担心AI损害孩子批判性思维，并减少查阅多来源信息的意愿。",
+   "谷歌教育业务副总裁内部警告，将Gemini大规模推向K-12存在“很大风险”。",
+   "2025年谷歌仍对受监管的13岁以下账户默认启用Gemini，并向教育账户全年龄推广。",
+   "公司用邮件通知学校和家长，但内部数据显示仅约四分之一学校管理员打开邮件。",
+   "内部文化转向“硬核”增长，被视为强推策略的动因；洛杉矶学区禁用AI Overviews，家长发起集体诉讼。"
+  ],
+  "impact": "对AI行业，这是“增长优先于儿童保护”的典型案例，监管和声誉风险上升；对开发者，教育场景的默认开启、通知透明度和家长控制将成为合规重点；对普通用户，学校与家长会更警惕AI默认进入课堂，平台可能被迫提供更清晰的关闭选项与无AI版本。",
+  "tools": "可跟进FTC投诉原文和NYT报道；实操可研究Google Family Link的受监管账户设置、Workspace管理后台的AI功能开关，以及学区级AI使用政策模板。"
+ },
+ "lang": "zh"
+}

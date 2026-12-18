@@ -1,0 +1,24 @@
+{
+ "id": "b3d3e7470c5b",
+ "url": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries",
+ "title": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-18T08:07:58.016652+00:00",
+ "content": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries 20\n\t\t\t\n\t\t \t\n\t\t\t\tAnthropic says teams of its Claude AI agents generated tens of thousands of potentially novel biological hypotheses in just two months by analyzing publicly available genomic data. The company has published hundreds of them in an open catalog called Claude Conjectures and is offering up to $100 million to help independent researchers experimentally validate them. Fortune reports:  \"These are already very well supported by, in many cases, lots of different types of evidence, and all would be significant if they turn out to be true, in our opinion,\" Eric Kauderer-Abrams, Anthropic's head of life sciences, told Fortune. \"But we think that credit belongs to whoever pursues this and turns one of these into something.\"\nThe conjectures cover bacteria, viruses, fungi, plants, and animals. Some even challenge textbook biology. For example, Claude found evidence that some organisms may read DNA, which is normally read three letters at a time, in groups of five or eight. Others could lead to new medical tools, such as a collection of new gene editors Claude found across different organisms. Some of the discoveries shed light on human disease, including one that describes a possible new process in human cells after viral infections that may help explain some autoimmune conditions.\nAnthropic has started testing some conjectures in its own lab and has early evidence supporting four, including a new family of programmable gene editors and what may be the first \"self-splicing\" proteins described in animals. The company said it is providing $100 million in funding to help other scientists test the conjectures. Each accepted project will get an initial award of $120,000 in cash, which includes up to 20% for indirect costs such as lab assistants' salaries, plus an additional $100,000 in credits to use Claude. Researchers who share their progress publicly within six months are eligible to apply for additional funding. Anthropic said it would have no say over how these researchers conduct experiments; would exercise no say over what they publish; and would claim no credit or intellectual property rights over any results.",
+ "report": {
+  "summary": "Anthropic 悬赏 1 亿美元，请外部科学家验证 Claude 生成的上万个生物学假说",
+  "background": "AI 正在从\"写代码、写文案\"走向\"提出科学假说\"。Anthropic 称，其 Claude 智能体团队仅用两个月分析公开基因组数据，就批量生成了数万条可能具有新颖性的生物学猜想，并从中选出数百条公开在名为 Claude Conjectures 的目录中。问题在于：AI 能大规模产出假说，但实验验证是稀缺瓶颈——需要湿实验室、人手和时间。于是 Anthropic 拿出最高 1 亿美元，把验证环节外包给独立科研人员，同时避免自己既当提出者又当裁判的利益冲突。",
+  "key_points": [
+   "规模罕见：Claude 智能体在两个月内基于公开基因组数据产出数万条生物学假说，覆盖细菌、病毒、真菌、植物和动物，其中数百条已公开列出。",
+   "部分猜想挑战教科书：例如有生物可能以 5 个或 8 个碱基为一组阅读 DNA，而非标准的三个一组（密码子），若成立将改写基础生物学。",
+   "实用性强：包括跨物种发现的一批新型基因编辑器，以及可能与自身免疫疾病相关的、病毒感染后人类细胞新过程。",
+   "Anthropic 自家实验室已初步验证 4 条，涵盖一个可编程基因编辑器新家族，以及动物中或为首例的\"自我剪接\"蛋白。",
+   "$1 亿美元资助规则：每个入选项目先给 12 万美元现金（最多 20% 可用于人力等间接成本），另加 10 万美元 Claude 额度；六个月内公开进展可再申请追加资金。"
+  ],
+  "impact": "对 AI 行业，这是\"AI 做科学\"从演示走向基础设施的关键一步：模型不再只输出答案，而是批量生产可检验的假设，并配套资金与验证机制，可能催生新的科研分工模式。对开发者，这意味着\"智能体 + 领域数据 + 实验闭环\"的范式可复制到材料、化学、农学等方向。对普通用户，短期直接影响有限，但若基因编辑器或疾病机制被证实，长期可能转化为新药与新疗法。争议也随之而来：如何避免低质量假说污染文献、谁来承担验证成本、以及\"发布假设\"与\"抢功\"的科研伦理边界，仍需社区共识。",
+  "tools": "关注 Anthropic 的 Claude Conjectures 公开目录；可参考其 Claude Code / Agent SDK 搭建批量假设生成流水线，结合 BioPython、AlphaFold（结构预测）、CRISPR 设计工具（如 CHOPCHOP、Benchling）做初筛；数据端可用 NCBI/Ensembl 等公共基因组库，以及 arXiv/bioRxiv 追踪验证进展。"
+ },
+ "lang": "zh"
+}

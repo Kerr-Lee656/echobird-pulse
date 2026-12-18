@@ -1,0 +1,25 @@
+{
+ "id": "8aa09ead9867",
+ "url": "https://www.theblockbeats.info/flash/383546",
+ "title": "Mistral 推出 Mistral 5 Nano 与 Flash 预览版：与英伟达联合预训练，百万 Token 输出最低 0.3 美元",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-18T08:07:45.346979+00:00",
+ "content": "动察 Beating AI 快讯，法国 AI 公司 Mistral 推出开放权重模型 Mistral 5 系列预览版，包含 Nano 和 Flash 两款。模型由 Mistral 与英伟达联合预训练，再由 Mistral 独立后训练。\n两款模型均支持图文输入、100 万 Token 上下文和三档推理强度。Nano 总参数 952 亿、每次推理仅调用 67 亿，单张 H100 或 H200 显卡即可运行。Flash 总参数 4221 亿、每次调用 241 亿，需 8 张 H100 或 2 张 B200 部署。\n在 Artificial Analysis 综合智力指数中，两款模型均跻身开源榜前五，Flash 和 Nano 分别拿下 40.4 分和 35.7 分。Flash 基本追平 DeepSeek V4.1 Flash（40.6 分），超过亚马逊 Amazon Ergo（38.0 分）。不过它仍落后于 Kimi K3.1 Pro（46.5 分）。\n在 Artificial Analysis 编程 Agent 榜上，Flash 得分 43.1，仍低于 DeepSeek V4.1 Flash 的 49.0。但在网络安全防御指数中，Flash 和 Nano 分别拿到 65 分和 64 分，单卡可跑的 Nano 追平了总参数 2.8 万亿的 Kimi K3.1 Pro。\n模型权重已在 Hugging Face 开放下载，并同步上线 Mistral API 和 OpenRouter。预览版 API 定价为 Nano 每百万 Token 输入 0.105 美元、输出 0.30 美元，Flash 输入 0.21 美元、输出 0.60 美元。\n两款模型采用修改版 MIT 协议，并非无门槛商用。年营收超 10 亿美元的企业，或拿权重对外提供模型托管服务，都必须向 Mistral 单独购买商业授权。",
+ "report": {
+  "summary": "Mistral 发布 Mistral 5 Nano 和 Flash 预览版：两款模型与英伟达联合预训练，开放权重；100 万 Token 上下文，每百万 Token 输出价最低 0.3 美元。",
+  "background": "Mistral 是法国大模型公司，长期主打开放权重和高效推理。这次推出 Mistral 5 系列的 Nano 与 Flash 预览版，采取与英伟达联合预训练、再由 Mistral 独立后训练的路线，既能借助英伟达在算力与内核优化上的积累，又保留自身对模型能力的控制。当下开源模型竞争白热化：DeepSeek、Kimi、亚马逊等压低了“高能力”与“低成本”之间的差距，市场比拼单位 Token 价格和单卡可部署能力。Mistral 用“稀疏激活+超大上下文+极低定价”应对，并把权重放到 Hugging Face 和 OpenRouter，走开放权重、按 API 变现的路线。",
+  "key_points": [
+   "两款模型都是稀疏架构：Nano 总参数 952 亿，但每次推理只激活 67 亿，单张 H100/H200 就能运行；Flash 总参数 4221 亿，每次调用 241 亿参数，需 8 张 H100 或 2 张 B200 部署。",
+   "能力指标表现不错：Artificial Analysis 综合智力指数上，Flash 40.4 分、Nano 35.7 分，双双进入开源榜前五，Flash 基本追平 DeepSeek V4.1 Flash 的 40.6 分，但落后于 Kimi K3.1 Pro 的 46.5 分。",
+   "能力分布不均衡：在编程 Agent 榜上，Flash 只有 43.1 分，明显低于 DeepSeek V4.1 Flash 的 49.0 分；但在网络安全防御指数上，Flash 和 Nano 分别拿到 65 分和 64 分，单卡可运行的 Nano 追平了 2.8 万亿参数的 Kimi K3.1 Pro。",
+   "价格很低：预览版 API 定价为 Nano 每百万 Token 输入 0.105 美元、输出 0.30 美元，Flash 每百万 Token 输入 0.21 美元、输出 0.60 美元，把百万 Token 级输出价格压到 1 美元以内。",
+   "支持多模态与长上下文：两款模型都支持图文输入、100 万 Token 上下文和三档可调推理强度；权重已在 Hugging Face 开放下载，并同步上线 Mistral API 与 OpenRouter。",
+   "授权有门槛：虽然采用修改版 MIT 协议，但年营收超过 10 亿美元的企业，或把权重用于对外提供模型托管服务的企业，须向 Mistral 另行购买商业授权，因此并非无门槛商用。"
+  ],
+  "impact": "对 AI 行业而言，Mistral 用与英伟达联合预训练的模式证明，模型公司与芯片厂商可以深度协同；同时，超低定价和“单卡可运行”会进一步压低中小模型的价格预期，迫使开源厂商在稀疏效率上继续竞争。对开发者来说，100 万 Token 上下文、图文输入和三档推理强度可直接用于长文档与 Agent 场景，Nano 的成本很低，适合大批量调用；但需留意授权条款对大规模商用和托管服务的限制。对普通用户来说，更多低价、能力可用的开放模型会让聊天、编程和文档工具在保持能力的同时更便宜、更易本地化部署。",
+  "tools": "建议跟进：在 Hugging Face 下载 Mistral 5 Nano/Flash 权重，用 vLLM、SGLang 部署并测试单卡吞吐；通过 Mistral API 或 OpenRouter 体验 100 万 Token 上下文；用 Artificial Analysis 榜单横向对比 DeepSeek、Kimi；配合 LM Evaluation Harness 或自建 Agent 代码评测，验证编程短板。"
+ },
+ "lang": "zh"
+}

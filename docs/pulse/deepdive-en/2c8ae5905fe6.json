@@ -1,0 +1,24 @@
+{
+ "id": "2c8ae5905fe6",
+ "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+ "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+ "source": "Rohan Paul",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-18T04:31:31.000Z",
+ "fetched_at": "2026-12-18T08:08:57.650973+00:00",
+ "content": "Rohan Paul· @rohanpaul_ai · X·\nGoogle DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证\nGoogle DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。\n原文给出 AlphaProof Code 对 Signal 编译代码做机器码级形式化验证的规模与查 bug 数据，可了解 AI 驱动形式化验证的现状。\n世界上最受信任的消息加密现在首次有了来自 Google DeepMind 的数学证明。\nGoogle DeepMind 发表了这项出色工作背后的论文，从数学上证明了 Signal 的加密是有效的。\n他们使用了 AlphaProof Code，证明了 Signal 编译后加密代码的每一条指令，并从数学上证明了只有发送者和接收者才能读取 Signal 消息，即使攻击者控制了网络和 Signal 自己的服务器。\n这些证明包含约 400 万行 Lean 代码，建立在约 15,000 行经人工审核、针对 Signal 的规范之上，以及一套可复用的 15,000 行 Arm 机器码语义形式化。\n在 AlphaProof Code 中，人类和 AI 智能体在 Lean 证明检查器中编写规范，Gemini 4 智能体编写证明。他们将其应用于未经修改、已编译的 libsignal，即 Signal 协议的参考代码。\n这些规范捕获了全部 4 个被重新引入的过往漏洞，以及 23 个真实注入的 bug 中的 21 个。\n来源：Rohan Paul · x.com",
+ "report": {
+  "summary": "Google DeepMind 用 AlphaProof Code 把 Signal 编译后的 libsignal 加密代码逐条指令形式化验证，证明只有收发双方能读取消息。",
+  "background": "End-to-end encryption, as used by Signal, has long had protocol-level mathematical proofs, such as those done earlier with CryptoVerif and ProVerif: they verify an idealized description of the protocol, not the actual C code that runs on phones. Between the specification and the binary lie compilers, memory management, undefined behavior, and build configuration, which are exactly where real bugs and backdoors hide. Machine-code-level full verification has been done only for a few famously hard projects (seL4 microkernel, CompCert compiler), and it always took many person-years. Meanwhile AI for mathematics has advanced rapidly since AlphaProof's IMO performance, and the Lean proof-assistant ecosystem has matured. DeepMind's work applies an agentic theorem prover to an unmodified, compiled real-world cryptographic library, testing whether AI can make implementation-level verification affordable.",
+  "key_points": [
+   "验证对象是目前最广泛使用的端到端加密参考实现 libsignal 的编译后 Arm 机器码，而非未经验证的源码或抽象模型，并且代码未经任何修改。证明覆盖每一条指令，排除编译器与运行时引入的问题。",
+   "规模空前：约 400 万行 Lean 证明代码，建立在约 1.5 万行经过人工审核的 Signal 规范之上，以及一套可复用的约 1.5 万行 Arm 机器码语义形式化。语义层可复用于其他 Arm 程序验证。",
+   "人机分工明确：人类与 AI 智能体在 Lean 证明检查器中编写规范，Gemini 智能体负责生成证明。Lean 内核负责最终校验，因此 AI 生成的证明必须真的成立，无法蒙混过关。",
+   "有效性检验：规范成功捕获了全部 4 个被重新引入的过往漏洞，以及 23 个真实注入的 bug 中的 21 个。这说明这套形式化规范能真实地发现缺陷，并非空洞套话，但也表明还有约 9% 的漏洞未被捕获。",
+   "威胁模型很强：即使攻击者控制了网络和 Signal 自己的服务器，也从数学上证明了只有发送方和接收方能读取消息。这覆盖了服务器被攻陷或被迫配合时要求交出密钥的威胁，但证明仍依赖规范本身正确，并假设密码学假设成立。"
+  ],
+  "impact": "对 AI 行业，这是把一个前沿定理证明系统用于实际工业和安全代码的少数案例之一，说明“AI 生成的证明、严谨的内核检查”可能是软件可靠性的一条新路径；形式化验证有望从奢侈的学术示范变成可以工程化的流程。对开发者，信号很明确：可复用的 Arm 语义形式化与规范层是遗产，但 400 万行证明目前仍是研究规模，短期内更现实的是在高价值、小体积的代码路径上做局部验证（密码原语、解析器、密钥管理）。对普通用户，这是对 Signal 加密强度罕见的、机器可检查层面的独立佐证；但仍需注意，客户端 App、密钥管理、元数据与侧信道并未包含在内，且证明依赖人工规范，并不等于加密本身已经完全没有风险。",
+  "tools": "若想跟进，可关注 DeepMind 的 AlphaProof 系列以及其智能体验证框架（论文发布后通常会有补充材料）；基础工具链是 Lean 4 与 mathlib；可对照 EverParse、hacspec、F*、CakeML、seL4 的既有工作理解机器码验证；实践时，可以从 Signal 开源的 libsignal 仓库以及 Arm 官方的 ASL 与 Sail 语义入手，结合 Gemini 或 Claude 的 agentic prover 做小规模验证实验。"
+ },
+ "lang": "en"
+}
