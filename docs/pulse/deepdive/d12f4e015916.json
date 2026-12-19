@@ -1,0 +1,25 @@
+{
+ "id": "d12f4e015916",
+ "url": "https://finance.yahoo.com/technology/articles/nvidia-reportedly-wants-first-5-133625484.html",
+ "title": "据报道，Nvidia 希望从云合作伙伴的 GPU 中率先收取每小时 5 美元。这给 CoreWeave 和 Nebius 带来压力 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-19T15:43:35.682Z",
+ "fetched_at": "2026-12-19T23:00:41.311544+00:00",
+ "content": "Key Takeaways\n- Nvidia has reportedly proposed keeping ownership of the servers it places with cloud providers outside the US and taking roughly the first $5 an hour of GPU rental revenue.\n- That would leave CoreWeave, Nebius and IREN with whatever revenue is left after Nvidia's cut, and Nvidia would keep the most profitable part of a GPU cloud.\n- CoreWeave's interest expense was $846 million in the third quarter, more than 4x its $207 million of operating income.\n- The terms are still a proposal for non-US Vera Rubin capacity, so watch whether Nvidia extends them to US deployments.\nNvidia (NVDA:NASDAQ) wants to get paid first.\nThe chipmaker has started proposing terms that would let it keep ownership of the servers it places with cloud providers outside the US and share the rental revenue, Bloomberg reported on Dec. 17. Its cut would be roughly the first $5 an hour of what each GPU rents for.\nThat squeezes the neoclouds that rent out Nvidia's GPUs: CoreWeave (CRWV:NASDAQ), Nebius (NBIS:NASDAQ) and IREN (IREN:NASDAQ). What's left for them depends on the rental rate, and CoreWeave's interest bill already runs far above its operating income.\nHow Nvidia's $5 Split Works\nThe terms come from people familiar with the talks. Nvidia would take roughly the first $5 an hour. The cloud provider would keep revenue above that, up to about $8 an hour, and anything above $8 would be split between the two.\nSo at $8 an hour, Nvidia collects $5 and the provider $3. At $6, the provider keeps $1, and its own power and staff costs still come out of that.\nNvidia also wants multiyear commitments for its Vera Rubin 200 chips. The model covers Vera Rubin shipments outside the US, though Nvidia is also looking at it for some US deployments. CEO Jensen Huang laid out the ownership shift on Dec. 10 as a way to keep chips from being smuggled into China.\nTIKR Tracks 45 Analysts on CoreWeave. How Many Say \"Buy\"?\nSee the full breakdown of Buy, Hold, and Sell ratings on CoreWeave, along with Wall Street's revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See CoreWeave's Analyst Ratings\nNebius Is Building Big Outside the US\nThat puts Nebius in the path of the new terms. In March, it announced a site of up to 310 megawatts in Lappeenranta, Finland, its largest outside the US, with first capacity due in 2027. Analysts expect Nebius's revenue to climb from $530 million in 2025 to $26.0 billion in 2028:\nThose estimates date to Dec. 16, the day before Bloomberg's report, so they assume Nebius keeps the rent on the GPUs it runs. If Nvidia takes the first $5 an hour on new non-US capacity, part of that growth, or the profit on it, goes to Nvidia instead.",
+ "report": {
+  "summary": "英伟达拟先抽走海外GPU租金首5美元/小时，挤压新云厂商利润",
+  "background": "CoreWeave、Nebius、IREN 等「新云」厂商长期租用英伟达GPU对外提供算力，是英伟达生态的重要分销渠道。12月10日黄仁勋提出由英伟达保留服务器所有权，理由是防止芯片走私中国；12月17日彭博报道，英伟达已向海外云伙伴提出分成方案：保留服务器所有权，并先拿走每块GPU每小时约5美元租金。此前市场普遍假设这些厂商独享GPU租金，Nebius等公司的高增长预期正建立在这一假设之上。",
+  "key_points": [
+   "分成结构：每GPU每小时租金中英伟达先拿约5美元，云厂商保留超出部分至约8美元，8美元以上再分成。8美元时英伟达拿5、厂商拿3；6美元时厂商只剩1美元，还要自付电费和人力。",
+   "适用范围目前仅限美国以外的 Vera Rubin 200 产能，并要求多年期承诺；但英伟达也在评估美国部分部署，一旦扩围将波及全部新云厂商。",
+   "财务承压：CoreWeave 第三季度利息支出8.46亿美元，是其2.07亿美元营业利润的4倍多，租金被抽成后利润缓冲极为有限。",
+   "Nebius 首当其冲：芬兰 Lappeenranta 站点规划达310MW（海外最大，2027年首期投产），分析师预期营收从2025年5.3亿美元增至2028年260亿美元，该预期建立在全额保留租金之上。",
+   "战略意图：黄仁勋称保留所有权可防芯片走私，实质是把GPU云最赚钱的一段现金流收归英伟达，从卖芯片延伸到直接参与卖算力。",
+   "该协议目前仍是提案，最终条款、是否覆盖美国部署、以及是否同等适用于AWS/微软/谷歌等大云厂商均未确定。"
+  ],
+  "impact": "对AI行业：英伟达从供应链上游转向分享算力租金，压缩neocloud估值与融资能力，可能推高算力租赁价格或加速行业整合；对开发者：第三方GPU云的折扣空间收窄，长期租约、自建与多云策略的性价比需要重新测算；对普通用户：AI推理成本下降速度可能放缓，订阅与按量产品的降价节奏受影响。后续需关注该条款是否延伸至美国部署。",
+  "tools": "跟踪 CoreWeave、Nebius、IREN 财报与10-Q中的利息和折旧项；用 TIKR、彭博、SemiAnalysis 观察 GPU 租赁价格与合约条款变化；实操可用 Lambda Labs、Together AI、Vast.ai 对比按小时计价，并用 vLLM、SGLang 测算单位 token 成本。"
+ },
+ "lang": "zh"
+}

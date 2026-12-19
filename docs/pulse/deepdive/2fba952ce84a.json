@@ -1,0 +1,24 @@
+{
+ "id": "2fba952ce84a",
+ "url": "https://mashable.com/tech/google-ai-researcher-resigns-chernobyl",
+ "title": "Google AI lead resigns, calls for development slowdown to stop AI Chernobyl",
+ "source": "Mashable",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-19T23:00:06.164360+00:00",
+ "content": "Google AI lead resigns, calls for development slowdown to stop 'AI Chernobyl'\nA prominent AI researcher at Google has called it quits.\nThe Guardian reported on Friday that Neel Nanda, who had been a lead on the interpretability team at Google's DeepMind division, resigned from his position due to safety concerns with artificial intelligence technology. \"Interpretability\" broadly refers to the field of understanding why AI does what it does, and Nanda said AI development is outpacing our ability to properly understand and monitor it.\nAs a result, according to Nanda, there could be some kind of catastrophe related to AI in the future, if we don't rein it in now.\nYou May Also Like\n“What the industry should be more worried about is that they’re going to cause some AI Chernobyl,” Nanda said, per The Guardian. “Some kind of big, dramatic incident that massively [turns] public opinion and regulatory opinion even more against them.”\nNanda left Google this week after joining the company in 2023. He's moved to a position at an \"AI risk-evaluation\" company called Metr, which aligns with his belief that \"the whole industry is doing something very risky in broad daylight.\" Indeed, Nanda is not the only person ringing warning bells about the pace of AI development. Experts have warned that AI companies are not fully prepared for rogue AI agents, and a few events, such as the OpenAI-Hugging Face hack earlier this year, have demonstrated the potential dangers of agentic AI.\nFor what it's worth, Nanda says he is not necessarily a \"doomer\" about AI. He believes further evolutions of the technology could be \"either the best or worst thing humanity has ever invented.\" It just seems the latter scenario is more likely if proper safeguards are not put in place before the technology is even more widely deployed.\nWant more tech and digital culture news delivered to your inbox daily or sent straight to your device? Sign up for Mashable's Top Stories newsletter or get Mashable push alerts today.\nTopics Artificial Intelligence Google\nAlex Perry is a tech reporter at Mashable who primarily covers video games and consumer tech. Alex has spent most of the last decade reviewing games, smartphones, headphones, and laptops, and he doesn’t plan on stopping anytime soon. He is also a Pisces, a cat lover, and a Kansas City sports fan. Alex can be found on Bluesky at yelix.bsky.social.",
+ "report": {
+  "summary": "谷歌DeepMind可解释性负责人因AI安全担忧辞职",
+  "background": "Neel Nanda于2023年加入谷歌DeepMind，领导可解释性团队，本周辞职并转投AI风险评估公司METR。他长期研究“AI为何如此行事”，认为当前AI开发速度已超过人类理解和监控它的能力。此前行业已多次警示失控AI智能体风险，今年OpenAI-Hugging Face黑客事件更让智能体AI的潜在危险受到关注。",
+  "key_points": [
+   "Nanda辞职的核心原因是：AI发展速度超过了可解释性研究，行业缺乏足够能力理解和监控模型行为。",
+   "他警告可能发生“AI切尔诺贝利”式重大事故，从而剧烈扭转公众和监管对AI的态度。",
+   "他并非典型“末日论者”，认为AI可能成为人类最好或最坏的发明，关键看部署前是否建立保障。",
+   "行业并非只有他在示警：专家担忧AI公司未准备好应对失控智能体，相关安全事件已出现。",
+   "他选择加入METR从事AI风险评估，并认为“整个行业正在光天化日下做非常危险的事”。"
+  ],
+  "impact": "对AI行业，安全人才流向独立风险评估机构，可能加大监管与公众压力；对开发者，可解释性和安全评估正从“可选项”变为重要能力；对普通用户，这意味着未来AI产品可能面临更严格审查，但事故风险与信任问题仍值得关注。",
+  "tools": "可关注Nanda参与创建的TransformerLens（机制可解释性工具）、METR的AI风险评估方法，以及AI安全评估框架和智能体监控工具。"
+ },
+ "lang": "zh"
+}

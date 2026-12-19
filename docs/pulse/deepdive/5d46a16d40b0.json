@@ -1,0 +1,25 @@
+{
+ "id": "5d46a16d40b0",
+ "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+ "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-19T22:59:19.732468+00:00",
+ "content": "Sam McCandlish said he knew the decision wouldn't be popular.\nOn Friday, though, the Anthropic cofounder did it anyway. In a blog post, he announced new safeguards to prevent users from training their own large language models using Claude.\nAnd as usual, Anthropic cited the need to outrun China in the AI race and \"the risks of accelerating AI development.\"\nFor many in the tech world, however, the new safeguards represent the latest in a series of hubristic, monopolistic moves by Anthropic that critics say serve only to silo a generational technological discovery at the company's San Francisco headquarters.\n\"I believe it's a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands,\" Clem Delangue, the CEO of Hugging Face, said in an X post.\nNathan Lambert, cofounder of Trillium Labs, a prominent nonprofit AI lab that builds and supports open-weight models, likened Anthropic's effort to stop the spread of AI know-how to a scene from George Orwell's dystopian novel, \"1984.\"\n\"It is intolerable to us that an erroneous thought should exist anywhere in the world,\" Lambert quoted from the novel.\nProponents of open-weight models — AIs whose code is visible to everyone — have long criticized what they describe as Anthropic's view that only CEO Dario Amodei can be trusted to deliver AI models that won't go rogue or design bioweapons.\nIn a recent \"60 Minutes\" interview, Ross Douthat asked Amodei if he worried that the AI industry is committing \"a kind of treason against the human race.\"\nIn reply, Amodei said he worries that \"others could do that.\"\n\"We are absolutely committed not to do that,\" he added.\nTo wit: McCandlish said on Friday that Anthropic's in-house research models won't be subjected to the same new safeguards. Only those released to the public will, because Anthropic can't control what the public does.\nBeyond any concerns over safety, Anthropic has good business reasons to erect these kinds of safeguards. The company has previously detailed how foreign actors, particularly in China, are able to rapidly train their own advanced models using Claude.\nFew in the United States would argue that giving China a leg-up in the AI race is a good thing. But many do argue that Anthropic sometimes goes too far in its safeguards.\n\"In the past, the blast radius of these 'safeguards' has been way too large,\" Elon Musk said on X, \"creating issues even for AI or other work that is not directly competitive with Anthropic.\"",
+ "report": {
+  "summary": "Anthropic 出台新限制，打击用 Claude 训练自研大模型，遭开放权重阵营与 Hugging Face 等群体猛烈批评。",
+  "background": "Anthropic 联合创始人 Sam McCandlish 发布新防护措施，禁止用户利用 Claude 的输出或能力训练自己的大语言模型，官方理由是需在 AI 竞赛中领先中国，并防止加速 AI 开发风险。这并非孤立事件：长期以来，Anthropic 与开源/开放权重阵营在“AI 能力是否应集中少数人之手”上存在路线分歧。CEO Dario Amodei 曾公开表示只有自己这类人能安全交付前沿模型，并点名中国模型需守住安全底线，而开放权重支持者则批评其以安全为名行能力封锁之实。Anthropic 也有商业动机，因已有外国机构利用 Claude 快速训练竞品。",
+  "key_points": [
+   "新规主要针对公开版模型的使用限制，Anthropic 自家内部研究模型不受这些限制，引发对“双重标准”的质疑。",
+   "Hugging Face CEO Clem Delangue 批评这是“非常糟糕的决定”，认为它会加速极端能力集中到少数人手中，反而让世界更不安全。",
+   "开放权重派学者 Nathan Lambert 引用《1984》讽刺 Anthropic 想消灭任何“错误思想”。",
+   "Anthropic 给出的两大理由是：防止用 Claude 训练竞品（尤其是来自中国的模型），以及避免加速强大 AI 能力扩散。",
+   "马斯克指出，这类拦截机制的“误伤半径”历来过大，会波及与 Anthropic 无直接竞争的开发者和研究工作。",
+   "批评者认为，Anthropic 正以安全话语巩固自身护城河：把本可普惠的能力圈在旧金山总部。"
+  ],
+  "impact": "对 AI 行业，这加剧了封闭前沿实验室与开放权重生态的对立，可能推动部分开发者和国家转向开源模型以规避依赖。对开发者，将大模型当作训练数据或做蒸馏的廉价路径被切断，工具链成本上升，需重新评估供应商锁定风险。对普通用户，模型能力可能长期集中在少数公司手中，价格和创新节奏更受单一厂商决策影响；同时 API 使用可能受更严监控。",
+  "tools": "想跟进可关注：Hugging Face（开放权重模型与数据集）、Trillium Labs 的开放模型工作、vLLM/Ollama 等本地推理工具，以及各开源社区的模型许可与蒸馏合规指南，作为规避单一供应商依赖的替代路径。"
+ },
+ "lang": "zh"
+}
