@@ -16990,5 +16990,77 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-19T10:12:16Z",
   "fetched_at": "2026-12-19T14:07:08.334761+00:00"
+ },
+ "e82677936a46": {
+  "id": "e82677936a46",
+  "url": "https://arxiv.org/abs/2612.21973",
+  "title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T18:05:30Z",
+  "fetched_at": "2026-12-19T18:22:01.391613+00:00"
+ },
+ "c12de9076797": {
+  "id": "c12de9076797",
+  "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+  "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+  "source": "Hacker News (4pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T17:41:33Z",
+  "fetched_at": "2026-12-19T18:22:09.973614+00:00"
+ },
+ "54c0130a1171": {
+  "id": "54c0130a1171",
+  "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+  "title": "Google releases an open-source tool that reduces coding agent token usage",
+  "source": "Hacker News (32pts, 10c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T16:58:16Z",
+  "fetched_at": "2026-12-19T18:22:50.686800+00:00"
+ },
+ "900c1b11d95b": {
+  "id": "900c1b11d95b",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+  "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+  "source": "Hacker News (4pts, 3c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T16:35:38Z",
+  "fetched_at": "2026-12-19T18:22:57.954201+00:00"
+ },
+ "2c4f54814c88": {
+  "id": "2c4f54814c88",
+  "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+  "title": "Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk",
+  "source": "Hacker News (4pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T15:28:06Z",
+  "fetched_at": "2026-12-19T18:23:20.273816+00:00"
+ },
+ "83592ce8bd57": {
+  "id": "83592ce8bd57",
+  "url": "https://emillindfors.github.io/a2a-rs/news/ap2-v0-2/",
+  "title": "AP2 v0.2 (Agent Payments Protocol) in Rust",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T14:48:44Z",
+  "fetched_at": "2026-12-19T18:23:26.979485+00:00"
+ },
+ "fe4cbae8cf99": {
+  "id": "fe4cbae8cf99",
+  "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+  "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+  "source": "Hacker News (9pts, 2c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T14:40:14Z",
+  "fetched_at": "2026-12-19T18:23:39.285107+00:00"
+ },
+ "15ec86083ed1": {
+  "id": "15ec86083ed1",
+  "url": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
+  "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T14:39:22Z",
+  "fetched_at": "2026-12-19T18:23:47.530543+00:00"
  }
 }

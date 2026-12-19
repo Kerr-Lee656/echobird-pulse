@@ -1,0 +1,24 @@
+{
+ "id": "110f8dff3a6f",
+ "url": "https://www.businessinsider.com/bi-today-saturday-newsletter-math-nerds-ai-problems-2026-12",
+ "title": "AI is solving math's hardest problems. The math nerds want receipts.",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-19T18:21:26.094577+00:00",
+ "content": "Math's messy moment\nThe math nerds are livid.\nEver since Anthropic's mathematics savant Levent Alpöge solved (with AI assistance) the most famous problem in math history, mathematicians have only grown more annoyed by how the 34-year-old math whiz has conducted himself.\nAlpöge called his solution to the Riemann Hypothesis \"full of garbage obviously.\" He's teased other discoveries in cryptic social media posts without laying out his reasoning, as mathematicians typically do. And because he's using unreleased Anthropic models and often not showing his work in a scientific way, other researchers can't retrace his steps and learn from his work.\nThe math nerds, a term we use endearingly at BI, are worried that Alpöge and Anthropic are doing a disservice to the field.\nMy colleague Truman Dickerson has spent the past several months chronicling both the breakthroughs and the fallout in the math field, as AI takes on problems that have stumped mathematicians for decades. Graduate students are rethinking careers they've spent years preparing for. Established researchers are wrestling with what their work should look like going forward.\n\"I have no idea what to advise,\" Richard Borcherds, a math professor at the University of California, Berkeley, said in a TV interview. \"AI is already better than me at everything. It's better at research. It's better at teaching.\" Terence Tao, the UCLA math professor who's been at the forefront of this shift, put it bluntly: Humanity is no longer at the center of the intellectual universe.\nDuring a reporting trip, Truman attended an introductory math class at Caltech. He found that Professor Yi Ni no longer grades homework because everyone's using AI.\nThe tension between the roles of humans and AI in mathematics has intensified in recent weeks. Two petitions have accused Alpöge of condoning anti-scientific behavior. \"We also would like to understand why things are true,\" one researcher told Truman.\nYet as AI gets more sophisticated, it's solving problems and giving us answers without us really understanding why they're right.\nOn Friday, Alpöge published a lengthy explanation for his behavior on X, apologizing to mathematicians. He cited his own overzealousness, Claude's safeguards, and cryptography concerns from Anthropic.\nAs my colleague Ali Barr put it, perhaps we truly are entering a new era: the end of understanding.",
+ "report": {
+  "summary": "AI解出黎曼猜想却不公开推理，数学界怒要“收据”",
+  "background": "Anthropic的数学研究者Levent Alpöge借助AI（据称是尚未公开的内部模型）解决了数学史上最著名的黎曼猜想，却拒绝按学术规范展示推理过程：他称自己的解答“明显满是垃圾”，在社交媒体上发布隐晦的发现预告，却不给出逻辑链。这引发了数学界的强烈反弹：两份请愿书指控他纵容反科学行为，同行担忧无法复现、无从学习的黑箱答案会损害学科根基。与此同时，研究生正重新考虑职业规划，资深教授公开质疑自身价值。Alpöge周五在X上发长文道歉，将原因归结为自身过度兴奋、Claude的安全防护限制以及Anthropic的密码学顾虑。",
+  "key_points": [
+   "成果震撼但过程封闭：Alpöge用未公开的Anthropic模型得出黎曼猜想的解，却自称结果“满是垃圾”，也没有按论文规范给出步骤，导致同行无法复现或从中学习。",
+   "数学界真正焦虑的是“可理解性”：一位研究者直言“我们也想理解事情为什么为真”，如果只有答案而没有证明，知识就无法积累，教学也无从谈起。",
+   "学术日常已被改写：Caltech教授Yi Ni因学生普遍用AI已不再批改作业；伯克利教授Richard Borcherds公开表示AI在研究和教学上已全面超过自己。",
+   "陶哲轩的判断：人类不再处于知识宇宙的中心——这被视为AI数学时代最直白的注脚。",
+   "商业闭源与学术开放的冲突：Alpöge将不透明部分归因于模型未发布与Anthropic的密码学担忧，这显示企业安全边界正与学界公开规范正面相撞。"
+  ],
+  "impact": "对AI行业，核心瓶颈正从“能否算出”转向“能否验证”，模型能力跑在了审计与解释机制前面；对开发者，只给出答案的黑箱工作流将不再被接受，可复现日志与形式化证明成为新的工程要求；对普通用户，一个“答案正确却无人能解释”的时代正在到来，信任必须由新的验证基础设施来支撑，教育和科研评价体系也面临重设。",
+  "tools": "若想跟进，可关注Lean 4与Mathlib（让AI输出可机器验证的证明）、Coq/Isabelle等证明助手，以及AlphaProof等数学推理系统；同时留意陶哲轩在形式化证明自动化上的公开工作，并跟踪Anthropic对模型开放与审计政策的回应。"
+ },
+ "lang": "zh"
+}
