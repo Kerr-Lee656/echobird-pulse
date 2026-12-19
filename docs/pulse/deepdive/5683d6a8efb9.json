@@ -1,0 +1,27 @@
+{
+ "id": "5683d6a8efb9",
+ "url": "https://bit.ly/4BCMKXb",
+ "title": "Lutnick称，一项“熔断”规则即将出台：被禁的 Nvidia GPU 一旦进入中国就会变成“砖头”",
+ "source": "bit.ly",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-18T17:03:49.975Z",
+ "fetched_at": "2026-12-19T01:15:58.179857+00:00",
+ "content": "Howard Lutnick says the US is working on a new way to ensure that advanced GPU chips are remotely bricked if they are smuggled into China.\nIn testimony before the US Senate Banking Committee on Thursday, the commerce secretary said the US is \"working on a rule\" that would require semiconductor manufacturers to develop a type of kill switch for their chips.\nWhen a GPS system detects that a chip is in Chinese territory, Lutnick said, the kill switch \"bricks and shuts down\" the chip remotely.\n\"That's a rule we're working on,\" Lutnick said. \"I think you'll see that over the next month.\"\nThe rule would help address the issue of chips being physically smuggled into China for use by companies associated with the Chinese military, as has happened to a number of advanced Nvidia chips.\nIn November, US lawmakers cracked down on a loophole that allowed Chinese companies to access Nvidia-powered compute via data centers in third-party countries, such as Malaysia.\nMegaspeed, the big Nvidia buyer at the center of Jensen Huang's ouster and subsequent reinstatement as CEO, built and operated data centers in Southeast Asia.\nAt the hearing on Thursday, Lutnick acknowledged that \"smuggling happens.\"\nNvidia has an existing method that lets buyers track the location of their chips, which the company calls \"fleet intelligence.\"",
+ "report": {
+  "summary": "美商务部拟要求芯片内置GPS远程熔断机制，GPU走私入境即变砖",
+  "background": "美国自2022年起持续收紧对华先进AI芯片出口管制，英伟达为此推出H20等特供版本，但灰色渠道与第三国转口走私依然存在。2025年11月，美国议员封堵了中企通过马来西亚等第三方国家数据中心租用英伟达算力的漏洞，东南亚数据中心运营商Megaspeed（与黄仁勋被罢免又复职事件相关）正是典型案例。商务部长卢特尼克在参议院银行委员会作证时承认“走私确实在发生”，并称新规将要求半导体厂商为芯片内置“熔断开关”，当GPS检测到芯片进入中国境内时远程锁死关机。英伟达此前已提供名为“fleet intelligence”的功能供买家追踪芯片位置。",
+  "key_points": [
+   "规则核心是强制芯片厂商在硬件中内置“熔断”开关，GPS一旦判定芯片位于中国境内，即远程“变砖”并彻底关机，使其失去算力价值。",
+   "卢特尼克称美方“正在制定这项规则”，预计未来一个月内即可落地。由于它属于行政规则，无需国会立法，推进速度远快于管制清单的常规流程。",
+   "直接打击芯片经第三国转口走私进入中国、流入涉军企业的存量漏洞。此前议员已封堵东南亚数据中心向中企出租英伟达算力的通道，这次则转向管控芯片本身。",
+   "技术上存疑：GPS信号可被屏蔽或伪造，芯片完全离线时也难以判定位置；此外，远程“变砖”能力可能让全球所有买家担忧供应链的可控性。",
+   "英伟达原有的“fleet intelligence”位置追踪功能可能从可选商业服务升级为强制合规要求，并把追踪接口进一步标准化。",
+   "对英伟达影响直接：其中国区收入（包括特供型号）将面临更严格的合规审查，全球客户对“可被远程关闭”的疑虑也可能扩散。",
+   "对开发者而言，灰色渠道算力供给收紧、租卡价格与法律风险同步上升，会推动更多团队评估国产替代与本地化部署方案。",
+   "对普通用户短期体感有限，但高端AI服务的价格与可用性可能出现波动，长期看会推动全球算力供应链分裂为不同信任域。"
+  ],
+  "impact": "对AI行业，合规成本与技术信任成本上升，美国厂商的远程管控能力或成为出口审批的隐性标准。对开发者，非正规渠道的算力供给收紧，租卡价格与法律风险上升，加速向国产替代与本地部署迁移。对普通用户，短期影响有限，但高端AI服务的价格与可用性会随供应链割裂而波动。",
+  "tools": "建议关注英伟达Fleet Intelligence资产追踪接口；开源侧可看Keylime、SPIRE等远程证明与节点位置校验方案；国产替代可跟进华为昇腾CANN、寒武纪、摩尔线程MUSA工具链；合规跟踪可订阅美国BIS出口管制清单更新。"
+ },
+ "lang": "zh"
+}

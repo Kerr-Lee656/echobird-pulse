@@ -1,0 +1,24 @@
+{
+ "id": "3dedec0909af",
+ "url": "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
+ "title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-19T01:14:56.134790+00:00",
+ "content": "Nasdaq-listed Australian AI cloud Sharon AI has signed a loan of up to $400M from Brookfield, secured on its Nvidia GPUs and customer contracts. It carries a fixed 12.67% rate, an SEC filing shows, against 9.95% on its first $356M GPU-backed loan in October. Sharon AI also finished installing 8,000 Nvidia B300 GPUs in Sydney.\nAustralian AI cloud operator Sharon AI has signed a loan of up to $400M from Brookfield, secured on its Nvidia GPUs, the company said on Friday. It is paying more to borrow than it did two months ago.\nThe loan carries a fixed interest rate of 12.67% a year, according to a filing with the US Securities and Exchange Commission. Sharon AI’s first GPU-backed loan, a $356M facility in October, was priced at 9.95%.\nThe new loan comes in two parts, of $150M and $250M, and is secured on the chips and on contracted customer payments. Sharon AI must repay it monthly from January 2027 to the end of 2029, and keep it below 50% of the GPUs’ value.\nSharon AI, which is listed on Nasdaq, also said it has finished installing 8,000 Nvidia B300 GPUs in a Sydney data centre. It plans to deploy more than 68,000 Nvidia GPUs through 2026 and 2027.\n“Demand for sovereign, secure and trusted AI infrastructure continues to outpace available supply globally, and particularly across Australia and New Zealand,” said James Manning, Sharon AI’s co-founder and chief executive.\nThe company says it has raised more than $3B in debt and equity over the past 12 months. In July, it signed up to Nvidia’s revenue-sharing programme to deploy up to 40,000 GB300 chips.\nAI clouds like Sharon AI may get less help from Nvidia in future. Nvidia’s interim chief executive, Colette Kress, is expected to rein in the chipmaker’s financing of the industry, The Wall Street Journal reported last month.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Sharon AI以GPU抵押向Brookfield借4亿美元，利率升至12.67%",
+  "background": "AI云厂商正把GPU当作抵押物做债务融资，这在近两年成为算力军备竞赛的主要资金来源。Sharon AI是一家在纳斯达克上市的澳大利亚AI云运营商，今年10月刚完成3.56亿美元GPU抵押贷款，两个月后再度出手，向资管巨头Brookfield借入最多4亿美元。与此同时，英伟达自身的“算力换收入”融资模式也受到审视，据《华尔街日报》报道，该公司可能收紧对行业的资金支持，这使得第三方债务对AI云企业愈发关键。",
+  "key_points": [
+   "贷款拆分为1.5亿和2.5亿美元两笔，抵押物是英伟达GPU和已签约客户的回款，须从2027年1月起按月还本至2029年底，且贷款余额不超过GPU价值的50%。",
+   "这次利率12.67%，比两个月前3.56亿美元同类贷款的9.95%高出约2.7个百分点，说明贷方对GPU折旧快、算力价格波动的担忧在上升。",
+   "公司已在悉尼数据中心完成8000张英伟达B300 GPU的安装，并计划在2026至2027年部署超过6.8万张GPU，过去12个月累计融资超30亿美元。",
+   "今年7月，Sharon AI与英伟达签署营收分成计划，拟部署最多4万张GB300芯片；但英伟达可能限制对行业的融资支持，这意味着厂商需要更多靠外部资本。",
+   "创始人James Manning表示，主权化、安全可信的AI基础设施需求正超过供给，这一需求在澳大利亚和新西兰尤其突出，这是公司大举扩张的核心逻辑。"
+  ],
+  "impact": "对AI行业而言，GPU抵押贷款正在成为标准财务工具，但利率从9.95%升至12.67%，显示贷方已开始为算力资产的快速折旧和周期风险定价，AI云厂商的融资成本将出现明显分化，资本实力弱的玩家会被挤出。对开发者而言，澳新地区本地化、合规的算力供给增加，选择更多，但高融资成本最终可能推高GPU租用价格。对普通用户，主权AI云意味着数据留在本地的服务会更多，但成本传导难以避免。",
+  "tools": "可关注三家算力资产公司的财报对比：CoreWeave、Lambda、Nebius，用来观察GPU抵押融资的普遍定价；算力价格可追踪Silicon Data的GPU指数和SemiAnalysis的租价报告；硬件端查英伟达B300与GB300规格；如果要自己上手做调度，看Kubernetes的Kueue和Ray。"
+ },
+ "lang": "zh"
+}

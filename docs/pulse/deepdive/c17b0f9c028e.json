@@ -1,0 +1,25 @@
+{
+ "id": "c17b0f9c028e",
+ "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html",
+ "title": "随着 AI 竞争转向价格战，Google 推出更快、更便宜的 Gemini 模型 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-18T17:19:44.838Z",
+ "fetched_at": "2026-12-19T01:15:47.859404+00:00",
+ "content": "Google (GOOG) on Friday launched Helium, a new AI model in the Gemini family that the company said can handle coding tasks faster and at a lower cost than its predecessor. The launch is the latest in a race among Google, OpenAI (OPAI.PVT), and Anthropic (ANT) to bring down the cost of getting work done with AI.\nGoogle estimates Helium cuts the cost of completing coding tasks by 20% to 30%, with success rates holding steady or improving in its internal tests. The company claims Helium can respond to coding requests up to twice as fast as Hydrogen. Google is charging the same per-token rates for Helium as for Gemini 4 Hydrogen, which it released last month. Google said Helium, at its default setting, matched Hydrogen's score at its highest setting on the Artificial Analysis Intelligence Index while using fewer output tokens.\nOpenAI made a similar pitch when it released GPT‑6.3 Astra last week. At maximum effort, Astra scored one point behind Anthropic's Claude Fable 5.2 on Artificial Analysis's intelligence benchmark and cost about a fourth as much per task.\nAnthropic has also brought down the cost of using Claude. The company said its Claude Opus 5.5 model cut customers' cost per task by about 40% compared with its predecessor, through a mix of lower prices and greater efficiency.\nThat shift toward cheaper models is already showing up in what businesses pay per token. Data from corporate expense company Ramp showed the average price its customers paid for OpenAI and Anthropic tokens fell to $0.47 and $0.36 per million, respectively, in the week ended Dec. 11, about half what it was earlier in the year, with most of the drop coming after July as businesses moved more work to cheaper models, according to Ramp.\nHelium is rolling out in the Gemini app for Pro and Ultra subscribers and will be available to free users through automatic model selection. Google is also bringing it to eligible users in Search's AI Mode and Workspace and to developers through the Gemini API.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a Big Tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+ "report": {
+  "summary": "谷歌推出 Gemini Helium：更快更便宜的编程模型",
+  "background": "过去一年，AI 行业的竞争焦点从“谁的模型最强”逐渐转向“谁的单位成本更低”。谷歌、OpenAI 和 Anthropic 三家主要厂商轮流发布新模型，都以“每任务成本下降”作为核心卖点。企业支出公司 Ramp 的数据显示，企业为 OpenAI 和 Anthropic 的 token 支付的均价已降到年初的大约一半，其中大部分降幅发生在 7 月之后，说明企业正把更多工作迁往便宜模型。谷歌这次发布的 Helium 是 Gemini 家族的新成员，定位是在编程任务上比上一代 Gemini 4 Hydrogen 更快更省。",
+  "key_points": [
+   "谷歌 Helium 称完成编程任务成本下降 20%–30%，内部测试成功率持平或更高，响应速度最高提升一倍。",
+   "Helium 的每 token 定价与上月的 Gemini 4 Hydrogen 相同，就相当于“同价更快的选项”；默认设置就能达到 Hydrogen 最高配置的智力评测分数。",
+   "算力效率成新卖点：Helium 用更少输出 token 达成同分，说明厂商正从省钱角度优化模型架构与推理方式。",
+   "竞品同步跟进：OpenAI 的 GPT‑6.3 Astra 以约四分之一每任务成本追近 Anthropic 的 Claude Fable 5.2，后者 Opus 5.5 也把客户每任务成本降了约 40%。",
+   "价格战已有数据印证：Ramp 统计显示企业采购的 OpenAI、Anthropic token 均价已分别降至每百万 token 约 0.47 美元和 0.36 美元。",
+   "分发渠道广泛：Helium 已进入 Gemini 应用的 Pro、Ultra 订阅用户和免费用户的自动选模，并接入搜索 AI Mode、Workspace 与 Gemini API。"
+  ],
+  "impact": "对 AI 行业而言，头部厂商把竞争维度从模型能力转向成本与推理效率，意味着单纯比拼跑分的时期正在结束，“每任务成本”将成为新的公开指标，厂商的利润会进一步依赖规模与硬件效率。对开发者来说，这是好消息：同价位拿到更快模型，且可通过 API 直接切换，做 Agent 与批量编程任务的成本会明显下降，产品设计上可以更大胆地使用多轮推理。对普通用户，免费用户也会通过自动选模用上更强能力，AI 助手的性价比提升，但要注意模型切换带来的行为不一致。",
+  "tools": "可以关注 Gemini API 和 Google AI Studio（直接对比 Helium 与 Hydrogen 的延迟与 token 消耗），Artificial Analysis 的智力指数与成本对比榜，以及 Ramp 的 AI 支出报告。做成本监控可试用 LiteLLM、OpenRouter 做模型路由，用连续评测工具跟踪每次换模型后的成功率变化。"
+ },
+ "lang": "zh"
+}

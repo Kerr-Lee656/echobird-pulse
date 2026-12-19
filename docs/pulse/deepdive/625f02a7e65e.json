@@ -1,0 +1,25 @@
+{
+ "id": "625f02a7e65e",
+ "url": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview",
+ "title": "Google trained Ai2’s next fully open Olmo model on its TPU chips",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-19T01:15:02.621591+00:00",
+ "content": "Google Cloud and Ai2 have trained the next version of the fully open Olmo model on Google’s TPUs. The 72.6B-parameter model scored 69.1 against 61.4 for Olmo 3 32B on Ai2’s own tests, using about 70% less pretraining compute, the partners say. It is in research preview, with a full open release planned for early 2027.\nGoogle Cloud and Ai2, the Seattle-based Allen Institute for AI, have trained Ai2’s next fully open Olmo model on Google’s TPU chips, Google said in a blog post. The model is in research preview, with a full open release planned for early 2027.\nIt has 72.6 billion parameters, but only 4.1 billion are active for each word it processes. This mixture-of-experts design sends each piece of text to a small group of specialised sub-networks.\nBefore its later training stages, the model scored 69.1 on a test suite called OlmoBaseEval, against 61.4 for the older Olmo 3 32B, the partners said. They say it used roughly 70% less computing power to pretrain.\nOlmoBaseEval is Ai2’s own set of 35 tasks across maths, code and general knowledge. No one outside the project has checked the results yet.\nGoogle trained the model on 3,072 of its older TPU v4 chips, working through 14 trillion tokens of text in under 18 days. It says shaping the model’s design around the hardware tripled how efficiently the chips were used. Early tests served the model on Google’s newest Ironwood chips.\nAi2 releases its models’ weights, training data, code and recipes, so anyone can check how they were built. Research teams can now apply for free, non-commercial access to early versions.\nFor Google, the project is also a showcase for its chips. Nearly every big AI lab, including Anthropic, now rents Google’s TPUs.\nBefore the full release, both teams are running safety tests and tuning the model to run faster. Ai2’s own results after the later training stages will give a fuller picture of how it compares with other open models.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Google用TPU训练Ai2下一代全开源Olmo模型，72.6B参数MoE，预训练算力省七成。",
+  "background": "Ai2（艾伦人工智能研究所）的Olmo系列是少数坚持“全开源”的大模型项目——权重、训练数据、代码和训练配方全部公开，供外界复现与审计。此前版本主要在英伟达GPU生态上完成训练。此次Google Cloud与Ai2合作，把下一代Olmo放到Google自研TPU上训练，既是Ai2探索非英伟达算力路径的一次验证，也是Google对外展示TPU可承载前沿开源模型的案例。模型目前处于研究预览阶段，完整开源发布计划在2027年初。",
+  "key_points": [
+   "模型规模为72.6B总参数、4.1B激活参数的混合专家（MoE）架构，每次推理只调用一小部分专门子网络，兼顾能力与成本。",
+   "在Ai2自建的OlmoBaseEval（35项数学、代码与通识任务）上，后续训练阶段之前即拿到69.1分，高于上一代Olmo 3 32B的61.4分。",
+   "预训练使用3072块较老的TPU v4，18天内处理14万亿token，合作方称比上一代节省约七成预训练算力。",
+   "团队围绕硬件反向调整模型设计，称芯片利用效率提升约三倍；早期推理测试则跑在Google最新的Ironwood芯片上。",
+   "注意：上述分数由Ai2自行评测、尚无第三方复核，且是“后续训练阶段之前”的成绩，完整对比要等最终版本。",
+   "研究团队可申请免费的非商业早期访问；正式发布前双方还在做安全测试与推理加速调优。"
+  ],
+  "impact": "对AI行业而言，这是TPU在超大开源模型训练上的一次公开背书，进一步削弱英伟达在训练算力上的独占叙事，也让“硬件—模型协同设计”成为降本主线。对开发者，Olmo的全开源承诺意味着可拿到权重、数据与训练配方，便于复现、微调和做合规审计；但当前只是预览版、成绩未经第三方验证，不宜当作定论。对普通用户，短期无直接产品变化，实际意义在于未来开源模型的能力提升和推理成本下降。",
+  "tools": "想跟进可关注：Ai2的Olmo开源仓库与OlmoBaseEval评测套件、Google Cloud TPU（含Ironwood）文档与GKE上的TPU训练教程；MoE相关可参考Megablocks、vLLM（支持MoE推理）等开源工具，用于本地部署与效率对比。"
+ },
+ "lang": "zh"
+}
