@@ -1,0 +1,24 @@
+{
+ "id": "4f5141162926",
+ "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+ "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-19T07:49:52.719356+00:00",
+ "content": "In a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone else make that same decision for themselves. In the meantime, it’s offering a new extension that removes AI overviews from Search.\nOn Thursday, the EFF called Google’s push to integrate AI into Search an example of “self-preferencing from a monopolist,” meaning that it believes Google is leveraging its massive search engine to lock customers into its own ecosystem.\nWith AI, people can get answers directly from Google itself, without having to visit the websites its search engine links to, the EFF notes. (Google was doing this before AI, too, with Knowledge Panels that scraped snippets of information from the web to answer users’ questions directly on its own site.)\nWhile there are alternatives to Google Search on the market — DuckDuckGo and Brave Search let users disable AI features — Google doesn’t offer a similar option. So the EFF built one.\nThe organization has introduced Just the Links, a browser extension that lets users turn off AI summaries on both Google and Bing. It works across browsers, including Chrome, Safari, Firefox, Edge, and other Chrome-based browsers like Brave and Vivaldi. On mobile devices, it works on both Firefox and Safari.\nAccording to the EFF, the extension blocks the AI overviews entirely and does not collect or share user data. The group acknowledges, however, that this is only a stopgap. Only users frustrated enough with AI will seek out solutions, while built-in browser tools and settings would have much broader reach.\nGoogle previously said that AI and Search were so “deeply integrated” that it couldn’t disable AI while leaving Search accessible. But the EFF points out that the tech giant’s agreement with the FTC undermines that argument, since Google will now offer schools a setting that does exactly that.\n“As a trillion-dollar monopolist, Google must go further to ensure all users have control over AI tools,” the EFF’s blog post reads. The post suggests an implementation that offers granular control, requires no additional installs, and works without requiring users to be logged in. (Google recently updated Search to now require logins for accessing anything beyond page 3 of its search results, which is another matter.)",
+ "report": {
+  "summary": "EFF 敦促谷歌向所有人开放关闭搜索 AI 的选项，并推出移除 AI 的插件",
+  "background": "谷歌本周宣布，它在美国联邦贸易委员会（FTC）一起涉及 10 亿美元的和解协议中确认，将允许学校在不失去 Google Search 访问权限的前提下关闭 AI 功能。EFF 认为，这等于承认 AI 可以独立于搜索关闭，直接推翻了谷歌此前“AI 与搜索深度整合、无法拆分”的说法。与此同时，EFF 批评谷歌把 AI 塞进搜索属于垄断者的自我优待：AI 概览直接给出答案，用户不再点击原网站，内容方流量被截走。DuckDuckGo、Brave 等竞品早已提供关闭 AI 的开关，谷歌始终没有。",
+  "key_points": [
+   "EFF 推出浏览器扩展 Just the Links，可在谷歌和 Bing 上彻底屏蔽 AI 概览，且不收集、不分享用户数据。",
+   "扩展覆盖 Chrome、Safari、Firefox、Edge 以及 Brave、Vivaldi 等 Chromium 浏览器，移动端支持 Firefox 与 Safari。",
+   "EFF 批评谷歌把 AI 整合进搜索是垄断者的自我优待：用庞大的搜索引擎把用户留在自家生态内，AI 直接给答案后，网站点击量随之流失。",
+   "谷歌在 FTC 和解中同意给学校一个“关闭 AI 但保留搜索”的开关，EFF 称这直接否定了此前“无法拆分”的理由。",
+   "EFF 承认插件只是权宜之计：只有足够反感 AI 的用户才会主动安装，真正解法是谷歌内置的细粒度控制，且无需安装、无需登录。"
+  ],
+  "impact": "对 AI 行业，这是“AI 强推与用户选择权”的标志性施压，可能促使监管把“可关闭 AI”设为搜索服务的默认要求。对开发者与内容方，AI 摘要持续截流，网站点击量和 SEO 生态承压更明显。对普通用户，目前最现实的办法是安装插件恢复“纯链接”体验，但需要自行寻找工具，受益范围有限，大部分人仍看不到关闭 AI 的选项。",
+  "tools": "EFF 的 Just the Links 浏览器扩展（官网可获取）；DuckDuckGo、Brave Search 原生支持关闭 AI，可作为替代搜索引擎；也可关注 uBlock Origin 规则、Firefox 的 AI 相关开关及 Chromium 的自定义屏蔽方案。"
+ },
+ "lang": "zh"
+}
