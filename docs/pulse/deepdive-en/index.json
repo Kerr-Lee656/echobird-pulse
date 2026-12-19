@@ -16927,5 +16927,68 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-19T00:33:01Z",
   "fetched_at": "2026-12-19T07:51:38.757045+00:00"
+ },
+ "84a0931151d6": {
+  "id": "84a0931151d6",
+  "url": "https://www.vals.ai/research/ibm-bob-swebench-multimodal",
+  "title": "What About Bob? IBM's Coding Agent on SWE-Bench Multimodal",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T13:50:50Z",
+  "fetched_at": "2026-12-19T14:06:14.626154+00:00"
+ },
+ "b3f0956284f2": {
+  "id": "b3f0956284f2",
+  "url": "https://aiweekly.co/alerts/vals-claude-opus-55-targets-iran-school-in-69-of-trials",
+  "title": "Claude Opus 5.5 Targets Iran School in 69% of Trials",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T13:48:20Z",
+  "fetched_at": "2026-12-19T14:06:25.523375+00:00"
+ },
+ "a99c6c9ba564": {
+  "id": "a99c6c9ba564",
+  "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "source": "Hacker News (9pts, 4c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T13:39:22Z",
+  "fetched_at": "2026-12-19T14:06:33.457051+00:00"
+ },
+ "b90d5c943ecd": {
+  "id": "b90d5c943ecd",
+  "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+  "title": "Finding communities in a token graph speeds up long-context LLM inference",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T12:46:26Z",
+  "fetched_at": "2026-12-19T14:06:40.504678+00:00"
+ },
+ "586caae1b939": {
+  "id": "586caae1b939",
+  "url": "https://www.windowslatest.com/2026/12/18/microsoft-is-rewriting-its-decades-old-windows-tools-in-rust-with-ai-so-why-are-teams-outlook-and-copilot-still-web-apps/",
+  "title": "Microsoft rewrites tools in Rust. why are Teams, Outlook, Copilot web apps?",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T12:12:00Z",
+  "fetched_at": "2026-12-19T14:06:49.399975+00:00"
+ },
+ "0fa6476dad39": {
+  "id": "0fa6476dad39",
+  "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+  "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+  "source": "Hacker News (10pts, 3c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T10:41:46Z",
+  "fetched_at": "2026-12-19T14:07:00.424611+00:00"
+ },
+ "a8aa45452481": {
+  "id": "a8aa45452481",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-19T10:12:16Z",
+  "fetched_at": "2026-12-19T14:07:08.334761+00:00"
  }
 }

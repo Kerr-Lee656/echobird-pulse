@@ -1,0 +1,24 @@
+{
+ "id": "2c666a18fded",
+ "url": "https://slashdot.org/story/26/12/18/1945244/openais-new-gpt-live-12-model-listens-speaks-and-sees-all-at-once",
+ "title": "OpenAI's New GPT-Live-1.2 Model Listens, Speaks and Sees 'All At Once'",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-19T14:05:52.321135+00:00",
+ "content": "OpenAI's New GPT-Live-1.2 Model Listens, Speaks and Sees 'All At Once' 22\n\t\t\t\n\t\t \t\n\t\t\t\tOpenAI has begun rolling out GPT-Live-1.2, a new model that allows ChatGPT to \"listen, speak, and see all at once\" by continuously processing speech and live video from a user's camera or shared screen. The model is now the default voice model for Plus, Pro, Business and Enterprise users. Developers can also access GPT-Live-1.2 in the OpenAI API to build their own voice agents. Seeking Alpha reports:  \"Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text,\" OpenAI said. \"For example, you can point your camera at furniture you're assembling and get live updates during each step of the process, or translate street signage while traveling abroad.\"\n\"This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time,\" according to OpenAI. The new model scored higher on some video benchmarks than its rivals. For example, GPT-Live-1.2 scored a 52.3 on the ProactiveVideoQA compared to a 49.8 score by Google's Gemini 4 Live. It also performed better on the majority of voice benchmarks.",
+ "report": {
+  "summary": "OpenAI 推出 GPT-Live-1.2，可同时听、说、看，成为 ChatGPT 默认语音模型。",
+  "background": "此前语音助手多为\"轮流说话\"式的回合制交互：用户说完、模型再回答，视频能力则往往独立于语音通道。GPT-Live-1.2 把语音与实时摄像头/共享屏幕画面统一进同一个连续流式模型，实现边说边看边响应的同步交互。它已替代旧模型成为 Plus、Pro、Business、Enterprise 用户的默认语音模型，同时开放 API，OpenAI 明显在押注\"实时多模态 Agent\"这一战场，直接对标 Google Gemini Live 等竞品。",
+  "key_points": [
+   "模型能持续处理语音流和实时视频流，不再需要用户说完再等回复，交互接近真人对话节奏。",
+   "应用场景偏\"干活型\"：装家具时逐步指导、摄像头扫路牌即时翻译、排查硬件故障并给出视觉反馈。",
+   "在 ProactiveVideoQA 视频基准得 52.3 分，高于 Google Gemini 4 Live 的 49.8 分，多数语音基准也领先。",
+   "已覆盖 ChatGPT 付费全档位为默认语音模型，开发者可通过 OpenAI API 用它搭建自己的语音 Agent。",
+   "实时视频的核心价值是\"主动反馈\"——模型可不等提问就先提醒下一步，交互从问答转向协同。 "
+  ],
+  "impact": "对 AI 行业，实时多模态流式模型成为新竞争焦点，比拼指标从文本能力转向延迟、打断与主动反馈；对开发者，API 开放意味着语音客服、远程指导、无障碍辅助等应用的集成成本大幅下降，但实时视频上行带来的带宽、隐私合规与端侧算力是新门槛；对普通用户，ChatGPT 从\"打字问答工具\"变成能看着你动手的实时助手，日常翻译、维修、学习场景的体验会明显变直观，同时也需注意摄像头数据的采集与留存边界。",
+  "tools": "可关注：OpenAI Realtime API（接入 GPT-Live-1.2 构建语音 Agent）、WebRTC/LiveKit 或 Pipecat 等实时音视频传输框架、Gemini Live API 作对比测试，以及 OpenAI 官方示例仓库了解打断与视频帧上传的实现方式。"
+ },
+ "lang": "zh"
+}
