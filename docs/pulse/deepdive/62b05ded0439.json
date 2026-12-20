@@ -1,0 +1,24 @@
+{
+ "id": "62b05ded0439",
+ "url": "https://finance.yahoo.com/energy/articles/openai-oracle-natural-gas-pipeline-052758065.html",
+ "title": "OpenAI 与 Oracle 在新墨西哥州为 Project Jupiter 数据中心建设的天然气管道再次延期 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-19T23:59:37.336Z",
+ "fetched_at": "2026-12-20T12:03:43.934181+00:00",
+ "content": "- The project was initially expected to enter service on Aug. 15, 2026.\n- Energy Transfer subsequently pushed the target date to Feb. 1, 2027, before revising it again to May 17 now.\n- The revised timeline comes just a day after FERC approved the Green Chile Project on Dec. 17, granting Transwestern authorization to set up the pipeline in Dona Ana County, New Mexico.\nA natural gas pipeline intended to power Oracle Corp.'s (ORCL) massive data center project for OpenAI in New Mexico has been delayed by another three months, pushing its expected launch further into 2027.\nThe Green Chile pipeline, being developed by Energy Transfer LP (ET), now has a targeted in-service date of May 17, 2027, according to a project implementation plan filed with the Federal Energy Regulatory Commission (FERC) on Friday.\nOracle shares edged up by 0.4% in Friday's regular trading session and gained another 0.4% during the afterhours trade.\nGreen Chile Pipeline Faces Another Delay\nThe updated timeline for the project is the latest setback for OpenAI and Oracle's data center ambitions. The project was initially expected to enter service on Aug. 15, 2026. Energy Transfer subsequently pushed the target date to Feb. 1, 2027, before revising it again to May 17 now.\nThe implementation plan filed by Transwestern Pipeline Company, an Energy Transfer subsidiary, provided a detailed construction schedule. It listed Jan. 28, 2027, as the expected start of pipeline construction, with work scheduled to conclude on May 10.\nCommissioning is expected to take another week, with the pipeline scheduled to enter service on May 17. Final cleanup and restoration activities are projected to continue through July 6, 2027.\nFERC Approval Comes As Project Awaits Construction\nThe revised timeline comes just a day after FERC approved the Green Chile Project on Dec. 17, granting Transwestern authorization to construct, own, operate and maintain the pipeline in Dona Ana County, New Mexico.\nHowever, under the commission's order, Transwestern must obtain written authorization from FERC's Office of Energy Projects before starting construction and demonstrate that it has secured the applicable federal authorizations.\nThe implementation plan identifies January 2027 for pre-construction environmental compliance training, followed by contractor mobilization beginning Jan. 21.\nEnergy Transfer and Oracle have both previously urged federal regulators to expedite authorization, warning that delays to the pipeline could also push back operations at the proposed Project Jupiter data center.",
+ "report": {
+  "summary": "Oracle为OpenAI数据中心供气的管道第三次延期至2027年5月",
+  "background": "Oracle 正在新墨西哥州多纳安娜县建设名为 Project Jupiter 的大型数据中心，为 OpenAI 提供算力，属于 Stargate 级别的基础设施布局。该数据中心需要专用天然气管道供电，由 Energy Transfer 旗下 Transwestern 承建 Green Chile 管道。项目原定 2026 年 8 月 15 日投运，后推迟到 2027 年 2 月 1 日，如今再延至 5 月 17 日。FERC 刚于 12 月 17 日批准该项目，但要求开工前取得书面授权并证明其他联邦许可已到位。两家公司此前均敦促监管机构加快审批，并警告管道延期会拖累数据中心投运。",
+  "key_points": [
+   "管道投运时间第三次推迟：从 2026 年 8 月 15 日到 2027 年 2 月 1 日，再到 2027 年 5 月 17 日，累计延后约 9 个月，凸显 AI 基础设施在配套能源上的反复受阻。",
+   "FERC 已在 12 月 17 日批准 Green Chile 项目，许可不再主要障碍；但 Transwestern 仍需在开工前获得能源项目办公室的书面授权，并证明其他联邦许可齐备。",
+   "施工排期已明确：2027 年 1 月做环保合规培训与承包商动员，1 月 28 日开工，5 月 10 日完工，约一周调试后 5 月 17 日投运，环境修复持续到 7 月 6 日。",
+   "甲骨文与 OpenAI 此前警告，管道延误可能连带推迟 Project Jupiter 数据中心的运营，这意味着算力上线时间取决于化石能源管道而非芯片供应。",
+   "市场反应温和：甲骨文股价周五常规交易上涨 0.4%，盘后再涨 0.4%，说明投资者暂未把这条 3 个月延期视为重大利空。"
+  ],
+  "impact": "对 AI 行业而言，这说明超大规模数据中心的瓶颈正从 GPU 转向电力与并网许可；天然气管道和电网接入周期（2–3 年）难以匹配模型迭代速度，未来算力扩张的节奏可能更多由能源基础设施决定。对开发者来说，头部模型的算力供给存在实质不确定性，但短期 3 个月延期不至于影响现有 API 服务；长期可能推高推理成本，并促使用户更依赖多供应商与边缘部署。对普通用户来说，AI 产品的可用性和价格短期内基本不受影响，但若多个数据中心项目连环延期，消费级 AI 功能的扩容速度和订阅定价仍可能间接受压。",
+  "tools": "如果想持续跟踪，可在 FERC eLibrary 检索 Transwestern 的 Green Chile 项目 docket 获取原始排期文件；跟踪数据中心能效与供电可关注 MLPerf Power 基准、OpenAI 与 Oracle 的官方公告，以及 vLLM、TensorRT-LLM 等提升单位能耗推理效率的开源框架。"
+ },
+ "lang": "zh"
+}

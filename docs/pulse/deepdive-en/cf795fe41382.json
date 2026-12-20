@@ -1,0 +1,24 @@
+{
+ "id": "cf795fe41382",
+ "url": "https://bsky.app/profile/martinsteinegger.bsky.social/post/3n53pnfzfxs2i",
+ "title": "Martin Steinegger: We're moving away from Claude",
+ "source": "Hacker News (1pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-20T11:30:46Z",
+ "fetched_at": "2026-12-20T12:04:20.769873+00:00",
+ "content": "Post\nMartin Steinegger 🇺🇦\nmartinsteinegger.bsky.social\ndid:plc:viwt5ubwv2pmaw2dmlqca5bt\nWe’re moving away from Claude. Anthropic profits from open research while restricting it and competing with labs behind it. Unsolicited emails about research ideas we’d only discussed in Claude caused trust too. Gemini (commercial) and Qwen(open) or many others are good alternatives.\n2026-12-20T09:31:10.342Z",
+ "report": {
+  "summary": "A prominent computational biologist says his lab is abandoning Claude, citing data-trust fears and Anthropic's stance on open research, and points to Gemini and Qwen.",
+  "background": "The post comes from Martin Steinegger, a bioinformatics professor at Seoul National University and a lead developer of widely used open scientific tools such as MMseqs2, ColabFold and Foldseek. His complaint lands in a growing unease among academic researchers: the assistants they use for brainstorming now belong to companies that are also entering the life sciences, building their own research teams, and sit on models trained on publicly shared scientific output. Anthropic has expanded into Claude for Life Sciences and positions Claude as a research tool, while its data-use terms differ between consumer chats, which may be used to improve models, and its commercial API, which by default is not. The dispute is less about one feature than about whether researchers can treat a commercial chatbot as a confidential collaborator when the vendor is a potential competitor in their field.",
+  "key_points": [
+   "Steinegger frames the departure as a values judgement, not a performance one: he argues Anthropic 'profits from open research while restricting it and competing with labs behind it' — a claim he makes without presenting supporting documentation in the post.",
+   "The specific trigger was a trust incident. He says he received unsolicited emails about research ideas that had only ever been discussed inside Claude, suggesting the ideas surfaced outside his lab's intended circle.",
+   "The post is careful to name alternatives rather than abandon AI assistance entirely: Google's Gemini for a commercial hosted model, and Alibaba's open-weight Qwen family, plus 'many others' he says are good enough.",
+   "Architecturally, the choice of Qwen matters: open weights can be downloaded and run on institutional infrastructure, which removes the third-party dependency that motivated the move.",
+   "Treat the leak claim as an allegation until verified. It is a single researcher's account, and no log, correspondence or technical audit has been published alongside it."
+  ],
+  "impact": "For the AI industry, the post crystallises a real commercial risk: labs and universities are beginning to treat vendors as rivals if the vendor also operates in their domain. That pushes model providers to offer stronger enterprise-grade separation, local or self-hosted deployment, and explicit contractual commitments about never reading or training on research prompts. For developers, the practical lesson is already familiar — keep sensitive ideation out of consumer chat tiers and use API or self-hosted paths with clear retention policies. For regular users, the episode is a reminder that a chatbot conversation is not a private notebook. Whether or not Steinegger's specific claim is borne out, the reputational cost is asymmetric: a single credible data-trust story can move a whole department onto alternatives.",
+  "tools": "If you want to test the alternatives he names: Qwen3 (Alibaba, open weights) runs locally via Ollama or vLLM; Gemini is available through Google AI Studio and its API. Other open-weight options worth benchmarking include DeepSeek, Llama, and GLM. For self-hosting with auditability, look at Ollama, LM Studio, llama.cpp, or vLLM behind a firewall. Check your provider's data retention and training settings directly — Anthropic's commercial API, for instance, defaults to not training on your prompts, unlike consumer chats."
+ },
+ "lang": "en"
+}
