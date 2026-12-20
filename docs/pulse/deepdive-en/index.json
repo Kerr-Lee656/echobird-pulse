@@ -17305,5 +17305,77 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-20T13:11:22Z",
   "fetched_at": "2026-12-20T17:18:34.041733+00:00"
+ },
+ "ba2f65fec616": {
+  "id": "ba2f65fec616",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "title": "google-gemini/gemini-skills — Skills for the Gemini API, SDK and model/agent interactions",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2026-12-20T21:32:48.851703+00:00"
+ },
+ "4792c1bb8f4a": {
+  "id": "4792c1bb8f4a",
+  "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+  "title": "US Senate passes new chip export controls",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-20T21:05:06.000Z",
+  "fetched_at": "2026-12-20T21:32:59.561434+00:00"
+ },
+ "e5f1bf8d02cc": {
+  "id": "e5f1bf8d02cc",
+  "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+  "title": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-20T20:24:37Z",
+  "fetched_at": "2026-12-20T21:33:09.683041+00:00"
+ },
+ "1e9f290839ab": {
+  "id": "1e9f290839ab",
+  "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/",
+  "title": "Meta's Muse will use AI conversations to inform ads on Facebook and Instagram",
+  "source": "Hacker News (6pts, 5c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-20T20:13:41Z",
+  "fetched_at": "2026-12-20T21:33:18.838419+00:00"
+ },
+ "ad99395f86ea": {
+  "id": "ad99395f86ea",
+  "url": "https://docs.elementary.io/contributor-guide/development/generative-ai-policy",
+  "title": "ElementaryOS Generative AI Policy",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-20T19:43:28Z",
+  "fetched_at": "2026-12-20T21:33:27.742395+00:00"
+ },
+ "36434d93f174": {
+  "id": "36434d93f174",
+  "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+  "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+  "source": "Hacker News (10pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-20T19:22:00Z",
+  "fetched_at": "2026-12-20T21:33:34.508627+00:00"
+ },
+ "ecac067c7f00": {
+  "id": "ecac067c7f00",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+  "title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
+  "source": "Hacker News (4pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-20T19:16:22Z",
+  "fetched_at": "2026-12-20T21:33:43.952312+00:00"
+ },
+ "e50df00e26f4": {
+  "id": "e50df00e26f4",
+  "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
+  "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+  "source": "Hacker News (3pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-20T17:35:00Z",
+  "fetched_at": "2026-12-20T21:33:51.086566+00:00"
  }
 }
