@@ -1,0 +1,24 @@
+{
+ "id": "ab0fb5c294ff",
+ "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+ "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-20T04:51:51.000129+00:00",
+ "content": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”\nThe criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress. The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration.\nRejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”\nMeanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes.\nLast month, the FAA imposed a nationwide ground stop, canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was “zero evidence of anything nefarious and zero evidence of anything AI-related.”",
+ "report": {
+  "summary": "FAA吹哨人称AI空管系统SMART仓促上线致管制员困惑",
+  "background": "FAA正在推进名为SMART的AI辅助空管系统。联邦航空局管制员Michael Rejent向国会提交吹哨人披露，称该系统今秋多次与当地专家建议相矛盾，造成一线困惑和额外工作。与此同时，FAA局长Bryan Bedford被曝推动AI承担部分空管职责，包括高空飞机监管。上月全美地面停飞事件官方归因于例行维护，并称无证据与AI有关。",
+  "key_points": [
+   "吹哨人Michael Rejent向国会披露，SMART系统“仓促整合”令同事“困惑和沮丧”，问题已进入公共监督视野。",
+   "披露称今秋多次出现SMART建议与当地专家建议相矛盾的情况，导致管制员困惑并增加额外工作。",
+   "Rejent并未否认SMART“可能有益”，但指其落地方式造成更多混乱和额外工作，增加飞行公众风险。",
+   "FAA局长Bryan Bedford正推动让AI承担部分空管职责，包括高空飞机的监管，引发安全边界讨论。",
+   "上月全美地面停飞致数千航班取消或延误；官方称源于例行维护，Bedford称无证据与AI相关，尚不能建立因果。"
+  ],
+  "impact": "对AI行业，这是高风险场景中“先上线再磨合”的警示：安全关键系统需人机协同、可解释性、回退机制和变更管理。对开发者，空管AI必须让一线专家深度参与评估、审计与事故复盘，不能只追求自动化率。对普通用户，短期影响更多是信任与航班不确定性；目前没有证据表明停飞由AI导致。",
+  "tools": "可关注开源空管仿真器BlueSky了解ATM建模与冲突探测；跟踪FAA SMART公开文件、国会听证和吹哨人披露记录。工具仅用于研究，不构成运行许可。"
+ },
+ "lang": "zh"
+}

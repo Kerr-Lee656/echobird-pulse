@@ -1,0 +1,24 @@
+{
+ "id": "407287bd3899",
+ "url": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
+ "title": "Nora AI chatbot refuses to say who won 2020 and 2024 elections",
+ "source": "Hacker News (1pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-20T04:29:19Z",
+ "fetched_at": "2026-12-20T04:52:49.567981+00:00",
+ "content": "The David Pakman Show\nthedavidpakmanshow.bsky.social\ndid:plc:tzywqiu57tesxw7pokqoctsl\nScary stuff\n2026-12-19T20:49:31.842Z\nEnable JavaScript to use Bluesky.\nLearn more about Bluesky at bsky.social and atproto.com.",
+ "report": {
+  "summary": "A viral Bluesky post claims an AI chatbot called Nora refused to name the winners of the 2020 and 2024 US presidential elections, reigniting debate over over-cautious election guardrails.",
+  "background": "Since 2024, major AI labs have treated elections as a high-risk topic: Google restricted Gemini from answering election-related queries, and OpenAI, Meta and others added refusal policies, redirects to official sources and political-content limits ahead of major votes. The goal is to avoid generating misinformation, deepfaked claims or partisan statements that could be weaponised or invite legal and political backlash. A side effect is 'over-refusal' — bots that decline verifiable public facts alongside genuinely contested ones. The linked item is only a short Bluesky post from The David Pakman Show captioned 'Scary stuff'; it names no operator, model, system prompt or exact queries, so the claim cannot be independently verified from this source alone. Readers should reproduce the prompts themselves before treating the screenshot as evidence.",
+  "key_points": [
+   "What is actually claimed: a chatbot called 'Nora' reportedly declined to state who won the 2020 and 2024 US presidential elections. In practice this usually appears as a canned refusal message or a redirect to election authorities, not an error or a wrong answer.",
+   "How such refusals are produced: most come from system prompts, topic classifiers or safety filters layered on top of a capable base model, rather than from the model lacking the information. Election integrity is typically bucketed as a sensitive category that triggers a generic block.",
+   "Facts versus opinions: election outcomes are documented public record, which differs from asking a model to predict a future result or endorse a candidate. Conflating the two with a blanket refusal is the crux of the criticism, since the bot cannot help users distinguish solid facts from contested narratives.",
+   "The trust cost of blanket caution: refusing to affirm a well-documented outcome can read as evasion, and critics argue it cedes informational ground to bad actors. Safety teams counter that adversarial prompting, jailbreaks and geopolitical risk justify narrow guardrails.",
+   "Verification gap: the social post gives no reproducible prompts, no model version and no operator information, so the specific behaviour is unconfirmed. Independent testing — asking the same question across several chatbots — is the only reliable way to judge how widespread this is."
+  ],
+  "impact": "For the AI industry, this episode feeds a growing argument that safety policies must be calibrated against 'over-refusal' benchmarks, not just harmful-output benchmarks, and may push vendors to publish clearer refusal criteria for political topics. For developers building on these models, it is a design lesson: separate verifiable facts from speculation, scope topics narrowly, and log which guardrail fired so refusals can be audited and tuned. For ordinary users, expect chatbot answers about elections to be inconsistent or unhelpful during sensitive periods; rely on official election authorities for definitive results, and treat viral screenshots as anecdotal until someone reproduces the interaction.",
+  "tools": "To investigate over-refusal yourself, test the same prompt across chatbots (ChatGPT, Gemini, Claude, Grok, Perplexity, Meta AI) and compare. For builders: Meta's Llama Guard and Prompt Guard, NVIDIA NeMo Guardrails, and Azure AI Content Safety for topic policies; XSTest and OR-Bench for measuring exaggerated refusals. The AI Incident Database (incidentdatabase.ai) tracks documented chatbot failures. Official state election sites remain the authoritative source for results."
+ },
+ "lang": "en"
+}
