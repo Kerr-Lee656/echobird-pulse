@@ -1,0 +1,25 @@
+{
+ "id": "0529b6a364b6",
+ "url": "https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft",
+ "title": "Experts warn AI could shrink Europe’s tax revenues, FT reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-21T01:14:44.853929+00:00",
+ "content": "European governments should plan now for AI to shrink the tax revenues they raise from wages, experts have told the Financial Times. Sam Fleming and Jamie John reported that Europe looks especially exposed. Its own AI sector is small. Much of the profit from AI would flow to the US and China.\n“In a worst-case scenario, Europe is really in a bad place,” Georg Kofler, a professor at Vienna University of Economics and Business, told the FT.\nKofler is writing a report for the European Parliament on how AI could hit taxation. He told the paper he was not sure governments had a plan ready.\nA shrinking wage base\nMost European tax systems lean heavily on income from work. If AI automates more jobs, that base shrinks just as welfare systems face more claims. Public social spending tops 25% of GDP in many large EU economies. In the US it is just under 20%, the FT noted.\nThe International Monetary Fund made a similar point in an April note on AI scenarios. It said labour tax bases would erode most in countries that mainly consume AI services rather than produce them. It also advised against blunt “robot taxes”.\nThat describes Europe’s position. American companies released 50 notable AI models in 2025 and Chinese groups 30, according to Stanford’s AI Index. Only two came from Europe, one French and one British, the FT reported.\n“Europe is stuck in a situation in which the labour tax base is likely to shrink,” Pascal Saint-Amans, a former head of tax at the OECD, told the FT.\nRobot taxes, token taxes or capital\nSaint-Amans, now a senior fellow at the think tank Bruegel, said taxing capital was the logical answer. The problem, he said, is the one Europe has faced with Google and Meta for 15 years. The capital is in the US.\nOther ideas have their own problems. A robot tax would charge companies that replace workers with AI. A token tax would charge for the units of text that AI models process, which AI labs already measure. Such a levy would raise the cost of using AI, and tokens vary in size between models, the FT noted.\nThe IMF prefers taxing the excess profits, or economic rents, that AI firms earn. Raising corporate tax alone would only partly offset the losses, it said. Companies can move, and AI labs cluster in the US and China. Vítor Constâncio, a former European Central Bank vice-president, warned against taxing robots or AI products directly, the FT reported. He backed higher taxes on capital gains, dividends, inheritances and big companies’ profits.\nPlanning ahead\nEurope’s existing efforts show how hard this is. EU leaders are weighing a 3% digital services tax for the bloc’s next budget. Tech lobby groups and countries such as Ireland oppose it. Talks at the OECD on taxing tech giants where their customers live have stalled over opposition from Washington.\nIn the UK, AI minister Kanishka Narayan told a conference in September that the government’s AI Economics Institute was planning for scenarios in this area, the FT reported. He said a country first needs enough of what could form its future tax base, such as computing power, token use or capital. He called that “a pretty essential precondition”.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "专家警告：AI 自动化将侵蚀欧洲以工资为主的税基，但欧洲 AI 产业薄弱，利润流向中美。",
+  "background": "欧洲税收体系高度依赖劳动所得税，公共社会支出占 GDP 比重普遍超过 25%（美国约 20%）。斯坦福 AI 指数显示，2025 年美国发布 50 个重要 AI 模型、中国 30 个，欧洲仅 2 个。这意味着 AI 带来的利润大多流向美中，而欧洲承担就业被替代、福利支出上升的双重压力。IMF 在 4 月的报告中也指出，主要消费而非生产 AI 服务的国家，劳动税基受损最严重。维ienna经济大学教授 Georg Kofler 正为欧洲议会撰写相关报告，他坦言不确定各国政府是否已有预案。",
+  "key_points": [
+   "AI 自动化会减少就业岗位，而欧洲税制主要依靠工资收入征税，税基缩小与福利申领增加同时发生，财政压力更大。",
+   "欧洲是 AI 的消费方而非生产方：2025 年全球 80 个重要模型中仅 2 个来自欧洲，利润主要沉淀在美国和中国。",
+   "IMF 建议对 AI 公司的“超额利润”（经济租金）征税，而非征收一刀切的“机器人税”；直接对机器人或 AI 产品征税被前欧洲央行副行长 Constâncio 反对。",
+   "有替代方案但都有障碍：机器人税或 token 税会抬高使用成本、口径难统一；对资本征税则面临资本在美、企业可迁移的 老问题。",
+   "政治上难落地：欧盟 3% 数字服务税遭爱尔兰和科技游说团体反对，OECD 谈判因美国阻挠而停滞。",
+   "英国 AI 部长 Narayan 表示 AI 经济研究所正在做情景推演，但强调国家必须先掌握算力、token 使用或资本等“未来税基”才谈得上征税。"
+  ],
+  "impact": "对 AI 行业而言，欧洲可能走向对算力、token 或数字服务征税，这会直接推高在欧运营成本，也让本地 AI 企业更难起步；对开发者来说，API 调用和推理成本可能因token 税而上升，需把“税后成本”纳入架构与选址考量；对普通用户，最直接的影响是公共服务与福利体系的可持续性问题：若税基真的萎缩而替代税源迟迟不到位，减税空间将消失，也可能出现对 AI 服务间接转嫁的涨价。",
+  "tools": "关注 IMF 关于 AI 与税收的报告、斯坦福 HAI 的 AI Index（追踪各国模型产出）、欧盟数字服务税立法进程与 Bruegel 智库的税收政策研究；企业可提前做 AI 替代岗位与税负的情景测算，把算力与 token 消耗纳入财务模型。"
+ },
+ "lang": "zh"
+}

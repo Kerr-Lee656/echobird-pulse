@@ -1,0 +1,24 @@
+{
+ "id": "55865e75ae1c",
+ "url": "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
+ "title": "Anthropic releases Rattle, a language for proving code down to the bytes",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-21T01:14:55.087750+00:00",
+ "content": "Anthropic has released Rattle, a programming language that lets developers prove their code correct all the way down to the bytes a processor runs. The company posted it to GitHub on 17 December as a research preview. It is not security audited, and Anthropic says it will not maintain the project or accept contributions.\nRattle borrows its syntax, type system and standard library from Rust. Anthropic says it built the language for a time when AI models write most software.\n“We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code,” Anthropic wrote.\nSujay Jayakar, who says he built Rattle with two colleagues, wrote on X that the team released it early to get feedback. By Sunday, the repository had more than 24,000 stars on GitHub.\nHow Rattle works\nDevelopers attach contracts to each function, stating what must be true before it runs and what it guarantees after. They write these contracts in AnTT, Anthropic’s own proof assistant. The compiler turns the contracts into proofs about its intermediate code, then translates that code into an x86 Linux program. Each step of that translation has to prove that it keeps the program’s meaning. A build fails unless every proof checks, apart from any modules a developer marks as unproved.\nProofs also let the compiler skip safety checks. In Anthropic’s example, a function that reads an item from a vector has no bounds check, because every caller proves its index is in range.\nAnthropic aims for debug builds ten times faster than Rust’s, and under 100 milliseconds from an edit to a new binary. It ships two Agent Skills so that AI models can write Rattle code and its proofs.\nThe demos\nAnthropic’s verified version of zlib, the compression code used in countless apps, decompresses whole files about 1.5 times as fast as libdeflate in a preliminary benchmark. Three implementations meet the same specification, a reference decoder of about 500 lines. Other demos include a verified compiler and a ray tracer.\nThe release also includes a formal model of an x86 processor that boots Linux and runs GCC, Python and Doom. AnTT checks nearly all of Lean’s Mathlib library, more than 230,000 theorems. It also checks a translation of the generalised Riemann hypothesis proof that Anthropic’s Levent Alpöge produced with Claude. Anthropic notes that this proof has not been peer-reviewed.\nWhere the proofs stop\nAnthropic lists the gaps itself. Its threat model says the proofs end at a model of x86 and Linux. Anthropic has tested that model, often on an emulated processor, but has not proved that it matches the real systems. The front end that reads Rattle source is trusted, and it silently miscompiles some programs.\nAnTT’s kernel is new, and no person has read it line by line, the document says. Stale cache files have let AnTT accept false statements. Anthropic says it once used an earlier fault of this kind to verify a false contract by running the prover’s steps by hand. It knows of no such case in normal builds. Rattle supports only single Linux processes on x86-64, and it cannot prove timing or side-channel properties.\nChecking AI-written code has become a theme for Anthropic, which used Claude to rewrite its API in Rust. Google DeepMind’s agents have verified Signal’s encryption code, and London startup Sequent raised $2.2M to prove code safe.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Anthropic开源Rattle，将形式化验证落到机器码字节。",
+  "background": "随着大模型开始编写大量代码，如何保证AI生成软件的正确性与安全性成为焦点。Anthropic于12月17日在GitHub发布Rattle研究预览：一种借鉴Rust语法、类型系统和标准库的语言，允许开发者用自研证明助手AnTT为函数写契约，并把证明一路传递到x86 Linux机器码。项目未做安全审计，也不承诺维护或接受贡献，但发布几天即获逾2.4万星。",
+  "key_points": [
+   "开发者用AnTT为函数写前后置契约，编译器把契约转成中间代码证明，再翻译为x86 Linux程序；除标记为未证明的模块外，任一证明失败都会导致构建失败。",
+   "证明还能让编译器省掉安全检查：例如从向量取元素的函数可去掉边界检查，因为每个调用方都证明了索引在范围内。",
+   "Anthropic目标是把调试构建做到Rust的10倍速度、编辑到新二进制低于100毫秒，并提供两个Agent Skills，让AI模型能写Rattle代码及其证明。",
+   "演示包括验证版zlib解压约比libdeflate快1.5倍、验证编译器、光线追踪器，以及能启动Linux并运行GCC、Python和Doom的x86形式模型；AnTT还检查了Lean Mathlib逾23万定理。",
+   "局限也很明确：证明止于x86/Linux模型且未证明其等同真实系统，前端受信任但会静默错编译部分程序，AnTT内核新且无人逐行审读，曾因缓存文件接受假命题；仅支持x86-64单Linux进程，不能证明时序或侧信道属性。"
+  ],
+  "impact": "对AI行业，Rattle把“AI写代码、机器证代码”推成新范式，形式化验证可能从学术工具变成模型时代的基础设施，并加剧Anthropic、DeepMind等在高可信AI软件上的竞争。开发者可借它探索契约式编程和证明辅助，但研究预览、未审计、停止维护，暂不适合生产。普通用户短期无感，长期有望用上更难被内存错误和边界漏洞影响的软件。",
+  "tools": "想跟进可查看Rattle的GitHub仓库与示例（已验证zlib、编译器、光线追踪器），学习AnTT证明助手和随附的两个Agent Skills；有形式化背景者可对照Lean/Mathlib与x86模型。注意先当研究预览，不要用于生产。"
+ },
+ "lang": "zh"
+}

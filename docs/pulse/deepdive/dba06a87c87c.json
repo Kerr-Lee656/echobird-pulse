@@ -1,0 +1,24 @@
+{
+ "id": "dba06a87c87c",
+ "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-google-now-own-575-153830228.html",
+ "title": "亚马逊和谷歌如今持有价值约5750亿美元的 Anthropic 股票 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-20T21:35:54.180Z",
+ "fetched_at": "2026-12-21T01:14:01.876361+00:00",
+ "content": "Quick Read\n- Anthropic's record close makes Amazon's stake worth about $300 billion and Google's about $275 billion, though both parents' shares barely moved.\n- Amazon booked $63 billion of private-investment gains in nine months, mostly from Anthropic, which explains its 21 trailing versus 27 forward earnings multiple.\n- Alphabet's swing from a $99 billion equity gain to an $9 billion loss shows how fast Anthropic revaluations can reverse.\n- Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and Google didn't make the cut. See the names that beat GOOGL. The report is free. See if any of your stocks made the cut.\nAnthropic (NASDAQ:ANT) closed at a record $155.07 on Dec. 18, 2026, up 12.78% during the session. At that price, the stakes held by Amazon (NASDAQ:AMZN) and Google parent Alphabet (NASDAQ:GOOGL) are worth about $575.5 billion together. Amazon's stake is worth about $300.3 billion and Google's about $275.2 billion.\nBoth parents rose far less. Amazon closed at $264.38, up 1.91%, and Alphabet closed at $282.49, up 0.92%. That gap matters for Amazon shareholders because a growing slice of Amazon's value now rides on another company's stock, and gains on that stock flow into Amazon's reported profit.\nWhat Anthropic's Prospectus Actually Discloses\nThe share counts come from Anthropic's final IPO prospectus, filed Nov. 19, 2026, which shows Amazon and its affiliates holding 1,936,452,353 Class N shares and Google holding 1,774,959,745. After the underwriters exercised their option in full, those stakes equal about 14.5% and 13.3%.\nGoogle's count includes 120,481,927 shares bought for about $10.0 billion at the $83 IPO price in a concurrent private placement. Amazon did not take part.\nClass N stock has no vote but carries the same economics as the traded Class A shares, so these gains exist only on paper. Neither company filed a Form 4 or Schedule 13D/13G for Anthropic shares through Dec. 18.\nAmazon's remaining convertible notes can be turned into 1,547,676,309 more shares. However, Amazon chose not to waive its ownership cap for the IPO, and the cap blocks that conversion. Fully converted, its position would be worth about $540.3 billion. The headline stake value cited above leaves that potential upside out.\nHow Much of Amazon Now Rides on Anthropic\nAmazon's market value was $2.86 trillion at the Dec. 18 close. Its stake equals about 10.5% of the company.\nA customer contract adds to the exposure. Anthropic committed to spend more than $100 billion on AWS over a decade. Amazon committed $8 billion from 2023 and up to $25 billion more in April 2026. A falling Anthropic share price would shrink the stake, and a weaker Anthropic business would also put that AWS spending in question.",
+ "report": {
+  "summary": "Anthropic股价创新高，亚马逊与谷歌持股合计约5755亿美元",
+  "background": "Anthropic于2026年11月19日提交最终IPO招股书，募资后亚马逊持有约14.5%的无投票权Class N股，谷歌持有约13.3%，其中1200万股是IPO时以83美元价格私人配售买入的。12月18日Anthropic收于155.07美元的历史新高、单日上涨12.78%，两家科技巨头的账面浮盈因此暴增至约5755亿美元。这本质上是一场“AI赢家通吃”的估值重定价：云厂商既是算力供应商、又是模型公司股东、又是最大客户，三重身份让它们的财报与一家未盈利的AI公司股价高度绑定。",
+  "key_points": [
+   "亚马逊持股约3003亿美元、谷歌约2752亿美元，合计5755亿美元，但两家母公司股价当日仅涨1.91%和0.92%，市场几乎没给这笔巨额浮盈溢价。",
+   "亚马逊持有的Class N股无投票权但经济权益与流通股一致，这些收益仅停留在账面，两家公司至今未就Anthropic股份提交Form 4或13D/13G文件。",
+   "亚马逊九个月内计入630亿美元私募投资浮盈，主要来自Anthropic，这也是其动态市盈率27倍被压到TTM 21倍的会计原因之一。",
+   "谷歌曾录得990亿美元权益收益、后又转为90亿美元亏损，说明这类私募重估可以在短期内剧烈反转，财报波动风险高。",
+   "亚马逊可转债还能再转约15.5亿股，但因它未放弃持股上限、IPO时受到限制无法转换；若全部转换，持股价值可达5403亿美元。"
+  ],
+  "impact": "对AI行业，这是“资本+算力+客户”闭环被公开市场正式定价的标志，模型公司的估值已成为云巨头财报的结构性变量。对开发者，Anthropic融资充足意味着Claude迭代与API稳定性更有保障，但议价权进一步集中到少数巨头手中。对普通用户，巨头互持让AI服务与云厂商深度捆绑，产品选择、价格和数据政策越来越取决于股东利益，而非独立模型公司的策略。投资者需注意：账面浮盈不等于现金流，一次估值回调就会反噬利润表。",
+  "tools": "想跟进可关注SEC EDGAR的S-1招股书与13F/Form 4披露 filings，配合Yahoo Finance追踪ANT、AMZN、GOOGL；实际使用层面可试Claude API、AWS Bedrock与Google Vertex AI，观察同一模型在三家平台的价格与配额差异。"
+ },
+ "lang": "zh"
+}

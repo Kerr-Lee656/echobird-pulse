@@ -1,0 +1,23 @@
+{
+ "id": "9ae9f634b470",
+ "url": "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities",
+ "title": "Palo Alto Networks agrees to buy Clutch Security, reportedly for $500m",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-21T01:14:26.049279+00:00",
+ "content": "Palo Alto Networks has agreed to buy Clutch Security, a startup that finds the AI agents running inside a company. It also tracks the credentials those agents use. Palo Alto did not disclose a price. The Information first reported in November that the two were in talks at about $500m.\nPalo Alto announced the deal on Thursday in a press release. It expects the deal to close in its fiscal third quarter of 2027, subject to the usual conditions. Chief executive Ofir Har-Chen, Sagi Haas and Tal Kimhi founded Clutch in late 2023. It works from Israel and the US.\nWhat Clutch does\nAI agents log in to company systems with API keys, tokens, service accounts and borrowed human permissions. Security teams call these non-human identities. Clutch maps each one back to where it came from, who owns it and what it can reach. It calls this map an Identity Lineage Graph.\nPalo Alto plans to build Clutch into Prisma AIRS, its AI security platform, and connect it to Idira, its identity platform. It will keep supporting Clutch’s existing customers.\n“Today, most enterprises lack visibility into where all their AI agents are running or which identities they’re using to get work done,” said Lee Klarich, Palo Alto’s chief product and technology officer.\nAnand Oswal, a Palo Alto executive, gave an example in a company blog post. On one developer’s laptop, Clutch found four AI coding agents working through 29 tools. Those tools held 88 separate credentials for 12 services.\n“AI agents act through the non-human identities that give them access, and that is where their agency comes from,” Har-Chen said.\nA high price for a small company\nNeither company has confirmed the $500m figure. When The Information reported the talks, Palo Alto said it did not comment on rumours or speculation.\nA day later, TechCrunch put the price at $500m in cash plus payments tied to milestones. It cited a person familiar with the talks. Clutch was approaching $10m in annual recurring revenue, the source said. That would value it at about 50 times revenue. Investors valued Clutch at $85m when it raised a $20m Series A in January 2025, according to TechCrunch.\nPalo Alto’s buying spree\nThe deal follows Palo Alto’s $4.5bn Applied Compute deal in November. Clutch is also its sixth Israeli deal of 2026, Calcalist reported. A week earlier, Palo Alto completed the purchases of Tamnoon, Beacon Security and Botanica in Israel. It closed its roughly $25bn takeover of CyberArk in February.\nLarger rivals are buying the same kind of technology. In June, SailPoint agreed to buy Entro, and 1Password bought Apono on the same day. SailPoint’s Entro deal was worth about $200m, according to Calcalist.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Palo Alto拟5亿美元收购Clutch，补AI身份安全",
+  "background": "AI代理正通过API密钥、令牌、服务账号和借用的人类权限访问企业系统，这些非人类身份往往缺乏可见性。Clutch成立于2023年底，在以色列和美国运营，用身份血缘图追踪每个AI代理的身份来源、归属和可访问范围。Palo Alto近年大举收购安全资产，已完成约250亿美元CyberArk交易，并连续收购多家以色列安全公司；SailPoint、1Password等对手也在买入同类技术。",
+  "key_points": [
+   "交易价格未官宣，报道称为约5亿美元现金加里程碑付款；Clutch年经常性收入接近1000万美元，对应约50倍市销率，2025年1月A轮估值8500万美元。",
+   "Clutch核心能力是发现企业内运行的AI代理及其使用的API密钥、令牌、服务账号等非人类身份，并用身份血缘图还原身份来源、所有者和可访问资源。",
+   "Palo Alto计划将Clutch并入Prisma AIRS AI安全平台，并连接Idira身份平台，同时继续支持Clutch现有客户，补足AI代理身份可见性缺口。",
+   "这是Palo Alto 2026年第六笔以色列相关交易，此前还收购Tamnoon、Beacon Security和Botanica；SailPoint约2亿美元收购Entro、1Password收购Apono，显示非人类身份安全正成为并购热点。"
+  ],
+  "impact": "对AI行业而言，非人类身份管理正从边缘功能升级为AI安全基础设施，头部厂商通过并购快速补齐代理可见性与权限治理能力。对开发者而言，AI代理使用的密钥、令牌和服务账号需要被盘点、归属和最小权限化，否则代理越能干，攻击面越大。对普通用户而言，企业AI使用会更可审计，但并购整合也可能带来产品捆绑、涨价和供应商锁定。",
+  "tools": "可关注Palo Alto Prisma AIRS与Idira；开源可研究SPIFFE/SPIRE做工作负载身份、HashiCorp Vault管理密钥、OPA实施策略与最小权限。"
+ },
+ "lang": "zh"
+}

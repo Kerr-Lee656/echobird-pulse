@@ -1,0 +1,24 @@
+{
+ "id": "c707f403737c",
+ "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+ "title": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-21T01:14:32.231030+00:00",
+ "content": "Nvidia has joined the criticism of Anthropic’s block on pretraining research. Starting with its next Opus, Claude will refuse to help outsiders with that first stage of building a large language model. On Saturday evening, US time, the chipmaker’s official AI account on X posted a one-line reply to the debate. It did not name Anthropic.\nTrying to restrict research confuses us. https://t.co/ff2GYvvuUv\n— NVIDIA AI (@NVIDIAAI) December 20, 2026\nThe post carried a short clip of chief executive Jensen Huang making the case for open-source AI. The clip comes from Huang’s March interview with podcaster Lex Fridman, Ben Berkowitz reported for Axios. By Sunday afternoon in Europe, the post had more than 2.9 million views.\nElon Musk replied with two words: “Good point”. Musk runs xAI, whose Grok chatbot competes with Claude. He also runs SpaceX, which counts Anthropic as a customer after SpaceX’s Colossus 1 deal in May.\nA jab at a partner\nThe post is a public swipe at a company Nvidia has backed. Nvidia is an Anthropic investor, and Anthropic trains Claude partly on Nvidia chips. The two have also disagreed over limits on AI chip sales to China. Anthropic president Daniela Amodei said this month that the company still backs export controls.\nThe timing also sets the two strategies side by side. Two days earlier, Nvidia’s Nemotron team helped pretrain Mistral’s new open-weight models. That is the kind of work Anthropic’s next Opus will refuse to support.\nA licence for everyone but Anthropic\nDevelopers have started to answer in code. On Saturday, a GitHub group called The Shop published the MIT + NO CLAUDE licence. It grants the usual MIT permissions to everyone except Anthropic. The exclusion covers its staff, crawlers, training pipelines, products and internal research models.\nThe repository had about 9,900 stars by Sunday afternoon. Its own notes call the licence source-available rather than open source. The Open Source Definition does not allow licences that single out a named organisation. Calls to “declaude” are also growing on social media, according to Axios.\nFounders have joined in too. Dan Shipper, chief executive of AI company Every, objected in a post on X. Claiming a model is so powerful that only its maker can use it is “morally bankrupt”, he wrote. In a later reply, he praised Anthropic for staying open to criticism.\nAnthropic’s position\nAnthropic had not answered Nvidia’s post publicly by Sunday afternoon. Sam McCandlish, the co-founder who announced the block, wrote on Friday that the block will catch some legitimate research. Anthropic is working to make it more accurate, he added.\nThe company argues that tricks for training models more cheaply spread fast, and nobody can recall them once they are shared. Critics keep pointing to one detail: Anthropic’s own internal research models are exempt. The restrictions start with the next Opus, which Anthropic has not dated.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "英伟达公开批评Anthropic限制外部开展预训练研究，马斯克公开表示赞同",
+  "background": "Anthropic 宣布从下一代 Opus 模型起，Claude 将拒绝协助外部团队做 LLM 预训练（训练的第一阶段），并称低成本训练技巧一旦外传就收不回来，但 Anthropic 自己的内部研究模型不受限制。这一限制引发开发者社区反弹：有人发布“MIT + NO CLAUDE”许可证，宣称该许可证不让 Anthropic 使用，该许可证在 GitHub 上有近万星，社交媒体上还出现“declaude”口号。英伟达是 Anthropic 的投资方，也是它的芯片供应商，却公开质疑这一做法，并于两天前刚帮 Mistral 预训练开放权重模型，因此被解读为公开站队开源一方。",
+  "key_points": [
+   "Anthropic 将禁止外部团队用 Claude 做预训练，也就是训练大模型的第一阶段，理由是降本技巧一旦外传就收不回；不过，Anthropic 自己的内部模型不受此限制。",
+   "英伟达官方 AI 账号发图并引述黄仁勋支持开源的观点，该帖获得约 290 万次浏览；英伟达作为 Anthropic 的投资方公开表达不同意见，被外界视为对合作伙伴的公开批评。",
+   "马斯克用“Good point”简短声援；他同时经营 xAI 与 SpaceX，而 SpaceX 是 Anthropic 的客户，因此这一表态被认为带有商业利益因素。",
+   "开发者以具体行动回应：名为 The Shop 的 GitHub 组织发布“MIT + NO CLAUDE”许可证，公共许可条款的授权对象覆盖 Anthropic 以外的所有人，该许可证在 GitHub 上获得近 9900 个星标。",
+   "Anthropic 联合创始人 Sam McCandlish 承认该策略会错误拦截一些正当研究，并称正在优化准确性；外界持续质疑“内部研究豁免”，而且下一代 Opus 的发布时间尚未确定。"
+  ],
+  "impact": "对 AI 行业而言，这使“开放权重与封闭训练”的路线之争公开化：硬件供应商与模型公司之间的利益关系开始显现出来，也让各家厂商的开源立场重新成为重要因素。对开发者来说，外部团队借助顶级模型进行预训练研究的通道被收紧，短期看需要自建管线或转向开源模型；“NO CLAUDE”类许可证虽然无法通过开源定义审核，但已成为表达抗议的象征。对普通用户来说，短期内可直接感知的变化有限，但如果这一趋势延续，底层模型研究的门槛会被抬高，创新与成本下降的速度可能放缓。",
+  "tools": "如果想跟进该议题，可以关注：Nvidia Nemotron 系列与 Mistral 最新开放权重模型（开源预训练实践的参照案例）；GitHub 上的 MIT + NO CLAUDE 许可证仓库（了解社区的反制形式）；xAI 的 Grok；以及 Hugging Face 上开放权重模型的预训练与微调工具链，例如 Megatron-LM 和 torchtitan，用于替代依赖 Claude 的研究路径。"
+ },
+ "lang": "zh"
+}
