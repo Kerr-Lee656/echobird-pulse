@@ -1,0 +1,24 @@
+{
+ "id": "e0fca5241baf",
+ "url": "https://www.aibase.com/news/33012",
+ "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-21T11:20:47.368Z",
+ "fetched_at": "2026-12-21T19:48:49.273789+00:00",
+ "content": "On December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-written code. Previously, when the team reviewed the Messages API refactor, it found that although AI contributed more than 80% of the merged code, audits still turned up more than 100 weakened assertions, shifting the review bottleneck from generation to verification.\nContracts Bound into Compile Time, Proofs Left for AI to Fill In\nRattle no longer relies on sampling-based testing. Instead, it requires developers to declare mathematical propositions through pre- and post-contracts, with the built-in proof assistant AnTT completing full-coverage checks during the build phase. The repository also includes formal models of x86 processors and Linux, a decompression demo, and an AI skill pack, aiming to let models write proofs while humans focus only on top-level contracts.\nParser Bug Emerges, but Spec Intent Is Still Hard to Align\nThe day after the open-source release, developers uncovered three syntax bugs, revealing that formal verification can only prove compliance with a specification, not necessarily the author's intent. The project is still an unaudited research preview, supports only x86-64 Linux without glibc, and remains a long way from production deployment.",
+ "report": {
+  "summary": "Anthropic开源Rattle，用编译期数学证明把关AI代码",
+  "background": "AI写代码越来越快，但审查与验证正成为新瓶颈。Anthropic在重构Messages API时发现，AI贡献了超过80%的合并代码，审计仍查出100多处被弱化的断言，审查成本从生成转向验证。12月17日，Anthropic开源类Rust系统编程语言Rattle，要求开发者用前置和后置契约声明数学命题，由内置证明助手AnTT在构建阶段完成全覆盖检查；仓库还包含x86处理器与Linux形式化模型、解压演示和AI技能包。项目目前是未经审计的研究预览，仅支持无glibc的x86-64 Linux，距离生产部署尚远。",
+  "key_points": [
+   "从抽样测试转向编译期证明：前置和后置契约声明数学命题，AnTT在构建时做全覆盖检查，不再依赖随机测试碰运气。",
+   "直击AI代码审查瓶颈：内部重构中AI贡献超80%代码，却查出100多处弱化断言，验证比生成更耗费人力。",
+   "人机分工新范式：AI负责补全证明，人类只写顶层契约；仓库附带x86/Linux形式化模型、解压演示和AI技能包。",
+   "开源次日即暴露三个语法bug，说明形式验证只能证明代码符合规格，无法保证规格符合作者真实意图。",
+   "仍是未审计的研究预览，仅支持x86-64 Linux且无glibc，生态与工具链不成熟，离生产部署还有很长距离。"
+  ],
+  "impact": "对AI行业，验证能力可能成为继模型能力后的新竞争点，推动“可证明代码”和AI证明助手发展。对开发者，需学习契约与形式化证明，门槛提高，但有望显著减轻代码审计负担；现阶段只适合实验，不宜用于生产。对普通用户，长期看AI生成代码的可靠性有望提升，但短期感知有限。",
+  "tools": "可跟进Rattle仓库、内置AnTT证明助手、x86/Linux形式化模型与AI skill pack；想理解同类思路，可对照Lean、Coq、Dafny、F*等验证工具。"
+ },
+ "lang": "zh"
+}
