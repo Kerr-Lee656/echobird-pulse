@@ -1,0 +1,24 @@
+{
+ "id": "7cb642883f63",
+ "url": "https://www.aibase.com/news/32992",
+ "title": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-21T03:02:33.272Z",
+ "fetched_at": "2026-12-21T08:49:12.035784+00:00",
+ "content": "Apple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomously getting things done. The latest job postings show that the company is hiring a Machine Learning Research Engineer in agent modeling, with the goal of bringing stronger reasoning and execution capabilities to billions of users worldwide.\nRunning Models On-Device, Less Waiting for Cloud Compute\nThe position involves not only large model training but also a stronger focus on runtime speed and efficiency optimization, enabling models to run directly on phones locally and reducing reliance on the cloud. Compared with traditional voice assistants, agents can break down tasks as needed, invoke tools, and perform operations continuously, significantly reducing the need for manual intervention.\nPrevious hiring activity also suggests Apple is exploring agents that can autonomously browse the web, control apps, and write code, and is even experimenting with using an AI chat entry point to drive hardware sales. Specific launch timing and feature details have not yet been announced, and it is widely believed that a proactive-service version of Siri could debut as early as 2027.\nNative Capabilities Already in Place, Ecosystem Expansion on the Way\nIn terms of overall pace, Apple launched Siri AI with iOS 27 this September, and the latest iOS 27.3 further strengthened its ability to control native apps. Support for third-party app skills is planned for next spring, at which point Siri will further evolve into a personal assistant capable of autonomous planning and proactive service.",
+ "report": {
+  "summary": "苹果招兵买马，将 Siri 从被动语音助手升级为端侧 AI 智能体",
+  "background": "Siri 长期被诟病“只会设闹钟、查天气”，在 ChatGPT、Gemini 等大模型助手冲击下体验落后。苹果今年 9 月随 iOS 27 推出 Siri AI，10 月前后的 27.3 版本强化了对系统原生应用的控制能力，并计划明年春季开放第三方应用技能。最新招聘信息显示，苹果正招募“智能体建模”方向的机器学习研究员，重点是让模型在手机本地高效运行、能自主拆解任务、调用工具并连续执行，减少对云端算力和用户手动干预的依赖。这意味着苹果不再满足于让语音助手只应答单句指令，而希望把它做成能干活的系统级 Agent。",
+  "key_points": [
+   "招聘方向明确指向“智能体建模”：不仅要求训练大模型，还把运行速度和端侧效率优化列为重点，目的是让推理直接在手机本地完成，少依赖云端。",
+   "能力范围从“问答”变“办事”：智能体可自行拆解任务、调用工具、连续操作；此前招聘还显示苹果在探索自动浏览网页、控制 App、写代码等能力。",
+   "时间表已有雏形：iOS 27 上线 Siri AI、27.3 强化原生应用控制，明年春季接入第三方应用技能，具备主动服务能力的版本据传最早 2027 年亮相。",
+   "战略意图超出助手本身：苹果还在试验用 AI 对话入口带动硬件销售，把智能体当作提升设备粘性和换机动力的抓手。",
+   "端侧路线是苹果的差异化：相比重度依赖云端的对手，隐私和响应延迟是苹果可打的牌，但要在手机算力和内存限制下跑出足够强的推理仍是难点。"
+  ],
+  "impact": "对 AI 行业而言，苹果入局意味着“系统级 Agent”成为手机厂商的必争之地，端侧推理和模型压缩会成为新战场；对开发者，Siri 开放第三方技能意味着多了一个新流量入口，但也要适应新的意图调用与权限框架；对普通用户，语音助手有望从“说一句做一点”变成“说一件事办完”，但可用性高度依赖苹果的落地节奏，2027 年前别抱太高期待。",
+  "tools": "想跟进可关注：苹果 Core ML、MLX 框架（端侧模型部署与优化）；开源 Agent 框架如 LangGraph、AutoGen 用于理解任务拆解与工具调用逻辑；以及 Google 的 Gemini Nano 端侧方案，作为手机本地智能体的对照参考。"
+ },
+ "lang": "zh"
+}

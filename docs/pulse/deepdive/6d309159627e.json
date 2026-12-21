@@ -1,0 +1,24 @@
+{
+ "id": "6d309159627e",
+ "url": "https://www.aibase.com/news/32993",
+ "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-21T03:02:33.272Z",
+ "fetched_at": "2026-12-21T08:49:02.720031+00:00",
+ "content": "Recently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users can show their surroundings through their phone camera or share their screen to get instant answers, making it useful for scenarios such as menu translation, identifying appliance spare parts, and step-by-step furniture assembly guidance.\nAccording to official notes, GPT-Live-1.2 and the simultaneously released GPT-Live-1.2-Quip have improvements in reasoning intelligence, audio perception, and instruction execution; GPT-Live-1.2 has now become the default version of voice mode for Plus, Pro, Business, and Enterprise users, while the Quip version is enabled by default for Free and Go users.\nIn addition, OpenAI added 15 voices, covering British, Indian, Australian, and Irish English as well as Egyptian Arabic, Mandarin, Spanish (Spain), and Turkish, and opened the API to developers; organizations including the visual assistant app Be My Eyes have begun testing.\nThis move puts ChatGPT in direct competition with Google's Gemini Live, which launched features such as updating lists earlier this month; from a long-term strategic perspective, models with video and environmental understanding capabilities also provide a contextual foundation for OpenAI's future hardware products that may be equipped with cameras.",
+ "report": {
+  "summary": "OpenAI 发布 GPT-Live-1.2，ChatGPT 新增实时视频与屏幕共享",
+  "background": "ChatGPT 的语音模式此前已支持实时对话，但主要依赖音频，用户无法让模型直接“看到”环境。GPT-Live-1.2 是全双工模型的升级版，可同时听和说，并接入手机摄像头与屏幕共享，使 AI 能持续理解用户所处的实时场景。此举直接对标 Google Gemini Live 的实时视频能力，也为 OpenAI 未来可能带摄像头的硬件产品积累环境理解与多模态上下文基础。",
+  "key_points": [
+   "GPT-Live-1.2 正式为 ChatGPT 带来实时视频聊天和屏幕共享，用户可展示周围环境或屏幕，获得即时回答。",
+   "典型场景包括菜单翻译、识别家电配件、家具分步组装指导等，AI 从“听你说”升级为“边看边答”。",
+   "Plus、Pro、Business、Enterprise 默认使用 GPT-Live-1.2；Free 和 Go 用户默认启用 GPT-Live-1.2-Quip 版本。",
+   "新增 15 种声音，覆盖英式、印度、澳大利亚、爱尔兰英语，以及埃及阿拉伯语、普通话、西班牙语、土耳其语等。",
+   "相关 API 已向开发者开放，视觉辅助应用 Be My Eyes 等机构已开始测试，生态扩展值得关注。"
+  ],
+  "impact": "对 AI 行业而言，实时视频与屏幕共享把语音助手推向“环境感知型助手”，与 Gemini Live 的竞争进入多模态实时交互阶段。对开发者，开放 API 意味着可构建视觉辅助、远程指导、客服、教育等实时多模态应用。对普通用户，ChatGPT 能直接看懂现场和屏幕，翻译、维修、组装、无障碍辅助等场景的门槛显著降低，但隐私与摄像头权限管理也会成为新关注点。",
+  "tools": "可关注 OpenAI Realtime API、LiveKit Agents、Pipecat、WebRTC 等实时音视频开发框架，以及 Gemini Live API 做对比测试；应用层可参考 Be My Eyes 的视觉辅助实践。"
+ },
+ "lang": "zh"
+}

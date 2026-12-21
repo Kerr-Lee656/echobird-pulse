@@ -1,0 +1,23 @@
+{
+ "id": "45012d543ac0",
+ "url": "https://www.aibase.com/news/33001",
+ "title": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-21T03:02:33.272Z",
+ "fetched_at": "2026-12-21T08:48:55.503162+00:00",
+ "content": "Researchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a major compliance barrier hindering independent AI quality and safety testing.\nThe team reviewed a total of 30,003 current terms of service and license agreements from AI companies, software vendors, and other industry suppliers (including archived copies, totaling 229,368 versions), and identified terms in 1,538 current documents that may make independent testing more difficult or restrict the public disclosure of test results.\nFor a long time, industry discussions around AI evaluation have mostly focused on breaking through the technical barriers of closed systems, but this report reveals another layer of constraint: even if external researchers invoke software within its intended use, contractual restrictions may still weaken independent auditing and reproducibility.\nAs model capabilities continue to penetrate critical business and high-risk scenarios, the design of terms not only affects the third-party evaluation ecosystem, but may also objectively delay the disclosure and governance of potential flaws, extending the issue of AI transparency from engineering offense and defense to the level of rules and institutions.",
+ "report": {
+  "summary": "斯坦福发现1538份服务条款限制独立AI测试",
+  "background": "AI评测讨论长期集中在突破闭源系统的技术黑箱，但斯坦福的新报告揭示了另一层约束：合同条款。研究团队审查了AI公司、软件厂商等共30003份现行服务条款与许可协议（含存档共229368个版本），发现1538份现行文档含有可能妨碍独立测试或限制测试结果公开的表述。此时模型能力正加速进入关键业务和高风险场景，监管与公众对透明度的要求上升，条款设计因此成为治理链条上被忽视的一环。",
+  "key_points": [
+   "审查规模空前：3万余份现行条款、22.9万个历史版本，最终筛出1538份可能限制独立测试的文件。",
+   "限制方式较隐蔽：即便研究者按预期用途调用软件，条款仍可禁止第三方测试或禁止公开披露测试结果与缺陷。",
+   "技术门槛之外还有合规门槛：合同条款会削弱第三方审计与可复现性，令独立评测生态在法律风险中收缩。",
+   "问题性质升级：AI透明度正从工程攻防问题演变为规则与制度问题，缺陷披露可能被客观上延迟。"
+  ],
+  "impact": "对AI行业，透明度治理需从技术扩展到条款审查，监管可能推动“安全测试豁免”类安排；对开发者，调用API、复现评测或发布测试结论前须先读懂ToS，避免踩线；对普通用户，第三方独立评测减少意味着模型风险信息更不透明，选择工具时更依赖厂商自述。",
+  "tools": "可关注斯坦福该报告及配套条款数据集、ToS;DR、Terms of Service Tracker、Common Crawl网页存档，以及HELM、LMSYS等独立评测榜单，配合Hugging Face模型卡交叉验证。"
+ },
+ "lang": "zh"
+}
