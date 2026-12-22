@@ -1,0 +1,24 @@
+{
+ "id": "a5f4ebddcba9",
+ "url": "https://www.aibase.com/news/33041",
+ "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-22T10:54:10.496Z",
+ "fetched_at": "2026-12-22T17:33:05.563306+00:00",
+ "content": "New York Governor Kathy Hochul signed two AI bills on December 20, further improving model transparency and accountability. The new rules require AI-generated content to carry metadata to prevent forgery and push the industry to disclose information about training data.\nWatermarks and Disclosure: AI-Generated Content and Training Data Tackled Together\nAmong them, the Digital Content Provenance Act requires service providers to embed metadata in generated content that clearly states it was made by AI, making it easier for the public to identify deepfake images. Another bill requires developers to disclose dataset summaries online, essentially putting a “nutrition label” on models.\nAssemblymember Bores noted that this move will not only let consumers spot potential bias and privacy risks, but also let creators know whether their work has been scraped without permission. Once disclosure is complete, the compliance boundaries beyond computing power will also become clearer.\nRegulation Leads the Way: From Youth Guardrails to Alliance Building\nHochul said New York State continues to lead the nation in AI protections. It has previously passed the RAISE Act to set safety and incident reporting standards for frontier models. The state has also launched the Empire AI consortium and imposed strict limits on minors’ access to unsafe chatbots and toys with built-in AI.",
+ "report": {
+  "summary": "纽约州签署两项AI法案，要求AI生成内容嵌入来源元数据，并公开训练数据摘要。",
+  "background": "12月20日，纽约州州长霍楚尔签署两项AI法案，延续该州在AI监管上的先行姿态。此前纽约已通过RAISE Act，为前沿模型设定安全与事故报告标准，还发起Empire AI联盟、限制未成年人接触不安全聊天机器人与内置AI玩具。此次新规把监管重点从模型能力转向透明度：一手抓生成内容溯源，一手抓训练数据披露，试图在深度伪造泛滥与“数据被白爬”争议之间建立可核查的规则底座。",
+  "key_points": [
+   "《数字内容溯源法》要求服务商在AI生成内容中嵌入元数据，明确标注由AI生成，方便公众识别深度伪造图片。",
+   "另一项法案要求开发者在线公开数据集摘要，相当于给模型贴上“营养成分标签”，说明用了哪些数据、数据构成如何。",
+   "州众议员Bores认为，披露能帮消费者发现潜在偏见与隐私风险，也让创作者判断自己的作品是否被未经许可抓取。",
+   "这是纽约州继RAISE Act之后的又一轮立法，监管逻辑从算力与安全门槛延伸到内容溯源和数据透明。",
+   "纽约同时推进Empire AI联盟建设，并对未成年人使用不安全聊天机器人和AI玩具设下严格限制。"
+  ],
+  "impact": "对AI行业而言，生成内容强制打标与训练数据披露将成为合规硬门槛，模型厂商需改造生成链路、补齐数据台账，中小团队成本上升但规则更清晰。对开发者，元数据标准与数据摘要格式将催生一批合规工具和审计服务需求，也迫使开源项目更规范地记录数据来源。对普通用户，识别AI内容更容易，维权与判断偏见有了依据，但水印可被裁切或清洗，实际效果仍取决于平台执行力度。",
+  "tools": "可关注内容来源与溯源标准C2PA（内容凭证）、开源元数据写入库c2pa-rs / c2pa-python；数据集文档规范可用Datasheets for Datasets、Data Statements；模型卡与数据审计可参考Hugging Face Model Cards、Data Provenance Initiative的数据集溯源工具。"
+ },
+ "lang": "zh"
+}

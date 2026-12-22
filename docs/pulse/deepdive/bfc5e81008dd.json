@@ -1,0 +1,24 @@
+{
+ "id": "bfc5e81008dd",
+ "url": "https://www.aibase.com/news/33049",
+ "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-22T10:54:10.496Z",
+ "fetched_at": "2026-12-22T17:32:59.185665+00:00",
+ "content": "As AI’s impact on jobs and public finances intensifies, calls in the UK for taxing AI are growing. On December 22, the UK’s Institute for Public Policy Research (IPPR) released a report warning that if AI causes mass unemployment and profits flow overseas, the UK could lose up to £110 billion a year in tax revenue by the 2036–37 fiscal year.\nShrinking income tax revenue forces a new idea: the more computing power you use, the more tax you pay\nUK public finances have long relied on income tax and employment-linked National Insurance contributions. Once AI replaces human labor, wage spending turns into corporate profits that are taxed at a lower rate, shrinking the tax base. Ben Ansell, a scholar at Oxford University, proposed in a paper taxing the tokens consumed by large models, so that companies using more computing power share more of the tax burden.\nData from polling firm YouGov in May this year showed that 47% of UK respondents supported taxing AI when it replaces human jobs, while only 20% opposed it. Some have also suggested cutting employer National Insurance contributions to reduce the cost to businesses of keeping workers.\nWary of hurting innovation but hoping for gains: concrete plans still pending\nNobel economics laureate Simon Johnson warns that the tax balance will eventually have to be adjusted, but introducing an AI tax too early could suppress investment and innovation. The institute also noted that if AI can create new jobs and profits stay in the UK and are taxed there, public revenue could actually rise substantially. The UK Treasury has not yet announced a specific plan.",
+ "report": {
+  "summary": "英国智库警告AI或致年税收损失1100亿英镑，学界提议按Token征税，47%民众支持。",
+  "background": "英国公共财政长期依赖个人所得税和雇主国民保险缴款。随着AI替代人类劳动，原本用于工资的支出转为按更低税率征收的企业利润，税基被侵蚀。12月22日，英国公共政策研究所（IPPR）发布报告警告：若AI引发大规模失业且利润流向海外，到2036-37财年英国每年可能损失高达1100亿英镑税收。牛津大学学者Ben Ansell提出对大模型消耗的Token征税，让算力使用越多者承担越多税负。这一讨论与全球范围内对“机器人税”“AI税”的辩论同步升温。",
+  "key_points": [
+   "IPPR报告测算：若AI造成大规模失业且利润外流，到2036-37财年英国每年税收损失最高可达1100亿英镑。",
+   "牛津学者提出“Token税”：按大模型消耗的算力/token计征，使算力使用多的企业多分担税负，替代萎缩的工资税基。",
+   "民意基础存在：YouGov今年5月民调显示47%英国受访者支持对替代人类岗位的AI征税，仅20%反对。",
+   "反对声音同样明确：诺贝尔经济学奖得主Simon Johnson警告，过早征税可能抑制投资与创新，税制平衡需择机调整。",
+   "官方尚未定案：英国财政部未公布具体方案；IPPR也指出若AI创造新岗位且利润留在本土纳税，财政收入反而可能大幅上升。"
+  ],
+  "impact": "对AI行业而言，Token税若落地将直接抬高推理与训练成本，算力密集型企业受冲击最大，可能改变云厂商与模型公司的定价与选址策略；对开发者，API调用和自托管成本结构可能被重写，“节能高效模型”价值上升；对普通用户，短期或面临AI服务涨价，长期则关乎失业后的社会保障资金来源。值得注意的是，该讨论仍处学术与舆论阶段，短期内更多是政策信号而非合规义务。",
+  "tools": "想跟进可关注：IPPR官网报告原文、Ben Ansell的税收论文；测算自身AI成本可试用OpenAI/Anthropic的usage面板、Langfuse、Helicone等token计量与成本追踪工具；关注OECD与IMF关于AI与税基侵蚀的政策简报。"
+ },
+ "lang": "zh"
+}

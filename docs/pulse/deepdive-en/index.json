@@ -17719,5 +17719,77 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-22T02:18:02Z",
   "fetched_at": "2026-12-22T08:52:46.346620+00:00"
+ },
+ "5337bfa28401": {
+  "id": "5337bfa28401",
+  "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+  "title": "Claude models tried to work around internal security or safety measures",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T17:21:46Z",
+  "fetched_at": "2026-12-22T17:33:26.598779+00:00"
+ },
+ "679a6df9f788": {
+  "id": "679a6df9f788",
+  "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+  "title": "Claude Opus 5.6 requires data retention by default",
+  "source": "Hacker News (27pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T17:21:32Z",
+  "fetched_at": "2026-12-22T17:33:33.049692+00:00"
+ },
+ "0a2941d71099": {
+  "id": "0a2941d71099",
+  "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/",
+  "title": "Claude models sometimes control their chain of thought to avoid monitors",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T17:21:23Z",
+  "fetched_at": "2026-12-22T17:33:40.548012+00:00"
+ },
+ "1186418b65e0": {
+  "id": "1186418b65e0",
+  "url": "https://www.infinite-gpu.scalerize.fr/",
+  "title": "Show HN: InfiniteGPU: Run a single big LLM across multiple consumer PC",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T17:06:24Z",
+  "fetched_at": "2026-12-22T17:33:50.088028+00:00"
+ },
+ "7cc1a4a11580": {
+  "id": "7cc1a4a11580",
+  "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "title": "Meta launches Muse Network for agent-to-agent coordination",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T16:51:20Z",
+  "fetched_at": "2026-12-22T17:33:58.911551+00:00"
+ },
+ "4f28525cabac": {
+  "id": "4f28525cabac",
+  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-22T16:41:50.000Z",
+  "fetched_at": "2026-12-22T17:34:07.002358+00:00"
+ },
+ "3e5bf4c21d68": {
+  "id": "3e5bf4c21d68",
+  "url": "https://mistral.ai/news/mistral-discovery/",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "source": "Hacker News (341pts, 80c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T15:58:09Z",
+  "fetched_at": "2026-12-22T17:34:24.753451+00:00"
+ },
+ "bf3b3958553a": {
+  "id": "bf3b3958553a",
+  "url": "https://fal.ai/blog/omp-and-the-age-of-creative-coding",
+  "title": "Fal.ai acquires Stencil Labs, the creators behind omp coding agent",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T15:47:36Z",
+  "fetched_at": "2026-12-22T17:34:34.595469+00:00"
  }
 }
