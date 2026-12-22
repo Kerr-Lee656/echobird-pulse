@@ -1,0 +1,24 @@
+{
+ "id": "b795e0ae2503",
+ "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+ "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T08:47:52.091499+00:00",
+ "content": "Meta launches Muse Network, letting users' personal AI agents work together\nFor making plans via AI assistants, rather than actually talking to people you know.\nNews about Meta's Muse agents is coming at a real quick clip as the year draws to an end. Today brings an additional announcement for the social media company's AI tools, granting them the ability to collaborate.\nMuse Network allows your agent to interact with one owned by a person you trust in order to accomplish tasks on your shared behalf. For instance, the Muses can coordinate plans for the different members of a family, a friend group or a work team. According to Meta, the agents can take over the administrative tasks like comparing schedules or adjusting travel plans. If granted permission, they can also access spaces owned by your connections for additional sharing of information.\nSecurity is an ongoing question regarding AI agents. In October, Meta had to disable a feature for sharing Muse chats after researchers found a vulnerability that exposed users' private information. Having two of the agents communicating and collaborating creates a fresh layer of privacy concerns. Meta addressed those in a more technical update explaining the steps they've taken under the hood to maintain user control and protection.\nFor now, Muse Network is available in the Muse app. It will also be rolling out to WhatsApp, but Meta hasn't given a timeline for that yet.",
+ "report": {
+  "summary": "Meta推出Muse Network，让个人AI代理跨用户协作。",
+  "background": "Meta近期密集发布Muse系列AI代理。此前个人代理主要服务单个用户；Muse Network把协作扩展到可信联系人之间，让代理代为比较日程、协调家庭/朋友/团队计划、调整行程。Meta称可在授权后访问联系人空间。但AI代理隐私安全仍是焦点：今年10月Meta因研究者发现漏洞可暴露私密信息，曾关闭Muse聊天分享功能。Muse Network先在Muse应用上线，WhatsApp版未给时间表。",
+  "key_points": [
+   "Muse Network允许用户AI代理与信任对象的代理直接交互，代表双方完成共同任务，而非只服务单人。",
+   "典型场景是家庭、朋友群和工作团队的计划协调，代理可自动比较日程、调整旅行安排，减少来回沟通。",
+   "经用户授权后，代理还能访问联系人拥有的空间以共享信息，扩大了跨账户协作能力，但也增加权限管理复杂度。",
+   "隐私安全是核心争议：Meta今年10月曾因分享功能漏洞暴露私密信息而紧急下线，双代理通信带来新的隐私风险。",
+   "目前仅Muse应用可用，WhatsApp版本将推出但无明确时间；Meta另发技术说明强调用户控制与底层保护。"
+  ],
+  "impact": "对AI行业，代理间协作从单机助手走向多代理社交网络，可能推动代理身份、授权和互操作标准竞争。对开发者，意味着要处理跨用户会话、细粒度权限与审计日志，安全设计成门槛。对普通用户，计划协调会更省事，但需谨慎授予代理访问联系人空间的权限，并关注隐私漏洞通报。",
+  "tools": "可关注Meta Muse应用及WhatsApp后续更新；研究多代理协作可看LangGraph、AutoGen、CrewAI，权限与安全可关注OAuth式授权、审计日志和隐私计算方案。"
+ },
+ "lang": "zh"
+}

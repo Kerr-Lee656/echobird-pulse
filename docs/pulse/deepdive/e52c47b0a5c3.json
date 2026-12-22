@@ -1,0 +1,24 @@
+{
+ "id": "e52c47b0a5c3",
+ "url": "https://www.aibase.com/news/33029",
+ "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-22T02:56:21.329Z",
+ "fetched_at": "2026-12-22T08:50:11.490932+00:00",
+ "content": "According to LatePost, DeepSeek plans to launch paid features on its web and app platforms. Unlike the fixed subscription model used by mainstream AI assistants, it will adopt a usage-based billing model.\nIt is reported that users can continue to use it for free. After their quota runs out, they can enable paid features on their own and switch between free and paid modes. Pricing is expected to reference DeepSeek API prices, so low-frequency users will not have to bear fixed subscription costs. This will be the first time since DeepSeek was founded that it offers paid services to ordinary users.\nEarly signs of the paid feature have appeared. In version 2.10.0 of the Android app, conversation quota statistics were added. After each round of conversation, users can view token consumption, unit price, and estimated cost, and the related data is consistent with the official API documentation.",
+ "report": {
+  "summary": "DeepSeek拟推出C端按量计费，免费额度用完可自愿付费。",
+  "background": "DeepSeek成立于2023年，凭借V3/R1模型的高性价比迅速出圈，但其网页端和App长期完全免费，服务器频繁出现繁忙提示。公司此前主要靠API向开发者和企业收费变现，C端一直只投入、不收费。同期行业主流是固定订阅制：ChatGPT Plus每月20美元，国内多家AI助手也以会员制为主。据《晚点LatePost》报道，DeepSeek将在网页和App端推出付费功能，这是其成立以来首次面向普通用户提供付费服务。",
+  "key_points": [
+   "计费方式不是包月会员，而是按使用量付费：用多少token付多少钱，类似手机流量计费。",
+   "免费额度仍然保留，额度用完后用户可自行开启付费功能，并能在免费与付费模式之间来回切换，不强制升级。",
+   "定价预计参考DeepSeek API的现有价格，低频用户不必承担固定订阅费，重度用户则为真实消耗买单。",
+   "早期信号已出现在安卓App 2.10.0版本中：每轮对话后都新增配额统计，显示token消耗、单价和预估费用，相关数据与官方API文档一致。",
+   "这是DeepSeek成立以来首次对普通用户收费，意味着它开始从技术展示与拉新阶段转向真正的商业化收入。"
+  ],
+  "impact": "对行业而言，靠资本补贴的免费模式越来越难以维持，按量计费可能成为订阅制之外的第二条路。对开发者，C端定价以API价格为参照，API短期难涨价，但成本透明化后，优化token效率会推动更多工程工作。对普通用户，免费仍可用但额度受限，重度使用将开始产生真实花费，使用习惯从无限刷转向算着用，轻度需求几乎不受影响。",
+  "tools": "想跟进可关注DeepSeek开放平台与API文档，核对token计费规则；关注DeepSeek App更新后的用量统计面板；高频用户也可对比开源权重自部署方案（vLLM、Ollama）和第三方用量监控脚本，控制成本。"
+ },
+ "lang": "zh"
+}

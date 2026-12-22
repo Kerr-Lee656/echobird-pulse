@@ -1,0 +1,24 @@
+{
+ "id": "4e0034c77aef",
+ "url": "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit",
+ "title": "Sterling raises $30M to let AI agents run investors’ portfolios",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T08:48:24.718175+00:00",
+ "content": "AI investing startup Sterling has raised $30M led by Lightspeed and Ribbit Capital. It is building pods, AI agents that will build and trade a portfolio in a customer’s own brokerage account from a plain-language brief. Pods have not launched; Sterling’s research tool, live since September, costs $30 a month. Sterling warns the AI and data can be wrong.\nSterling, a startup building AI agents to manage people’s investments, has raised $30M, it said on Monday. Lightspeed and Ribbit Capital led the round, with DRW and Motive Partners also investing.\nIts main product, called pods, is meant to run a portfolio in a brokerage account held in the customer’s name. A customer describes an idea in plain language, with how much to invest, how big a loss they can accept and any hard rules.\nThe pod then builds the portfolio, trades it as events unfold and records the reason for each decision, according to Sterling. Customers can change the instructions or argue with it at any time.\nPods have not launched yet. At launch, they will trade US-listed stocks and exchange-traded funds during regular and extended hours, Sterling said, with options and futures to follow.\n“We built that process as software and priced it like software,” said Alek Safarov, Sterling’s founder and chief executive.\nWhat is live today is a research system, running since September, that Sterling says covers more than 10,000 companies. A subscription costs $30 a month, and each pod will be priced separately based on the computing power it uses.\nSterling, which is registered with the SEC as an investment adviser, warns that customers can lose money and that the AI models and data behind pods can be wrong. A pod also stops trading when the customer’s credits run out, even if it needs to trade to stay within its limits.\nIt joins a push to let AI agents handle people’s money. In May, Robinhood began letting AI agents trade stocks through its app in beta.\nRegulators are watching. The Bank of England’s deputy governor, Sarah Breeden, has warned that trading agents reacting the same way at once could cause a “market meltdown”.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "AI投资代理公司Sterling融资3000万美元，让代理直接操盘",
+  "background": "AI代理正在从写代码、订机票走向管钱。Sterling是一家在SEC注册为投资顾问的初创公司，9月起上线了一款覆盖1万多家公司的研究工具（每月30美元），如今完成3000万美元融资，Lightspeed与Ribbit Capital领投，DRW、Motive Partners跟投。它的主打产品pods让AI代理在客户本人名下的券商账户里自动建仓和交易，这是继Robinhood今年5月开放AI代理交易测试之后，AI理财竞赛的又一步。与此同时，监管层也在密切关注这类产品可能带来的群体性风险。",
+  "key_points": [
+   "融资3000万美元，Lightspeed与Ribbit Capital领投，DRW和Motive Partners参与，公司已在SEC注册为投资顾问。",
+   "核心产品pods：用户用自然语言给出投资想法、投入金额、可承受亏损和硬性规则，代理据此建仓、随事件交易，并记录每笔决策理由，用户可随时修改指令或与代理争论。",
+   "pods尚未上线。上线初期只交易美股和ETF（含盘前盘后），期权与期货以后再支持；定价按算力消耗单独计费，而不是按资产规模收取管理费。",
+   "风险不容忽视：公司提示AI模型和数据可能出错、客户可能亏损；更麻烦的是额度用完后pod会停止交易，即使当时正需要交易来守住风险限制。",
+   "赛道与监管压力并存：Robinhood已让AI代理在应用内交易股票，英国央行副行长则警告，若大量代理同时做出一致反应，可能引发市场崩溃。"
+  ],
+  "impact": "对AI行业，这意味着代理从“给建议”跨到“下单执行”，对算力计费、可审计性和风控的要求都会随之提高。对开发者，券商交易API、代理编排与决策日志将成为新的集成热点，但与资金相关的合规门槛明显更高。对普通用户，低门槛使用自动化投资在体验上更友好，但要把算力额度、模型出错和代理层面的策略一致反应看成真实风险，不要把它当作自动赚钱的工具。",
+  "tools": "想跟进可关注：券商交易API（如Alpaca、Interactive Brokers、Robinhood的代理接口）、代理编排框架（LangGraph、AutoGen）、回测与量化平台（Backtrader、QuantConnect），以及决策日志、审计和风控告警方案。真金白银实盘前，先在模拟盘验证。"
+ },
+ "lang": "zh"
+}
