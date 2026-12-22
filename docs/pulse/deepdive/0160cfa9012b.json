@@ -1,0 +1,24 @@
+{
+ "id": "0160cfa9012b",
+ "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+ "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T02:06:03.027241+00:00",
+ "content": "On Monday, OpenAI announced a new program called Voyager, designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed.\nThrough Voyager, companies and research organizations can partner with OpenAI to work on their hardest problems. Frontier labs are constantly searching for new challenges to throw at their models, as existing benchmarks become saturated or trivial for the newest generation of LLMs.\nIn this case, OpenAI is looking for teams with complicated projects that had seemed too time-consuming or expensive, ideally with unique data at hand. Enterprise users will pay for tokens (OpenAI didn’t share pricing data) and other users will be able to negotiate costs on a case-by-case basis.\nCompanies partnering with the labs can face concerns about future competition. It’s not clear what kind of intellectual property agreements govern these collaborations, but early partners in Voyager include the chipmaker AMD, e-commerce platform Shopify, and Epic Games.\nIn a post announcing Voyager, OpenAI described how the new model was able to take on challenging tasks like semiconductor design and kernel programming with impressive results. One test using benchmarks from SemiAnalysis suggested that improved chip software could “cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.” It also demonstrates advanced abilities in simulating realistic situations in the world and operating robots to perform complex tasks.\nNoam Brown, an OpenAI researcher, wrote on social media that he tasked GPT-Ada to build a poker bot, a computationally challenging task that Brown worked on himself as a graduate student. He said the model developed an elegant approach to deciding how to bet, which Brown himself had previously thought was a dead end. For Brown, that’s a major sign of capability.\n“I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems,” Brown wrote. “I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.”\nThe new program comes as frontier AI labs struggle to balance access to their technology with concerns over safe usage and their competitive position.\nAs OpenAI offers trusted organizations a more powerful model, Anthropic has been taking steps to limit the use of its public models for AI research, a move that led to complaints from users in those fields; it’s not clear whether Voyager will include teams working on deep-learning-related challenges.\nAt the same time, Anthropic has launched a new collaboration for biology researchers to work on a variety of research conjectures proposed by Claude, but some academics say the ideas are less than novel or remain skeptical of collaborating with the lab.\nGPT-Ada achieved the highest score recorded on the Vals RSI index, one attempt to measure the ability of a deep-learning model to perform AI research itself. Fears that models will be able to begin improving themselves without human control or understanding are a touchstone in the AI safety community. However, the model scores well on internal tests of alignment with users, although it does not appear that OpenAI allowed independent evaluators to test the alignment or evasiveness of this model.",
+ "report": {
+  "summary": "OpenAI推Voyager计划，向合作伙伴开放未发布前沿模型GPT-Ada",
+  "background": "OpenAI宣布Voyager计划，允许企业及研究机构合作使用未发布模型，核心是代号GPT-Ada的前沿大模型，以数学家Ada Lovelace命名。早期合作伙伴包括AMD、Shopify和Epic Games。由于现有基准逐渐饱和，前沿实验室正寻找更复杂、更昂贵且带独特数据的真实难题；企业按token付费，其他用户可个案议价。该计划也折射出OpenAI在技术开放、安全使用与竞争壁垒之间的平衡。",
+  "key_points": [
+   "Voyager面向企业和研究机构开放未发布模型，按token付费或个案议价，早期伙伴包括AMD、Shopify和Epic Games。",
+   "GPT-Ada在芯片设计、内核编程、世界模拟和机器人操作上表现突出；SemiAnalysis基准称其可显著降低硬件账单，但属厂商测试。",
+   "OpenAI研究员Noam Brown让GPT-Ada构建扑克机器人，模型提出他未曾想到的下注策略，并认为AI研究能力可能复刻数学模型的进步轨迹。",
+   "GPT-Ada在Vals RSI指数上创最高分，该指数衡量模型自主做AI研究的能力；但OpenAI未让独立评估者测试其对齐与规避行为。",
+   "行业层面，Anthropic正限制公共模型用于AI研究并推出生物学合作，前沿实验室都在权衡开放、安全与竞争位置。"
+  ],
+  "impact": "对AI行业，Voyager把“未发布模型”变成合作资源，可能加剧实验室与企业间的绑定和知识产权博弈；对开发者，能力上限提高，但入口受邀请制、成本和协议约束，开放生态仍难获得同等模型；对普通用户，短期影响间接，主要通过合作产品体验提升，但模型自改进与缺乏独立对齐评估会放大安全与透明度担忧。",
+  "tools": "可关注OpenAI Voyager合作申请、SemiAnalysis芯片与内核基准、Vals RSI指数；开源侧可用Llama、Qwen、DeepSeek做对照实验，并用Weights & Biases、LangSmith跟踪评测与实验流程。"
+ },
+ "lang": "zh"
+}

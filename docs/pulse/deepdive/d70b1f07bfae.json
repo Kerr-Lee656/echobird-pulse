@@ -1,0 +1,25 @@
+{
+ "id": "d70b1f07bfae",
+ "url": "https://thenextweb.com/news/micro1-acquires-openhands-100m-ai-agent-data",
+ "title": "AI data firm micro1 agrees to buy OpenHands in a $100M-plus deal",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T02:06:53.574584+00:00",
+ "content": "micro1, which sells training data to AI labs, has agreed to buy OpenHands, an open-source platform for AI coding agents, in a deal worth more than $100M including retention packages. OpenHands’ co-founders and about 25 staff will join. micro1 wants data from agents working in production, and OpenHands now offers developers $100 in credits in exchange for their agent interaction data.\nAI training-data company micro1 has agreed to buy OpenHands, an open-source platform for building and running AI coding agents, it said on Monday. The deal is valued at more than $100M, including retention packages.\nmicro1 sells data and training environments to frontier AI labs. It wants OpenHands for what its agents produce: records of AI doing real work alongside people.\n“Real-world agent data from OpenHands will help fuel the next generation of frontier AI models,” micro1 wrote.\nmicro1 said it was already one of OpenHands’ largest customers. It used data from the platform to build training environments and tests, and owning it lets micro1 do that “at a far greater scale”, it said.\nOpenHands co-founders Robert Brennan and Graham Neubig will join with about 25 staff. Neubig, a computer science professor at Carnegie Mellon University, becomes micro1’s VP of research. Brennan will combine OpenHands with Cortex, micro1’s tool for testing how agents perform at work.\nmicro1 says OpenHands has more than 95,000 GitHub stars and over 60 million downloads. It said nothing will change for current users.\nIt is also offering developers credits in exchange for their data. On a new OpenHands page, approved applicants get $100 in credits, and their agent interaction data is shared with micro1 to train AI models.\nThe deal is micro1’s latest push into real-world work data. In October, it said it would spend $1B over 12 months to buy company data for training AI agents.\nmicro1 was valued at $4B in a funding round in September, Forbes reported. This month, it has also clashed in public with rival Mercor over work for Chinese AI labs.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "micro1斥资超1亿美元收购开源AI编程代理平台OpenHands",
+  "background": "OpenHands（原名OpenDevin）是开源AI编程代理平台，拥有9.5万+ GitHub星标、6000万+下载量，核心团队来自CMU等机构。收购方micro1是一家向前沿AI实验室出售训练数据与训练环境的公司，今年9月估值达40亿美元，上月刚宣布一年内投入10亿美元收购企业数据，用于训练AI代理。AI实验室如今普遍苦于缺少“真实工作场景中的代理行为数据”，而开源代理平台的用户交互记录正好能补上这一缺口",
+  "key_points": [
+   "交易金额超过1亿美元（包含留任激励），OpenHands联合创始人Robert Brennan、Graham Neubig以及约25名员工将一起加入micro1",
+   "micro1此次主要想获得真实生产环境中的AI代理数据；它此前已是OpenHands的最大客户之一，收购后可更大规模地将这些数据用于训练前沿模型",
+   "OpenHands向开发者提供100美元额度，以换取其代理交互数据，并明确将把这些数据交给micro1训练模型，因此这是以数据换使用权的模式",
+   "OpenHands目前有9.5万+星标、6000万+下载量，官方称现有用户不受影响；Brennan将把OpenHands与micro1的代理评测工具Cortex整合",
+   "背景是数据军备竞赛：micro1推出10亿美元数据收购计划，并与竞争对手Mercor公开发生争执，双方都在争夺高质量工作流数据",
+   "这是开源项目被数据公司收入旗下的典型案例，也带来数据授权与开源社区信任如何平衡的疑问"
+  ],
+  "impact": "对AI行业来说，代理轨迹（agentic trajectory）数据已成为稀缺资源，继文本与代码之后，这类“工作现场记录”被机构化采购，可能推高其定价与授权规范。对开发者而言，短期内工具仍免费且能获得额度补贴；但长期看，这相当于用个人使用数据换取服务，需要留意数据条款与选择退出机制。对普通用户来说，“AI边干活边被学习”的循环将成为默认：代理越用越聪明，但你的工作过程也可能进入模型训练集",
+  "tools": "想跟进可关注：OpenHands（开源AI编程代理，可本地部署并尝试）；Cortex（micro1的代理能力评测工具）；同类开源代理项目如Aider、SWE-agent；如在意数据边界，可研究其数据授权与opt-out说明，并优先在隔离环境中运行敏感任务"
+ },
+ "lang": "zh"
+}

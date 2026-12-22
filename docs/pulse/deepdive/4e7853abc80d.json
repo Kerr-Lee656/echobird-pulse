@@ -1,0 +1,24 @@
+{
+ "id": "4e7853abc80d",
+ "url": "https://daily.dev/posts/c6ibvjfai",
+ "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at same per-token prices",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-22T02:07:29.196659+00:00",
+ "content": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 costs $2 and $10. Opus 5.6 scores 57.6% on FrontierCode 2.0 Main (Opus 5.5: 47.3%), and in a test it built a working browser-based Linux virtual computer in three of five 10-minute attempts. Sonnet 5.6 got all 1,048 slide edits right where Sonnet 5.5 missed 44. New safeguards redirect biology, cryptography and LLM pretraining requests to earlier models, and cybersecurity requests are blocked by classifiers.",
+ "report": {
+  "summary": "Anthropic发布Opus 5.6和Sonnet 5.6，性能大涨价格不变",
+  "background": "2024年以来，前沿模型的竞争焦点从“谁的模型更强”转向“同一价格下谁的模型更强”。Anthropic、OpenAI、谷歌在编码智能体和长程任务上密集迭代，但token定价基本没有上调。此次Opus 5.6与Sonnet 5.6均维持前代价格（Opus：$4/M输入、$20/M输出；Sonnet：$2/M、$10/M），却显著提升了FrontierCode 2.0成绩与“一次做对”能力，说明竞争已进入“同等成本下提高能力密度”的阶段；同时，新增的分类器与请求重定向机制，也反映出厂商在模型能力外溢风险与产品可用性之间的权衡。",
+  "key_points": [
+   "不加价，但能力提升：Opus 5.6的每百万token定价仍是$4/$20，Sonnet 5.6是$2/$10，与前代完全一致，直接把性能提升转化为用户成本效率。",
+   "Opus 5.6的编码能力显著提升：FrontierCode 2.0 Main得分57.6%，比Opus 5.5的47.3%高约10个百分点，用同一把尺子看，进步明显。",
+   "长程任务接近可交付：在五次10分钟限时的测试中，Opus 5.6有三次做出了可在浏览器中运行的Linux虚拟电脑，说明多步骤、长时间自主执行的成功率在上升。",
+   "Sonnet 5.6的“零失误”表现：1,048处幻灯片编辑全部做对，Sonnet 5.5则漏改44处；这对批量文档处理这类场景意义很大。",
+   "安全边界分层处理：涉及生物、密码学和LLM预训练的请求会被导向更早的模型，网络安全类请求则被分类器直接拦截。"
+  ],
+  "impact": "对AI行业而言，价格不变而能力提升会压缩竞品的定价空间；在编码与智能体赛道上，“同等成本下做到多少”成为新标准。对开发者，这意味着现有Claude集成不必增加预算就能获得更高的一次通过率，适合把多步agent任务、批量文档改写和前端生成交给模型自动处理；但涉及安全敏感领域时，需要预留路由和降级逻辑。对普通用户，可感知的变化是AI写代码、做PPT时更少返工、更少中途失败；不过，生物、密码学和网络安全这类话题会被更严格地限制。",
+  "tools": "建议关注Claude Code（终端编码智能体）、Claude API与Developer Console（验证新模型路由与价格）、Amazon Bedrock、Google Vertex AI（企业级接入），以及OpenRouter（多模型对比与切换）；评估代码Agent能力，可用FrontierCode 2.0、SWE-bench类基准，配合自己的回归测试集复现。“5次10分钟”式限时任务测试很适合用来检验模型的长程执行能力。"
+ },
+ "lang": "zh"
+}

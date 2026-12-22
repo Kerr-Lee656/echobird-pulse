@@ -1,0 +1,24 @@
+{
+ "id": "4957f28d88fd",
+ "url": "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun",
+ "title": "Anthropic faces antitrust questions over Claude’s pretraining block",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T02:07:00.694101+00:00",
+ "content": "Critics are framing Anthropic’s block on pretraining research in its next Opus model as a competition issue, Bloomberg reported. Antitrust economist Cristina Caffarra called it “plainly outrageous” and said Anthropic has market power. Bloomberg Intelligence puts Claude’s share of LLM usage in the low 30s. Yann LeCun and Tim Sweeney joined the criticism.\nCritics are turning Anthropic’s new limits on Claude into a fight over competition, Bloomberg reported on Monday. Some say the company is using safety as cover to hold back rivals.\nAnthropic said on Friday that its next Opus model will refuse to help outsiders with pretraining research, the first stage of building a large language model. Its own researchers are exempt.\n“We expect this approach to be unpopular, and we know it’s already frustrated some of our customers,” co-founder Sam McCandlish wrote in a blog post.\nCristina Caffarra, an economist who has advised officials on antitrust cases, told Bloomberg the policy is “plainly outrageous”. She said regulators should judge the market by factors such as financing, computing power and how companies limit outsiders’ access.\n“We should be very forceful in saying that these guys have market power,” Caffarra said.\nBloomberg Intelligence estimates Claude’s share of large language model usage in the “low-30s”. Anthropic is also hiring a policy expert with competition experience, according to Bloomberg. The company did not reply to Bloomberg’s requests for comment.\nThe criticism grew over the weekend. Nvidia’s AI account posted that “trying to restrict research confuses us”, and Elon Musk agreed. On Sunday, AI researcher Yann LeCun posted “Anthropic delenda est”, Latin for “Anthropic must be destroyed”.\nSome critics have compared Anthropic with Apple and Google, which had to change their business models after lawsuits and regulatory action. Epic Games chief executive Tim Sweeney wrote on X that Anthropic “won’t have such a grace period”.\nAnthropic has pushed back on claims that it is chasing regulatory capture. Co-founder Jack Clark told reporters in London last week that the tech industry “has a libertarian streak, which is dangerous to the social contract”.\nAnthropic is not the only lab keeping its best models close. OpenAI will let select companies use its unreleased models through a new programme, president Greg Brockman told Bloomberg.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Anthropic限制Claude协助外部做预训练研究，被指滥用市场支配地位，陷入反垄断争议",
+  "background": "Anthropic上周五宣布，下一代Opus模型将拒绝帮助外部做「预训练」研究——即大模型训练的第一阶段（数据收集与基础训练），但自家研究员豁免。联合创始人Sam McCandlish承认这会招致不满、已让部分客户感到挫败。周末批评迅速发酵：反垄断经济学家Cristina Caffarra称该政策「公然离谱」，认为应从融资、算力、对外部准入的限制等维度判定其市场力量；Bloomberg Intelligence估算Claude在LLM使用量中占「30%出头」的份额。Nvidia的AI账号、马斯克、Yann LeCun（发帖「Anthropic delenda est」）以及Epic CEO Tim Sweeney纷纷加入抨击，有人将其与曾被迫整改商业模式的苹果和谷歌相提并论。Anthropic否认追求「监管俘获」，Jack Clark反批科技业的自由意志主义倾向。同期OpenAI也被曝仅向部分企业开放未发布模型，说明顶级实验室普遍收紧。",
+  "key_points": [
+   "限制范围很具体：只封堵「预训练」环节的对外协助，Anthropic内部研究员不受限，被外界解读为用安全当挡箭牌、实际是压制潜在竞争者。",
+   "批评者核心论据是市场力量：Claude在LLM使用量中占约三成，加上算力与融资壁垒，Caffarra认为监管应以这些指标而非价格来判定垄断。",
+   "反对声浪跨越圈层：从反垄断学者到Nvidia、马斯克、LeCun、Epic的Sweeney，甚至被拿来对标苹果、谷歌当年的监管整改，说明这已成行业级议题。",
+   "Anthropic的辩护是「防滥用与安全」而非监管俘获，Jack Clark把矛头转向科技行业的自由意志主义倾向，但未回应是否具备市场支配地位。",
+   "行业大趋势是「闭门化」：OpenAI也只让少数公司试用未发布模型，头部实验室正同步收窄能力开放范围。"
+  ],
+  "impact": "对AI行业，这可能成为全球反垄断机构介入LLM市场的首个典型案例——竞争评估从「价格」转向「算力、融资与准入限制」。对开发者而言，依赖Claude做预训练相关工作的团队需评估合规风险与迁移成本，开源模型与其他厂商的API可能因此获得溢出需求。对普通用户，短期内体验变化有限，但若监管强制开放，可能带来更多差异化产品；反之，模型能力集中也可能推高价格与抬高创新门槛。",
+  "tools": "想跟进可关注：Hugging Face（开源预训练全流程工具与数据集）、Axolotl与LLaMA-Factory（微调/训练框架）、Nanotron、Megatron-LM、torchtitan（大规模预训练参考实现），以及EleutherAI相关开源项目；同时可跟踪BLM、各国竞争监管机构对模型准入的表态。"
+ },
+ "lang": "zh"
+}

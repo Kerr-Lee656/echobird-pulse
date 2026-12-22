@@ -17566,5 +17566,77 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-21T18:00:19Z",
   "fetched_at": "2026-12-21T19:51:15.709165+00:00"
+ },
+ "08fff1deb01e": {
+  "id": "08fff1deb01e",
+  "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+  "title": "Apkudo raises $105M to track the history of used phones with AI",
+  "source": "Hacker News (1pts, 2c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T01:11:59Z",
+  "fetched_at": "2026-12-22T02:07:59.583188+00:00"
+ },
+ "abef95ae0add": {
+  "id": "abef95ae0add",
+  "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents",
+  "title": "Trmnl MCP server leaks password fields to AI agents",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T00:58:58Z",
+  "fetched_at": "2026-12-22T02:08:06.738057+00:00"
+ },
+ "514ff9593331": {
+  "id": "514ff9593331",
+  "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+  "title": "High-NA EUV: The Next Generation of AI Chipmaking Emerges",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T00:17:31Z",
+  "fetched_at": "2026-12-22T02:08:16.960504+00:00"
+ },
+ "c4be88a329f7": {
+  "id": "c4be88a329f7",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "source": "Hacker News (74pts, 11c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-22T00:09:39Z",
+  "fetched_at": "2026-12-22T02:08:26.951605+00:00"
+ },
+ "dddb47cfb9be": {
+  "id": "dddb47cfb9be",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-21T23:57:42Z",
+  "fetched_at": "2026-12-22T02:08:38.383054+00:00"
+ },
+ "852e84ac5f73": {
+  "id": "852e84ac5f73",
+  "url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
+  "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+  "source": "Rohan Paul",
+  "site_name": "AI HOT 精选",
+  "published_at": "2026-12-21T22:31:56.000Z",
+  "fetched_at": "2026-12-22T02:09:29.531226+00:00"
+ },
+ "03e44a08eab3": {
+  "id": "03e44a08eab3",
+  "url": "https://aihot.news/items/s8ir5burld0aj21bki911nd8d",
+  "title": "OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划",
+  "source": "公众号：数字生命卡兹克",
+  "site_name": "AI HOT 精选",
+  "published_at": "2026-12-21T22:25:12.000Z",
+  "fetched_at": "2026-12-22T02:09:47.701212+00:00"
+ },
+ "bac8b72a4abc": {
+  "id": "bac8b72a4abc",
+  "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+  "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+  "source": "Hacker News (53pts, 7c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-21T21:46:34Z",
+  "fetched_at": "2026-12-22T02:10:11.704779+00:00"
  }
 }

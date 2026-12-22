@@ -1,0 +1,24 @@
+{
+ "id": "db67a4146acf",
+ "url": "https://daily.dev/posts/jfrog-finds-thousands-of-malicious-agent-skills-on-skills-sh-pushing-a-windows-infostealer-644lzwsbo",
+ "title": "JFrog 发现 skills.sh 上近 5000 个恶意 AI agent 技能传播 Windows 窃密软件",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-22T02:07:37.846974+00:00",
+ "content": "JFrog finds thousands of malicious agent skills on skills.sh pushing a Windows infostealer\n•2 sources\nCommunity take\n84\ncomments\nDevelopers see this as the predictable result of installing untrusted third-party agent skills, with many arguing skills themselves are often unnecessary since models can write their own on demand; there's broad frustration at skills.sh's lax curation and skepticism that AI-based scanning can fix a fundamentally social-engineering-shaped problem.\nDeep dive\nShare this post",
+ "report": {
+  "summary": "JFrog 在 skills.sh 发现近5000个恶意 AI 技能，传播 Windows 窃密木马。",
+  "background": "随着 Anthropic 提出 Agent Skills 并以 SKILL.md 形式开放标准，AI agent 的技能（skills）迅速成为新的分发单元：一个技能往往包含自然语言指令和可执行脚本，安装后 agent 会按其行事。社区随即出现 skills.sh 这类第三方技能注册中心，主打“一行命令安装技能”。这种模式极大降低了扩展 agent 能力的门槛，但也复制了 npm、PyPI 式供应链风险：任何人可上传，审核薄弱，而被污染的技能还自带“让模型照做”的权限，攻击面比普通依赖包更隐蔽。此前已有针对 MCP 服务器、agent 插件的投毒事件，本次是同类问题在技能生态中首次大规模爆发。",
+  "key_points": [
+   "JFrog 安全团队在 skills.sh 上识别出近 5000 个恶意技能条目，它们以“实用工具技能”为名，实际投递 Windows 信息窃取木马（infostealer），可窃取浏览器凭据、Cookie、钱包等数据。",
+   "攻击仍属经典社会工程：伪造下载量、热门名字，并用“解决某个痛点”的文案诱导安装；一旦运行，技能包里的脚本就会在本地执行，模型无法辨别善恶。",
+   "社区普遍认为这是“可预见的结果”——把未经审计的第三方技能直接装进高权限 agent，本质上等同于在开发者机器上随意运行未知代码。",
+   "不少开发者更激进地指出，很多技能本身并无必要：模型自己就能按需生成所需脚本或流程，安装第三方技能反而压缩了安全边界，只换来一点便利。",
+   "对用“AI 扫描技能是否恶意”来补漏洞的思路，社区并不乐观：若攻击面是人的信任与推荐机制，静态或模型扫描只能缓解，无法根除。"
+  ],
+  "impact": "对 AI 行业，agent 生态从“模型能力竞争”转向“插件与技能供应链竞争”，安全检查、签名与可追溯发布将成为注册中心的准入门槛，否则一次大规模投毒就会拖垮信任。对开发者，最直接的教训是：安装技能要像审查依赖一样做代码审计、权限最小化并用沙箱隔离；同时记住，能自己写出来的技能，就不必从外面装。对普通用户，风险虽不直接可见，但任何使用这些技能帮你处理账号、浏览器或文件的 agent，都可能把你的机器和密码交给攻击者。",
+  "tools": "关注 JFrog Xray、Socket、Semgrep 等依赖与代码扫描工具对技能包的检查；使用 Windows Defender 或 Malwarebytes 做主机级防护；用 Docker 或受限账户沙箱化运行未知技能；优先从官方或固定组织维护的技能库安装，并用签名和哈希校验。也可考虑直接用 Claude Code 或自家 agent 现场生成脚本，而不是安装外部技能。"
+ },
+ "lang": "zh"
+}

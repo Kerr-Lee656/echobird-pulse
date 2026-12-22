@@ -1,0 +1,24 @@
+{
+ "id": "4ead76daf402",
+ "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns",
+ "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T02:06:39.402308+00:00",
+ "content": "Senate unanimously passes bill to curb AI chip exports amid China concerns\nThe proposed legislation would require chip makers to track the locations of their chips.\nThe Senate unanimously voted to pass a bill that seeks to further limit the export of AI chips. Among other things, the legislation would compel chipmakers to track the locations of their products to help combat smuggling.\nIf it becomes law, the Export Controls Modernization Act of 2026 would also give Congress more control over exports of advanced AI chips and compel US allies to further limit sales of chipmaking equipment to China and other \"countries of concern.\" Reuters noted that the legislation would affect Dutch semiconductor supplier ASML and makers of chip equipment in Japan, among others.\nThe Senate voted through the bill on the same day Sen. Tom Cotton introduced it. The House of Representatives is slated to consider and debate an equivalent bill on Monday. \"By strengthening export enforcement, my bipartisan Chip Security Act would ensure our most advanced chips don't end up in the hands of America's enemies,\" Cotton wrote on X.\nThe Export Controls Modernization Act of 2026 combines elements of three separate bills — the AI Overwatch Act, the Chip Security Act and the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act. The legislation was attached to the annual defense bill. After that failed to pass, senators decided to move forward with the chip-export legislation separately.\n\"The Senate took an important step towards protecting America's leadership and countering Communist China,\" Sen. Pete Ricketts, who introduced the bi-partisan MATCH Act with Sen. Andy Kim, wrote on X. \"We passed a bipartisan package that will safeguard our technology, strengthen our export controls and hold bad actors accountable.\"\n\"Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,\" said Sen. Elizabeth Warren, according to CNBC. \"Congress has a responsibility to ensure that Big Tech billionaires do not put their profits over our nation's economic and national security.\" In January, Warren will become chair of the Senate Banking Committee, which oversees export controls.\nSen. Chuck Schumer, the incoming Senate majority leader and a co-sponsor of the legislation (as is Warren), said on Sunday that NVIDIA was a target of the Export Controls Modernization Act. \"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and NVIDIA: stop putting your profits over American security,\" he said.\nIt was reported last month that NVIDIA chips had been installed in a Chinese data center linked to Alice Huang, the tech executive at the center of the firestorm surrounding Jensen Huang. The NVIDIA CEO admitted under oath earlier this month that some of his company's chips had been diverted to China. He has laid out NVIDIA's plan to deal with the issue, which includes keeping closer tabs on where its chips are being used.\nHuang previously admitted to having an affair with Alice Huang, a former executive at Megaspeed (which bought billions of dollars of NVIDIA chips) who US officials suspect of being a Chinese spy. During testimony last week, Commerce Secretary Howard Lutnick indicated that the Justice Department would indict her \"very, very soon.\" The DOJ this month charged a Chinese tech executive who has been linked to Megaspeed over allegedly helping to divert NVIDIA chips to the country.",
+ "report": {
+  "summary": "美参议院全票通过法案，拟追踪AI芯片位置并收紧对华出口",
+  "background": "美国近年不断加码AI芯片对华出口管制，但英伟达芯片经第三国转运、走私等漏洞引发国会关注。近期英伟达CEO黄仁勋承认部分芯片被转运至中国，Megaspeed及相关人员也遭调查，使立法压力骤增。此次《2026年出口管制现代化法案》整合了三项独立法案，此前试图搭附年度国防法案未果，参议院遂单独推进，众议院将于周一审议对应版本。",
+  "key_points": [
+   "法案要求芯片制造商追踪产品最终位置，以打击走私和转运，英伟达等企业需加强芯片流向监控。",
+   "法案整合AI Overwatch、Chip Security和MATCH三项法案，并赋予国会更多先进AI芯片出口管制权。",
+   "法案要求美国盟友进一步限制对华芯片制造设备出口，荷兰ASML和日本设备商将受直接影响。",
+   "参议院在法案提出当天全票通过，众议院周一审议对应法案；目前尚未成为法律。",
+   "舒默点名英伟达，称法案向黄仁勋发出“停止把利润置于美国安全之上”的强烈信号。"
+  ],
+  "impact": "对AI行业而言，先进芯片的跨境流动将更透明、合规成本上升，供应链进一步区域化；对开发者而言，获取高端GPU和云算力的渠道可能更受限，需提前评估合规与替代方案；对普通用户而言，AI服务成本、可用模型和区域差异可能扩大，但短期直接体验变化有限。",
+  "tools": "可关注供应链尽调与制裁筛查平台（如Sayari、LexisNexis）、OpenSanctions开源数据，以及芯片位置验证、最终用户声明和出口合规管理工具；企业也可参考英伟达的芯片流向追踪与客户合规方案。"
+ },
+ "lang": "zh"
+}
