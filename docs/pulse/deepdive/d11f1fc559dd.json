@@ -1,0 +1,24 @@
+{
+ "id": "d11f1fc559dd",
+ "url": "https://science.slashdot.org/story/26/12/22/0029227/25000-nurses-across-california-on-strike-over-use-of-ai",
+ "title": "25,000 Nurses Across California On Strike Over Use of AI",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T22:59:46.495374+00:00",
+ "content": "25,000 Nurses Across California On Strike Over Use of AI 129\n\t\t\t\n\t\t \t\n\t\t\t\tSome 25,000 Kaiser Permanente nurses across 22 California facilities began a two-day strike Monday, demanding contractual protections against what their union calls the \"unsafe use of artificial intelligence.\" The California Nurses Association argues that Kaiser should invest in additional nursing staff rather than spend hundreds of millions of dollars on \"unproven, untested, and unregulated\" AI technologies. People.com reports:  The organization noted that since July 2026, Kaiser nurses have taken part in \"dozens\" of negotiation sessions for a new contract, but \"little to no\" progress has been made. \"A.I. poses a risk to nurses' job security, clinical judgment, and privacy. It also risks the health, safety, and privacy of patients,\" the union's statement said. \"Nurses argue that instead of dumping hundreds of millions of dollars into unproven, untested, and unregulated A.I., Kaiser could be investing in improved RN staffing, which is already proven to better care and save lives. Kaiser can well afford it: Over the past several years, Kaiser raked in a record $35 billion in profits and nearly half a trillion dollars in revenue.\"\n\"It drives us crazy that Kaiser is willing to waste hundreds of millions of dollars on all these A.I. and tech products that are unproven, untested, and unregulated, when the system could be spending that money on better RN staffing, which is already proven to save lives and improve care,\" Michelle Gutierrez Vo, a Kaiser Fremont registered nurse and a president of the California Nurses Association, added in the press release. \"We believe our patients should not be treated like guinea pigs and we want written protections against unsafe A.I. for ourselves and our patients.\"   Kaiser said in a statement to PEOPLE: \"We embrace innovation, including the responsible use of AI, to improve patient outcomes and support our clinicians. AI does not deliver nursing care or replace clinical judgment. These principles were already embedded in our contract with CNA.\" The statement added: \"We believe it is irresponsible to call a strike during the holidays and peak respiratory virus season. This strike is unnecessary, delays progress, and risks disrupting patient care when patients and families are counting on us.\"",
+ "report": {
+  "summary": "加州2.5万名护士罢工，要求合同明确限制AI使用",
+  "background": "这不是孤例，而是医疗AI落地与一线从业者冲突的集中爆发。凯撒医疗近年来在AI与数字技术上投入数亿美元，并在电子病历、临床决策支持等场景推进部署；与此同时，美国护理行业长期面临人手短缺与高负荷问题。加州护士协会（CNA）自2026年7月起与凯撒就新合同展开数十轮谈判，进展甚微，最终选择在呼吸道病毒高发季举行为期两天的罢工。工会诉求核心是：把资金投向已被验证的护理人力，而不是未经测试、缺乏监管的AI系统；并要求在合同中写入书面保护条款。凯撒方面回应称AI不替代护理工作或临床判断，相关原则已写入现有合同。",
+  "key_points": [
+   "罢工规模：加州22家凯撒医疗机构的约2.5万名护士参与，为期两天，时间点选在假日与呼吸道病毒高峰季。",
+   "核心诉求：合同层面写入书面条款，限制AI在临床中的使用范围，保护护士的岗位、临床判断权与患者隐私。",
+   "争议焦点：工会认为凯撒把数亿美元投向“未经验证、未受监管”的AI，却不愿增加注册护士（RN）人手。",
+   "企业回应：凯撒强调AI不提供护理、不替代临床判断，并称罢工时机不当，可能扰乱患者照护。",
+   "谈判僵局：自2026年7月起的多轮合同谈判几乎无进展，AI条款成为双方难解的分歧点。"
+  ],
+  "impact": "对AI行业而言，这是医疗AI商业化的一记警示：技术采购决策将越来越难绕开工会与一线医护的反对，医疗AI厂商可能需要主动提供可解释性、临床验证与责任机制。对开发者来说，医疗场景的合规门槛、人机权责边界和隐私设计将成为产品必须回答的问题，而非附加项。对普通用户而言，短期内可能面临部分地区护理服务中断，长期看则关系到由谁来决定“AI能否参与你的诊疗”——这将从企业采购决定，变成公共议题。",
+  "tools": "关注医疗AI治理可留意：FDA的AI/ML医疗设备清单（SaMD）、WHO《医疗AI伦理与治理指南》、AMA关于AI的临床责任框架、HIMSS的AI成熟度模型；开源侧可参考FHIR标准、OpenMHealth，以及SHAP/LIME等模型可解释性工具，用于临床决策系统的透明度评估。"
+ },
+ "lang": "zh"
+}

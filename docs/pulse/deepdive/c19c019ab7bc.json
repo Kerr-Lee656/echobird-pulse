@@ -1,0 +1,24 @@
+{
+ "id": "c19c019ab7bc",
+ "url": "https://www.businessinsider.com/anthropic-stock-crushed-ai-trade-nadsaq-100-inclusion-2026-12",
+ "title": "Why Anthropic has crushed the broader AI trade since its November IPO",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-22T22:59:53.309115+00:00",
+ "content": "It's been a stretch for the AI trade — for just about everyone except Anthropic, that is.\nAI proxies like the Philadelphia Semiconductor Index and the Invesco QQQ Trust remain down 24% and 11%, respectively, from October 6 highs, though they have rebounded lately.\nMeanwhile, Anthropic's stock has gone bonkers since its November 19 debut.\nWhile the stock dipped on Monday, shares have surged 79% from their $83 IPO price and are up 33% since trading began a little over a month ago.\nSo, how has the Claude-maker crushed the market so thoroughly? A few factors seem to be acting in the stock's favor.\n1. High demand, low float\nAnthropic may have laid out a blueprint for future IPOs with its low-float, drawn-out lock-up plan.\nThe company is unlocking its shares over the span of a year, slower than the usual post-IPO schedules, so its current float is only about 10%. At the same time, the stock on Monday was included in the Nasdaq 100 index, meaning Nasdaq index funds are buying up shares of the company.\nIt's basic economics: a low supply of shares and high demand means prices go up.\n2. Cost-basis advantage\nBuy-and-hold investors who have successfully ridden the AI trade rally over the last few years probably have a fairly low cost basis in their positions, and that could be working to the benefit of a new stock like Anthropic, according to Dominic Pappalardo, the chief multi-asset strategist at Morningstar Wealth.\nIn other words, investors sitting on big gains in a stock like, say, Nvidia, may be looking to lock in profits, especially if they're starting to get skittish on AI hardware stocks. That capital needs a home, and for some investors that might be in a new stock like Anthropic, Pappalardo said.\n3. The Aschenbrenner effect?\nHedge-fund wunderkind Leopold Aschenbrenner is uber-bullish on Anthropic. He said in his Q3 letter to investors in late November that the company will generate over a trillion dollars in annual revenue by the end of next year, and that the firm is his fund's top holding.\nEven if Aschenbrenner's voice isn't verifiably propelling the stock higher, investors might recognize some of the same promising characteristics that his firm, Situational Awareness, sees in Anthropic, Pappalardo said. Namely, its first-mover advantages.\nOne of those advantages is that a lot of Anthropic's future funding is already secured, so it's less exposed to rising interest rates than new firms coming into the market now, Pappalardo said.\nSecond, Claude is well integrated into products from firms such as Microsoft, Amazon, Google, and Nvidia. Tejas Dessai, the director of research at Global X ETFs, said this strong position to monetize AI has contributed to Anthropic's relative outperformance.\nYour guide to what's moving markets",
+ "report": {
+  "summary": "Anthropic上市后大涨79%，低流通盘与指数纳入助推其跑赢整体AI板块",
+  "background": "自10月初高点回落以来，AI交易整体承压：费城半导体指数跌24%、QQQ跌11%，市场对AI硬件股的估值与资本开支开始出现分歧。在这种氛围下，Anthropic于11月19日以83美元发行价上市，股价一路走高，较发行价上涨79%。其逆势表现并非单纯源于AI概念热度，而是由超低流通盘、拉长的解禁安排、纳斯达克100指数纳入、资金从旧AI资产向新AI资产轮动，以及明星投资者背书等多重结构性因素叠加而成。",
+  "key_points": [
+   "流通盘只有约10%，解禁节奏被拉长到一年，远慢于常规IPO，稀缺供给遇上高需求直接推高股价。",
+   "上市仅一个多月即被纳入纳斯达克100指数，指数基金被迫买入，形成新增的被动资金需求。",
+   "投资者在英伟达等AI硬件股上积累了低成本和大量浮盈，获利了结后需要新的AI资产承接，Anthropic成为受益方。",
+   "对冲基金新锐Aschenbrenner将Anthropic列为头号重仓，甚至喊出明年年收入超万亿美元，强化了市场叙事。",
+   "Claude深度嵌入微软、亚马逊、谷歌、英伟达的产品体系，商业化路径清晰；且公司大部分未来融资已锁定，受利率上行影响较小。"
+  ],
+  "impact": "对AI行业而言，它示范了一种新打法：用低流通盘、长解禁和指数纳入来管理上市后的股价曲线，可能被后续AI公司效仿，也意味着当前股价部分反映的是稀缺性溢价，而非纯粹基本面。对开发者，资本持续涌入意味着Claude系列迭代和API生态投入更有保障，但也要警惕估值与真实收入之间的落差。对普通用户，AI助手竞争会更激烈、产品迭代更快，但围绕上市AI公司的波动风险显著放大。",
+  "tools": "想跟进可关注Claude API与Claude Code（能力与定价变化的直接风向标）、Anthropic开源的MCP协议（模型与外部工具连接的生态标准），以及用SOX指数、QQQ与Anthropic股价做对比跟踪资金轮动。"
+ },
+ "lang": "zh"
+}

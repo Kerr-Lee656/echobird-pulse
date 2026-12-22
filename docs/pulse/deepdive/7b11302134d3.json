@@ -1,0 +1,24 @@
+{
+ "id": "7b11302134d3",
+ "url": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html",
+ "title": "Anthropic 首次纳入纳斯达克100指数后股价继续下跌，尽管该公司密集发布多项产品公告",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-22T14:55:45.750Z",
+ "fetched_at": "2026-12-22T23:00:32.345591+00:00",
+ "content": "Anthropic (ANT) stock fell more than 7% in afternoon trading on Tuesday, extending losses from its first day in the Nasdaq-100 (^NDX) despite a flurry of new product announcements from the AI company.\nThe Claude maker closed down 4.2% Monday after falling as much as 12% earlier in the day. Shares have reversed after surging nearly 13% Friday to cap a six-day winning streak ahead of the company's inclusion in the index. JPMorgan estimated the inclusion would generate $12.8 billion in buying from passive investors, according to Reuters, but much of that anticipated buying appeared to have already been priced in, prompting investors to take profits.\nAnthropic isn't the first blockbuster IPO this year to stumble upon joining the index. SpaceX (SPCX) fell nearly 7% on its first day in the Nasdaq-100 in July and lost 22% in its first month.\nTuesday's decline came amid a broader sell-off in AI stocks after Congress passed legislation further restricting China's access to advanced US chips.\nOn Monday, just hours after OpenAI (OPAI.PVT) unveiled its own new model, Anthropic released Claude Opus 5.6 and Sonnet 5.6, which it says offer significant improvements in coding, analysis, and design at the same prices as their predecessors. The company also introduced Claude 3D Builds, which lets users generate 3D models by describing what they want to make.\nThe releases come as Anthropic faces questions about its commitment to slowing AI development over safety concerns.\nA dozen people close to Anthropic told Axios that the company's decision to delay pretraining an upcoming model by at least six weeks has done little to slow its progress, as researchers continue working on projects that could accelerate the development of its next generation of models. In a report published Monday, Anthropic said AI agents did most of the work on roughly 75% of its research analysis and building tasks in October, compared with 14% of tasks involving decisions such as what to work on next.\nDespite the recent pullback, Anthropic shares were still up nearly 79% from their $83 IPO price as of Monday's close.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+ "report": {
+  "summary": "Anthropic 入选纳斯达克100指数后股价连跌，产品密集发布未扭转获利回吐",
+  "background": "Anthropic 以每股83美元 IPO 上市，股价此前累计上涨近79%，并正式被纳入纳斯达克100指数。摩根大通测算显示，纳入指数本应带来约128亿美元被动买盘，但市场提前抢跑，预期兑现后转为抛售。同一天，SpaceX 等今年的大体量 IPO 也曾在入选指数后下跌，形成可参照的样本。叠加美国国会通过对华先进芯片出口的新限制，AI 板块整体承压，形成“利好出尽与行业利空”的叠加效应。",
+  "key_points": [
+   "纳入指数后不涨反跌：周五提前大涨近13%，连续六个交易日上涨，周一盘中一度跌12%，周二再跌超7%，呈现典型的“利好兑现”走势。",
+   "被动买盘被提前定价：约128亿美元被动资金在正式纳入前已被抢跑消化，机构选择获利了结，而不是追高。",
+   "产品发布没能托住股价：Anthropic 与 OpenAI 同日对战，推出 Claude Opus 5.6 和 Sonnet 5.6，编码、分析与设计能力提升但价格不变，同时上线用文字生成3D模型的 Claude 3D Builds。",
+   "行业性抛压放大跌幅：美国国会收紧对华先进芯片出口，引发AI股集体回调，Anthropic 的高估值使其首当其冲。",
+   "安全承诺受到质疑：Axios 报道，Anthropic 推迟至少六周启动模型预训练，但并未真正放慢进度；Anthropic 自曝，10月约75%的研究分析与构建任务由AI智能体完成，而涉及决策的任务仅占14%。"
+  ],
+  "impact": "对AI行业，这是“估值靠叙事驱动”撞上“利好已被提前定价”的典型案例，也显示安全承诺与高速迭代之间存在张力。对开发者，Opus 和 Sonnet 5.6 同价升级，以及通过文字生成3D模型，继续降低了使用AI能力的门槛，宜尽快做迁移与基准测试。对普通用户，股价波动不改变产品可用性，但智能体承担大量研发工作意味着迭代会更快，安全与监管争议也会更频繁。",
+  "tools": "可关注：Claude Opus 5.6 / Sonnet 5.6（API 与 Claude 应用，同价升级适合做旧版对比测试）；Claude 3D Builds（用自然语言生成三维模型，适合设计原型验证）；搭配 Claude Code 做编码智能体实验；并跟踪 Nasdaq-100 调仓与被动资金流数据，以观察资金面影响。"
+ },
+ "lang": "zh"
+}
