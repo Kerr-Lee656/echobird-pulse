@@ -1,0 +1,24 @@
+{
+ "id": "51d52295924a",
+ "url": "https://www.aibase.com/news/33063",
+ "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-23T08:00:09.851Z",
+ "fetched_at": "2026-12-23T13:39:23.089721+00:00",
+ "content": "On the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model that bypasses coding and line-by-line modeling to directly generate 3D scenes. Feed it an ordinary photo, and in about a minute it can extract a 10-meter-square editable block; it can even drag away a stone tower and automatically fill in the hole.\nSwitching to Voxels Instead of Multi-View Stitching\nUnlike Atlas, which previously relied on multi-view image stitching, Martel uses weights to train three roughly 14-billion-parameter diffusion Transformers, generating geometry, materials, and Gaussian assets directly in 3D voxel space. For outdoor scenes, it first lays down an 80-meter layout base, then fills in 10-meter blocks and harmonizes the edges; indoor scenes can scale down to 2.5 meters. It also supports lighting adjustments, map edits, and infinite city expansion.\nNative 3D and Large Models Move Toward Synergy\nIn contrast to the approach of using large models to write code to create 3D, Martel advocates native 3D generation to fill in complex structures such as natural vegetation, and has already shown early signs of coordinating with Atlas and GPT Astra to switch between the four seasons. The model is still in the research stage and its API is not yet publicly available, but a web demo is already available to try, and it is expected to help game designers see near-finished results early in the white-box stage.",
+ "report": {
+  "summary": "李飞飞团队 World Labs 推出生成式 3D 世界模型 Martel，一张照片一分钟生成可编辑 3D 场景。",
+  "background": "World Labs 由李飞飞创立，此前推出的 Atlas 依赖多视角图像拼接重建场景。Martel 转向在体素（Voxel）空间直接生成，绕开写代码和逐行建模的传统流程。同类方向还有 Google DeepMind 的 Genie 系列、腾讯混元 3D、Meshy 等，但多数仍停留在“生成静态资产”或“多视图拟合”。Martel 主打可编辑、可扩展的大尺度世界，定位在游戏与影视的前期白盒（graybox/whitebox）搭建，被视为“世界模型”从视频预测走向空间智能的一步。",
+  "key_points": [
+   "输入一张普通照片，约一分钟就能生成一块 10 米见方的可编辑 3D 街区；室内的尺度最小可以缩到 2.5 米，所见即所得。",
+   "生成路径改用体素：三个约 140 亿参数的扩散 Transformer 直接在 3D 体素空间生成几何、材质和高斯（Gaussian）资产，不再依赖多视角图像拼接。",
+   "大场景分层搭建：室外先铺设 80 米级别的整体布局基底，再逐块填充 10 米细节并自动融合接缝，支持无限扩张城市。",
+   "可编辑性强：拖走一座石塔后，模型会自动补上缺失处的几何；还能调节光照、修改地图，并与 Atlas、GPT Astra 联动切换四季。",
+   "目前仍处于研究阶段，API 尚未公开，但网页 Demo 已可试用；团队看重的场景是游戏设计师在前期提早看到接近成品的画面。"
+  ],
+  "impact": "对行业而言，意味着竞争焦点从“生成好看的 3D 资产”转向“生成可编辑、可扩展的完整世界”，原生 3D 与大模型协同的路线开始被主流认可。对开发者，前端和玩法原型可以先用照片生成场景，建模工作量下降，但体素数据的管线、导入引擎与性能优化仍有门槛。对普通用户，把照片或视频变成可走动的 3D 世界会越来越容易，创作门槛显著降低；但需注意，演示效果与真正可用的产品之间仍有距离。",
+  "tools": "可关注 World Labs 官网的 Web Demo 与 Atlas；3D 高斯泼溅生态（nerfstudio、gsplat、Luma AI）；对照开源世界模型如 Wayve GAIA、Genie 复现项目；落地时配合 Blender、Unreal Engine；资产类可用 Tripo、Meshy 生成单体模型，再拼进 Martel 场景。"
+ },
+ "lang": "zh"
+}

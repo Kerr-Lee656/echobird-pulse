@@ -1,0 +1,24 @@
+{
+ "id": "a546377142a0",
+ "url": "https://www.aibase.com/news/33058",
+ "title": "金融版 ChatGPT 换上 GPT-6.3 Astra，投行测分反超竞品且成本降七成",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-23T08:00:09.851Z",
+ "fetched_at": "2026-12-23T13:39:45.068962+00:00",
+ "content": "OpenAI announced an upgrade to ChatGPT for financial services, officially integrating the GPT-6.3 Astra model and rebuilding its financial document search feature. In 56 investment banking tests designed by the company, the model scored an average of 50.9%, higher than Claude Fable 5.2's 46.8%, while costing about 70% less per task.\nDeep Dive into Financial Report Footnotes and Office Integration\nThe new search uses the same architecture as web search and pre-processes files and summaries in advance, making it easier to uncover key clues in lengthy disclosures and footnotes. The platform also adds corporate screening and financing term comparison tools. Investment banking staff can forward an email and receive a diff of the revised version, and the Office add-in now also connects historical conversations, memory, and plug-ins.\nExpanded Institutional Data and Corporate Pressure\nOn the data source side, it adds LSEG market consensus estimates and Grata Intelligence private company information to the existing base, and supports direct access to companies' already purchased S&P Global, MSCI, and Moody's entitlements. This update comes as enterprise-side expansion is under strain. It was previously reported that its fourth-quarter enterprise sales revenue was 42% below internal targets, and whether it can now win back ground with practical tools remains to be seen.",
+ "report": {
+  "summary": "OpenAI金融版ChatGPT升级新模型，投行测试反超竞品、成本降七成",
+  "background": "OpenAI 宣布升级面向金融服务的 ChatGPT，正式接入 GPT-6.3 Astra 模型，并重建金融文档检索能力。此举发生在 OpenAI 企业端扩张承压的背景下：此前有报道称其第四季度企业销售营收比内部目标低 42%。金融服务是付费意愿最强的垂直行业之一，也是 Claude 等竞品重点争夺的领域，OpenAI 需要用能直接用于投资银行、资管一线的实用工具重新争取客户。",
+  "key_points": [
+   "在 OpenAI 自设的 56 项投行测试中，新模型平均得分 50.9%，高于 Claude Fable 5.2 的 46.8%，单个任务成本却低约七成。",
+   "新文档检索沿用网页搜索架构，提前处理文件并生成摘要，便于在冗长财报与附注中发现关键线索。",
+   "新增公司筛选与融资条款对比工具；投行人员转发邮件即可获得修订版的 diff 对比，Office 插件打通历史对话、记忆与插件。",
+   "数据源新增 LSEG 市场一致预期和 Grata 私营公司信息，并支持直接调用企业已购买的 S&P Global、MSCI、穆迪授权数据。",
+   "这一升级能否扭转局面仍有待观察：企业销售营收比内部目标低 42%，评测为厂商自设基准，第三方验证与真实采用率仍待观察。"
+  ],
+  "impact": "对 AI 行业而言，这是头部厂商从通用助手转向行业工作流的信号，金融垂类的竞争重心正从模型分数转向数据授权与系统集成能力。对开发者来说，预索引加摘要预处理的检索架构、Office 插件与记忆打通，为构建垂直 Agent 提供了可参照的模式。对普通用户，专业金融功能的门槛与定价可能进一步提高，而效果宣称仍需独立评测佐证。",
+  "tools": "可关注 ChatGPT 企业版、金融服务版及其 Office 加载项；数据侧涉及 LSEG Workspace、Grata、S&P Global、MSCI、Moody's 授权数据。若想自建类似能力，可采用“预索引+摘要预处理”的网页搜索式 RAG 架构，并用 Claude 等竞品做基线对比。"
+ },
+ "lang": "zh"
+}

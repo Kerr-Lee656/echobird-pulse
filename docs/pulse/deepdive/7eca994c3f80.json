@@ -1,0 +1,24 @@
+{
+ "id": "7eca994c3f80",
+ "url": "https://www.aibase.com/news/33053",
+ "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-23T08:00:09.851Z",
+ "fetched_at": "2026-12-23T13:39:54.170058+00:00",
+ "content": "According to reports from The Wall Street Journal and Gizmodo on December 22, Google is testing new ad formats in Google Search's \"AI Overviews\" and \"AI Mode,\" aiming to increase click-through rates on sponsored content and ease AI monetization pressure.\nDuring last October's quarterly earnings call, Chief Financial Officer Anat Ashkenazi said AI had driven the fastest query volume growth in five years, but Chief Business Officer Philipp Schindler subsequently admitted that the two aforementioned Gemini-powered features have low profitability, and that summaries and redirects may even weigh on financial performance.\nAfter initially increasing ad saturation, Google's latest tests include using copy written in Google's voice, embedding ads in the middle of answers rather than only at the end, and evaluating the introduction of conversational sponsored sections, in which Gemini explains product fit based on the query and guides users toward purchases through follow-up questions; this approach was previously unveiled earlier this year at Google Marketing Live.\nMeanwhile, publishers are bearing declining click-through rates and shrinking traffic. This month, Google Cloud briefly posted and then retracted a blog post, acknowledging that relying on summaries to provide direct answers is weakening the \"contract between websites and crawlers.\" Against the backdrop of the growing prevalence of zero-click search, whether native and conversational ads can rebuild a commercial closed loop without harming credibility remains a core test for the search industry.",
+ "report": {
+  "summary": "谷歌在AI概览与AI模式测试对话式广告，探索AI搜索变现新路。",
+  "background": "AI搜索已成主流入口，但变现仍是难题。谷歌CFO表示AI带来五年最快查询量增长，CBO却承认Gemini驱动的AI概览与AI模式盈利能力偏低，摘要与跳转甚至可能拖累财务表现。此前谷歌主要通过提高广告密度缓解压力，最新一轮测试转向新广告格式。与此同时，依赖搜索流量的发布商点击率与流量持续下滑，零点击搜索日益普及；本月谷歌云还曾短暂发布后又撤回一篇博客，承认直接给出答案正在削弱网站与爬虫之间的契约关系。",
+  "key_points": [
+   "广告位置与文案升级：不再只在答案末尾放广告，而是把赞助内容插入答案中部，并用谷歌口吻撰写文案，以提高点击率。",
+   "对话式赞助板块：由Gemini根据用户查询解释产品适配度，并通过追问引导用户走向购买，该方案今年Google Marketing Live已披露。",
+   "变现压力是直接动因：AI概览与AI模式被内部承认盈利能力低，摘要与跳转本身甚至可能拉低整体财务表现。",
+   "发布商承受代价：点击率下降、流量萎缩，谷歌云撤回的博客承认直接答案正在削弱网站与爬虫的契约。",
+   "核心考验：在零点击搜索普及的背景下，原生广告与对话式广告能否在不损害可信度的前提下重建商业闭环。"
+  ],
+  "impact": "对AI行业而言，这意味着搜索广告正从“卖流量”转向“卖答案内的推荐位”，一条全新的货币化范式正在形成，广告、内容与答案之间的边界会被重新划定。对开发者与SEO从业者，传统排名逻辑被削弱，重点要转向让内容更易被AI答案引用与推荐，结构化数据和商品Feed更重要。对普通用户，广告会更自然融入对话，但也更难识别哪些是赞助推荐，透明与信任将是决定这套模式成败的关键。",
+  "tools": "想跟进可关注Google Ads的AI Max与对话式广告更新、Search Console的AI模式流量报告、Schema.org结构化数据与商品Feed优化，以及Ahrefs、Semrush等平台的AI可见度追踪和llms.txt等面向AI爬虫的规范。"
+ },
+ "lang": "zh"
+}

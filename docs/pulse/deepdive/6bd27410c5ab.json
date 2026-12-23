@@ -1,0 +1,25 @@
+{
+ "id": "6bd27410c5ab",
+ "url": "https://news.mydrivers.com/1/1175/1175475.htm",
+ "title": "微软 Copilot 正式引入 Claude Opus 5.6 与 Sonnet 5.6，接入 Word、Excel 等办公生态并支持企业权限管控",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-23T13:39:07.474221+00:00",
+ "content": "正文内容 评论（0）\n快科技12月23日消息，据微软官方技术博客与Neowin报道，微软现已将Anthropic最新发布的Claude Opus 5.6和Claude Sonnet 5.6模型正式引入Microsoft Copilot生态，面向Copilot订阅用户与企业客户陆续推送。\n快科技查阅相关资料得知，自12月22日起，这两款模型已陆续接入Copilot Chat、Copilot Cowork、Copilot Studio以及Word、Excel和PowerPoint等办公组件，同时也已同步上线Microsoft Foundry模型平台。\n按微软介绍，具备相应订阅权限的用户可根据任务特点在多个模型间切换，例如在预算编制、月末报表整理与数据分析等场景里搭配使用，并可在既有权限范围内结合企业内部文件、会议记录和业务数据生成回答。\n开发端方面，GitHub官方也已在12月21日宣布将两款模型引入GitHub Copilot，覆盖VS Code、Visual Studio、JetBrains、Xcode、Eclipse、Copilot CLI、云端智能体以及GitHub Mobile等10个开发入口。\n订阅层级上，Claude Sonnet 5.6面向Copilot Pro、Pro+、Max、Business与Enterprise用户开放，而定位更重负载的Claude Opus 5.6则向Pro+、Max、Business与Enterprise用户提供。\n企业管控方面，IT管理员可在Microsoft 365管理中心统一控制访问权限。由于Opus 5.6的安全分类器默认涉及数据留存，除非符合零数据留存（ZDR）框架，否则在GitHub Copilot组织版中默认关闭，需管理员审查后手动开启。\n        \n            - 热门文章\n- 换一波\n        \n            - 好物推荐\n- 换一波\n          \n            - 关注我们\n- 微博：快科技官方 快科技官方微博\n- 今日头条：快科技 带来硬件软件、手机数码最快资讯！\n- 抖音：kkjcn 科技快讯、手机开箱、产品体验、应用推荐...",
+ "report": {
+  "summary": "微软Copilot全生态接入Claude Opus 5.6与Sonnet 5.6，办公与开发双线落地",
+  "background": "Copilot过去长期以OpenAI模型为唯一主力，近两年微软逐步推进“多模型”策略：在Copilot Studio、Foundry等平台开放模型选择器，引入第三方模型以覆盖不同成本与推理强度需求。此次将Anthropic最新发布的Opus 5.6与Sonnet 5.6直接嵌入Word、Excel、PowerPoint、Copilot Chat/Cowork以及GitHub Copilot等高流量入口，是模型中立策略的进一步规模化落地。同期Google Gemini、OpenAI也在办公套件中加强模型能力，办公AI的竞争焦点正从“有没有AI”转向模型选择、企业权限与数据合规。",
+  "key_points": [
+   "自12月22日起，两款模型接入Copilot Chat、Cowork、Studio及Word、Excel、PowerPoint，并同步上线Microsoft Foundry模型平台。",
+   "开发者侧同步跟进：GitHub已在12月21日引入两款模型，覆盖VS Code、JetBrains、Xcode、CLI、云端智能体等10个入口。",
+   "订阅分层明显：Sonnet 5.6面向Pro、Pro+、Max、Business与Enterprise；负载更重的Opus 5.6仅向Pro+、Max、Business、Enterprise开放。",
+   "企业可控性被放在核心位置：IT管理员可在Microsoft 365管理中心统一管控访问权限，并结合既有权限调用内部文件、会议记录与业务数据。",
+   "合规门槛值得注意：Opus 5.6安全分类器默认涉及数据留存，GitHub Copilot组织版默认关闭，除非符合零数据留存（ZDR）框架，需管理员审查后手动开启。",
+   "定位互补：轻量任务用Sonnet，预算编制、月末报表、复杂数据分析等重负载场景切换Opus，实现成本与效果权衡。"
+  ],
+  "impact": "对AI行业而言，微软把最强第三方模型放进自家办公与开发入口，说明单一模型绑定已让位于“模型路由+治理平台”，模型厂商竞争将从榜单转向分发渠道。对开发者，GitHub Copilot多模型化意味着按任务选模型、按成本调策略成为新技能，同时组织版默认关闭Opus也提醒合规先行。对普通用户，写作、表格分析可直接调用更强推理能力，但需注意订阅层级差异与数据留存条款，部分能力并非所有用户默认可见。",
+  "tools": "跟进可关注：Microsoft Foundry（模型接入与统一API）、Copilot Studio（自定义智能体与模型选择）、Microsoft 365管理中心（权限与数据管控）、GitHub Copilot及Copilot CLI（多模型开发体验），以及零数据留存（ZDR）合规评估。"
+ },
+ "lang": "zh"
+}

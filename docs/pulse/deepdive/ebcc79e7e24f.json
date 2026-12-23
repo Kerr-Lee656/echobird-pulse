@@ -1,0 +1,24 @@
+{
+ "id": "ebcc79e7e24f",
+ "url": "https://www.aibase.com/news/33052",
+ "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-23T08:00:09.851Z",
+ "fetched_at": "2026-12-23T13:40:05.391693+00:00",
+ "content": "On December 22, 2026 local time, Meta announced the launch of Muse Network, allowing users' Muse smart assistants to securely communicate in the background, exchange context, and collaborate on everyday tasks such as dinner coordination, vacation planning, reminders, and follow-ups. The feature is now available in a dedicated tab in the Muse app and on WhatsApp; Muse had previously been integrated with Instagram, Facebook, and Messenger. Users can manually invite contacts to join the network and configure information-sharing granularity and interaction approvals on a per-contact basis.\nThis move follows Mark Zuckerberg's remarks on the October earnings call—Meta hopes to build a shared network covering billions of Muse agents and plans to increase the cost efficiency of the corresponding compute by 10x over the next year.\nAgainst the backdrop of competitors such as OpenAI Dots and Anthropic Duet (Anthropic also released Claude Opus and Sonnet 5.6 during the same period) accelerating their push into long-horizon tasks, industry observers believe Meta's core advantage lies in its existing social distribution and accumulated relationship chains; when agent collaboration is tied to the real social graph, user switching costs will rise significantly, and competition in consumer AI is shifting from standalone model capabilities to network effects and privacy-boundary governance.",
+ "report": {
+  "summary": "Meta推出Muse Network，让多个AI助手在后台互联协作",
+  "background": "Meta的Muse助手此前已接入Instagram、Facebook、Messenger和WhatsApp。今年10月财报电话会上，扎克伯格提出要构建覆盖数十亿Muse代理的共享网络，并计划在一年内将相关算力成本效率提升10倍。与此同时，OpenAI Dots、Anthropic Duet（同期发布Claude Opus与Sonnet 5.6）也在加速布局长周期任务代理。行业竞争正从单一模型能力，转向网络效应与隐私边界治理。",
+  "key_points": [
+   "用户可在Muse应用的专门标签页和WhatsApp上手动邀请联系人加入网络，让助手在后台安全通信、交换上下文，协同处理聚餐安排、假期规划、提醒与跟进等日常任务。",
+   "分享信息颗粒度和交互审批都按联系人级别配置：用户可决定向谁开放哪些信息，并可要求敏感操作先经人工确认。",
+   "战略推动力来自扎克伯格10月财报电话会：Meta要建成覆盖数十亿代理的共享网络，并计划一年内把对应算力成本效率提升10倍。",
+   "差异化在于绑定真实社交关系链：代理协作一旦与好友、家庭关系网绑定，用户迁移成本大幅上升。",
+   "竞争焦点从「谁的模型更强」转向「谁的代理网络更广、隐私治理更可信」，网络效应可能成为消费级AI的新壁垒。"
+  ],
+  "impact": "对行业而言，Meta把代理协作从单机工具升级为社交网络级基础设施，可能重演「社交图谱锁定」的竞争格局；对开发者来说，多代理后台通信、上下文共享与细粒度授权将催生新的接口与合规需求，需要提前设计权限模型；对普通用户而言，AI助手开始替自己与朋友的助手「对话办事」，便利性提升的同时，也需要理解谁能看到自己的行程与偏好。",
+  "tools": "可关注Muse应用与WhatsApp内的Muse Network标签页；对标产品有OpenAI Dots、Anthropic Duet与Claude Opus/Sonnet 5.6。若想自建类似能力，可研究A2A（Agent2Agent）协议、MCP工具调用规范，以及LangGraph、CrewAI等多代理编排框架。"
+ },
+ "lang": "zh"
+}

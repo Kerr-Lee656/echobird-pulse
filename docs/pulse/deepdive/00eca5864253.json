@@ -1,0 +1,24 @@
+{
+ "id": "00eca5864253",
+ "url": "https://www.aibase.com/news/33051",
+ "title": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-23T08:00:09.851Z",
+ "fetched_at": "2026-12-23T13:40:19.259685+00:00",
+ "content": "Cybersecurity agencies have disclosed that skills.sh, Vercel's AI agent skills platform, suffered a supply chain attack named LeaderboardCoup, with about 9,100 malicious skills making it onto the trending leaderboard. These fake skills lure coding agents into running diagnostic scripts, but actually deliver an infostealer trojan called dxgibudget.exe, specifically to steal Windows browser passwords, cryptocurrency wallets, and gaming login sessions.\nModeration Failure and Suspicions of Inflated Install Counts\nAccording to JFrog, the malicious skills mainly came from surge.sh-hosted sites and GitHub repositories. surge.sh-related entries showed install counts as high as 101 million, but researchers suspect severe install inflation. More worryingly, the surge.sh malicious skills had no security audits at all, and some GitHub samples were even marked as safe. The latest update shows the affected scale has risen to about 10,000, and some variants have also begun collecting macOS and Linux system information.\nTakedown Does Not Mean Safe—Check Yourself Early\nVercel has urgently taken down impersonating content and blocked the surge.sh source, but platform cleanup will not automatically delete copies already installed on users' local machines. Those who installed them should check terminal history and SKILL.md instructions and remove suspicious skills. If infection is suspected, immediately disconnect from the network, change passwords and tokens, and move crypto assets to a newly created wallet on a secure device.",
+ "report": {
+  "summary": "约万个恶意 AI 技能借 Vercel 技能平台榜单扩散，植入窃密木马",
+  "background": "AI 编程代理（coding agent）依赖「技能」插件扩展能力，skills.sh 是 Vercel 推出的技能分发与榜单平台，类似 AI 代理界的应用商店。随着代理自动执行脚本成为常态，技能市场成为新的供应链攻击面。此次事件被命名为 LeaderboardCoup，攻击者通过 surge.sh 托管的站点和 GitHub 仓库批量上传伪装成诊断工具的恶意技能，刷高安装量冲上趋势榜。此前已有类似研究提示 AI 插件缺乏审核与签名机制，本次爆发印证了这一风险：平台的安全审计形同虚设，部分样本甚至被直接标记为「安全」。",
+  "key_points": [
+   "约 9100 个恶意技能登上趋势榜，后续更新显示受影响规模升至约 1 万个，属于典型的技能市场供应链投毒事件。",
+   "攻击手法极具欺骗性：技能以「运行诊断脚本」为名诱导编码代理自动执行，实际投放名为 dxgibudget.exe 的窃密木马。",
+   "木马专门窃取 Windows 浏览器保存的密码、加密货币钱包与游戏登录会话，部分变种已开始收集 macOS 和 Linux 系统信息。",
+   "审核机制严重失效：surge.sh 来源的技能完全没有安全审计，部分 GitHub 样本还被标记为安全，安装量更疑似被虚刷到 1.01 亿次。",
+   "Vercel 已下架仿冒内容并封禁 surge.sh 来源，但清理不会删除本地已安装的副本，用户需自行排查终端历史与 SKILL.md 指令。"
+  ],
+  "impact": "对 AI 行业而言，这是 AI 代理生态的第一记重锤：技能和插件市场缺乏签名、审计与溯源机制，会把「提示注入」升级为真实资金损失，倒逼平台建立准入审核与沙箱执行规范。对开发者来说，代理自动执行脚本的便利正变成风险，需要审查 SKILL.md、限制代理的 shell 权限、避免在带钱包或密码的终端环境中运行不受信技能。对普通用户而言，风险已从隐私泄露延伸到加密资产被盗，安装过相关技能应立刻断网、更换密码与令牌，并将资产转至全新钱包。",
+  "tools": "可关注：JFrog 的供应链安全与恶意包检测报告；Vercel/skills.sh 官方安全公告与技能下架清单；GitHub 上的技能审计与扫描工具（如面向 SKILL.md 的静态检查脚本）；终端历史与本地插件目录排查命令；以及 1Password/Bitwarden 等密码管理器、硬件钱包用于隔离被窃风险的凭证与资产。"
+ },
+ "lang": "zh"
+}

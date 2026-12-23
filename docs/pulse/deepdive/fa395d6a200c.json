@@ -1,0 +1,24 @@
+{
+ "id": "fa395d6a200c",
+ "url": "https://www.aibase.com/news/33060",
+ "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-23T08:00:09.851Z",
+ "fetched_at": "2026-12-23T13:39:33.844187+00:00",
+ "content": "The latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK could lose £110 billion in tax revenue each year over the next decade, equivalent to about RMB 944 billion. Because UK public finances rely heavily on taxes on labour income, if wages' share of national income falls, budgets for public services such as schools and hospitals will face a double squeeze.\nWorst-case scenario and a shrinking tax base\nIn the most pessimistic forecast, by the 2036/37 fiscal year the tax shortfall will reach 3% of GDP, and the shrinking employment tax base will equal 8.5% of GDP. The modelling assumes that AI fails to raise productivity, labour's share of income falls by 10 percentage points, and 70% of AI profits are taxed overseas.\nKeeping profits and shifting the tax system\nIf all new profits remain in the UK and are taxed there and output grows by 5%, a middle-ground scenario could cushion part of the shock, while the most optimistic scenario would require maintaining a 39% share of compensation and 10% growth. The think tank recommends shifting the focus of taxation toward wealth and corporate profits, and exploring new taxes on AI systems or on calls to AI models used to replace human workers.",
+ "report": {
+  "summary": "IPPR 模拟研究：如果 AI 替代劳动力且利润外流，英国未来十年每年或损失 1100 亿英镑税收。",
+  "background": "英国公共财政高度依赖对劳动收入的征税（所得税、社保）。IPPR（公共政策研究所）的最新建模指出，如果企业用 AI 替代员工、将利润留在海外、且工资占国民收入份额下滑，则税基将随之萎缩。这一讨论延续了国际上关于“AI 是否会掏空税基”的争论：OECD、美国国会预算办公室等机构近年都在评估自动化对所得税与薪资税的影响，而英国因为财政对劳动税依赖度更高，风险被放大。报告还提出，AI 是否转化为生产力提升存在不确定性，这是决定两种财政情景差异的关键变量。",
+  "key_points": [
+   "最悲观情景：到 2036/37 财年，税收短缺相当于 GDP 的 3%，就业税基萎缩相当于 GDP 的 8.5%。",
+   "模型假设三项条件同时成立：AI 未带来生产力提升、劳动收入份额下降 10 个百分点、70% 的 AI 利润在海外纳税。",
+   "中性情景：如果新增利润全留在英国并就地纳税、产出增长 5%，可缓冲一部分冲击。",
+   "最乐观情景需劳动报酬份额维持 39% 以上，并实现 10% 的经济增长，门槛相当高。",
+   "报告建议把税制重心从劳动税转向财富税和企业利润税，并探索对 AI 系统、或对“替代人工”的模型调用征税。"
+  ],
+  "impact": "对 AI 行业而言，这是首次出现较具体的“AI 税”测算，可能推动英国及其他国家将 AI 自动化纳入税收政策议程，企业部署 AI 时需考虑合规与披露成本。对开发者，模型调用量、替代岗位规模可能成为未来税务计量的对象，API 计费与用工数据透明度会变得敏感。对普通用户，短期 AI 服务不会因税负涨价，但若税基持续流失，学校、医院等公共服务的预算压力可能转化为更高的其他税种或更紧缩的福利。",
+  "tools": "想跟进可关注：IPPR 官方财政模型报告与数据集、英国预算责任办公室（OBR）的财政可持续性分析、OECD 关于 AI 与税收的政策文件；技术侧可关注 LabourShare 等劳动收入份额统计口径与 API 用量计量（token/调用日志）方案，为潜在的 AI 用量计税做准备。"
+ },
+ "lang": "zh"
+}
