@@ -1,0 +1,24 @@
+{
+ "id": "16436a0363e9",
+ "url": "https://www.aibase.com/news/33073",
+ "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-23T15:35:38.430Z",
+ "fetched_at": "2026-12-23T19:57:47.575660+00:00",
+ "content": "According to Reuters, the Competition Commission of India is reviewing allegations that Meta abused its market dominance, with the focus on its ban on third-party AI agents providing services through WhatsApp. The Indian nonprofit Together We Fight Society has filed confidential documents asking the regulator to issue an interim order lifting the ban while the investigation is ongoing.\nAfter blocking rivals, it launches its own; 500 million-user gateway becomes the focus\nThe dispute stems from Meta blocking third-party AI assistants in several markets on December 14, while its own agent Muse launched in India two days later. Previously, Instinct, as well as Anthropic, OpenAI, and others, had used this channel to reach users. WhatsApp has more than 500 million users in India, and for local startup teams lacking marketing budgets, the chat window is one of the cheapest customer acquisition gateways.\nAccess rights questioned, parties give differing responses\nThe complainant argues that the platform has too much discretion over access rules, making it easy to channel the advantages of its communications network to its own AI products. The affected Instinct has apologized and directed users to Telegram, Signal, or standalone apps. Meta has not yet responded to a request for comment on the India case; it has previously argued that users can still access other AI services through operating systems, websites, and other channels.",
+ "report": {
+  "summary": "印度反垄断机构审查 Meta 封禁 WhatsApp 第三方 AI 助手是否滥用市场支配地位。",
+  "background": "12月14日，Meta 在多个市场封禁了通过 WhatsApp 提供服务的第三方 AI 助手；两天后，它就在印度上线了自家 AI 助手 Muse。此前，Instinct、Anthropic、OpenAI 等都借 WhatsApp 触达用户，而 WhatsApp 在印度拥有超过 5 亿用户，是当地创业团队最便宜的获客渠道之一。非营利组织 Together We Fight Society 向印度竞争委员会（CCI）提交保密投诉，指 Meta 突然切断访问权限，将通信网络优势导向自家 AI 产品，并要求调查期间发布临时命令恢复开放。Meta 尚未回应印度案件，此前辩称用户仍可通过操作系统、网站等渠道使用其他 AI 服务。",
+  "key_points": [
+   "时间线耐人寻味：Meta 先封禁第三方 AI 助手，两天后自家 Muse 在印度上线，被投诉方指为“先堵路再自己开店”。",
+   "争议核心是“访问权”：WhatsApp 作为拥有 5 亿印度用户的超级入口，其准入规则是否应受反垄断约束。",
+   "投诉方要求 CCI 在调查期间发出临时命令，先解除封禁，避免竞争者被长期挤出市场。",
+   "受影响方 Instinct 已公开道歉，并引导用户迁移至 Telegram、Signal 或独立 App，侧面印证入口被封杀伤力大。",
+   "Meta 的抗辩是“多入口可替代”，强调用户还能通过系统内置、网页等方式访问其他 AI，但难以否认聊天窗口的独特获客价值。"
+  ],
+  "impact": "对 AI 行业而言，这是一次针对“超级 App 是否能把通信渠道优势输送给自家 AI”的关键判例试探；若印度裁定成立，可能迫使 WhatsApp、微信、iMessage 等平台重新开放第三方 AI 接入。对开发者来说，依赖单一聊天入口的获客模式风险陡增，本地创业团队的廉价增长通道可能被掐断，多平台布局和自有 App 变得更必要。对普通用户而言，短期内能用到的 AI 助手选择可能减少；但若监管介入，长期看有助于保留选择权并避免入口垄断带来的价格与体验约束。",
+  "tools": "跟进者可以关注：WhatsApp Business Platform 官方 API 政策与条款变更；Meta AI（Muse）在印度的功能迭代；以及 Telegram Bot API、Signal 等替代渠道的接入方案。开源侧可参考各类多平台机器人框架（如对接 Telegram/Slack 的开源 agent 网关项目），以便在某个聊天入口不可用时快速切换。"
+ },
+ "lang": "zh"
+}

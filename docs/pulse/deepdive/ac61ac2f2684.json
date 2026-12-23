@@ -1,0 +1,24 @@
+{
+ "id": "ac61ac2f2684",
+ "url": "https://www.ithome.com/1/046/592.htm",
+ "title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-23T19:57:21.644724+00:00",
+ "content": "感谢IT之家网友 兰花是我、软媒用户1053564 的线索投递！\nIT之家 12 月 23 日消息，智谱 GLM 5.4 权重现已在 Hugging Face、ModelScope 开放，总参数 754B。\n据IT之家此前报道，11 月 23 日，GLM-5.4 正式发布；12 月 2 日，GLM-5.4 API 正式上线。据介绍，GLM-5.4 是智谱第一代采用 Loop Transformer 架构的旗舰模型，智能水平达到 2-3T 级模型。\n- 极致的 Scaling Loop 提升智能上限：采用全新 Loop Transformer 架构，以更高效的计算撬动深层推理。\n- 原生多模态，解锁“泛 Coding”创作：得益于代码和视觉能力的双重提升，GLM-5.4 在视频创作、游戏开发、3D 建模、机械设计等“泛 Coding”场景表现突出。\n- 自主规划，稳步交付复杂工作流：具备更强的任务拆解与自主规划能力，面对复杂跨模态工作流，能够自主编排、持续迭代，并善于发现隐藏需求。\nIT之家附相关链接：\n- Hugging Face：https://huggingface.co/zai-org/GLM-5.4\n- ModelScope：https://modelscope.cn/models/ZhipuAI/GLM-5.4",
+ "report": {
+  "summary": "智谱开源754B参数旗舰模型GLM-5.4权重",
+  "background": "智谱GLM系列一直坚持「发布即开源」的节奏：11月23日GLM-5.4正式发布，12月2日API上线，12月23日权重登陆Hugging Face与ModelScope。这是智谱首代采用Loop Transformer架构的旗舰模型，官方称其智能水平对标2-3T级模型。当前国内开源阵营（Qwen、DeepSeek、Kimi、MiniMax）竞争白热化，754B总参数的开放权重属于超大规模梯队，也让企业首次有机会把接近前沿闭源水平的模型跑在自己的机房里。",
+  "key_points": [
+   "总参数754B的权重已在Hugging Face与ModelScope开放下载，海外和国内开发者都能直接获取完整权重，支持私有化部署与二次微调，无需依赖官方API。",
+   "核心创新是Loop Transformer架构：通过「Scaling Loop」循环复用计算单元来加深有效推理层数，用更少的算力换取更强的深层推理能力，而不是简单堆参数。",
+   "原生多模态加上代码与视觉能力双提升，主打「泛Coding」——视频创作、游戏开发、3D建模、机械设计等既要写代码又要懂图的场景。",
+   "强化了任务拆解与自主规划，面对跨模态复杂工作流能自主编排、持续迭代，甚至主动发现用户没说出口的隐藏需求，明显偏向Agent形态设计。",
+   "官方宣称智能水平对标2-3T级模型，但754B的体积意味着巨大显存/带宽门槛，实际效果与部署成本仍需第三方评测和使用者实测验证。"
+  ],
+  "impact": "对AI行业而言，754B量级权重开源进一步抬高了开源模型的能力上限，也让闭源厂商的定价空间承压，纯参数规模之争正转向架构效率之争。对开发者，这意味着可以基于接近前沿能力的基座做私有化定制，但同时面临多机多卡推理、量化压缩和Agent编排的工程挑战。对普通用户，最直接的变化是GLM-5.4 API驱动的视频生成、游戏制作、3D建模等创作工具会更快普及，复杂任务一键交付的「AI打工人」体验也会来得更早。",
+  "tools": "想跟进可关注：Hugging Face/ModelScope 上的 GLM-5.4 模型卡与推理脚本，vLLM、SGLang 做高吞吐部署，KTransformers 等降低大模型显存占用的方案，以及官方 API 用于低成本试跑；Agent 方向可搭配 OpenHands、LangGraph 等框架验证其自主规划能力。"
+ },
+ "lang": "zh"
+}

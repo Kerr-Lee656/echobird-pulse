@@ -1,0 +1,24 @@
+{
+ "id": "42ac6161db6a",
+ "url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai",
+ "title": "Nvidia put $70bn into other companies in 2026, mostly AI, CNBC reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-23T19:56:35.341546+00:00",
+ "content": "Nvidia has invested at least $70bn this year, mostly in AI companies, according to a CNBC count published on Wednesday. Analysts told the network that the chipmaker could slow down in 2027.\nThe question matters to much of the industry. Nvidia sells most AI companies their chips, and it also helps to pay for many of them. That has earned it the nickname “central bank of AI”. On Tuesday, S&P Global Ratings cut its credit rating. It warned that backing customers too heavily could lead to another cut.\n148 deals in a year\nNvidia took part in 148 funding rounds in 2026, up from 97 last year, CNBC reported, citing Dealroom. The largest were for AI labs. It joined OpenAI’s $122bn round and xAI’s $20bn round. It backed Anthropic in February, then put in another $10bn after Anthropic’s stock market debut in November.\nIt has also bought into cloud companies that rent out its chips, such as Nebius. Suppliers of data centre parts got money too. Lumentum, Coherent, and Marvell received $2bn each.\nTNW reported in November that Nvidia had spent $58.1bn on stakes in nine months. The buying has not stopped. Nvidia made or promised another $11bn of investments between 26 October and 7 December, according to its latest quarterly report.\nWhy it invests in its customers\n“Most of Nvidia’s investments return to the company as orders, which is the main reason it does it,” Nick Patience, AI lead at The Futurum Group, told CNBC.\nThe money also keeps those customers on Nvidia’s technology, he said. AMD and the big cloud companies now offer other chips. Critics call this circular financing, because Nvidia helps to fund demand for its own products. A London Business School professor argued last month that such deals cannot sustain the boom on their own.\nWhat the lower rating changes\nNvidia’s AA- rating is still strong. But it uses that rating to back weaker companies, and its guarantees could cost it up to $118bn. Of that, $105bn is for an Ohio data centre campus that OpenAI will lease.\nS&P set out what could bring a second cut. One trigger is more debt, caused by large payouts to shareholders or by credit support for partners and customers. The limit is 1.5 times a measure of yearly earnings. The downgrade gives Nvidia’s partners less reason to trust it as a backstop, Semafor argued.\nA slower 2027\nPatience expects Nvidia to be choosier next year. He thinks it will ask asset managers and private lenders to put up more of the money. Small bets on young startups should continue, he said, because they cost Nvidia little.\n“It can’t walk away, however, because a good number of its customers need that support to pay for the chips,” Patience said.\nNvidia declined to comment to CNBC. In November, it said it was rigorously evaluating future investments and guarantees.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "英伟达今年投资至少700亿美元、参与148笔融资，被称为“AI央行”，但信用评级遭下调，2027年投资节奏或放缓。",
+  "background": "英伟达既向多数AI公司出售芯片，又出资扶持这些客户，形成“卖铲子又出钱买铲子”的循环融资模式，因此被业界称为“AI央行”。CNBC依据Dealroom数据统计，英伟达2026年参与148轮融资，高于去年的97轮；仅10月26日至12月7日就新增或承诺约110亿美元投资。标普全球评级周二下调其信用评级，并警告若继续大力为客户的融资作担保，可能再次下调，引发市场对AI资本开支可持续性的担忧。",
+  "key_points": [
+   "投资规模巨大：年内投入至少700亿美元，参与148笔融资，包括OpenAI的1220亿美元融资轮和xAI的200亿美元融资轮。",
+   "投资范围超出模型公司：英伟达还入股Nebius等算力租赁云厂商，并向光模块和数据中心零部件供应商Lumentum、Coherent、Marvell各投20亿美元。",
+   "循环融资逻辑：英伟达投资的钱大多最终以芯片订单形式回流，同时这些客户也被留在其技术路线上，批评者认为这种模式难以长期支撑行业繁荣。",
+   "担保敞口过大：尽管其AA-的评级仍属强劲，但英伟达已为较弱合作方提供信用担保，潜在成本最高达1180亿美元，其中1050亿美元对应OpenAI将租用的俄亥俄州数据中心园区。",
+   "2027年或转向：分析师预计英伟达将更挑剔，更多让资产管理公司和私募出钱，但对早期初创的小额投资仍会继续，因为成本很低。"
+  ],
+  "impact": "对AI行业而言，英伟达既是主要芯片供应商又是关键资金方，因此它的投资节奏变化将直接影响创企融资和技术路线的选择；评级下调提示循环融资模式风险正在被华尔街重新定价。对开发者来说，短期多芯竞争和云算力供给仍会受益，但如果2027年资金退潮，依赖英伟达光环的初创公司将面临更严格的融资环境。对普通用户来说，这意味着AI产品价格和算力供给未必一直下行，行业整合和头部集中可能加剧。",
+  "tools": "想了解相关动态，可关注Dealroom、TNW、CNBC的融资追踪，S&P Global Ratings的评级报告；技术侧可关注OpenAI、xAI、Anthropic的模型进展，Nebius等算力云平台，以及AMD等替代芯片生态。"
+ },
+ "lang": "zh"
+}

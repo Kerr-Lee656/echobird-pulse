@@ -1,0 +1,24 @@
+{
+ "id": "3cd2379bb498",
+ "url": "https://thenextweb.com/news/anthropic-shares-worst-two-day-drop-nasdaq-100-ai-debt-oracle-openai",
+ "title": "Anthropic shares lose 11% in two days, their worst run since the IPO",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-23T19:56:45.051475+00:00",
+ "content": "Anthropic’s shares have had their worst two days since the company went public last month. They fell 7.2% on Tuesday and have lost 11% this week, Bloomberg reported. The slide began on Monday, the day the Claude maker joined the Nasdaq 100.\nThe stock closed at $137.85. That values Anthropic at about $1.84tn, according to Stock Analysis. Four days earlier, it had closed above $2tn for the first time. The shares are still 66% above their IPO price of $83.\nWhy the shares fell\nFunds that track the Nasdaq 100 had to buy Anthropic before it joined the index. Other investors bought ahead of them, and the stock rose more than 30% in six sessions. Once it was in, some of them sold.\nThe swings are also larger because only about 10% of Anthropic’s shares trade publicly, Interactive Brokers strategist Steve Sosnick said. Early holders can sell up to 303 million more from 5 January.\n“This is going to be a hard stock for investors to own if they don’t turn their screen off,” Gavin Ezekowitz, chief investment officer at BFA Global Investors, told Bloomberg.\nMost analysts remain positive: 89% of those Bloomberg tracks rate the stock a buy.\nAnthropic did not fall alone on Tuesday. The main US index of chip stocks lost 4.6%, a day after Congress passed new limits on chip sales to China. Nvidia also fell 4.6% as S&P cut its credit rating.\nBorrowing keeps growing\nInvestors are also asking who will pay for the AI build-out. Morgan Stanley expects about $940bn of AI-related debt deals in 2027, up from about $670bn this year, Bloomberg reported. That much borrowing is likely to push up interest costs for every company, not only those in AI.\nBarclays asked 288 investors when AI spending will reach its highest point. Almost three-quarters said within two years, according to its survey. Yet 57% still expect the returns to be worth more than the money costs.\nOracle depends on OpenAI\nOracle says it has the money to build its data centres through its 2030 financial year. Being paid back depends partly on OpenAI, The Wall Street Journal wrote. S&P estimates that the ChatGPT maker accounts for about half of Oracle’s contracted orders.\nOpenAI’s latest funding round has drawn about $11bn, less than half its original target, according to the Journal. Some lenders already want OpenAI’s chip debt repaid sooner. It still had more than $130bn at the end of September, more than its projected cash burn of about $40bn for next year.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Anthropic 上市后两日累跌 11%，创上市以来最差表现",
+  "background": "Anthropic 于上月 IPO，发行价 83 美元，本周一正式纳入纳斯达克 100 指数。纳入前指数基金必须买入，其他投资者提前抢跑，六天内推动股价涨超 30% 并首次突破 2 万亿美元市值；入指后部分资金获利了结，股价两日跌 11%，周二单日跌 7.2%，收于 137.85 美元，市值约 1.84 万亿美元，仍比发行价高 66%。同期叠加美国芯片股整体暴跌，以及市场对 AI 基建举债规模的质疑。",
+  "key_points": [
+   "被动资金行情走完：指数基金必须买入 Anthropic，投资者提前抢跑使股价六个交易日涨超 30%；纳入指数后部分资金卖出，股价两日跌 11%，周二单日跌 7.2%。",
+   "流通盘太小放大波动：仅约 10% 的股份公开交易，早期股东从 1 月 5 日起可再减持最多 3.03 亿股，供给压力与剧烈震荡预计持续。",
+   "卖方仍普遍看多：彭博追踪的分析师中有 89% 给予买入评级，股价虽从 2 万亿美元上方回落，仍比 83 美元发行价高出 66%。",
+   "大盘与政策拖累：美国主要芯片股指数周二跌 4.6%，此前国会通过对华芯片销售新限制；英伟达同跌 4.6%，标普还下调了其信用评级。",
+   "AI 债务扩张引担忧：摩根士丹利预计 2027 年 AI 相关债务交易约 9400 亿美元（今年约 6700 亿）；巴克莱调查中近四分之三投资者认为 AI 支出两年内见顶，57% 仍认为回报能覆盖成本。"
+  ],
+  "impact": "对 AI 行业，Anthropic 的剧烈波动与 AI 债务规模暴涨叠加，市场开始追问 AI 基建究竟由谁买单，Oracle 的回报更直接取决于 OpenAI（约占其已签约订单一半），而 OpenAI 最新融资仅约 110 亿美元、不足原目标的一半。对开发者，融资环境若收紧，厂商的 API 补贴与模型定价策略可能调整，但也会推动降本与开源替代。对普通用户，短期服务与免费额度或有波动；作为投资者需注意这类新股流通盘小、解禁在即，波动极大，不宜追高。",
+  "tools": "想跟进数据可看 QQQ 等纳斯达克 100 指数基金、Interactive Brokers 的流通盘与限售解禁数据、Bloomberg 及 Stock Analysis 的估值页面；技术侧可关注 Claude API、Claude Code 与 OpenAI API 的定价与额度变化，判断融资压力是否传导到开发者成本。"
+ },
+ "lang": "zh"
+}
