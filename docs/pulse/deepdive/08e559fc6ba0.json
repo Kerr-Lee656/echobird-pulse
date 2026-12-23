@@ -1,0 +1,23 @@
+{
+ "id": "08e559fc6ba0",
+ "url": "https://tech.slashdot.org/story/26/12/22/1815223/google-deletes-blog-post-admitting-ai-search-drives-far-fewer-clicks-to-websites",
+ "title": "Google Deletes Blog Post Admitting AI Search Drives 'Far Fewer' Clicks To Websites",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-23T05:53:35.626904+00:00",
+ "content": "Google Deletes Blog Post Admitting AI Search Drives 'Far Fewer' Clicks To Websites (seroundtable.com) 41\n\t\t\t\n\t\t \t\n\t\t\t\tSearch Engine Roundtable reports that Google has removed a blog post (archived source via Wayback Machine) acknowledging that AI-powered search engines are disrupting the longstanding relationship between websites and search crawlers, with \"far fewer people click[ing] through to see the source.\" The admission appears to contradict Google's previous claims that clicks remain stable with AI Overviews. The now-deleted blog post, titled \"Is your website AI-crawler ready? How to optimize content so bots can read it,\" said:  For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of how people find information, don't crawl to build an index of links. They ingest page content directly, summarize it, and hand the user one answer. Far fewer people click through to see the source. If those crawlers can't parse your page, your product or your content doesn't make it into the response. There's no ranking penalty to notice. You're just absent.  A Google spokesperson told TechCrunch that the post, written by its Cloud Networking team, \"was framed too broadly and didn't reflect Google Search's guidance.\"\n\"This post was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases, but it was framed too broadly and didn't reflect Google Search's guidance, the spokesperson said. \"Search drives significant traffic to millions of websites, and our Search Relations team publishes official advice for site owners. We removed the post to avoid confusion, and we're sorry for the editorial lapse.\"",
+ "report": {
+  "summary": "Google 删除承认 AI 搜索导致网站点击量「远少于」过去的博文",
+  "background": "过去 25 年，搜索引擎与网站的默契是：爬虫抓取网页、参与排名，最终把「十个蓝色链接」带给用户去点击。AI 答案引擎改变了这一点——它直接读取页面内容、总结成一个答案，用户不再跳转到原网站。Google 此前一直对外称 AI Overviews 上线后点击量保持稳定，但这篇由 Google 云网络团队撰写的博文却承认「点击来源的人远少于以往」，并称若爬虫无法解析页面，内容就直接「不存在」，与排名无关。文章被删除后，Google 发言人解释其「表述过于宽泛，不符合搜索团队指引」，属于编辑失误。",
+  "key_points": [
+   "博文承认 AI 答案引擎直接消化内容并给出单一答案，跳转到原网站的流量大幅下滑，与 Google 此前「点击稳定」的说法相矛盾。",
+   "Google 称文章由云网络团队为特定 AI 智能体抓取场景写成，不代表搜索业务立场，已删除以避免误导。",
+   "新规则下网站的危机不再是排名下降，而是「完全缺席」——页面若无法被 AI 爬虫解析，内容就不会出现在答案中。",
+   "原文已通过 Wayback Machine 存档，删除行为本身在网上引发关注，TechCrunch 与 Search Engine Roundtable 均有报道。"
+  ],
+  "impact": "对 AI 行业而言，这暴露了搜索与内容生态价值分配的矛盾：模型消耗内容却不返还流量，出版商收入与版权授权谈判压力上升。对开发者来说，SEO 时代的排名优化正在转向「AI 可读性」优化，结构化数据、语义标记、允许 AI 抓取与否将成为新战场。对普通用户，答案更直接、体验更顺畅，但代价是内容创作者激励被削弱，长期可能影响信息质量和内容多样性。",
+  "tools": "值得关注：Google Search Console 与 Bing Webmaster Tools 的抓取/流量报告，用于对比 AI 摘要上线前后的点击变化；Cloudflare 的 AI Crawl Control 与 robots.txt 中的 AI 抓取策略，可控制是否允许模型抓取；Schema 结构化数据、llms.txt 等新兴规范，以及 Semrush、Ahrefs 中新增的 AI 搜索可见度指标。"
+ },
+ "lang": "zh"
+}

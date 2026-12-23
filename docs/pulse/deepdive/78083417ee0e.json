@@ -1,0 +1,24 @@
+{
+ "id": "78083417ee0e",
+ "url": "https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster",
+ "title": "OpenAI's new model designed a CPU core that's 5x faster than the reference",
+ "source": "MakeUseOf",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-23T05:53:45.824934+00:00",
+ "content": "Summary\n- GPT-Ada designed a 64-bit RISC-V core that scored 5× the reference in simulation.\n- The design met OpenAI’s CPU criteria in 90% of tests and booted Linux in simulation.\n- Physical performance may differ, and AI still can’t replace human engineering in CPU design.\nOpenAI just unveiled its most capable model to date. In one of the demos demonstrating the model's capabilities, OpenAI showed GPT-Ada building a 64-bit RISC-V CPU core. At maximum reasoning, the GPT-Ada-designed CPU core's throughput was nearly 5 times more than that of the reference CPU core.\nGPT-Ada's RISC-V core booted Linux in simulation\nThe RISC-V passed OpenAI's requirements in 90% of the designs\nOpenAI gave GPT-Ada a written specification and a design for an existing CPU core, leaving the model to choose the core's internal structure. GPT-Ada then wrote the RTL code for the 64-bit out-of-order RISC-V processor and successfully worked out the CPU's internal circuits.\nNot only that, but GPT-Ada also successfully met OpenAI's criteria laid out for the CPU 90% of the time in testing, which were:\n- Meet the requirements for the chip area.\n- The CPU's capability to execute the RISC-V instruction successfully.\n- The ability to share data successfully as a normal CPU does.\n- Outperform the reference CPU.\nFor benchmarking, OpenAI scored each design by multiplying simulated IPC (Instructions Per Cycle) and estimated maximum clock speeds. Here's how the GPT-Ada core compares against others.\nIn SemiAnalysis's test of chip-design skills, GPT-Ada scored 37,1, more than double Claude Fable's 5.2's 15.6. OpenAI also tested the CPU designs using simulations, and the resulting designs showed that the CPU was able to boot Linux successfully.\nThough these benchmarks and scores are based on simulations, proper tests would require a working physical CPU, and results for that might look different.\nIf anything, GPT-Ada promises to make complex engineering tasks like CPU design more efficient. However, it won't replace manual engineering entirely, because there's still a massive gap in setting up the design, validating results, defining constraints, and more — something an AI model can't handle solely on its own.",
+ "report": {
+  "summary": "OpenAI新模型GPT-Ada设计出64位RISC-V CPU内核，模拟性能达到参考设计的5倍。",
+  "background": "OpenAI发布其迄今能力最强的模型GPT-Ada，在演示中展示它根据书面规格和现有CPU设计，自主完成64位乱序执行RISC-V处理器的内部架构选型并编写RTL代码。芯片设计长期被视为人类工程师的最后阵地之一，需要架构、面积、时序、功耗等多目标权衡。此前AI主要用于辅助EDA流程中的局部优化，而这次尝试端到端生成处理器内核，叠加SemiAnalysis芯片设计基准测试的高分，进一步加剧了“AI能否替代硬核工程岗位”的讨论，但结果尚停留在仿真层面。",
+  "key_points": [
+   "GPT-Ada在最高推理档位下，模拟吞吐量约为参考CPU内核的5倍，评测以仿真IPC乘以估计最高主频计算。",
+   "模型在OpenAI设定的四大标准（芯片面积、指令执行正确性、数据共享能力、超越参考设计）中约90%的设计通过测试。",
+   "生成的RISC-V内核可在仿真环境中成功启动Linux，说明设计具备完整功能性，而非只通过单项微基准。",
+   "在SemiAnalysis的芯片设计能力测试中GPT-Ada得分为37.1，远超对比模型的15.6，差距超过一倍。",
+   "所有成绩均来自仿真，真实性能需流片验证；设计约束设定、结果验证等环节仍依赖人类工程师。"
+  ],
+  "impact": "对AI行业，这是智能体从写代码走向承担端到端硬件设计的关键尝试，可能重塑AI能力的评测标准；对开发者，RTL生成和架构探索有望成为新的AI辅助场景，但验证与签核流程仍需人工把关；对普通用户，这类进展短期影响有限，长期可能让芯片迭代更快、成本更低，但不会出现“型号发布即整颗芯片下线”的情况。需要指出，本次结果未经过实际流片，与物理芯片的功耗、时序和良率仍有很大差距。",
+  "tools": "想跟进可关注开源RTL/HDL生态：Verilog/SV生成与仿真工具链（Verilator、Icarus Verilog）、开源RISC-V核（如Rocket Chip、CVA6、BOOM）、以及Yosys+OpenROAD开源EDA流程，可用于自行复现“AI生成内核并进行仿真验证”的实验。"
+ },
+ "lang": "zh"
+}

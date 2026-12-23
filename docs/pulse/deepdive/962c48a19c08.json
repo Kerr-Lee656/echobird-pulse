@@ -1,0 +1,24 @@
+{
+ "id": "962c48a19c08",
+ "url": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal",
+ "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-23T05:53:27.136717+00:00",
+ "content": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal 16\n\t\t\t\n\t\t \t\n\t\t\t\tAmazon has struck its first shopping partnership with an external AI platform, reversing its longstanding policy of blocking third-party AI agents from accessing its site, reports CNBC. The deal allows AI startup Instinct to display Alexa-powered product recommendations directly within its chat interface using the Model Context Protocol (MCP), though shoppers must still complete purchases through Amazon's website or app. From the report:  Since last year, Amazon has blocked dozens of external agents from crawling its site and showing products in chat surfaces, including Meta's Muse and OpenAI's ChatGPT. It also sued AI startup Perplexity last November. Under the partnership, Instinct users indicate that they're looking for a product on Amazon, and recommendations appear in the chat window. Once a user clicks through to Amazon, the results potentially include Amazon ads.\nThe integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase. Instinct's agent communicates with Amazon's Alexa for Shopping bot via a model context protocol, which refers to a set of rules that dictate and streamline how agents interact with each other.",
+ "report": {
+  "summary": "亚马逊首次向外部AI购物代理开放，与Instinct达成MCP合作",
+  "background": "过去一年多，亚马逊持续封锁第三方AI代理抓取商品页，Meta的Muse、OpenAI的ChatGPT均在名单内，去年11月还起诉了Perplexity。亚马逊担心AI聊天界面截走购物入口，动摇其广告与零售体系。此次与AI初创公司Instinct签约，是亚马逊首次允许外部AI平台展示商品推荐，标志着它在\"被AI绕过\"与\"参与AI入口\"之间选择了后者，用有限开放换取流量与广告位的可控性。",
+  "key_points": [
+   "合作方式是Instinct用户在聊天中提出购物需求，亚马逊通过\"Alexa for Shopping\"机器人返回商品推荐，双方用MCP协议对接。",
+   "购物闭环仍留在亚马逊：点击推荐后跳转到亚马逊网站或App完成下单，AI代理无权替用户直接付款。",
+   "推荐结果中可能夹带亚马逊站内广告，意味着亚马逊把新的AI入口也纳入了广告变现体系。",
+   "这属于\"个案授权\"而非全面开放，亚马逊此前封禁了数十个外部代理，监管与反垄断压力是放开的重要背景。",
+   "MCP正从Anthropic提出的技术规范变成电商平台与AI应用互联的事实标准。"
+  ],
+  "impact": "对AI行业，这意味着\"代理可访问权\"从技术问题升级为商业谈判问题，平台很可能通过签约式白名单分层开放；对开发者，能抓到亚马逊商品数据的渠道变窄但更正规，MCP接入成为刚需技能；对普通用户，ChatGPT式聊天购物终于能连通亚马逊，但实际结账仍跳回官网，比价体验改善有限，广告混入推荐也需留意。",
+  "tools": "想跟进可关注：MCP（Model Context Protocol）官方规范与各语言SDK、Anthropic开源的MCP服务器示例、Alexa+ 开发者接口、Instinct 的接入申请，以及Perplexity Comet、OpenAI AgentKit等浏览器/代理方案，用来对比\"只读推荐\"与\"可代下单\"两条路径。"
+ },
+ "lang": "zh"
+}

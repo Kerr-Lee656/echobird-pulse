@@ -1,0 +1,24 @@
+{
+ "id": "4a827bcadd8a",
+ "url": "https://news.ycombinator.com/item?id=51016411",
+ "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+ "source": "Hacker News (324pts, 31c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-23T00:28:03Z",
+ "fetched_at": "2026-12-23T05:57:59.141373+00:00",
+ "content": "> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.\nhttps://web.archive.org/web/20261208220914/https://www.cloud...\nBy December 15 (the next archive.org snapshot), that sentence had been removed.\nhttps://web.archive.org/web/20261215162727/https://www.cloud...\nDoes anyone know what LLMs they're now training on customers' data?",
+ "report": {
+  "summary": "Cloudflare quietly deleted a pledge on its Responsible AI page stating it does not train LLMs on customer data, sparking questions about its AI training plans.",
+  "background": "Cloudflare has long positioned itself as a privacy-forward infrastructure provider, handling traffic and data for a huge share of the web. Its 'Responsible AI' page included a clear commitment: because Cloudflare does not train large language models itself, customers need not worry their data is being used for LLM training. That line was captured in an archived snapshot from December 8, and by the next snapshot on December 15 it had been removed. The change lands amid a broader industry trend: infrastructure and platform companies are increasingly monetizing proprietary data — logs, prompts, and network telemetry — as AI training material. Firms like Reddit, Stack Overflow, and various publishers have struck licensing deals, while Cloudflare itself has launched AI Crawl Control and pay-per-crawl features to let sites charge AI companies for scraping. The removal of the sentence, however small, reads to observers as a possible policy pivot from protecting customer data to potentially using it.",
+  "key_points": [
+   "The original text was an explicit, unambiguous promise: Cloudflare does not train LLMs, so customer data is never used for model training — a differentiator versus competitors that do.",
+   "Archive.org snapshots show the sentence present on December 8 and gone by December 15, a roughly one-week window, with no public announcement accompanying the edit.",
+   "Cloudflare has not published an explanation, so it is unclear whether the removal reflects an actual change in data practices, a legal/communications cleanup, or merely a rewrite of marketing copy.",
+   "The timing is notable given Cloudflare's active AI monetization push — tools that block or charge AI crawlers — which puts it in a position to broker web data, including data flowing through its own network.",
+   "Critics note that a vague or absent policy is worse than a clear one: without an explicit commitment, customers must rely on the general terms of service to understand what happens to their data."
+  ],
+  "impact": "For the AI industry, this is a signal that 'we don't train on your data' promises are becoming unstable and may need contractual, not marketing, guarantees. If a major CDN and edge provider begins training on customer traffic or logs, it could reshape data-licensing economics and put pressure on rivals to match — or to loudly differentiate. For developers and businesses, the practical lesson is to stop trusting webpage copy: audit your terms of service, check for data-processing addenda and zero-retention options, and consider whether sensitive workloads belong on a network that also wants to be an AI company. For regular users, the change is invisible but consequential — their requests may pass through infrastructure whose stated data commitments have quietly narrowed. Expect scrutiny, possible clarification from Cloudflare, and renewed calls for versioned, auditable AI policy pages.",
+  "tools": "To track policy changes yourself, use the Wayback Machine (web.archive.org) to diff pages over time, and services like Visualping or ChangeDetection.io for automated alerts on terms-of-service and policy pages. For privacy-conscious deployments, look at Cloudflare's own data-processing addendum and zero-retention options, or alternatives like Fastly and AWS CloudFront. Tools like Private Set Intersection frameworks and self-hosted inference stacks (vLLM, Ollama) help teams keep training and inference data in-house."
+ },
+ "lang": "en"
+}
