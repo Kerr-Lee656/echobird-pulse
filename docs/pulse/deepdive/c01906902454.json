@@ -1,0 +1,24 @@
+{
+ "id": "c01906902454",
+ "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+ "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-24T06:00:39.578843+00:00",
+ "content": "The cyberattacks are not slowing down.\nIn a Tuesday blog post, Cloudflare, a leading cybersecurity software company, said that calls to its security team had risen 3,000% since December 1, as the company saw a surge in AI-powered cyberattacks.\nThe figure shows requests for help received by Cloudflare's security team called the REACT Incident Response Unit.\nBlake Darché, VP and head of Cloudforce One at Cloudflare, told Business Insider in a statement that the team averaged \"1-2 real attacks per day\" before December 1.\nDarché attributed the rise in calls to three factors: attackers using AI tools, a surge in newly discovered software flaws, and \"widespread exposure of compromised credentials.\"\n\"Together, these factors create the perfect storm for threat actors to carry out successful cyberattacks,\" he said.\nCloudflare said that by early December, it had seen multiple groups use AI to speed up attacks, including nation-states that used the tools to breach government targets. AI can also allow for faster attacks, leaving defenders less time to respond.\n\"The most dangerous traffic we saw this month looked like it was coming from a valid customer,\" Darché said.\nCloudflare also found that attackers are focusing on sites businesses use to test software, such as \"staging, development, test, and quality assurance sites.\" Those sites often have the \"thinnest\" cyber defenses, the company said.\nAs a guardrail, Cloudflare urged companies to check what's publicly accessible and tighten access to internal sites.\nRecent attacks have already disrupted familiar consumer services. DoorDash said earlier this month that hackers used AI tools to access customer information, including delivery addresses and emails.\nAt Allstate, rolling outages have left customers unable to access their accounts online and through the mobile app. The cyberattack came just a week before the company had laid off more than 400 employees on its tech team, Business Insider reported.\nCloudflare CEO Matthew Prince told CNBC last week that banks were facing the cybersecurity equivalent of \"Y2K every single day\" and he expects the disruptions to continue for the next two years.\nOver time, those exposures could help make the internet safer, he said.",
+ "report": {
+  "summary": "Cloudflare安全求助量12月起暴涨3000%，AI驱动的网络攻击全面升级",
+  "background": "Cloudflare在博客中披露，其REACT事件响应团队收到的求助请求自12月1日以来激增3000%，此前该团队日均仅处理1-2起真实攻击。Cloudflare Cloudforce One负责人Blake Darché将原因归于三点：攻击者大规模使用AI工具、新发现的软件漏洞激增、以及被盗凭据的广泛暴露。近期DoorDash遭黑客用AI窃取客户地址和邮箱，Allstate则出现滚动式服务中断。CEO Matthew Prince警告银行业正面临“每天都像千禧虫危机”的安全局面，并预计混乱将持续两年。",
+  "key_points": [
+   "求助量暴涨3000%：Cloudflare安全响应团队此前日均仅1-2起真实攻击，12月起需求井喷",
+   "三大推手叠加：AI工具普及、新漏洞频发、泄露凭据泛滥，形成攻击者的“完美风暴”",
+   "攻击更隐蔽：最危险流量看起来像来自合法付费客户，传统基于来源的防御手段失效",
+   "薄弱环节被盯上：攻击者集中打测试、预发、QA等环境，这些站点防护通常最“薄”",
+   "国家行为体也在用：多个组织用AI加速攻击，包括针对政府目标的国家级黑客行动"
+  ],
+  "impact": "对AI行业而言，这标志着AI从“防御工具”转向“攻击加速器”，安全厂商的AI对抗能力将成为核心竞争力；对开发者来说，内部测试与预发环境不再是安全盲区，必须收紧公网暴露面、规范凭据管理、缩短响应窗口；对普通用户而言，DoorDash、Allstate等消费级服务的中断与数据泄露会越来越常见，个人需加强账户安全与凭据轮换意识，并预期未来两年服务稳定性将持续承压。",
+  "tools": "想跟进可关注：Cloudflare的免费安全体检与REACT事件响应服务、Cloudforce One威胁情报；开发者侧可上手Cloudflare Zero Trust（内网访问隔离）、WAF与Bot管理、Secrets管理工具；开源可选OWASP ZAP做测试环境扫描、HashiCorp Vault做凭据轮换、以及Gitleaks防止密钥泄漏。"
+ },
+ "lang": "zh"
+}

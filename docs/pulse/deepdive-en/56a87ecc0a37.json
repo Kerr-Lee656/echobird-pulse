@@ -1,0 +1,24 @@
+{
+ "id": "56a87ecc0a37",
+ "url": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0",
+ "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+ "source": "可灵 Kling AI",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-24T02:39:18.000Z",
+ "fetched_at": "2026-12-24T06:03:10.379160+00:00",
+ "content": "Kling 4.5 Preview 是新的领先视频模型，在文生视频和图生视频两项中均排名 #1\n它的领先优势在图生视频中最为明显，大幅领先于 PixVerse V7。文生视频的竞争更为激烈，Muse Video 2 (720p) 紧随其后\nKling 4.5 Preview 每分钟 $14.76，比 PixVerse V7 或 Muse Video 等同类模型更贵，但仍不到 Dreamina Seedance 2.5（$34.12）价格的一半\n它单次可生成最长 45 秒的视频，包含对话、音乐、音效和双声道立体声\n该预览版仅支持文生视频和图生视频，现已向 Kling AI 订阅用户开放，并可通过第三方 API 提供商使用\n祝贺 @Kling_ai 发布！\n我们的分析见下方 🧵\n原文\nKling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video\nIts lead is clearest in Image to Video, where it sits well ahead of PixVerse V7. Text to Video is a closer race, with Muse Video 2 (720p) just behind\nAt $14.76 per minute, Kling 4.5 Preview is more expensive than comparable models such as PixVerse V7 or Muse Video, but it still costs less than half as much as Dreamina Seedance 2.5 at $34.12\nIt can generate up to 45 seconds of video in a single pass, with dialogue, music, sound effects and two-channel stereo\nThe preview supports Text to Video and Image to Video only, and is available now to Kling AI subscribers, and through third party API providers\nCongratulations to @Kling_ai on the release!\nSee below for our analysis 🧵",
+ "report": {
+  "summary": "可灵 Kling 4.5 Preview 在文生视频和图生视频两项榜单中均排名第一，单次可生成最长 45 秒、带原生音频的视频，每分钟 $14.76。",
+  "background": "视频生成模型竞争在 2025 年进入“原生音频 + 长时长”阶段：Google Veo 3、字节 Dreamina Seedance、可灵、PixVerse、Muse 等模型都在争夺权威榜单（如 Artificial Analysis 文生视频和图生视频排行榜）的头名。可灵此前版本已凭画质和图生视频能力在创作者中积累口碑，但时长受限、音频需后配、定价相对偏高时常是讨论点。此次 4.5 Preview 同时支持对话、音乐、音效与双声道立体声，单次生成上限提升到 45 秒，明显是针对短剧、广告与口播内容工作流；而在 720p 档位，文生视频赛道的 Muse Video 2 与 PixVerse V7 已把差距压得很小，说明单纯的画面质量领先正被成本与时长竞争取代。可灵选择以订阅 + 第三方 API 双通道发布预览版，也反映出中国视频模型厂商加速向海外开发者市场分发的趋势。",
+  "key_points": [
+   "双榜第一，图生视频优势最明显：Kling 4.5 Preview 在文生视频与图生视频两个榜单同时登顶，其中图生视频大幅领先 PixVerse V7；文生视频则与 Muse Video 2（720p）差距很小，说明画面质量上的领先已不再悬殊。",
+   "一次生成 45 秒带声音的视频：模型单次可产出最长 45 秒片段，并原生包含对话、音乐、音效与双声道立体声，减少“先出画面再后期配音”的多环节流程。",
+   "价格中上但不离谱：每分钟 $14.76，高于 PixVerse V7、Muse Video 等同类模型，但仍不到 Dreamina Seedance 2.5（$34.12/分钟）的一半，处在“品质换溢价”的中间地带。",
+   "范围与获取方式明确：预览版仅支持文生视频和图生视频，图生视频暂无更多衍生功能；Kling AI 订阅用户可直接使用，也可通过第三方 API 提供商调用。",
+   "定位偏短剧与广告生产：45 秒时长、内建对白与立体声，明显面向短剧分镜、口播广告、短视频批量生产等对“成片即可用”要求高的场景。"
+  ],
+  "impact": "对 AI 视频行业而言，可灵拿下双榜第一再次证明中国团队在视频生成上的迭代速度，竞争焦点正从画面质量转向时长、原生音频与每分钟成本；榜单头名频繁易主，也意味着单一模型很难长期保持优势。对开发者，关键是预览版可经第三方 API 调用：45 秒带声片段能显著减少拼接、配音、对口型等中间步骤，但 $14.76/分钟的成本仍需配合批量抽卡、失败重试和成本控制策略，且应把模型调用做成可切换的抽象层，避免绑定单一供应商。对普通用户，制作短剧或口播广告的门槛进一步降低——一次生成即可得到带对白与音效的成片，但长视频仍不可用，画面一致性、人物一致性和真实感仍需人工筛选与剪辑。",
+  "tools": "可关注：Kling AI 官方站点与订阅（直接试用 4.5 Preview）；Artificial Analysis 等视频模型榜单（跟踪排名与每分钟价格）；第三方 API 聚合平台（如 fal.ai、Replicate 等常见视频模型托管服务）用于对比调用；PixVerse、Muse Video、Dreamina Seedance 2.5 作为价格与质量对照；配合 Runway、CapCut、Descript 等工具完成剪辑与音频后期，便于在实际工作流中评估成本与成片质量。"
+ },
+ "lang": "en"
+}

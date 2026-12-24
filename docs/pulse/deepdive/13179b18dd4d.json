@@ -1,0 +1,24 @@
+{
+ "id": "13179b18dd4d",
+ "url": "https://www.aibase.com/news/33082",
+ "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-24T02:01:24.321Z",
+ "fetched_at": "2026-12-24T06:01:06.802514+00:00",
+ "content": "SenseTime recently released SenseNova-Decision-4B, a lightweight open-source multimodal model. Its biggest highlight is that it can understand visuals and directly output actions, allowing it to play games autonomously without token-by-token generation. The model is built on the Qwen3.5-4B architecture, supports text, image, and video inputs, offers a context window of up to 256K tokens, and releases its weights under the Apache 2.0 license.\nSkipping Text Decoding: Strong Benchmarks, Barrier Drops to 6GB Class\nTraditional large models rely on token-by-token decoding to make decisions, while this model uses a dedicated prediction head to compute candidate actions all at once, making it better suited to low-latency scenarios such as gaming, robotics, and computer automation. In demos, it can come back from fourth place to first in SuperTuxKart and manage nitro drifting, and it can also track targets in shooter games. Across 48 benchmarks, it scored 79.02 in vision and 75.80 in text, and is claimed to outperform 27B competitors.\nThe hardware barrier is quite friendly for local gamers. An 8-bit GGUF quantized version planned for release on December 24 is expected to require just over 6GB of VRAM, making it compatible with an RTX 3060 8GB, and a 4-bit version is also on the way. Currently, the BF16 weights and inference code are already available on Hugging Face.\nHowever, the official public gameplay demo was sped up, and independent latency tests and performance on unfamiliar new games have not yet been verified. How the model competes for resources when sharing a GPU with heavy games will also determine whether it can truly be deployed for NPCs and automated testing.",
+ "report": {
+  "summary": "商汤开源 4B 多模态决策模型，看图直接输出动作，8GB 显卡可跑。",
+  "background": "当前主流大模型做决策，需要逐 token 解码文本，再解析成动作；延迟高、算力浪费大，很难满足游戏 AI、机器人控制、电脑自动化等实时场景。商汤推出 SenseNova-Decision-4B，改用专门的预测头一次性算出候选动作，跳过文本生成链路。模型基于 Qwen3.5-4B 架构，支持文本、图像、视频输入，上下文窗口最高 256K token，权重以 Apache 2.0 协议开源，属于国产团队在轻量多模态智能体方向的又一步尝试。",
+  "key_points": [
+   "架构亮点是「决策头」取代逐 token 解码，一次性输出候选动作，延迟更低，更适合游戏、机器人、自动化操作等实时场景。",
+   "官方演示中，模型能在《SuperTuxKart》从第四名逆袭夺冠、完成氮气漂移，也能在射击游戏里追踪目标，包括视觉理解到控制的全链路。",
+   "48 项基准测试中，视觉得分 79.02、文本 75.80，官方称超过部分 27B 级模型；BF16 权重和推理代码已经在 Hugging Face 上线。",
+   "硬件门槛低：12 月 24 日计划放出 8-bit GGUF 量化版，预计显存仅 6GB 出头，可跑在 RTX 3060 8GB 上，4-bit 版本也在路上。",
+   "需要注意：官方公开的实机视频经过加速处理，独立延迟测试和陌生新游戏上的表现尚未验证；它和大型游戏共用一块 GPU 时如何分配资源，也仍是未知数。"
+  ],
+  "impact": "对 AI 行业而言，「用决策头替代文本解码」的思路，可能推动更多小模型向具身智能和实时控制场景转型；本轮开源也可能拉低多模态智能体的门槛。开发者可以用 Apache 2.0 协议下载权重并直接改造，做游戏 NPC、自动化测试或机器人策略训练；量化版本让消费级显卡也能用来试验。普通用户短期内主要看到的是更便宜的游戏 bot 和 AI 陪玩体验，但离可靠的商业级 NPC 还有距离，实际效果提升仍需等独立测评。",
+  "tools": "如果想上手，可以关注 SenseNova-Decision-4B 的 Hugging Face 仓库（BF16 权重和推理代码已经有）；等 12 月 24 日发布的 llama.cpp、GGUF 8-bit 与 4-bit 量化权重，可以在 RTX 3060 这类显卡上用 Ollama 或 llama.cpp 跑起来；还可以配合 SuperTuxKart 开源游戏，自行测试决策链路。"
+ },
+ "lang": "zh"
+}

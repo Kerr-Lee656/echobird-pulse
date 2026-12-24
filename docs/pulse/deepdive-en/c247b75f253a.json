@@ -1,0 +1,24 @@
+{
+ "id": "c247b75f253a",
+ "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+ "title": "Sound Generation in ChatGPT and Codex",
+ "source": "Hacker News (2pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-24T05:16:16Z",
+ "fetched_at": "2026-12-24T06:02:11.285852+00:00",
+ "content": "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\nHeadphones on\nChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind from the start.\nSound generation works across reasoning models, but is especially powerful with GPT-6.3 Astra which can see and hear your scene, sync sounds to visual cues, and refine everything from individual effects to an entire layered soundscape.\nSound generation is available on desktop and web for all paid ChatGPT plans.\nLearn more about the model behind these capabilities and how we’re developing them responsibly:",
+ "report": {
+  "summary": "OpenAI adds a dedicated sound-generation capability to ChatGPT and Codex, letting paid users create layered sound effects, ambience, music and speech in stereo.",
+  "background": "Text-to-audio has become one of the fastest-moving frontiers in generative AI. Over the past two years, Stability's Stable Audio, Meta's AudioCraft and AudioGen, Google's Lyria, ElevenLabs' sound-effects tools and consumer music generators like Suno and Udio have shown that models can synthesize convincing effects, ambience and short musical beds. Meanwhile, video generation has exposed a gap: AI-generated visuals are often silent, and creators still hand-place sound effects in editors. OpenAI already has audio expertise from Whisper speech recognition and its voice modes, and its Codex coding agent increasingly builds games, apps and interactive scenes that need sound assets. Bundling sound generation directly into the assistant and the coding agent makes audio a first-class output alongside text, images and code, and positions OpenAI against specialist audio vendors rather than only against other chatbot makers.",
+  "key_points": [
+   "OpenAI says ChatGPT and Codex can now call a model built specifically for sound generation, producing realistic effects, ambience, instrumental music and speech in high-fidelity stereo rather than mono snippets.",
+   "The feature targets creative and developer workflows: users can retrofit audio onto an existing project, or start a new game, video or interactive world with sound designed in from the beginning.",
+   "Sound generation works across reasoning models, but OpenAI highlights GPT-6.3 Astra, which can 'see and hear' a scene, synchronize sounds to visual cues and iterate from single effects up to a full layered soundscape.",
+   "Availability is limited to desktop and web clients on paid ChatGPT plans, making this a subscriber feature rather than a free or API-first release — at least at launch.",
+   "OpenAI pairs the announcement with a pointer to documentation on the underlying model and its responsible-development approach, signaling that safety and provenance work accompanies the rollout."
+  ],
+  "impact": "For the AI industry, this is another step in OpenAI consolidating multimodal creation inside one assistant, squeezing standalone audio startups that sell sound effects or music generation as separate products. The competitive pressure will fall hardest on browser-based SFX libraries and text-to-audio APIs, though specialists may retain an edge in licensing, stem separation and fine-grained musical control. For developers, the notable shift is Codex acting as an asset pipeline: an agent that writes game code can now also generate the sounds those mechanics need, collapsing a step that previously required an external tool or marketplace. For regular users, high-fidelity stereo audio turns ChatGPT from a text-and-image helper into a rough production studio for videos, podcasts and hobby games, but it raises fresh questions about voice cloning, copyright of generated music and how users can tell synthetic audio from recorded sound.",
+  "tools": "If you want to explore text-to-audio beyond ChatGPT, look at Meta's AudioCraft (AudioGen and MusicGen, open source and runnable locally), Stability's Stable Audio Open for generative effects and loops, and ElevenLabs' sound-effects API for short, controllable clips. Freesound and BBC Sound Effects remain useful for licensed raw material to layer with generated output. For pipeline work, ffmpeg handles mixing and stereo normalization, while Godot and Unity both support importing layered ambience and one-shot effects directly as project assets."
+ },
+ "lang": "en"
+}

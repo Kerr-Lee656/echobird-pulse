@@ -1,0 +1,24 @@
+{
+ "id": "c544b864ae00",
+ "url": "https://finance.yahoo.com/technology/articles/china-eyes-rare-earth-export-200000298.html",
+ "title": "随着美中芯片战升级，中国考虑禁止稀土出口 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-23T23:59:35.160Z",
+ "fetched_at": "2026-12-24T06:01:32.760737+00:00",
+ "content": "Washington's latest attempt to curb China's semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains.\nChinese officials are weighing several retaliatory measures, including a potential outright ban on rare earth exports and restrictions on foreign-made semiconductor manufacturing equipment containing Chinese rare earth materials, Reuters reported on Wednesday, citing people familiar with the matter.\nThe potential retaliation follows Monday's congressional approval of legislation designed to restrict China's access to advanced AI chips and semiconductor manufacturing equipment.\nAmong the most controversial provisions is the MATCH Act, which would pressure U.S. allies to align their export controls with Washington's. President Donald Trump has yet to confirm whether he will sign the legislation.\nThe measures have already triggered strong opposition from European governments, particularly the Netherlands, home to semiconductor equipment giant ASML, which has warned of potentially significant disruptions to global chip supply chains.\nBeijing's leverage is considerable. According to the International Energy Agency, China accounted for approximately 91% of global refined magnet-related rare earth production and 94% of sintered permanent magnet manufacturing in 2024.\nThe timing is particularly sensitive, with the U.S.-China trade truce set to expire on January 10.\nOther critical minerals remain vulnerable to Chinese export restrictions. As Oilprice.com reported earlier this week, China resumed gallium shipments to the United States in November, but the 505-kilogram shipment represents only a fraction of annual American demand.\nWashington is attempting to reduce its dependence on Chinese critical minerals through domestic investments and international partnerships, including a recent energy security agreement with India.\nBuilding alternative supply chains, however, will take years.\nBeijing has yet to confirm whether it will implement the proposed restrictions. But any significant escalation could reverberate well beyond the semiconductor industry, threatening supplies of critical components used in electric vehicles, wind turbines, defense systems, and industrial equipment.\nWashington's efforts to weaken China's technological capabilities may once again expose the West's own strategic vulnerabilities.\nBy Charles Kennedy for Oilprice.com\nMore Top Reads From Oilprice.com",
+ "report": {
+  "summary": "中国拟以稀土出口管制反制美国芯片限制",
+  "background": "美国国会通过立法，限制中国获取先进AI芯片和半导体制造设备，其中MATCH Act施压盟友对齐出口管制，引发荷兰等欧洲国家反对。作为回应，中国正评估全面禁止稀土出口、限制含中国稀土的外国半导体设备等反制措施。中国在稀土加工领域占据主导，2024年全球精炼磁体稀土产量约91%、烧结永磁体约94%。中美贸易休战将于1月10日到期，使局势更加敏感。",
+  "key_points": [
+   "中国正评估多种反制选项，包括全面禁止稀土出口，以及限制外国制造的半导体设备中使用中国稀土材料；官方尚未确认是否实施。",
+   "美国新立法旨在限制中国获得先进AI芯片和半导体制造设备，MATCH Act还要求盟友与美方出口管制保持一致，荷兰ASML已警告供应链可能受扰。",
+   "中国在稀土加工环节优势明显：2024年占全球精炼磁体稀土约91%、烧结永磁体约94%，短期内西方难以找到替代供应。",
+   "时间点敏感：中美贸易休战1月10日到期；中国11月恢复对美镓出口，但505公斤仅占美国年需求一小部分，重建替代供应链需数年。",
+   "若限制落地，影响将超出半导体，波及电动汽车、风力涡轮机、国防系统和工业设备所需的关键零部件供应。"
+  ],
+  "impact": "对AI行业而言，先进芯片与设备供应不确定性上升，可能推高算力建设成本并拖慢扩产；对开发者，GPU及服务器交付周期和价格波动风险增加；对普通用户，电子产品、电动车和新能源设备可能面临涨价或延迟。更广泛看，关键矿产被武器化将加速供应链区域化，但短期内难以摆脱对中国稀土的依赖。",
+  "tools": "可关注IEA Critical Minerals Data Explorer、USGS《矿产商品摘要》、S&P Global Commodity Insights，以及Reuters和彭博的出口管制追踪；开发者和投资者可跟踪ASML财报、中国海关稀土出口数据及美国商务部实体清单更新。"
+ },
+ "lang": "zh"
+}
