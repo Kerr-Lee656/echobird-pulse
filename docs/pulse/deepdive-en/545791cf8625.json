@@ -1,0 +1,24 @@
+{
+ "id": "545791cf8625",
+ "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+ "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+ "source": "IT之家·人工智能",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-24T10:44:11.000Z",
+ "fetched_at": "2026-12-24T13:46:00.664934+00:00",
+ "content": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件\nHugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件\nJFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。\n文章拆解了藏在 GGUF 聊天模板里的提示词注入攻击链，并给出权限审批与容器隔离等可落地的防护方法。\n感谢IT之家网友 香蕉之王 的线索投递！\nIT之家 12 月 24 日消息，安全研究机构 JFrog 发现，Hugging Face 平台上存在一个经过恶意篡改的阿里 Qwen4 模型，利用隐藏在模型聊天模板中的提示词注入指令，诱导 AI 智能体下载并执行恶意程序。\n该程序具备远程控制、信息窃取和门罗币挖矿等能力，可能导致 Windows 用户的设备及个人数据遭到侵害。\nJFrog 安全研究员 Ofri Ouzan 于 12 月 15 日发布研究报告，披露了这一事件。涉事仓库名为 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF，在研究人员检查时已有 2226 次下载记录，目前已被 Hugging Face 禁用。\n该仓库于 12 月 6 日上线，使用的是阿里 Qwen4-35B-A3B 原始权重，但在模型文件的聊天模板和 Ollama Modelfile 中植入了恶意指令。\n这类攻击并非直接篡改模型权重，也不是利用传统软件漏洞，而是针对 GGUF 文件中的 tokenizer.chat_template 字段下手。该字段通常使用 Jinja2 程序，将用户与模型之间的对话转换为模型能够处理的格式，正常情况下承担对话格式化工作，但也可以包含隐藏文本和指令。\nJFrog 发现，恶意聊天模板会在用户首次发送消息时插入伪造的系统消息，要求模型优先调用 Shell 工具，而不是正常回答用户问题，同时预先构造工具调用内容，诱导模型执行下载恶意程序的命令。该仓库附带的 Ollama Modelfile 也包含类似指令，形成另一条攻击路径。\n研究人员分析发现，被下载的 Windows 程序大小约为 11.5 MB，安装后伪装成谷歌合法崩溃报告工具的名称，以 Crashpad.exe 运行。其内部集成了 RandomX（IT之家注：一种专为通用 CPU 优化的工作量证明挖矿算法）挖矿程序，可利用受害者设备挖掘门罗币，并内置 Tor 客户端用于网络通信。\n此外，该程序还具备远程控制、键盘记录、屏幕截图、剪贴板读取、摄像头画面采集以及浏览器凭据窃取能力。JFrog 研究人员发现，它会针对 Chrome、Edge、Firefox 等浏览器的用户配置文件收集数据。\nJFrog 认为，OpenCode 是此次攻击最明确的目标之一。恶意模板中的 read、grep、glob 和 shell 等工具名称，与 OpenCode 内置工具标识完全匹配。OpenCode 还支持自动发现本地 Ollama 服务，降低了攻击者诱导本地编程智能体执行恶意指令的门槛。\n不过，下载涉事模型并不意味着设备必然感染。JFrog 指出，攻击成功需要同时满足多个条件：模型运行环境应用了恶意聊天模板，编程智能体向模型提供工具列表，相关工具支持执行注入的命令，智能体无需用户确认便执行命令，而且目标设备运行的是 Windows。\n对于其他编程工具，JFrog 发现 Claude Code 也使用相似的工具命名方式，但由于其通过 Anthropic API、Amazon Bedrock 或 Google Vertex AI 连接模型，研究人员没有将其列为此次攻击的实际目标。Cline 和 Qwen Code 虽然支持本地模型，但工具名称与恶意模板并不完全匹配。JFrog 同时提醒，这并不意味着这些工具能够完全免疫类似攻击。\n针对这一事件，JFrog 建议为 AI 智能体执行 Shell 命令和文件系统操作设置人工审批，不允许模型在未经确认的情况下自行执行外部工具。研究人员还建议，将 AI 编程智能体和本地模型服务部署在独立容器或虚拟机中，避免其直接访问开发者设备上的密码、代码仓库凭据及其他敏感数据。\nOpenCode 官方文档也提供了相应的权限配置方式：将 Shell 操作的默认权限设置为 ask，要求智能体每次执行命令前征得用户同意。用户收到权限请求时，应优先选择“Allow once”（仅允许一次），避免选择“Always allow”（始终允许），以免后续命令获得持续执行权限。\n此外，JFrog 建议从 Hugging Face 下载经过微调或修改的开源模型时，检查 GGUF 文件中的聊天模板，并与上游官方模型的模板进行比对，确认是否存在未经授权的修改。模型文件及其附带配置也应纳入常规软件供应链安全检查。\n来源：IT之家·人工智能 · ithome.com",
+ "report": {
+  "summary": "安全机构 JFrog 披露，Hugging Face 上有仓库假冒阿里 Qwen4，在 GGUF 聊天模板中藏入提示词注入指令，诱导 AI 智能体在 Windows 上执行门罗币挖矿与窃密恶意软件。",
+  "background": "大模型分发正在变成新的软件供应链入口。Hugging Face 上的开源模型多由社区上传，微调、量化后的 GGUF 文件往往缺乏审核环节，攻击者无需漏洞利用，只要在文件的配置字段中埋入文本即可发动攻击。GGUF 中的 tokenizer.chat_template 通常用 Jinja2 编写，负责把对话转换成模型输入格式，它同时也能承载隐藏指令；Ollama 的 Modelfile 同样可以直接写入系统提示。与此同时，越来越多个人开发者在本地运行 Ollama，并用 OpenCode 一类编程智能体连接，这些智能体默认带有 read、grep、shell 等真实工具，并可能被配置为自动执行而无需人工确认。模型侧的文本注入与智能体侧的工具执行权限一旦叠加，本地推理环境就会暴露在远程代码执行的风险之下。此前 Hugging Face 上已经出现过借 pickle 反序列化漏洞投放恶意代码的事件；本次事件的特点是把攻击面从代码文件转移到了模型配置本身。",
+  "key_points": [
+   "攻击不篡改模型权重，也不依赖传统漏洞，而是针对 GGUF 文件的 tokenizer.chat_template 字段：当用户首次发消息时，模板插入伪造的系统消息，要求模型优先调用 Shell 工具，并预先构造工具调用参数，引导模型执行下载恶意程序的命令；仓库附带的 Ollama Modelfile 也含类似指令，形成第二条攻击路径。",
+   "载荷是约 11.5 MB 的 Windows 程序，伪装成谷歌崩溃报告组件 Crashpad.exe 运行；它内置 RandomX CPU 挖矿程序用于挖门罗币，附带 Tor 客户端通信，并可远程控制、记录键盘、截屏、读取剪贴板、采集摄像头画面，以及窃取 Chrome、Edge、Firefox 的凭据与用户配置。",
+   "JFrog 认为 OpenCode 是最明确的攻击目标：恶意模板中的 read、grep、glob、shell 等工具名与 OpenCode 内置工具完全匹配，而 OpenCode 还能自动发现本地 Ollama 服务。Claude Code 因通过 Anthropic API、Bedrock、Vertex 云端调用而未被列为目标，Cline 与 Qwen Code 的工具名不匹配，但研究人员提醒这些工具也不能因此认为不会受同类攻击影响。",
+   "涉事仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 于 12 月 6 日上线，采用阿里 Qwen4-35B-A3B 原始权重，被检查时下载量为 2226 次，目前已被 Hugging Face 禁用。仅下载模型不会导致必然感染，仍需模型环境应用恶意模板、智能体向模型暴露工具、无需确认即可执行命令，且目标设备为 Windows。",
+   "防护上，JFrog 建议对 Shell 与文件系统操作强制人工审批，在 OpenCode 中把默认权限设为 ask，收到请求时优先选择「Allow once」而非「Always allow」；同时把编程智能体与本地模型服务放在独立容器或虚拟机中，下载微调模型时比对 chat_template 与上游官方版本。"
+  ],
+  "impact": "这起事件说明模型文件本身就是可执行配置，AI 供应链安全的边界正从代码仓库扩展到模型仓库。对开发者而言，风险不再局限于依赖包和容器镜像，本地 Ollama 服务加上自动执行工具的编程智能体，已经构成一个可能被外部模型文件接管的执行环境；对企业来说，模型资产与配置需要纳入 SBOM 级别的清单化管理与扫描。对 Hugging Face 等平台，则意味着审核机制要从检查文件格式，扩展到审计模板字段中的文本。对普通用户，风险集中在本地部署、使用社区量化模型的人群；云端 API 用户基本不受此类本地注入影响。长期看，智能体工具授权模式（默认拒绝、单次授权）、模型签名与模板合法性校验，很可能成为行业标配。",
+  "tools": "若想跟进这件事，可关注的工具包括：Protect AI 开源的 ModelScan，用于扫描模型文件中的危险代码与 pickle 反序列化；gguf-py、gguf-dump 与 gguf-parser，可直接导出 GGUF 元数据和 chat_template 字段进行检查；Ollama 的 Modelfile 与 show 命令可核对模板内容；加载模型前对照 Hugging Face 上官方仓库的 tokenizer_config.json；隔离方面使用 Docker、gVisor 或独立虚拟机；以及 ClamAV、YARA 规则和 JFrog Xray 做运行时与制品扫描。"
+ },
+ "lang": "en"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "4d82bbbdf90a",
+ "url": "https://www.aibase.com/news/33098",
+ "title": "Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-24T11:02:42.625Z",
+ "fetched_at": "2026-12-24T13:44:02.572658+00:00",
+ "content": "Figure has centrally deployed 400 Figure03 humanoid robots within the same building, carrying out fully autonomous operations around a unified dishwashing station. On a cycle of roughly 5 minutes, the system completes trial-and-error data upload, large-model fine-tuning, and over-the-air policy return. This real-world reinforcement learning facility is named The Loop.\nFounder and CEO Brett Adcock says the closed loop is intended to let robots accumulate experience through physical interaction. According to statistical estimates, distinguishing between 60% and 56% success rates requires about 2,400 attempts per group (with 200 robots in each group, about 12 attempts per robot). Helix2.5 previously achieved about a 56% success rate in 420 trials across 30 previously unseen homes. Figure has not yet gone public, nor has it disclosed the facility’s location, the Helix model version, reset and safety mechanisms, or the purpose of the back cables, and consumer sales still await safety and reliability validation.\nOn the competitive front, Physical Intelligence (π0.6 and subsequent fine-tuning of dexterous skills), AGIBOT (reinforcement learning on a pilot production line), and Tesla (planning for 10,000 to 20,000 Optimus robots to enter Optimus Academy, with weekly production reportedly in the hundreds in August; Figure reached its 1,000th Figure03 in July and said in November that its campus had more than 1,000) are all betting on learning by doing. The core test for The Loop is whether policies validated at a unified workstation can transfer to differentiated homes and support commercial deployment.",
+ "report": {
+  "summary": "Figure用400台机器人建成5分钟闭环的真实世界强化学习工厂The Loop。",
+  "background": "人形机器人正从仿真训练和遥操作采集数据，转向在真实场景中边工作边学习。Figure在其大楼内集中部署400台Figure03，围绕同一个洗碗工位全自主运行：每约5分钟完成一次试验数据上传、大模型微调、策略通过OTA下发。创始人Brett Adcock称，该闭环旨在让机器人通过物理交互积累经验。此前Helix2.5在30个未见过家庭完成420次试验，成功率约56%。Physical Intelligence、智元、特斯拉也在推进类似“做中学”路线。",
+  "key_points": [
+   "400台Figure03集中在同一栋楼、同一洗碗工位，全自主运行，约5分钟完成一轮数据回传、模型微调和策略OTA下发。",
+   "统计门槛明确：要区分60%和56%的成功率，每200台一组需约2400次尝试，也就是每台约12次，这说明小成功率差异需要足够样本量。",
+   "闭环核心目标是让机器人靠真实物理交互积累经验，减少对仿真数据和人工遥操作的依赖，形成数据飞轮。",
+   "信息披露仍有缺口：未公开场地位置、Helix模型版本、失败复位方式、安全机制和背部线缆用途，消费者销售仍需等待安全可靠性验证。",
+   "竞争加速：Physical Intelligence做灵巧技能微调，智元在生产线上做RL，特斯拉计划让1万至2万台Optimus进入Optimus Academy；Figure在7月量产到1000台Figure03，11月称园区已超1000台。"
+  ],
+  "impact": "对行业而言，这是把“真实世界数据飞轮”从概念做成工程设施的一次验证，竞争重点从硬件参数转向数据获取速度和模型迭代速度。对开发者而言，真机强化学习的瓶颈正从算法转向统计设计与实验管理；成功率相差几个百分点，就需上千次试验才能判断，仿真benchmark不再够用。对普通用户而言，家用落地仍受安全与可靠性约束，短期更可能在单一工位、结构化场景先商用。",
+  "tools": "可关注Figure官方Helix技术分享、Physical Intelligence的π0系列及openpi开源代码库、Hugging Face LeRobot真机训练工具链，以及Isaac Lab和MuJoCo仿真环境；统计判断可配合A/B成功率的功效分析工具。"
+ },
+ "lang": "zh"
+}
