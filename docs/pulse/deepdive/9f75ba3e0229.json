@@ -1,0 +1,24 @@
+{
+ "id": "9f75ba3e0229",
+ "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+ "title": "OpenAI faces a $90B compute bill in 2027, The Information reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-24T19:57:47.582439+00:00",
+ "content": "OpenAI’s compute bill could reach at least $90bn in 2027, The Information estimated on Wednesday. It could rise to between $120bn and $160bn in 2028. Valida Pau, Jemima McEvoy, and Aaron Holmes reported that the payments may push OpenAI to go public soon.\nThe estimate is not an official OpenAI figure. The reporters worked it out from public contracts, OpenAI’s earlier forecasts, and people who know its finances. TNW has not independently verified it.\nOpenAI has several ways to manage capacity, control costs, and pay for growth, a company representative said, according to Yonhap. The representative also pointed to Jalapeño, its own AI chip.\nWhat OpenAI has to pay for\nOpenAI set out a plan this year to spend $750bn on computing power through 2030, according to The Information. The Financial Times reported a higher total from a July presentation, about $856bn, which also covered infrastructure.\nOne of the largest contracts is with Oracle. It is worth $300bn over about five years. The Information expects payments to start next June and to reach about $25bn in the first year.\nThe final bill could change. It depends on how quickly suppliers deliver capacity, how many chips OpenAI buys, and how well those chips perform.\nOpenAI expects revenue to triple\nOpenAI expects revenue of about $105bn next year, up from $35bn this year. The compute estimate alone equals about 86% of that.\nRecent growth has been slower than planned. Annualised revenue was about $50bn at the end of November, nearly 20% below target, The Wall Street Journal reported. That was roughly the same as two months earlier.\nChief financial officer Sarah Friar has rejected the idea of a slowdown. She expects fourth-quarter growth to be similar to the third quarter’s, she told a Wells Fargo conference on 7 December. Stocktwits reported her remarks, citing an investor’s account.\nFriar also defended the spending at an Axios event this month. She said that OpenAI is investing in AI:\n“not to create revenue, but in order to create revenue to create AI.” Sarah Friar, OpenAI chief financial officer\nCash today, less by 2028\nOpenAI has about $130bn in cash, according to Friar. It expects to burn $45bn this year and another $40bn in 2027. The 2027 figure assumes that revenue reaches $105bn. Without new money, its cash could fall to about $85bn by early 2028, The Information estimated.\nNew money is getting harder to find. OpenAI has raised $11bn of the $20bn it wants from investors. Some banks are wary of expanding its unused $5.2bn credit line, Reuters reported on 16 December. Lenders have also asked for shorter chip loans.\nAn IPO, or other ways to pay\nOpenAI could list as early as spring, according to The Information. Its president, Greg Brockman, has said that an IPO in 2027 is the most likely outcome. The company has not set a date.\nIt has other options if it cannot raise enough, the report said. OpenAI could ask suppliers for more time to pay, or rent computing power to other developers. It is also considering selling some of its own chips to cloud partners and leasing them back.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "OpenAI 2027年算力账单或达900亿美元，IPO压力上升",
+  "background": "The Information 基于公开合同、OpenAI 此前预测及知情人士估算，OpenAI 2027年算力支出至少900亿美元，2028年可能升至1200亿至1600亿美元。OpenAI 今年公布到2030年投入7500亿美元算力的计划，其中与 Oracle 的合同约3000亿美元、为期约五年。公司同时面临收入增长不及预期、现金消耗大和融资趋紧，IPO 被视为重要出路。",
+  "key_points": [
+   "2027年算力账单至少900亿美元，2028年或达1200亿至1600亿美元；该数字是媒体估算，并非 OpenAI 官方口径。",
+   "OpenAI 预计明年收入约1050亿美元，算力支出 alone 约等于收入的86%；但11月底年化收入约500亿美元，比目标低近20%。",
+   "公司现金约1300亿美元，今年烧钱450亿美元、2027年再烧400亿美元；若无新资金，2028年初现金或降至约850亿美元。",
+   "融资环境收紧：目标融资200亿美元仅完成110亿，部分银行对扩大52亿美元授信额度犹豫，并要求更短的芯片贷款期限。",
+   "OpenAI 可选 IPO、要求供应商延期付款、对外出租算力，或向云伙伴出售自研芯片再回租；Greg Brockman 称2027年 IPO 最可能。"
+  ],
+  "impact": "对 AI 行业，这意味着算力军备竞赛的资本门槛继续抬高，供应链合同和融资能力将决定头部玩家座次。对开发者，算力供给和推理价格可能更受 OpenAI 财务策略影响，需关注容量与成本波动。对普通用户，若成本压力传导，订阅价格、免费额度和产品上线节奏都可能收紧；IPO 则可能带来更透明的财务披露。",
+  "tools": "可关注 The Information、SEC 文件跟踪财务与合同；用 OpenCost、Kubecost 核算算力成本；用 vLLM、SGLang 评估推理成本；并跟进 Oracle OCI 与 OpenAI 自研芯片 Jalapeño 的进展。"
+ },
+ "lang": "zh"
+}

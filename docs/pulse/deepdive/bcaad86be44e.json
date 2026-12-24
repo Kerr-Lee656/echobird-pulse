@@ -1,0 +1,24 @@
+{
+ "id": "bcaad86be44e",
+ "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill",
+ "title": "中国敦促美国不要实施芯片法案，并确认延长贸易休战期 - South China Morning Post",
+ "source": "www.scmp.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-24T17:04:03.247Z",
+ "fetched_at": "2026-12-24T19:58:35.471438+00:00",
+ "content": "Advertisement\nChina urges US not to implement chip bill, confirms 6-month trade truce extension\nSeparately, China’s commerce ministry accuses US of expanding tech restrictions from ‘small yard, high fence’ to ‘large yard, iron curtain’\n3-MIN READ3-MIN\n12\n Listen\nXinyi Wuin Beijing\nChina and the United States have extended their trade truce ahead of its January 10 expiration, Beijing has confirmed.\nThe truce will be extended for six months, following discussions during Chinese President Xi Jinping and US President Donald Trump’s meeting in Miami last week, China’s Ministry of Commerce said in a statement on Thursday.\n“This extension meets the expectations of the people of both countries, and will inject greater certainty and stability into China-US economic and trade cooperation and the global economy,” the statement said.",
+ "report": {
+  "summary": "中美确认延长贸易休战半年，中方呼吁美方勿实施芯片法案",
+  "background": "中美贸易休战原定于1月10日到期，北京在到期前确认将其再延长六个月，依据是习近平与特朗普上周在迈阿密的会晤。中方商务部称，此举符合两国人民期待，将为中美经贸合作和全球经济注入更多确定性与稳定性。但同期，中方公开敦促美国不要实施芯片法案，并批评华盛顿把对华技术限制从“小院高墙”扩大为“大院铁幕”。这延续了数年来的格局：关税层面阶段性缓和换取喘息空间，半导体与先进算力层面的出口管制却持续加码，经贸谈判与科技竞争两条线并行推进。",
+  "key_points": [
+   "贸易休战再延六个月：赶在1月10日到期前，中方确认基于两国领导人迈阿密会晤的讨论延长休战，并表示这将带来更多确定性和稳定性。",
+   "中方点名反对芯片法案落地：商务部明确敦促美国不要实施芯片法案，认为相关限制性安排会干扰两国企业的正常经贸往来。",
+   "措辞升级指向全面围堵：中方将美方做法从“小院高墙”定性为“大院铁幕”，意指限制范围从少数关键技术扩展到更广泛领域。",
+   "缓和与收紧同时存在：关税层面的休战换取时间窗口，但半导体设备、先进制程、算力芯片等方向的管控并未同步放松。",
+   "中方主打全球经济叙事：官方表述强调对全球经济的稳定作用，意在争取国际社会对美方技术管制升级的疑虑与反对。"
+  ],
+  "impact": "对AI行业而言，最直接的变量是先进算力芯片的可获得性——若芯片法案及配套限制继续收紧，训练与推理的硬件成本、交付周期和供应链布局都会承压，云厂商与芯片厂商可能继续分散采购与产能。对开发者来说，休战降低了关税层面的不确定性，但工具链、框架、GPU 供应被“卡点”的风险仍在，需要提前规划推理优化、国产算力适配与开源模型替代方案。对普通用户，短期是电子产品与云服务价格趋于稳定，长期则取决于管制升级是否抬高 AI 产品的成本与可用性。",
+  "tools": "可关注：美国 BIS 出口管制清单与 ECCN 目录（跟踪管制边界）；RISC-V 与开源芯片设计项目（OpenTitan、Chipyard）评估自主路线；昇腾 + MindSpore、寒武纪等国产算力生态；推理侧降本工具 vLLM、llama.cpp、Ollama，用于在受限算力下提升吞吐、降低单位成本。"
+ },
+ "lang": "zh"
+}

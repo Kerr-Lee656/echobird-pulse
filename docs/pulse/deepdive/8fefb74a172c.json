@@ -1,0 +1,24 @@
+{
+ "id": "8fefb74a172c",
+ "url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
+ "title": "OpenAI 正在招聘人员负责实体门店业务，薪酬最高达 42.3 万美元 - Business Insider",
+ "source": "www.businessinsider.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-24T17:19:35.018Z",
+ "fetched_at": "2026-12-24T19:58:26.853891+00:00",
+ "content": "Now that you're done with your holiday shopping, get ready to browse the aisles at the OpenAI store.\nTwo recent OpenAI job postings hint that the AI giant is planning a push into physical retail as it gears up to launch a mystery hardware device created by legendary Apple designer Jony Ive.\nA job ad for a \"channel lead\" on the hardware marketing team describes a person who will \"set the retail strategy\" for OpenAI and build joint launch and marketing plans with retail partners.\nThe role is based in San Francisco, and OpenAI says it will pay up to $423,000 in compensation, plus equity.\nA separate listing for a \"visual merchant\" on the same team says the role will involve creating displays and hands-on demo stations at \"OpenAI-owned experiences, and third-party retail.\" This candidate can expect to receive up to $318,000 in compensation, plus equity, according to the listing.\n\"You'll work with Creative, Design, and retail partners to build displays that tell a clear product story and make it easy for customers to get hands-on,\" the job ad reads.\nThe listings don't establish whether the OpenAI-branded retail spaces will be permanent shops or temporary pop-ups.\nOpenAI declined to comment. Fortune earlier reported on the hardware marketing team job postings.\nOpenAI wouldn't be the first AI company to enter the physical retail space.\nMeta debuted a Meta Store in Burlingame, California, in 2022, selling devices including its Meta Quest 2 VR headsets and the now-discontinued Meta Portal video-calling and smart displays. It later launched a network of 15 Meta Lab stores across the US, where visitors can demo its AI glasses and Quest 3 headsets and attend workshops. It also has more than 50 Meta Lab \"store-in-store\" spaces at Best Buy locations across the U.S. and Canada.\nAI companies have also dabbled with promotional pop-ups, encouraging visitors to demo their products. Anthropic took over a newsstand in New York City in 2025, handing out coffee and merch. That same year, Perplexity opened \"Café Curious\" in Seoul, South Korea, offering Perplexity Pro subscribers a discount on their beverages. This month, OpenAI brought a showroom to a Seoul café, where visitors could try out its Dots AI agent.\nOpenAI has kept the details tight about what form its upcoming hardware product will take. Last year it acquired Ive's hardware company, io Products, in a deal valued at nearly $6.5 billion. Having initially said it was preparing a product reveal in the second half of 2026, the company then said in a February filing that its first hardware device \"will not ship to customers before the end of February 2027.\"\nIn addition to the California-based job listings, OpenAI is also hiring dedicated hardware product marketing managers in Tokyo and Seoul, according to its careers page.",
+ "report": {
+  "summary": "OpenAI 招聘零售团队，为 Jony Ive 打造的硬件筹备线下门店，最高年薪 42.3 万美元。",
+  "background": "OpenAI 与苹果前首席设计师 Jony Ive 的硬件公司 io Products 达成近 65 亿美元收购，外界普遍认为其消费级硬件将在 2026 年下半年露面，但公司 2 月的备案文件称首款设备不会早于 2027 年 2 月底出货。如今 OpenAI 在加州招聘硬件营销团队的零售相关岗位，东京和首尔也在招聘硬件产品营销经理，为即将到来的设备销售铺路。Meta 已开设 Meta Store 和 15 家 Meta Lab 体验店，Anthropic、Perplexity 也用快闪店做推广，AI 公司正从线上走向线下。",
+  "key_points": [
+   "OpenAI 设立的“渠道负责人”岗位负责制定整体零售策略，并与渠道伙伴一起安排新品联合发布和营销，年薪最高 42.3 万美元加股权。",
+   "第二个岗位是“视觉陈列”，负责在 OpenAI 自有体验空间和第三方零售场所搭建展台和可上手体验的演示区，最高薪酬 31.8 万美元。",
+   "招聘信息未说明这些 OpenAI 品牌零售空间是长期门店还是短期快闪店，OpenAI 对硬件外形和细节仍保持沉默。",
+   "招聘地点除加州外还覆盖东京和首尔，这与 OpenAI 在首尔咖啡馆设展厅、展示 Dots AI 代理的亚洲推广动作相互呼应。",
+   "首款硬件已确认不会早于 2027 年 2 月底交付，说明零售布局是为产品交付做前瞻性预铺，而非近期开卖。"
+  ],
+  "impact": "对 AI 行业而言，头部模型公司开始像消费电子品牌一样经营线下渠道，硬件竞争从性能参数扩展到门店与体验。对开发者，硬件落地意味着语音、视觉、代理类 API 将有新的终端入口，值得提前布局。对普通用户，AI 产品会像耳机、眼镜一样可以上手试用，但“先开店后卖货”的节奏也可能带来漫长等待和更高的定价预期。",
+  "tools": "关注 Meta Lab 与 Best Buy 店中店的体验式零售做法；硬件侧可参考 OpenAI 与 io 的进展、Rabbit R1、Humane、Rewind 生态；想跟进线下零售技术，可看上手指南类的 AI 硬件评测渠道和 Agent 类 API（如 OpenAI Realtime、Responses API）。"
+ },
+ "lang": "zh"
+}

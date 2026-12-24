@@ -1,0 +1,24 @@
+{
+ "id": "7b52fe6b4b37",
+ "url": "https://bit.ly/3XPGqNH",
+ "title": "Sam Altman称AI模型“现在比人类更聪明”，并呼吁联邦政府“明确方向”",
+ "source": "bit.ly",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-24T16:31:55.577Z",
+ "fetched_at": "2026-12-24T19:58:42.768802+00:00",
+ "content": "OpenAI CEO Sam Altman says it's now \"an urgent moment for AI\" that requires greater federal regulation.\n\"Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government,\" Altman wrote on X on Wednesday.\nAltman said that OpenAI has already taken steps \"on our own initiative,\" but stressed that the country and AI industry \"would benefit from clear direction from the federal government.\"\n\"In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate,\" he wrote.\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…\n— Sam Altman (@sama) December 23, 2026\nLast week, incoming Senate Majority Leader Chuck Schumer said that \"putting guardrails on AI must be our highest priority.\" It remains to be seen whether any legislation could garner the White House's support. President Donald Trump has generally preferred a light regulatory touch and has repeatedly expressed fears that onerous regulations would cost the US in the global AI race.\nAltman's call reiterates his and OpenAI's previous support for an AI-focused federal agency focused on frontier companies. His proposal bears similarities to Anthropic CEO Dario Amodei's repeated push for federal regulations, illustrating how some in the industry support federal regulation though they may differ on the details.\nAltman said that \"eventually\" the new agency \"will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future.\" He did not outline when such a time would occur.\n\"We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work,\" he wrote.\nAltman, Amodei, Google DeepMind chair Demis Hassabis, and Microsoft President Brad Smith have all expressed support for some form of outside oversight.\nNot everyone in the AI industry feels the same way.\nYann LeCun, Meta's former chief scientist and cofounder of AMI Labs, recently called out Anthropic by name, suggesting the Claude maker wants to elbow out open-source AI models. He also mentioned the effective altruism movement that some critics have accused of pushing overly broad regulations.\n\"It's all part of Anthropic's EA-fueled marketing plan,\" LeCun wrote on X. \"'Look! AI is so very dangerous! Regulate everyone (except us) and ban open source AI.'\"\nNot really. It's all part of Anthropic's EA-fueled marketing plan.\n\"Look! AI is so very dangerous! Regulate everyone (except us) and ban open source AI\"\n— Yann LeCun (@ylecun) December 24, 2026\nPolitico reported in September that Meta CEO Mark Zuckerberg expressed concerns about a national AI regulator during a private call to Trump in August.\nNvidia CEO Jensen Huang has also questioned why new federal regulations are needed. He has said that existing laws could address many concerns.\n\"Well, before we come up with new laws and new regulations, let's apply the current laws and the current regulations,\" Huang said in September when asked about an AI agency like the FDA.",
+ "report": {
+  "summary": "Altman称AI模型部分能力已超人类，呼吁联邦设AI监管机构",
+  "background": "OpenAI CEO Sam Altman在X发文称，AI模型已在一些重要维度上比人类更聪明，这是需要联邦政府关注的质变。他呼吁政府给出“明确方向”，以共享安全标准指导前沿风险管理和生态可预测性。背景是美国AI监管争论升温：参议院民主党领袖称AI护栏是最高优先级，特朗普政府偏好轻监管；Altman、Amodei、Hassabis、Smith支持某种外部监督，而LeCun、扎克伯格、黄仁勋等持怀疑态度。",
+  "key_points": [
+   "Altman将当前定性为“AI紧急时刻”：模型在某些重要方面已比人聪明，属于质变，需要联邦政府介入关注。",
+   "其核心诉求是“明确方向”而非具体法案：共享安全标准可指导前沿决策、风险管理，并让生态更可预测。",
+   "他主张设专门AI机构监管前沿公司，因技术和科学变化太快，固定立法难写持久规则，但其他立法路径也可行。",
+   "Altman提出“最终”需要限制AI相对人类的智能上限以确保人类掌控未来，但未说明何时到来、如何执行。",
+   "行业分歧明显：Anthropic等支持外部监督，LeCun批其为“EA营销”，黄仁勋则主张先执行现有法律而非新增监管。"
+  ],
+  "impact": "对AI行业，这将推动美国联邦层面AI安全标准与专门监管机构讨论，但特朗普政府轻监管倾向和行业分歧使立法前景不确定；对开发者，前沿模型公司的合规成本、透明度与风险管理要求可能上升，开源社区担心监管被用作竞争工具；对普通用户，更明确的安全底线和风险披露值得期待，但短期实际体验变化有限，且需警惕“安全叙事”与商业竞争交织。",
+  "tools": "可关注OpenAI/Anthropic安全政策博客、NIST AI风险管理框架、EU AI Act合规清单、AI Incident Database；开发者可跟进模型卡、红队测试与安全评估工具，如Garak、Promptfoo及开源LLM安全评测框架。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "28796e6f7fae",
+ "url": "https://optu.be/",
+ "title": "ChatGPT Can Now Make Feature-Length Movies",
+ "source": "Hacker News (2pts, 2c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-24T17:14:26Z",
+ "fetched_at": "2026-12-24T19:59:39.691972+00:00",
+ "content": "OpTube\nStudio\nSearch OpTube\n✕\nClear\nAll\nAnimations\nGaming\nHome\nSearch\nCreate\nLibrary\nYou\n0:00 / 0:00\nShare\nCopy link\nSubscribe\nUp next\nComments\nShow more comments\nOpTube\nUntangle yourself from the net.\nThe video site designed to be healthy",
+ "report": {
+  "summary": "A headline claims ChatGPT can now generate feature-length movies, signalling a jump from short AI clips to full-length AI-made video.",
+  "background": "AI video generation has advanced rapidly since 2024, with OpenAI's Sora, Google's Veo, Runway, Kling and Luma all pushing realism and control. The binding constraint has been duration: most systems output clips of five to twenty seconds, extendable only through stitching, which makes long-form narrative hard because characters, lighting, sets and continuity drift between shots. A feature-length film also requires script structure, sound design, dialogue, music and editing — a pipeline rather than a single prompt. The headline, published on OpTube — a video-sharing site that brands itself as 'the video site designed to be healthy' — implies OpenAI has wrapped such a pipeline into ChatGPT, turning a chat assistant into an end-to-end production tool. The page itself contains only site navigation, so the technical specifics, the model involved and any demo footage are not detailed in the available text.",
+  "key_points": [
+   "The core claim is duration. Producing a feature-length film means generating and maintaining consistency across hundreds of shots, far beyond current one-prompt clips of a few seconds.",
+   "ChatGPT would act as the interface, not just the model: scriptwriting, shot planning, generation and assembly handled through conversation rather than a separate studio tool.",
+   "The publishing venue, OpTube, is itself a video platform promoting healthier design. Distributing AI films on an independent, ad-light site signals a possible new channel outside YouTube.",
+   "Major questions remain unanswered by the page: generation cost and compute time, resolution, audio quality, visible artifacts, and who owns or can copyright the result.",
+   "Expect legal and platform pressure around likeness rights, training data, watermarking and disclosure requirements such as the EU AI Act's transparency rules for synthetic media."
+  ],
+  "impact": "If accurate, this compresses a production pipeline that normally requires a studio, months of work and millions of dollars into a chat window. For the AI industry it is a capability race escalation: duration, coherence and audio will become the benchmarks that separate the leading video models from the rest. For developers it shifts demand toward tooling around the model — editing, continuity management, asset versioning, compliance watermarking and agent-style orchestration — since raw generation will be commoditised. For regular users, short personal films and animation become plausible, but so does a flood of synthetic feature-length content, raising real concerns about misinformation, copyright, actor likeness and the copyrightability of fully AI-made works. Expect enforcement, labelling requirements and platform policy to follow quickly.",
+  "tools": "To follow this space, watch OpenAI's Sora and ChatGPT video features, Google's Veo, Runway Gen-4, Kling and Luma Dream Machine for generation; ElevenLabs and Suno for voice and music; ComfyUI and DaVinci Resolve for stitching, grading and continuity control; and C2PA/Content Credentials standards for provenance. OpTube itself is worth a look as an early venue for AI-made long-form video."
+ },
+ "lang": "en"
+}
