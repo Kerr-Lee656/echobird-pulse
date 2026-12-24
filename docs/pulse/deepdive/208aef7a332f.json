@@ -1,0 +1,24 @@
+{
+ "id": "208aef7a332f",
+ "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+ "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-24T00:14:45.889592+00:00",
+ "content": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. The company said the attacks are being carried out by various threat actors, including nation-states, which are using these tools to compromise government targets.\nCloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit.\nFirst launched in October 2025, the unit was introduced to help organizations respond to attacks and data breaches by pairing them with seasoned security veterans who could help guide their response and decision-making.\nThe company said it had seen the need for such a team, given that in the second quarter of 2025, its infrastructure had been used to stop an average of 190 billion cyber threats every day. (That metric refers not to individual cyberattacks, but to network requests identified as suspicious or potentially malicious.)\nThese days, the REACT team is staying busy, as are other cybersecurity firms. A recent report from Reuters noted that cyber firms are now having to turn hack victims away, as the number of AI-powered hacks surges.\nCloudflare says that agentic offensive frameworks, or AOFs, have allowed attackers to significantly accelerate their campaigns. However, the company has seen another shift as well—AI-powered attacks tend to first go after the places where defenses are the weakest. That means staging, development, test, and quality assurance sites are increasingly being targeted.\nThese non-production environments often lack the stricter monitoring, patching, or access controls that are found in production systems—something Cloudflare says now needs to change.\n“Non-production systems need production-level security or, better yet, an identity-gated edge to protect these sites from threat actors,” the company’s blog post states.\nThe post goes on to detail an anonymized account of a real attack, demonstrating how AI-powered hacking tools can easily iterate through different techniques or work through massive credential lists until something works. To protect organizations’ data and systems, Cloudflare recommends inventorying every domain, subdomain, and API endpoint, plus any “shadow IT” environments, legacy domains, or new properties that might be connected to the public internet.\nCloudflare was asked if it could share more detailed data around the growth in cyberattacks, but did not immediately respond. The company today has millions of free and paying customers, but does not disclose how many use its REACT team’s services specifically.",
+ "report": {
+  "summary": "Cloudflare 12月攻击响应求助量暴增3000%，AI 自主攻击工具成主因",
+  "background": "Cloudflare 于 2025 年 10 月成立 REACT 事件响应团队，帮助受害企业对接资深安全专家。该公司此前披露，2025 年第二季度其基础设施平均每天拦截 1900 亿次可疑或潜在恶意网络请求。随着智能体式攻击框架（AOF）让攻击者可以自动化地并行尝试多种技术、遍历海量凭据，攻防速度差距正在快速拉大。路透社也报道称，多家安全厂商已因 AI 驱动的攻击激增而不得不拒绝部分求助客户。袭击者包括国家背景行为体，目标涵盖政府机构。",
+  "key_points": [
+   "12月1日以来，Cloudflare 事件响应团队的求助电话暴涨约 3000%，安全厂商整体都在承受同样的压力",
+   "攻击者使用“智能体式攻击框架”（AOF）自动执行攻击、快速切换技术手段、批量尝试凭据，攻击速度大幅提升",
+   "AI 攻击优先攻击防御最薄弱处：测试、预发、QA 等非生产环境，因其监控、补丁和访问控制普遍弱于生产系统",
+   "Cloudflare 建议：非生产系统也需生产级安全，或采用身份鉴权的边缘网关加以保护",
+   "防御方应完整清点所有域名、子域、API 端点以及“影子 IT”、遗留域名等暴露面"
+  ],
+  "impact": "对 AI 行业而言，这标志着攻击自动化已从概念验证走向规模化实战，安全厂商的响应能力正接近供给上限。对开发者而言，测试环境和预发环境不再是安全盲区的“缓冲区”，它们可能成为真正的攻击入口；CI/CD、临时域名与内部 API 都需要纳入防护。对普通用户来说，遭遇数据泄露和账号被盗的概率上升，企业和政府机构面临的响应延迟和成本压力将更大。",
+  "tools": "可关注 Cloudflare 的 REACT 事件响应服务、Cloudflare One 与边缘身份鉴权方案；上手方面可先做外部攻击面盘点（如 subfinder、Amass、Shodan），再结合 OWASP ASM 与云厂商的攻击面管理功能。防御侧可尝试 Wazuh、Falco 做监控，以及 TruffleHog 做凭据泄露扫描。"
+ },
+ "lang": "zh"
+}

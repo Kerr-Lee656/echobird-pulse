@@ -1,0 +1,24 @@
+{
+ "id": "8c559124acce",
+ "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+ "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+ "source": "Ars Technica",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-24T00:14:57.436351+00:00",
+ "content": "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.\nIf that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.\nTwo people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes. Some analysts in a separate report told Reuters that the extent of the retaliation could depend on how strictly the US enforces the laws or if any meaningful exemptions are granted.\nSo far, Donald Trump has not indicated plans to sign the bill into law. Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported.\nBut even if Trump vetoes the bill, support in Congress is unanimous, so lawmakers would likely override him. Left as is, the export curbs could deepen a chip crunch in 2027, impacting consumers and companies globally, analysts forecasted, and further delaying shipments of popular consumer products.\nChip equipment makers may be screwed\nChina dominates the rare earths market, accounting for 91 percent of global refined output of rare earths used in magnets in 2024, Reuters reported. These materials make it possible to fabricate more reliable chips that are in particularly high demand due to the AI boom.\nCurrently, China requires licenses for seven of 17 rare earth elements and certain related products that are critical to chip production.\nAs 2026 winds down, some US firms dependent on rare earths are anxiously waiting to renew their annual licenses, which lapsed in November, a US official and two other people familiar with the matter told Reuters.\nChina may have held off on renewals until the 2026 Congress session ended. An analyst told CNBC that China could even tie license extension deadlines to US export-curb timelines, increasing pressure on lawmakers and the Trump administration. The move could further complicate matters for US businesses and China, as well as US allies who have expressed regret over a controversial part of the export curbs known as the Match Act.",
+ "report": {
+  "summary": "美国芯片出口管制升级，中国或以稀土断供反制，全球芯片荒恐在2027年加剧。",
+  "background": "美国国会通过严厉出口管制法案，意在打击中国芯片走私，但该法案中的“Match Act”条款引发盟友不满。特朗普尚未表态签署，反而警告此举可能引发“大规模贸易战”甚至更糟后果。不过国会支持度近乎一致，即便总统否决也很可能被推翻。中国垄断稀土精炼：2024年占全球磁材用稀土精炼产量的91%，并已对17种稀土元素中的7种及相关产品实行许可管理。多家依赖稀土的美企许可证已在11月到期，正焦虑等待续期，外界猜测中国会否将续期节奏与美方管制时间表挂钩作为谈判筹码。",
+  "key_points": [
+   "稀土是芯片制造关键材料，中国控制91%精炼产能，并已对7种稀土元素实行出口许可，手握反制利器。",
+   "美企稀土年度许可证于11月到期仍未续发，业界担心北京把许可续期与美方管制松紧直接绑定。",
+   "特朗普警告管制法案会引发“大规模贸易战”，但两党一致支持，否决大概率被国会推翻。",
+   "分析师预测若管制照原样执行，2027年芯片供应将更紧张，消费电子等热门产品交付继续延期。",
+   "反制力度取决于美国执法严格程度与豁免安排，盟友们已对法案中的“Match Act”条款表示遗憾。"
+  ],
+  "impact": "对AI行业而言，稀土是磁材与半导体设备的关键投入，供应受限将拉长设备交付周期，抬高先进制程与AI算力扩张的成本。开发者可能面临GPU等硬件价格波动、交付等待时间变长，算力租赁费用上升。普通用户则会感受到消费电子产品涨价与上市延迟，新品供货紧张的情况或延续到 2027 年。",
+  "tools": "可关注美国地质调查局（USGS）稀土与矿产报告、国际能源署关键矿产数据库，跟踪稀土库存与产能数据；工业端可研究稀土磁体无重稀土化、回收再生技术；开发者可关注供应链风险数据平台与云厂商的多区域算力调度方案，以降低硬件供应波动对业务的影响。"
+ },
+ "lang": "zh"
+}

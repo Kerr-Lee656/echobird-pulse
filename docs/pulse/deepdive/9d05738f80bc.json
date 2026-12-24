@@ -1,0 +1,24 @@
+{
+ "id": "9d05738f80bc",
+ "url": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature",
+ "title": "Grammarly Settles Lawsuit From Authors Over Its AI 'Expert Review' Feature",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-24T00:14:32.348951+00:00",
+ "content": "Grammarly Settles Lawsuit From Authors Over Its AI 'Expert Review' Feature 6\n\t\t\t\n\t\t \t\n\t\t\t\tGrammarly parent company Superhuman has agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over its now-defunct \"Expert Review\" feature, which attributed AI-generated writing advice to journalists, authors and other experts without their permission. Peter Romer-Friedman, a lawyer representing the plaintiffs, said the settlement exceeds the feature's lifetime revenue by more than 4.5 times. The Verge reports:  Superhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \"We've agreed to settle the case, and we're grateful to the experts who raised concerns about Expert Review. We took the feature down last March, before the lawsuit was filed, to rethink our approach and give experts meaningful control over whether and how they're represented. This agreement formalizes that commitment: if we introduce a similar feature in the future, experts can opt in, and we'll agree on compensation in advance. We're also establishing an advisory panel of experts to help guide how we involve them in future products. Experts should have a say in how they're represented, and we'll hold ourselves to that.\"\n[...] The settlement also requires Superhuman to \"implement groundbreaking programmatic policies that address the lawsuit's core concerns,\" as Romer-Friedman notes: \"For at least three years, (1) if Superhuman reinstates Expert Review or offers a commercial feature in which Superhuman's product presents individuals by name as the experts, editors, or authors associated with editing, writing, suggestions, or feedback, Superhuman will obtain consent from the experts (or else it will not use their names), compensate the experts an agreed-upon amount, and disclose how their names will be used; (2) if an expert or author informs Superhuman that another person is presenting their name, image, likeness, or voice without their consent on any Superhuman platform, Superhuman will review the notice within 45 days and if there is a violation of the law or Superhuman's policies Superhuman will take timely and appropriate action, which may include removing or disabling the offending content; and (3) Superhuman will establish an advisory panel of experts who will offer feedback to Superhuman on how to incorporate experts and their work into Superhuman's products.\"",
+ "report": {
+  "summary": "Grammarly 母公司以 300-350 万美元和解 AI 冒用专家名义的集体诉讼",
+  "background": "Grammarly 此前推出的 \"Expert Review\" 功能会用记者、作家等真实专家的名义输出 AI 生成的写作建议，但这些专家并未授权。该功能于去年 3 月（诉讼提起前）下线，但作者们仍发起集体诉讼，指控其侵犯姓名与人格权。母公司 Superhuman 现同意和解，金额约为该功能生命周期收入的 4.5 倍以上，并承诺若未来推出类似功能，将改为专家主动选择加入并事先约定报酬。这反映出生成式 AI 训练与应用中\"人格化包装\"越来越高的法律风险，也说明授权、署名与补偿正在成为合规关注重点。",
+  "key_points": [
+   "赔偿金额为 300-350 万美元，原告律师称已超过该功能整个生命周期收入的 4.5 倍，惩罚性意味明显。",
+   "核心问题是 AI 生成的建议被冠以真实记者、作家的名义，专家既未同意也未获得分成。",
+   "未来三年内若重启类似功能，必须事先取得专家同意、约定报酬并说明姓名使用方式，否则不得使用其姓名。",
+   "平台须建立通知机制：若专家举报他人盗用其姓名、肖像或声音，需在 45 天内核查并在必要时删除内容。",
+   "公司还将设立专家顾问小组，对产品如何引入专家及其作品提供意见。"
+  ],
+  "impact": "对 AI 行业而言，这是\"冒用真人背书\"类功能的一次明确警示：以真实专家身份为 AI 输出增加可信度，必须先拿到授权并付费，否则可能面临远超收益的赔付风险。对开发者来说，产品中任何\"专家点评\"、\"名人建议\"、数字人格等设计都需提前做好授权和审计流程。对普通用户，未来这类功能的呈现方式会变得更透明，但专家的推荐会减少或变成付费合作内容，同时用户也会更清楚哪些话是 AI 说的、哪些是真人背书的。",
+  "tools": "关注 \"人格权授权管理\" 与内容溯源工具，如 AI 生成内容水印标准 C2PA、内容来源与署名管理平台，以及用于检测虚假专家署名的问责类工具；企业内部可参考本次和解的三条政策，建立姓名授权、举报核查与专家顾问机制。"
+ },
+ "lang": "zh"
+}

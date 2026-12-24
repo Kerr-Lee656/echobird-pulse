@@ -1,0 +1,24 @@
+{
+ "id": "41996f971f0b",
+ "url": "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review",
+ "title": "Waymo now runs more than 7,000 robotaxis across 15 US cities",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-24T00:14:51.347424+00:00",
+ "content": "Waymo says it now runs more than 7,000 driverless taxis in 15 US cities, up from five at the start of 2026. Its cars give nearly a million rides and drive over 7 million miles a week, and serve six airports. That is short of the 8,000 it aimed for. Tesla’s Robotaxi has about 3,000 cars in eight cities.\nWaymo now runs more than 7,000 driverless taxis in 15 US cities, the Alphabet company said in its review of 2026, InsideEVs reported on Wednesday. It started the year in five cities.\nIts robotaxis now give nearly a million rides and drive more than 7 million miles every week, and they serve six major airports. Waymo added more than 1,200 square miles of service area this year.\nIts cars have driven more than 420 million fully driverless miles, more than half of them this year. Through September, they had 84% fewer injury crashes and 95% fewer crashes causing serious injury or worse than human drivers over the same distance, Waymo said.\nThe fleet is still short of the 8,000 cars Waymo was aiming for by the end of 2026, according to a Semafor report in October. It wants 20,000 by the end of 2027, many of them Ojai vans built on Chinese Zeekr cars.\nWaymo now serves Atlanta, Austin, Dallas, Denver, Houston, Las Vegas, Los Angeles, Miami, Nashville, Orlando, Phoenix, San Antonio, San Diego, Tampa and the San Francisco Bay Area. Next are 15 more US cities, including New York, Boston, Chicago and Washington, plus London and Tokyo. It also plans to start service in Munich and Madrid in 2027.\nIts main US rival is Tesla, whose Robotaxi service has roughly 3,000 cars in eight cities, according to InsideEVs. Tesla relies on cameras alone, while Waymo uses lidar, other sensors and detailed 3D maps.\nGrowth has brought setbacks. In May, Waymo recalled 3,791 robotaxis after one drove into a flooded road in San Antonio.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Waymo 无人出租车车队扩至 7000 辆、覆盖 15 城，规模领先特斯拉",
+  "background": "Waymo 是 Alphabet 旗下自动驾驶公司，2026 年初仅在 5 个美国城市运营，一年内扩张到 15 城，并新增超 1200 平方英里服务区。其技术路线是激光雷达加多传感器与高精度 3D 地图，与特斯拉纯视觉方案形成对比。虽然增长显著，但未达原定年底 8000 辆目标，且因一起驶入积水路面事故召回 3791 辆车，显示规模化运营仍受安全与监管约束。",
+  "key_points": [
+   "车队规模超 7000 辆、覆盖 15 城，年初仅 5 城；每周近百万次乘车、行驶逾 700 万英里，已服务 6 座主要机场。",
+   "安全数据显示，截至 9 月其致伤事故比人类司机低 84%，致重伤或更严重事故低 95%，累计完全无人驾驶里程超 4.2 亿英里。",
+   "扩张未达预期：原定 2026 年底 8000 辆目标落空，同时计划 2027 年底达 2 万辆，并将采用基于极氪的 Ojai 车型。",
+   "竞争格局上，特斯拉 Robotaxi 约 3000 辆、覆盖 8 城，主打纯摄像头方案；Waymo 则走激光雷达与高精地图路线。",
+   "增长伴随风险：5 月因一辆车驶入圣安东尼奥积水路段，Waymo 召回 3791 辆车，安全与监管仍是商业化关键变量。"
+  ],
+  "impact": "对行业而言，这标志着无人出租车从试点走向规模化商业运营，Waymo 以安全数据支撑扩张，为监管审批提供依据，也加大特斯拉及中国 Robotaxi 玩家的追赶压力。对开发者来说，多传感器融合加高精地图仍是被验证的稳健路线，感知、仿真与远程运维工具链需求上升。对普通用户，更多城市与机场将用上无人车、价格与体验持续改善，但极端天气与积水等边缘场景仍是需要留意的风险点。",
+  "tools": "可关注 Waymo Open Dataset（自动驾驶感知与仿真研究数据集）、nuScenes、CARLA 与 Gazebo 等开源仿真器，以及 Apollo、Autoware 等开源自动驾驶栈；若关注特斯拉路线，可研究纯视觉 BEV 与 Occupancy 网络的公开论文与实现。"
+ },
+ "lang": "zh"
+}
