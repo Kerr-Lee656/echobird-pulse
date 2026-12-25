@@ -1,0 +1,24 @@
+{
+ "id": "1e169131183b",
+ "url": "https://www.aibase.com/news/33104",
+ "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-25T03:49:19.030Z",
+ "fetched_at": "2026-12-25T05:53:01.021122+00:00",
+ "content": "According to media reports citing public court documents and international shipping records, Anthropic, the AI company behind Claude, is making large-scale purchases of physical books through third-party organizations in Japan, South Korea, and other places. The total weight exceeds 850,000 kilograms (about 851 metric tons), which, at an estimated 400 grams per book, equals more than 2.12 million copies.\nThe operation is internally codenamed \"Project Panama.\" Its purchasing scope covers common books, used books, niche professional works, and out-of-print books. After the books arrive in the United States, industrial equipment will cut off their spines, separate the pages, and scan them at high speed into digital corpora for model training; the original physical books will then be destroyed.\nThis strategy reflects both the structural bottleneck in training data for large models and a shift toward compliance. As generative content accounts for a growing share of the internet, physical books published before 2022 have become a high-purity data source in the eyes of organizations because they naturally contain no AI-generated text.\nBefore this, Anthropic had just faced a class-action lawsuit from authors over downloading books from pirate websites and reached a settlement for $1.5 billion. Its pivot to buying books outright and then carrying out \"destructive scanning\" is related to an earlier ruling by a U.S. federal court in California that scanning legally purchased books and destroying the originals can constitute fair use. While this move eases pressure over copyright and data contamination, it also pushes the cost boundaries and ethical controversies of acquiring training data further into the offline supply chain.",
+ "report": {
+  "summary": "Anthropic狂买212万册实体书拆脊扫描，喂养Claude",
+  "background": "大模型训练数据的枯竭已是行业共识：高质量公开网页被反复训练，而2022年后互联网上AI生成内容占比激增，使网络语料存在'自污染'风险。此前Anthropic因从盗版网站下载图书遭作者集体诉讼，以15亿美元和解；加州联邦法院随后认定'扫描合法购买的图书并销毁原件'可构成合理使用。这一判决直接推动其转向线下：通过日本、韩国等第三方渠道大规模收购实体书，内部代号'Project Panama'，运回美国后由工业设备切书扫描、原件销毁。",
+  "key_points": [
+   "规模惊人：采购总重超85万公斤（851吨），按每本400克估算约212万册，涵盖普通书、二手书、小众专业书乃至绝版书。",
+   "操作方式为'破坏性扫描'：运抵美国后机械切掉书脊、分离书页、高速扫描成数字语料，原件随即销毁——这一流程正是法院认定合理使用的关键前提。",
+   "核心动机是数据纯度：2022年前出版的实体书天然不含AI生成文本，被视为大模型训练中最干净的语料源，能有效规避'模型吃自己吐出来的东西'。",
+   "合规定位转变：从盗版下载被罚15亿美元，到花钱买书再销毁，Anthropic用真金白银把版权风险换成采购成本，但把争议推向了线下供应链。",
+   "隐忧仍在：第三方代购的图书来源、作者分文未得、珍稀/绝版书被销毁等问题，可能引发新一轮伦理和版权质疑。"
+  ],
+  "impact": "对AI行业，这意味着'数据=资本开支'时代到来，头部公司开始像囤矿一样囤语料，中小玩家在高质量数据上更难竞争，同时可能推高旧书与专业文献价格。对开发者，微调与RAG所用的高纯度、无AI污染数据将更贵，开源数据集的价值与法律风险同时上升，数据来源审计会成为工程标配。对普通用户，未来模型在事实性、文风多样性上或有提升，但你的旧书也可能被买走、扫描后销毁。",
+  "tools": "想跟进可关注：开源OCR与拆页流程如 Tesseract、OCRmyPDF、ABBYY FineReader；公开图书语料如 Project Gutenberg、Open Library、Internet Archive；数据合规与溯源工具如 Spawning 的 opt-out 数据库、C2PA 内容凭证；以及 Hugging Face 上的 Datacomp-LM、FineWeb 等开放数据集，用它们评估数据质量与污染度。"
+ },
+ "lang": "zh"
+}

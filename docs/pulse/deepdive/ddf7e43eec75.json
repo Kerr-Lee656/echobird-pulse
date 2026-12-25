@@ -1,0 +1,25 @@
+{
+ "id": "ddf7e43eec75",
+ "url": "https://www.aibase.com/news/33101",
+ "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-25T03:49:19.030Z",
+ "fetched_at": "2026-12-25T05:53:07.673566+00:00",
+ "content": "On December 24, media reports said that Wu Yonghui, head of ByteDance's core large-model team Seed and former vice president of research at Google DeepMind, will leave the company and return to Silicon Valley for personal and family reasons. As of press time, ByteDance had not responded.\nIt is reported that Wu Yonghui worked at Google for nearly 17 years and was involved in neural machine translation, RankBrain, and Gemini R&D. In February 2025, he joined ByteDance as head of foundational research for Seed and reported directly to CEO Liang Rubo. In October of the same year, following the integration of AI Lab and adjustments to reporting lines, he became a core figure regarded by the outside world as the top R&D leader.\nEarlier, in October, Huang Wenhao, who had served as co-founder and vice president of algorithms at 01.AI and was head of Seed model evaluation, was also reported to have left. On December 8, ByteDance pushed forward organizational restructuring to strengthen its AI business, with Liang Rubo concurrently serving as head of Seed Model. Wu Yonghui, Xiang Liang, Shi Guang, Zhu Wenjia and others reported to him; Volcano Engine President Tan Dai reported to Liang Rubo and dotted-line reported to Zhang Lidong and Shou Zi Chew.\nThis change comes at a window of accelerating commercialization. As of November 2026, ByteDance's large-model ARR exceeded RMB 50 billion; as of December, Doubao's average daily token usage increased sixfold year-on-year to 400 trillion, and AI has been elevated to one of its three core businesses. Over the past year, nearly 70 people left the Seed foundation model team, nearly 30 of them went to other big tech companies, and more than 30 AI companies founded by former employees have also completed fundraising, creating competition. Leading teams are seeking a balance between large-scale monetization and the turnover of top research leaders, which may test big tech companies' future organizational coordination and technology iteration efficiency.",
+ "report": {
+  "summary": "字节Seed大模型核心负责人吴永辉被曝将离职返美",
+  "background": "吴永辉在Google工作近17年，参与神经机器翻译、RankBrain与Gemini研发，2025年2月加入字节，任Seed基础研究负责人，直接向CEO梁汝波汇报，同年10月AI Lab整合后被视为Seed头号研发负责人。此前Seed模型评估负责人黄文浩已离开；12月8日字节进行组织调整，梁汝波兼任Seed Model负责人，吴永辉、项亮、石光、朱文佳向其汇报。字节正把AI列为三大核心业务之一，此时核心人物离职，引发外界对组织协同的关注。",
+  "key_points": [
+   "吴永辉是Seed基础研究核心负责人，向梁汝波直接汇报，被视为大模型研发的头号人物，其离职将影响Seed技术路线的连续性。",
+   "离职原因是个人与家庭因素，将返回硅谷；截至目前字节官方未作回应，消息仍停留在媒体爆料阶段。",
+   "Seed团队人才流失并非个案：过去一年近70人离开基础模型团队，近30人去了其他大厂，30余家由前员工创办的AI公司已完成融资。",
+   "12月组织调整已由梁汝波亲自兼任Seed Model负责人，吴永辉、项亮、石光、朱文佳等向他汇报，火山引擎总裁谭待向梁汝波汇报，并虚线汇报给张利东与周受资。",
+   "商业化正处加速期：截至2026年11月，大模型ARR超500亿元，12月豆包日均token同比增长6倍达400万亿。",
+   "高层人才密集变动，反映的是大规模变现与顶尖研究人才留存之间的治理平衡难题。"
+  ],
+  "impact": "对AI行业而言，这是顶尖研究人才在“大厂大组织”与“创业浪潮”之间流动的又一标志性事件，加剧头部团队竞争；对字节来说，短期需靠梁汝波亲自接管来稳定Seed的研发节奏与关键人才，中期考验大模型研发与火山引擎变现之间的组织协同；对开发者与普通用户，豆包与Seed模型的版本迭代节奏可能略有波动，但梁汝波直接接管意味着资源投入只会更集中，长期产品体验预计不受实质影响。",
+  "tools": "想跟进可关注字节Seed开源模型及其技术博客，以及火山引擎方舟平台的大模型API；研究侧可参考Gemini、神经机器翻译与RankBrain相关论文，了解吴永辉的技术背景；同时可关注由字节前员工创办的AI公司所推进的开源项目，作为观察人才外溢效应的窗口。"
+ },
+ "lang": "zh"
+}

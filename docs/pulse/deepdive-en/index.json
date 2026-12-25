@@ -18259,5 +18259,104 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-24T21:39:37Z",
   "fetched_at": "2026-12-25T00:11:00.344606+00:00"
+ },
+ "1f8bf0aaa452": {
+  "id": "1f8bf0aaa452",
+  "url": "https://github.com/fleetdm/fleet",
+  "title": "fleetdm/fleet — AI-native device management for every OS",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2026-12-25T05:54:03.525683+00:00"
+ },
+ "4859fa64e9b7": {
+  "id": "4859fa64e9b7",
+  "url": "https://www.csl.cornell.edu/~cbatten/pdfs/ou-optical-mem-llm-cal2025.pdf",
+  "title": "Optically Connected Multi-Stack HBM Modules for LLM Training and Inference (2025) [pdf]",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-25T05:10:43Z",
+  "fetched_at": "2026-12-25T05:54:15.883875+00:00"
+ },
+ "f3bc297e3678": {
+  "id": "f3bc297e3678",
+  "url": "https://arxiv.org/abs/2612.37768",
+  "title": "(Why) Are AI Models Dishonest?",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:54:29.992696+00:00"
+ },
+ "edec36c9bc01": {
+  "id": "edec36c9bc01",
+  "url": "https://arxiv.org/abs/2612.37838",
+  "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:54:38.252787+00:00"
+ },
+ "b609873a1b2d": {
+  "id": "b609873a1b2d",
+  "url": "https://arxiv.org/abs/2612.38051",
+  "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:54:45.379324+00:00"
+ },
+ "f7e08c688fdc": {
+  "id": "f7e08c688fdc",
+  "url": "https://arxiv.org/abs/2612.38225",
+  "title": "Capabilities of Gemini 4 in Medicine",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:54:52.916555+00:00"
+ },
+ "5f00fd9e52bb": {
+  "id": "5f00fd9e52bb",
+  "url": "https://arxiv.org/abs/2612.38327",
+  "title": "Silent gaming in clinical AI agents",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:55:23.492613+00:00"
+ },
+ "84a2116c2fa5": {
+  "id": "84a2116c2fa5",
+  "url": "https://arxiv.org/abs/2612.38463",
+  "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:55:31.739555+00:00"
+ },
+ "f72aa547ce50": {
+  "id": "f72aa547ce50",
+  "url": "https://arxiv.org/abs/2612.38824",
+  "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:55:40.657536+00:00"
+ },
+ "7a59c7e8a2a6": {
+  "id": "7a59c7e8a2a6",
+  "url": "https://arxiv.org/abs/2612.38895",
+  "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:55:50.094881+00:00"
+ },
+ "afecb5cf1386": {
+  "id": "afecb5cf1386",
+  "url": "https://arxiv.org/abs/2612.38902",
+  "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-25T05:00:00.000Z",
+  "fetched_at": "2026-12-25T05:56:01.706391+00:00"
  }
 }
