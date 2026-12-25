@@ -1,0 +1,24 @@
+{
+ "id": "d38136aa8dcc",
+ "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+ "title": "Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T19:47:17.532231+00:00",
+ "content": "Open-source developers have fixed 21,337 problems that Anthropic’s AI found in their code over two months. The free tool, OSS Scanner, has sent 85,077 reports since October, and 594 projects have signed up. About three in four of those reports have no public fix yet.\nAnthropic published the first results on Tuesday, with figures up to 15 December. Projects choose to join, and the scanner reads their code, writes up possible flaws, and suggests fixes. No person checks the reports before they go out, as Anthropic said at the October launch.\nThe total covers security flaws, ordinary bugs, and advice on making code safer. Anthropic rated 12,253 of the reports high or critical. Developers have fixed 36% of those.\nThat share is close to the rate before the tool existed, but it covers far more reports. In May, an earlier Anthropic project was finding flaws much faster than developers could fix them. The company adds a warning about the new rate. Projects that sign up may simply be more likely to act.\nSome developers are impressed\nAnthropic asked outside experts who already work with it to check a sample. They found that 99 of 100 serious reports met its standard for disclosure. The other one was a real flaw that was already public. For reports rated low, 39 of 51 passed.\n“Across roughly 120 reports, I did not find a single hallucinated vulnerability,” said Ulises Gascón, who helps run the JavaScript projects Express and Lodash, in feedback that Anthropic published.\nGascón added that about 10% met his team’s bar for a CVE, the public ID given to security flaws. Other developers told Anthropic that some ratings were too high, and that the reports were too long.\ncurl confirmed five of 45\nDaniel Stenberg leads curl, a tool that moves data across the internet. He praised the scanner when it launched. In November, he wrote on his blog that curl had received 45 security reports in one email.\nHis team confirmed five as security flaws, all of low severity. It judged 36 to be ordinary bugs, and three were not bugs at all. One was completely wrong, and its fix would have created the flaw it warned about. Stenberg noted that curl has also raised its own bar for what counts as a flaw.\n“These reports have high quality, but are way too eager to call them vulnerabilities,” Stenberg wrote.\nHe said curl may reconsider taking part if the findings stay this minor.\nTwo flaws came under attack\nOther findings have proved serious. Attackers have used two flaws that the scanner found in Drupal, software that runs websites, SecurityWeek reported. Drupal confirmed attacks on the second one on 16 December, the day it released the fix. It has not said who was behind them.\nProjects can now ask for less\nDevelopers can now tell the scanner to skip less serious findings. Anthropic may also pause scans until a project has dealt with most of its reports. It estimates the cost so far at $8.7m in AI usage, which it pays itself.\nSecurity work is growing elsewhere too. Mozilla’s Firefox team now spends 27% of its effort on security fixes, up from about 10% a year ago. From 1 January, Anthropic will also give software makers 30 days, not 90, before it publishes serious flaws. That rule does not cover the scanner’s unchecked reports.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Anthropic开源扫描器两月报8.5万漏洞，四分之一已修复",
+  "background": "今年10月，Anthropic推出免费工具OSS Scanner，自动扫描加入项目的开源代码，生成漏洞报告和修复建议，且报告未经人工审核就直接发送给维护者。这一模式在AI安全领域引发争议：今年5月的早期项目曾出现“AI找漏洞的速度远快于开发者修复速度”的情况。此次是首次公布两个月的数据，恰逢业界对AI生成的低质量漏洞报告（俗称“AI slop”）日益担忧，Mozilla等团队的安防投入也在显著上升。",
+  "key_points": [
+   "规模与修复率：10月以来共发出85,077份报告，594个项目报名，已修复21,337个问题，约占25%；其中12,253份被评为高危或严重，修复率为36%。",
+   "质量抽查：外部专家抽查约120份报告，严重级别99/100达标，未发现完全虚构（幻觉）的漏洞；但只有约10%达到团队申请CVE（公开漏洞编号）的标准。",
+   "curl案例：curl一次收到45份安全报告，仅确认5个低危漏洞，36个是普通bug，3个根本不是问题，其中一个“修复建议”反而会制造漏洞。Stenberg评价：质量高，但太急于把问题称为漏洞。",
+   "真实风险仍在：扫描器在Drupal中发现的2个漏洞已被攻击者利用，Drupal在12月16日发布补丁当天确认遭攻击。",
+   "产品调整：开发者可要求跳过低级别发现，Anthropic也可在项目处理完积压报告前暂停扫描；至今AI调用成本约870万美元，由Anthropic自付。"
+  ],
+  "impact": "对AI行业，这是一次罕见的公开量化实验：AI找漏洞“召回率”不错，但“精确率”和严重级别标注仍有瑕疵，说明“AI审计+人工分诊”才是可行路径。对开发者，免费扫描扩大了安全覆盖面，但也带来报告过多、措辞过长的负担，维护者可能选择退出。对普通用户，Drupal被真实利用说明AI确实能帮开源生态补洞；同时Anthropic把严重漏洞的公开等待期从90天缩短至30天，虽然该规则不覆盖扫描器未经审核的报告，但整体加速了修复节奏，长期利好。",
+  "tools": "想跟进可关注 Anthropic OSS Scanner（免费、需项目报名），并与 curl 的披露流程、CVE/NVD 编号体系对照；想自行排查可试用 Semgrep、CodeQL、Snyk 等静态分析工具，或关注 Mozilla 的安防实践。"
+ },
+ "lang": "zh"
+}

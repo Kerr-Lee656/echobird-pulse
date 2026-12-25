@@ -1,0 +1,27 @@
+{
+ "id": "d2a7a092fdfe",
+ "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+ "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+ "source": "OpenRouter",
+ "site_name": "AI HOT 精选",
+ "published_at": "2026-12-25T14:49:17.000Z",
+ "fetched_at": "2026-12-25T19:49:55.853074+00:00",
+ "content": "OpenRouter· @OpenRouter · X·\nKimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型\n月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 openrouter.ai/moonshotai/kimi… 试用。\nOpenRouter 上线 Moonshot 首个 Flash 模型，原文给出 1M 上下文、多模态输入和具体价格，可直接评估接入成本。\n来自 @Kimi_Moonshot 的 Kimi K3.2 Flash 已上线：这是 Moonshot 的首个 Flash 模型，支持 1M 上下文以及图像和视频输入，输入价格为 $0.30/M，输出价格为 $1.20/M。\n来源：OpenRouter · x.com",
+ "report": {
+  "summary": "Moonshot's first Flash-tier model, Kimi K3.2 Flash, debuts on OpenRouter with 1M context, native image and video input, priced at $0.30/$1.20 per million tokens.",
+  "background": "Moonshot AI (月之暗面) built its reputation on the Kimi series of long-context models, and has increasingly pushed into coding and agent workloads where Chinese labs compete hard on price. The \"Flash\" naming follows a tiering convention popularised by Google's Gemini Flash line: a faster, cheaper variant optimised for high-volume, latency-sensitive use rather than peak benchmark scores. Launching on OpenRouter — a third-party aggregator that exposes hundreds of models behind one API key — is now a standard go-to-market move. It lets developers compare pricing and quality side by side, and gives a lab instant reach without building billing and SDK infrastructure. For Moonshot, a Flash model signals a shift from competing purely on flagship capability toward competing on tokens-per-dollar in production agent pipelines.",
+  "key_points": [
+   "Positioning as Moonshot's first Flash model",
+   "Kimi K3.2 Flash is Moonshot's first entry in the \"Flash\" tier, a label now widely understood to mean a smaller, faster and cheaper sibling to a flagship model. The stated targets are coding, reasoning and agentic tasks — workloads where many short, frequent calls matter more than a single brilliant answer. That makes it a volume play rather than a leaderboard play, and it puts Moonshot directly against the budget tiers of other labs.",
+   "1M-token context with native image and video input",
+   "The model advertises a 1M-token context window plus native image and video understanding, rather than a text-only base with bolted-on vision adapters. In practice that means developers can drop in long codebases, log files, documentation, or a screen recording and ask for a single-pass analysis. Video input is still relatively rare at this price point, and is the headline capability that distinguishes it from many cheap text models.",
+   "Pricing set at $0.30 input and $1.20 output per million tokens",
+   "Listed pricing is $0.30 per million input tokens and $1.20 per million output tokens — a 4:1 output-to-input ratio that is typical for budget-tier models and encourages long prompts with concise answers. Because the numbers are published up front on OpenRouter, teams can estimate monthly cost before committing. It sits in the aggressive end of the market, aimed at agents that burn through context repeatedly.",
+   "Distribution through OpenRouter for easy evaluation",
+   "Availability on OpenRouter means a single API key and a model name string, with no separate onboarding for Moonshot's own platform. Developers can run side-by-side tests against competing models using the same code path, and can switch providers or fall back to alternatives without rewriting integrations. For a new tier, that low-friction access matters more than raw capability — it lowers the cost of trying and discarding the model."
+  ],
+  "impact": "For the AI industry, this is another signal that competition has moved from flagship capability to cost-per-task in agentic workflows, and that video input is becoming a checkbox at the budget tier rather than a premium feature. For developers, a sub-dollar-per-million-token model with a million-token window makes previously uneconomical patterns viable: repo-wide refactors, long log triage, multi-turn agents that re-read context on every step. The caveat is that Flash-class models typically trade depth for speed, so teams should benchmark on their own tasks before migrating production traffic. For regular users, expect cheaper and faster agent features inside coding assistants and chat products — though quality at the extreme end of the context window will need independent verification.",
+  "tools": "Follow this via OpenRouter's model page and playground (openrouter.ai/moonshotai/kimi…), where you can also enable provider routing and fallbacks. For hands-on testing, wire it into coding agents such as Cline, Roo Code or Aider and compare against Gemini Flash-class models on your own repos. Use Artificial Analysis and LMArena for independent price/performance and preference signals, and keep an eye on Moonshot's official Kimi API docs for rate limits and any divergence from the OpenRouter listing."
+ },
+ "lang": "en"
+}

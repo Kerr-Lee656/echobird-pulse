@@ -1,0 +1,24 @@
+{
+ "id": "62f93f9512d9",
+ "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+ "title": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T19:47:30.727300+00:00",
+ "content": "A suspected AI-powered hack of South Korea’s customs website may have exposed the personal data of about 860,000 travellers, the Korea Customs Service said on Friday. The agency told the public three days after it found the breach.\nIt has not named any suspects or explained why it thinks AI was used, Reuters reported. The 860,000 figure is an estimate. The agency is still investigating the size of the breach and how the hackers got in.\nWhat may have leaked\nPeople arriving in South Korea can use the site to declare goods, instead of filling in a paper form. The exposed data may include names, dates of birth, and some customs declarations. It may also show how many family members someone travelled with, and whether they were a crew member.\nOnly the first three characters of each passport number may have leaked, Digital Daily reported. The site hid the other six. The site opened in 2021, so the data could cover about five years of trips.\nHow it was found\nThe public body that runs the site for the agency spotted fast, automated access from outside at about 5pm on 22 December, according to Digital Daily. The agency says it blocked the access at once, and that it judged this to be a hack using AI.\nThe agency held an emergency meeting on 24 December. It is asking South Korea’s spy agency and its internet security agency, KISA, to inspect the system with it. The site’s operator has also reported the leak to the country’s privacy regulator.\n“We apologise to the public for the concern this incident has caused,” the Korea Customs Service said in a statement, translated from Korean by TNW.\nWhat travellers should do\nThe agency sent notices on Friday to everyone whose data it thinks may have leaked. Scammers could use the leaked details to pose as customs officials, Digital Daily warned.\nThe site’s operator says South Korean customs never sends links asking people to install an app, enter personal details, or transfer money. Its advice is not to open links in suspicious messages about paying duty.\nThe second travel site this month\nOn 13 December, hackers broke into K-ETA, the website where visitors from visa-free countries apply for permission to travel to South Korea. That attack may have exposed the data of about 12,000 foreign nationals, the Korea JoongAng Daily reported. The Justice Ministry said the same type of attack also hit the country’s visa portal and a website for foreign residents.\nThe customs agency has not said whether the two cases are linked.\nLarge South Korean companies reported 68 cyberattacks in the first 15 days of December, up from seven a year earlier, according to KISA figures published by The Korea Herald. NHN Cloud also revealed earlier this month that hackers had broken into the country’s national AI data centre.\nSecurity firm CrowdStrike has already tied AI tools to a series of South Korean bank breaches. In October, it said the attacker had used Artex, a free AI hacking tool, along with Claude Code. The same tool is behind much of this month’s global surge in hacks, according to the BBC. The customs agency has not said which tools it suspects.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "韩国海关网站疑遭AI辅助黑客攻击，约86万旅客个人信息或泄露",
+  "background": "韩国关税厅12月26日披露，其旅客申报网站在12月22日下午检测到来自外部的快速自动化访问，随即阻断，并将该行为判定为“利用AI的黑客攻击”。该网站2021年上线，供入境旅客在线申报物品，累积约五年的行程数据。事件发生仅三天后才对外公布，且未说明嫌疑人身份或判断AI参与的依据，引发透明度质疑。这已是韩国本月第二起旅游相关网站被黑事件。",
+  "key_points": [
+   "泄露规模仍在核查。关税厅估计约86万名旅客受影响，但强调数字为初步估算，入侵路径和最终规模尚未查明，也未点名任何嫌疑方。",
+   "敏感信息范围有限但可被滥用。可能外泄姓名、出生日期、部分申报记录、同行家属人数及是否机组人员；护照号仅前三位可能泄露，后六位已隐藏。",
+   "侦测方式靠异常访问速度。运营方发现的是“快速、自动化的外部访问”，官方据此推断其由AI驱动，但未公布具体技术证据或所用工具。",
+   "本月第二起旅游网站被黑。12月13日免签入境许可平台K-ETA被入侵，或泄露约1.2万名外籍人士数据；司法部称同类攻击还波及签证门户和外籍居民网站。",
+   "韩国整体网络安全形势骤紧。KISA数据显示，12月前15天韩国大企业报告68起网络攻击，去年同期仅7起；国家AI数据中心本月也遭入侵。"
+  ],
+  "impact": "对AI行业而言，这是“AI武器化”进入国家级公共服务攻击面的又一信号：安全公司CrowdStrike此前已将免费AI黑客工具Artex与Claude Code关联到韩国多家银行被攻破事件，攻击门槛正被显著拉低。对开发者，提示需对表单类、申报类业务系统加强自动化爬取与撞库防护，并做好敏感字段的最小化脱敏。对普通用户，泄露细节足以支撑精准冒充海关的电话或短信诈骗，官方已明确不会发送要求安装App、填写资料或转账的链接。",
+  "tools": "想跟进可关注：CrowdStrike关于Artex的攻击手法分析、Claude Code等AI编码工具被滥用的安全报告；防御侧可参考OWASP Top 10 for LLM Applications、Cloudflare/WAF的机器人流量识别与速率限制方案；研究可追踪KISA发布的韩国网络攻击统计与MITRE ATT&CK中的自动化侦察（T1595）条目。"
+ },
+ "lang": "zh"
+}
