@@ -1,0 +1,24 @@
+{
+ "id": "1d9a00aacc89",
+ "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html",
+ "title": "今日股市，12月24日：据报道，SpaceX计划斥资2500亿美元大举采购AI芯片，Nvidia股价上涨 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-25T09:51:32.777Z",
+ "fetched_at": "2026-12-25T13:37:30.160286+00:00",
+ "content": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree\nNvidia (NASDAQ:NVDA) shares climbed 0.72% Thursday, closing at $141.83 following reports that Space Exploration Technologies (NASDAQ:SPCX) could purchase approximately $250 billion worth of its artificial intelligence (AI) chips in 2027.\nTrading volume reached 116.5 million shares, approximately 48% below its three-month average of 226 million, amid Thursday's shortened holiday session. Nvidia has gained an extraordinary 345,684% since its 1999 initial public offering.\nHow the markets moved today\nBroader markets advanced during Thursday's shortened Christmas Eve session, with the S&P 500 (SNPINDEX:^GSPC) gaining 0.74% to 7,433 and the Nasdaq Composite (NASDAQINDEX:^IXIC) climbing 0.63% to 25,187.\nHowever, Nvidia outperformed several semiconductor peers. Broadcom (NASDAQ:AVGO) slipped 0.32% to $398.38, while Advanced Micro Devices (NASDAQ:AMD) declined 1.34% to $481.10.\nWhat this means for investors\nFor now, the reported deal between SpaceX and Nvidia remains unconfirmed. The speculation stems from a New York Times report suggesting SpaceX could purchase approximately $250 billion in Nvidia chips in 2027, citing an unnamed source. Neither company has verified the figure. If the purchases materialize, they would reinforce Nvidia's central role in the AI infrastructure boom despite growing scrutiny.\nThat scrutiny includes investigations by the Securities and Exchange Commission (SEC) and other agencies into potential export-control violations. Congress has also passed legislation tightening export controls on advanced chips to China, which President Trump indicated Thursday that he intends to sign. Further restrictions could limit Nvidia's international sales and increase compliance costs.\nThese uncertainties have contributed to considerable stock volatility. Despite recovering approximately 20% from its December low of $118.25, Nvidia remains nearly 42% below its 52-week high of $243.37. Investors are weighing regulatory risks alongside concerns about whether exceptional AI growth can continue.\nNevertheless, Nvidia's financial performance remains impressive. Third-quarter revenue surged 103% year over year to $115.8 billion, with management forecasting approximately $130 billion for the fourth quarter. However, profit margins are expected to decline to roughly 70% as production of its next-generation Vera Rubin chips expands.\nHeading into 2027, Nvidia's outlook hinges on sustaining demand while navigating regulatory and profitability challenges. Investors should watch AI infrastructure spending, export-policy developments, and profit margins. Continued strong orders and improving profitability could support a recovery, while regulatory setbacks or slowing growth could keep shares under pressure.",
+ "report": {
+  "summary": "传SpaceX拟2500亿美元采购英伟达AI芯片，股价小涨",
+  "background": "据《纽约时报》援引匿名消息人士报道，SpaceX可能在2027年采购约2500亿美元的英伟达AI芯片，但双方均未证实。消息出现在圣诞前缩短交易时段，英伟达收涨0.72%至141.83美元，成交量较三个月均值低约48%。市场同时关注英伟达面临的SEC出口管制调查、美国拟收紧对华先进芯片出口，以及AI基础设施支出能否持续。",
+  "key_points": [
+   "报道称SpaceX拟在2027年采购约2500亿美元英伟达AI芯片，但消息未获双方确认，属于匿名信源传闻。",
+   "英伟达周四上涨0.72%至141.83美元，表现强于博通和AMD，但假日缩量使成交明显低于均值。",
+   "若采购落地，将进一步巩固英伟达在AI基础设施中的核心地位，但监管审查和出口限制仍是变量。",
+   "英伟达第三季度营收同比增长103%至1158亿美元，预计第四季度约1300亿美元，但毛利率或因新一代Vera Rubin芯片量产降至约70%。",
+   "股价较12月低点反弹约20%，但仍较52周高点低近42%，投资者在AI增长与监管风险之间权衡。"
+  ],
+  "impact": "对AI行业而言，巨额芯片采购传闻强化了算力需求仍强劲的预期，但也凸显对英伟达单一供应链的依赖；对开发者来说，先进GPU供给和出口政策将影响训练成本与部署节奏；对普通用户，AI服务可能继续扩张，但若监管收紧或成本上升，最终可能反映为产品价格和可用性变化。",
+  "tools": "可关注Yahoo Finance、SEC EDGAR跟踪英伟达公告与出口管制文件；用TradingView或Koyfin观察NVDA及半导体板块；开发者可关注NVIDIA NIM、CUDA及Vera Rubin生态文档。"
+ },
+ "lang": "zh"
+}

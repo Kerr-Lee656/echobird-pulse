@@ -1,0 +1,24 @@
+{
+ "id": "462a9cb98376",
+ "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2571152/china-urges-data-center-overhaul-to-cut-waste-aid-ai-growth",
+ "title": "中国敦促数据中心进行改革，以减少浪费并助力人工智能发展 - MLex",
+ "source": "www.mlex.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-25T08:14:10Z",
+ "fetched_at": "2026-12-25T13:37:51.387417+00:00",
+ "content": "China urges data-center overhaul to cut waste, aid AI growth\n\t\t\t\t\t\t\nBy MLex Staff  (  December 25, 2026, 08:14 GMT | Insight) -- China's computing industry should shift from expanding data-center capacity to improving service quality and use of existing facilities, a commentary in a Communist Party-school publication said, warning that basic capacity is sitting idle while high-end resources remain scarce. China's computing industry should shift from expanding data-center capacity to improving service quality and use of existing facilities, a commentary in a Communist Party-school publication said, warning that basic capacity is sitting idle while high-end resources remain scarce. ...\n            \n              Prepare for tomorrow’s regulatory change, today\nMLex identifies risk to business wherever it emerges, with specialist reporters across the globe providing exclusive news and deep-dive analysis on the proposals, probes, enforcement actions and rulings that matter to your organization and clients, now and in the longer term.\nKnow what others in the room don’t, with features including:\n                - Daily newsletters for Antitrust, M&A, Trade, Data Privacy & Security, Technology, AI and more\n- Custom alerts on specific filters including geographies, industries, topics and companies to suit your practice needs\n- Predictive analysis from expert journalists across North America, the UK and Europe, Latin America and Asia-Pacific\n- Curated case files bringing together news, analysis and source documents in a single timeline\nExperience MLex today with a 14-day free trial.",
+ "report": {
+  "summary": "中央党校刊物呼吁算力产业告别盲目建设数据中心，转向盘活存量、提质增效",
+  "background": "过去几年，中国在“东数西算”、地方算力基建补贴和新基建政策推动下，数据中心机架规模快速扩张，但出现了结构性错配：通用、基础算力大量闲置，利用率偏低；而用于大模型训练的高端智算资源却稀缺，尤其在先进AI芯片获取受限的背景下更显紧张。中央党校主办的刊物发表评论，明确提示这种由规模扩张主导的路径难以持续，意在引导政策与产业资源从“建多少”转向“用多好”，这也与近期国家层面对算力浪费、重复建设进行纠偏的方向一致。",
+  "key_points": [
+   "政策信号发生变化：产业重心从“扩建机架、上新项目”转向提升服务质量与现有设施利用率，暗示后续的审批、补贴和考核标准可能调整。",
+   "核心矛盾是结构性失衡：低端通用算力卖不出去、闲置率高，高端智算资源供不应求，导致整体投入产出效率偏低。",
+   "地方算力基建可能降温：依靠算力项目拉动投资的模式或将受到约束，“建而不用的数据中心将面临审计、整改乃至整合压力。”",
+   "对AI产业形成利好方向：把存量算力用起来、推动异构算力调度和跨区域共享，有助于降低企业和开发者的算力使用成本。",
+   "高端算力的稀缺是双重因素叠加的结果：AI需求快速爆发，先进芯片供应链又受到限制，因此短期内仍会紧张。政策因此更强调算力资源的使用效率与合理分配，而不只是增加机架数量。"
+  ],
+  "impact": "对AI行业而言，未来的竞争重点正从“囤积机架和总算力”转向“调度能力和算力利用效率”，只为增加机架数量而开展的项目、单纯包装算力概念的企业会受到挤压，而做算力调度、运维优化、绿色低碳和异构资源池化的公司则会获得政策支持。对开发者来说，中短期可能看到更多低价、易获取的存量算力与地方算力券，但高端训练资源仍然紧张，需要更注重模型效率和推理成本。对普通用户，则意味着AI应用成本逐步下降、服务更稳定，同时对数据中心大量耗电和重复建设带来的浪费或减少。",
+  "tools": "如果想进一步了解或参与，可以关注：CNCF 的 Volcano、Kueue、Koordinator 等算力调度项目，HAMi、vGPU 等 GPU 共享与池化方案，Ray、Slurm 做训练作业编排，Prometheus 与 Grafana 加 DCGM 监控 GPU 利用率；还可以关注国家算力枢纽节点的调度平台，以及地方推出的算力券和算力交易平台。"
+ },
+ "lang": "zh"
+}

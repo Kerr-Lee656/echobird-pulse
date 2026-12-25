@@ -1,0 +1,25 @@
+{
+ "id": "9e09b2c631ed",
+ "url": "https://www.aibase.com/news/33118",
+ "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-25T11:13:53.610Z",
+ "fetched_at": "2026-12-25T13:37:23.363778+00:00",
+ "content": "Recently, Zhipu AI officially released the model weights for GLM-5.4, offering MXFP8 and BF16 versions on Hugging Face, with support for deployment, fine-tuning, and commercial use. Against the backdrop of some frontier models tightening access, this move provides the developer community with a new open-source option.\nLoop Architecture Deepens Compute, Community Quantization Follows at Lightning Speed\nThe model has 754 billion parameters and is Zhipu AI's first flagship to adopt the Loop Transformer architecture. By recurrently reusing the middle 28 layers, it pushes the equivalent depth from 78 layers to 106 layers. Combined with gated progressive updates, hybrid KV Cache, and sparse attention index reuse, the company claims its capabilities can match models with 2 trillion to 3 trillion parameters.\nOne month after release, it fulfilled its open-source promise, and GLM-5.4 has already been integrated into mainstream inference frameworks such as SGLang and vLLM. Third-party team RadixArk quickly released an MXFP4-FP8 quantized version, reducing size by 45.5% while maintaining a 98.78% HumanEval coding score. The comments section has also seen various quantization and modified variants emerge.\nOverthinking Remains to Be Solved, Larger Scale Is Already on the Way\nBenchmark feedback shows that GLM-5.4 performs strongly in complex programming and 3D generation, but in some scenarios it suffers from overthinking and high token consumption. Opening the full weights is precisely intended to leverage real-world testing and tuning by global developers to further map out the boundaries of adaptive computation and parameter scaling.\nZhipu AI previously revealed in its release blog that it will advance on two fronts: expanding parameters and continuing to build on its loop experience. The next-generation, larger-scale model is expected to debut soon, and the compute competition among the open-source camp is still heating up.",
+ "report": {
+  "summary": "智谱开源 7540 亿参数 GLM-5.4，采用 Loop 架构，对标万亿级闭源模型。",
+  "background": "智谱 AI 在发布一个月后兑现开源承诺，把 GLM-5.4 的完整权重（MXFP8 和 BF16 两个版本）上线 Hugging Face，允许部署、微调和商用。当前一些前沿模型厂商正在收紧访问权限，因此这次开源为开发者社区提供了新的替代选择。该模型是智谱首个采用 Loop Transformer 架构的旗舰，通过循环复用中间 28 层把等效深度从 78 层推到 106 层，并结合门控渐进更新、混合 KV Cache 和稀疏注意力索引复用，官方称其能力可对标 2 万亿到 3 万亿参数的模型。",
+  "key_points": [
+   "7540 亿参数的旗舰模型完整开源，提供 MXFP8 与 BF16 双版本，明确支持二次开发与商业用途。",
+   "Loop Transformer 通过循环复用中间 28 层，把等效深度从 78 层推到 106 层，用更少参数换取更强能力。",
+   "发布仅一个月就已接入 SGLang、vLLM 等主流推理框架，社区适配速度明显快于以往开源大模型。",
+   "第三方团队 RadixArk 迅速推出 MXFP4-FP8 量化版，体积减少 45.5%，HumanEval 代码通过率仍达 98.78%。",
+   "模型在复杂编程与 3D 生成上表现突出，但存在“过度思考”问题，导致部分场景下 token 消耗偏高。",
+   "智谱已透露下一代更大规模模型即将亮相，开源阵营的算力竞赛仍在持续升温。"
+  ],
+  "impact": "对 AI 行业而言，这次开源证明“循环复用”路线可以用远低于传统稠密模型的计算成本逼近万亿级能力，可能改变各家堆参数的竞争逻辑。对开发者来说，7540 亿参数旗舰模型的完整开源（含商用授权）和很快完成的推理框架、量化适配，意味着本地或自建部署超大规模模型的门槛明显下降。对普通用户，更直接的影响体现在之后接入该模型的编程助手和代码工具会在性价比上更有竞争力；同时也提示用户，“过度思考”问题可能让响应变慢、调用成本上升。",
+  "tools": "想跟进可以先试 Hugging Face 上的官方 MXFP8 和 BF16 权重，配合 SGLang 或 vLLM 部署，再对比社区 RadixArk 的 MXFP4-FP8 量化版看显存与吞吐收益；观察自适应计算与 token 消耗时，可用 lm-evaluation-harness 跑 HumanEval 复现基准。"
+ },
+ "lang": "zh"
+}
