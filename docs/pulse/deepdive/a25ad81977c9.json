@@ -1,0 +1,24 @@
+{
+ "id": "a25ad81977c9",
+ "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
+ "title": "AI coding startup Factory acquires browser-agent maker Composite",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T00:09:14.447330+00:00",
+ "content": "Factory, which builds AI coding agents for enterprises, has bought Composite, a browser-automation startup founded in 2025. Co-founder Charlie Deane and his team will help Factory’s Droids work across the whole computer, such as reproducing bugs in a browser. No price was disclosed. Composite raised a $5.6M seed round in 2025.\nFactory, which builds AI coding agents for enterprises, has bought browser-automation startup Composite, it said on Wednesday. It did not disclose the price.\nComposite co-founder Charlie Deane and his team will join Factory. They will help its agents, called Droids, “work across the entire computer, not just the codebase”, Factory said.\nThe post did not say whether Composite’s other co-founder, chief executive Yang Fan Yun, is joining too.\nComposite makes a browser agent that spots repetitive tasks and, with the user’s approval, carries them out in the browser they already use. It raised $5.6M in seed funding in September 2025, led by NFDG, with Menlo Ventures and Anthropic’s Anthology Fund taking part, TechCrunch reported.\nDeane’s team started in cyber defence. By his estimate, about 70% of the security tools he saw had no API, so AI models could not read data an analyst could see in the next tab. Composite built software that let its models click and type in those apps as a person would.\nFactory says a Droid in its desktop app can already open an app in a browser and retrace a customer’s steps. It does this to reproduce a bug, then to check the fix. With Composite, it wants Droids to be as useful where engineers find problems as where they fix them.\nFactory raised $200M at a $5B valuation in September, more than triple its April price. Its customers include Nvidia, Blackstone, T-Mobile and Adyen, the company said.\nIts rivals include Cognition, maker of the Devin coding agent, which has investor offers of up to $80B, Business Insider reported in October.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Factory 收购浏览器自动化初创 Composite，让编码智能体跨出代码库",
+  "background": "Factory 是为企业提供 AI 编码智能体（Droids）的公司，今年 9 月刚以 50 亿美元估值融资 2 亿美元，客户包括英伟达、黑石、T-Mobile 和 Adyen。Composite 成立于 2025 年，做的是浏览器智能体：识别重复性任务，并在用户授权后在现有浏览器中替人点击、输入。它今年 9 月完成 560 万美元种子轮融资，由 NFDG 领投，Menlo Ventures 和 Anthropic 的 Anthology Fund 参投。其团队最早做网络防御，发现约 70% 的安全工具没有 API，模型读不到分析师在隔壁标签页能看到的数据，于是转向让模型像人一样操作界面。",
+  "key_points": [
+   "Factory 收购 Composite，未披露交易价格，Composite 联合创始人 Charlie Deane 及团队将加入 Factory，另一位联合创始人兼 CEO 杨帆云是否加入未说明。",
+   "核心目标是把 Droids 的能力范围从代码库扩展到整台电脑，能打开浏览器复现客户操作路径、定位 bug，再验证修复是否有效。",
+   "Composite 的应用场景始于网络安全：大量安全工具没有 API，模型无法获取数据，只能让 AI 通过点击和输入读取界面。",
+   "Factory 今年 9 月以 50 亿美元估值融资 2 亿美元，比 4 月估值翻了三倍多，企业客户名单已包含英伟达、黑石等大公司。",
+   "对手 Cognition（Devin 开发商）据报获得最高 800 亿美元的投资报价，编码智能体赛道的军备竞赛正从写代码转向接管整个工作流。"
+  ],
+  "impact": "对 AI 行业来说，这是编码智能体从代码辅助走向计算机操作的一步：只会生成代码已不够，能观察界面、复现问题、验收修复才更有价值。对开发者而言，Droids 可直接在浏览器中复现你的 bug、验证修复，调试流程会明显缩短，但“让 AI 操作你的浏览器”也带来权限与安全边界的新问题。对普通用户，短期内更多体现在客服复现、重复性网页操作等场景。",
+  "tools": "可关注同为浏览器智能体的开源项目 Browser Use、browserbase 的 Stagehand、Playwright MCP 服务器（让模型直接操控浏览器），以及 Factory 的 Droids 桌面应用；若关心同类编码智能体，可对比 Cognition 的 Devin。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ba508b6b64d8",
+ "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+ "title": "Meta staff warned its AI could cost publishers traffic, filing says",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T00:10:02.601112+00:00",
+ "content": "Meta staff listed taking readers away from publishers as a risk of its AI assistant, according to a court filing made public on Wednesday. They also raised the question of money.\n“We’re benefitting from their content without sharing the benefits($$).” Meta staff, quoted in the filing\nThe filing comes from Entrepreneur Media, which publishes Entrepreneur magazine. It is suing Meta in California for copyright infringement. It chose the quotes, and the full conversations are not in the document. Meta denies breaking the law and says that any copying was fair use.\nAn earlier version, filed last week, hid most of the evidence. The new one restores about 4,600 words, PPC Land found when it compared the two.\nWhat Meta staff wrote\nThe remark about benefits comes from a discussion on whether Meta AI should use publishers’ posts. Staff listed it as a risk, next to the danger of driving traffic away from publishers’ links. One person summed it up:\n“Value to users is in opposition to value to publishers.” A participant in the Meta discussion, quoted in the filing\nIn another document, staff wrote that “we are disintermediating websites”. In other words, people get the answer from Meta AI and never visit the site it came from.\nMeta also had a business reason to keep people inside its apps. One of its data science leads wrote that Meta would be “DOA”, or dead on arrival, if too many users clicked through to pages that make it no money. In one internal test, only 0.24% of Meta AI’s answers linked to any outside source.\nDid it cost Entrepreneur sales?\nEntrepreneur says that Meta trained its Llama models on its how-to business books, then offered the same advice for free. Meta admits that it used about 715,000 web page records from the publisher’s sites to train Llama 4.\nThe publisher hired Daron Acemoglu, who shared the 2024 Nobel prize in economics. He compared two groups of its books. After Llama 3 came out, the titles closest to Llama’s answers lost about 60% of their sales relative to the others.\nMeta’s own economist found “no measurable impact”. According to the filing, she agreed that this is not the same as no loss at all. Meta has never studied whether its AI reduces book sales or visits to publishers’ sites, the filing says.\nSome publishers do get paid\nMeta’s news deals cost it more than $100m a year, its head of licensing testified. One agreement from October 2024 pays a publisher $11.2m a year. Meta paid another $4.39m a year to train its AI on the archive.\nEntrepreneur says that Meta never approached it. Meta has also bought and scanned millions of printed books under Project Vellum.\nPublishers in Europe are fighting Meta over similar questions. The UK’s competition watchdog is investigating its terms for publishers. Meta has paused the rules that would have let it crawl their websites.\nWhat happens next\nJudge Vince Chhabria has not ruled on any of this. He sided with Meta in an earlier case because the authors had no evidence of lost sales. He also said that authors with better evidence would often win.\nEntrepreneur wants him to rule against Meta before trial, and a hearing is set for 25 February. Meta plans its own request for a ruling. The trial is due to start on 3 May.\nOther publishers are taking the same route. Newsweek sued OpenAI last week over how it trains its models.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Meta内部文件承认AI助手或吞噬出版商流量与收入",
+  "background": "美国出版商 Entrepreneur Media 诉 Meta 版权侵权案中，一份此前大量涂黑的法庭文件于周三公开，恢复了约4600字的内部通讯。核心争议在于：Meta 用出版商内容训练 Llama 模型，并让 Meta AI 直接给出答案，绕过原文网站。此前 Meta 已与部分新闻机构签下每年耗资超1亿美元的授权协议，但 Entrepreneur 称从未被接触。主审法官 Vince Chhabria 曾在一起作者诉讼中因证据不足判 Meta 胜诉，但也表示证据更充分的原告往往能赢。听证定于2月25日，开庭定于5月3日。",
+  "key_points": [
+   "Meta 员工在内部讨论中把削弱出版商读者和流量列为风险，并直言“我们在利用他们的内容获益，却不分享收益（钱）”。",
+   "内部文件承认“我们正在让网站不再作为中介”——用户直接从 Meta AI 得到答案，不再访问来源站点；一次内部测试中，仅 0.24% 的回答附有外部链接。",
+   "商业动机明确：一位数据科学负责人称，如果过多用户点击跳转到无法为 Meta 带来收入的页面，Meta 就会“一上线就死”（DOA）。",
+   "出版商称 Meta 用其约 71.5 万条网页记录训练 Llama 4；其聘请的诺奖经济学家 Acemoglu 测算，Llama 3 发布后，回答最接近模型答案的书销量相对下滑约 60%。",
+   "Meta 自家经济学家只得出“无可测量的影响”，且承认这不等同于没有损失；文件称 Meta 从未研究 AI 是否减少图书销量或出版商网站访问量。",
+   "Meta 并非完全不付费：其新闻授权支出每年超 1 亿美元，有协议向一家出版商支付每年 1120 万美元，另以每年 439 万美元训练 AI。"
+  ],
+  "impact": "对 AI 行业，本案把“AI 摘要替代原始来源”的商业模式摆上台面，训练数据授权与流量分成的定价权将被重估，欧洲竞争机构也在调查类似条款。对开发者，抓取内容训练模型或构建答案引擎时需留存授权链条与来源证据，闭源产品只给答案、不给链接或引用的做法，法律风险上升。对普通用户，短期内答案更便捷，但若出版商收入持续萎缩，优质内容供给会减少，付费墙和授权内容会增多，内容生态可能向少数大平台和付费渠道集中。",
+  "tools": "想跟进可关注：Common Crawl 与 rsync、robots.txt 合规爬取方案；C2PA 等内容来源与凭证标准；Cloudflare 等推出的“AI 爬虫付费/拦截”机制；Google、Bing 的出版商授权与新闻内容合作计划；以及 News Media Alliance 公开的授权协议样本，用于对比不同商业模式的费率与条款。"
+ },
+ "lang": "zh"
+}

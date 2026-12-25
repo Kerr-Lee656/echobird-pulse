@@ -29815,5 +29815,68 @@
   "site_name": "Buzzing",
   "published_at": "2026-12-24T16:31:55.545Z",
   "fetched_at": "2026-12-24T19:58:49.848883+00:00"
+ },
+ "99c1cc26f3ee": {
+  "id": "99c1cc26f3ee",
+  "url": "https://github.com/openai/codex/issues/70477",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "source": "Hacker News",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-25T00:09:08.306485+00:00"
+ },
+ "a25ad81977c9": {
+  "id": "a25ad81977c9",
+  "url": "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
+  "title": "AI coding startup Factory acquires browser-agent maker Composite",
+  "source": "The Next Web",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-25T00:09:14.447330+00:00"
+ },
+ "73b145846ec7": {
+  "id": "73b145846ec7",
+  "url": "https://www.techradar.com/pro/chinas-supercomputer-champion-looks-to-break-us-ai-hegemony-with-first-288gb-gpu",
+  "title": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU",
+  "source": "TechRadar",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-25T00:09:20.819265+00:00"
+ },
+ "cf69aae425bf": {
+  "id": "cf69aae425bf",
+  "url": "https://daily.dev/posts/adalflow-pypi-package-compromised-in-supply-chain-attack-targeting-developer-credentials-ineajambi",
+  "title": "AdalFlow PyPI 包 1.1.5 被植入后门，窃取 AI API 密钥和云凭证",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-25T00:09:28.405951+00:00"
+ },
+ "12e811458950": {
+  "id": "12e811458950",
+  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "title": "开源 AI 支持者正组织起来，准备在华盛顿展开较量",
+  "source": "www.semafor.com",
+  "site_name": "Buzzing",
+  "published_at": "2026-12-24T18:55:44.502Z",
+  "fetched_at": "2026-12-25T00:09:37.123774+00:00"
+ },
+ "87290d78ded3": {
+  "id": "87290d78ded3",
+  "url": "https://thenextweb.com/news/openai-capability-index-22-points-2026-altman-slowed",
+  "title": "OpenAI’s index says its AI improved over twice as fast in 2026 as in 2025",
+  "source": "The Next Web",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-25T00:09:54.203965+00:00"
+ },
+ "ba508b6b64d8": {
+  "id": "ba508b6b64d8",
+  "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+  "title": "Meta staff warned its AI could cost publishers traffic, filing says",
+  "source": "The Next Web",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-25T00:10:02.601112+00:00"
  }
 }

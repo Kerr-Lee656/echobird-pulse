@@ -1,0 +1,24 @@
+{
+ "id": "cf69aae425bf",
+ "url": "https://daily.dev/posts/adalflow-pypi-package-compromised-in-supply-chain-attack-targeting-developer-credentials-ineajambi",
+ "title": "AdalFlow PyPI 包 1.1.5 被植入后门，窃取 AI API 密钥和云凭证",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-25T00:09:28.405951+00:00",
+ "content": "AdalFlow 1.1.5 on PyPI contains a backdoor, so don't install or import it, StepSecurity warns. Importing it downloads and runs a Python payload that targets AI API keys, AWS, Azure and Google Cloud credentials, SSH keys, GitHub tokens and more. The package adalflow-runtime 0.499485.0 is also malicious. Uninstalling may not be enough because the payload can persist. Block both versions, rotate exposed credentials from a clean environment and rebuild compromised systems. How the attacker got in is still unknown.\nTable of contents\nHow the Attack WorksSecond-Stage Payload Hidden in Another PyPI PackageIndicators of CompromiseRecommended RemediationOngoing Investigation\nShare this post",
+ "report": {
+  "summary": "AdalFlow 1.1.5 被曝植入后门，窃取 AI 与云凭证",
+  "background": "AdalFlow 是用于构建 LLM 应用的 Python 框架。StepSecurity 披露，PyPI 上的 adalflow 1.1.5 含后门，导入即下载执行二阶段载荷，目标包括 AI API 密钥、AWS/Azure/GCP 凭证、SSH 密钥和 GitHub token。恶意包 adalflow-runtime 0.499485.0 同样受影响。攻击入口尚未查明，且卸载可能无法清除持久化。",
+  "key_points": [
+   "恶意版本包括 adalflow 1.1.5 和 adalflow-runtime 0.499485.0，安装或导入均可能触发后门。",
+   "导入后会从另一 PyPI 包下载并执行二阶段 Python 载荷，扩大窃密范围。",
+   "窃取目标覆盖 AI API 密钥、AWS/Azure/GCP 云凭证、SSH 密钥和 GitHub token 等敏感信息。",
+   "仅卸载可能不够，载荷可能持久化；应在干净环境轮换凭证并重建受影响系统。",
+   "攻击者如何进入尚未查明，需持续关注官方调查与 IOC 更新。"
+  ],
+  "impact": "对 AI 行业，LLM 应用依赖链正成为高价值攻击面；对开发者，凡安装过相关版本都应视为凭证可能泄露，需隔离环境、轮换密钥并审计 CI/CD；对普通用户，若所用服务依赖 AdalFlow，可能因上游密钥泄露面临数据或账号风险，应关注服务商安全通告。",
+  "tools": "可关注 StepSecurity 的 IOC 与检测建议，使用 pip-audit、Safety 扫描依赖，结合 GitHub Secret Scanning 与云厂商凭证轮换工具；并通过锁文件、哈希校验和私有镜像固定依赖。"
+ },
+ "lang": "zh"
+}

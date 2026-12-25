@@ -1,0 +1,26 @@
+{
+ "id": "87290d78ded3",
+ "url": "https://thenextweb.com/news/openai-capability-index-22-points-2026-altman-slowed",
+ "title": "OpenAI’s index says its AI improved over twice as fast in 2026 as in 2025",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T00:09:54.203965+00:00",
+ "content": "By its own measure, OpenAI’s AI improved more than twice as fast in 2026 as in 2025. The top score on the company’s capability index rose by 22 points this year, after a rise of about 9 points last year.\nOpenAI published the figures on Wednesday, in an update to its November research report.\nThe updated data “suggest that, on this metric, the pace of capability improvements accelerated in 2026”, OpenAI wrote.\nOn the same day, chief executive Sam Altman said the company had slowed down. He made the comment in a post that called for a federal AI agency.\n“We have substantially slowed the rate of our capability improvement”, Sam Altman wrote on X.\nAltman said the aim was to focus on safety and security. He did not say when the slowdown began, or how OpenAI measures it. The report does not mention his comment, and the index compares whole years. OpenAI also said on Tuesday that new safety checks had slowed its research.\nWhat the index measures\nThe OpenAI capability index combines results from many tests into one score. It follows a method created by the research group Epoch AI, but adds OpenAI’s own private tests. OpenAI says its models score higher against rivals on its version than on Epoch’s.\nOpenAI’s best score was 145.2 at the end of 2024, with o1. It reached 154.6 with GPT-5.2 a year later, and is now 176.9 with GPT-Ada. OpenAI offers that model only to a small group of partners.\nThe update also reveals scores for seven internal models that OpenAI had not published before. They carry star names, such as Altair and Capella. None of the seven has the top score. The 22-point rise runs from GPT-5.2 to GPT-Ada.\nEpoch’s index shows a smaller speed-up\nTNW compared the same three models on Epoch’s public index. They also show faster progress in 2026, but the gap between the two years is smaller.\nThe last row uses GPT-5.2 Pro, which was OpenAI’s top model on Epoch’s index at the end of 2025. OpenAI’s chart does not include it.\nGPT-Ada’s score is also less certain than usual. Epoch AI said on Monday that many of its tests are close to their limit, because the best models now get most of the answers right. OpenAI gives the model a range of 171.1 to 179.2 on its own index. Anthropic’s Claude Opus 5.6 is less than a point behind it, at 176.1.\nIs AI speeding up AI?\nOpenAI started the index to see whether AI is speeding up its own development. The update does not say that it is. OpenAI says people are still a core part of its research, and that past trends may not predict what comes next.\nIts researchers are running more experiments, though. In the four weeks to 22 November, those running experiments logged 2.83 times the 2025 average. In the four weeks to 18 October, the figure was 1.68 times.\nAnthropic made a stronger claim this month. It said progress on its own index had roughly doubled in speed, and that AI doing research could plausibly explain it. It also said that its Model 7 crossed a threshold for automated research.\nMiles Brundage, a former head of policy research at OpenAI, compared the two companies after the update:\nThe data seems to suggest that “OpenAI is nowhere near as AI-run as Anthropic is currently”, Miles Brundage wrote on X.\nHe added that some Anthropic staff seem to disagree.\nOpenAI wants all AI labs to have to report figures like these. It says it will keep publishing its own, but that the measures and the timing may change.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "OpenAI 自研能力指数显示 2026 年增速翻倍，但 CEO 同日称已“大幅放缓”改进。",
+  "background": "OpenAI 于 11 月发布研究报告并设立“能力指数”，把大量公开与私有测试合并为一个分数，方法参考研究机构 Epoch AI 的框架，目的是观察 AI 是否在加速自身研发。此次周三更新把 2026 年数据补上：最高分一年内上涨 22 点，而 2025 年仅涨约 9 点。争议在于，同一天 Sam Altman 在 X 上表示公司“已大幅放缓能力提升速度”，理由是聚焦安全，但未说明起点与衡量方式，报告也未提及这一说法；他同时呼吁设立联邦 AI 监管机构。此前 OpenAI 也称新增安全检查拖慢了研究。",
+  "key_points": [
+   "指数分数：2024 年底 o1 为 145.2，2025 年底 GPT-5.2 达 154.6，如今 GPT-Ada 升至 176.9，涨幅从约 9 点跳到 22 点。",
+   "GPT-Ada 只向少数合作伙伴开放，OpenAI 给出 171.1–179.2 的区间；Anthropic 的 Claude Opus 5.6 以 176.1 分紧随其后，差距不到 1 分。",
+   "换用 Epoch AI 的公开指数比较同三款模型，2026 年同样更快，但两年差距明显小于 OpenAI 自家版本；Epoch 还警告多项测试已接近满分上限。",
+   "OpenAI 首次披露 Altair、Capella 等七个内部模型的分数，均未拿到最高分，显示其分数并非只由对外旗舰机型贡献。",
+   "研发节奏数据相反：截至 11 月 22 日的四周内，做实验的研究员人时是 2025 年周均的 2.83 倍，10 月中旬为 1.68 倍；Altman 的“放缓”与实验量激增并存。",
+   "Altman 与 Anthropic 的说法方向相反：Anthropic 称自家指数进步速度几乎翻倍，且部分可归因于 AI 做研究，前 OpenAI 政策研究主管 Brundage 评价 OpenAI 的“AI 驱动程度”远不及 Anthropic。",
+   "OpenAI 称指数更新并不证明 AI 在加速自身开发，人类仍是研究核心；它希望所有实验室强制披露此类指标，但并不承诺计量方法与发布时间不变。"
+  ],
+  "impact": "对 AI 行业而言，这是“自证式里程碑”的典型困境：同一家公司在同一天给出“速度翻倍”和“已大幅放缓”两种说法，指数设计与口径成为新战场，Epoch 的独立指数与测试饱和问题也在提醒：单一分数越来越难支撑安全或治理结论。对开发者，旗舰能力分数与实际可用模型继续脱节：GPT-Ada 只是小范围合作模型，Anthropic 的竞品仅差不到 1 分，选型应看具体任务而不只是排名。对普通用户，“能力加速”意味着更强的自动化研究工具可能更快落地，但安全审查与发布节奏也在放慢，实际体验与榜单曲线的差距会拉大。",
+  "tools": "想跟进可看 Epoch AI 的公开 AI Benchmarking Hub（开放指数与方法论）、OpenAI 的能力指数报告原文，以及 Anthropic 自家指数与 Model 7 说明用于交叉对比；工程侧可用 Epoch 的基准脚本复现同三款模型分数，并关注 OpenAI 预告的披露规则变化。"
+ },
+ "lang": "zh"
+}
