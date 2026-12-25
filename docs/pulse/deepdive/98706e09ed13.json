@@ -1,0 +1,24 @@
+{
+ "id": "98706e09ed13",
+ "url": "https://thenextweb.com/news/sergey-levine-robots-ikea-furniture-dwarkesh-podcast",
+ "title": "Robots could assemble IKEA furniture within a year, Sergey Levine says",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T23:55:39.773090+00:00",
+ "content": "A robot could put together a piece of IKEA furniture within a year, Sergey Levine believes. Cleaning up a holiday flat between guests will take much longer. The Physical Intelligence co-founder and UC Berkeley professor made the prediction on the Dwarkesh Podcast, in an episode published on Tuesday.\nHost Dwarkesh Patel had asked him to compare the two jobs. The furniture is far easier, Levine said, because the robot knows roughly what will be in the box. In a rented flat, it could find anything.\n“I think that there’s a lot of asterisks attached to that,” Levine said of his one-year estimate.\nOne open question is whether the robot could build any IKEA product or only a fixed set. He also declined to put a number on when robots will be useful in everyday life.\nThe screw under the sofa\nAn hour of furniture building is hard for a robot because so much can go wrong. Levine gave the example of a screw that falls and rolls under the sofa. A person moves the sofa and carries on. A robot needs a wide range of skills, and some common sense, to do the same.\nPhysical Intelligence builds AI models that control many kinds of robots. It recently launched its π1 model and was reportedly valued at $20.6bn. The company measures progress by the length of the tasks its models can handle. On tasks that take a skilled human operator just under seven minutes, π1 gets through about half of the work, according to its own tests.\nLevine said that the model still fails at a large share of the tasks in those tests. Even so, progress has surprised him.\n“These things are progressing faster than I would have thought,” he said.\nRobots need real practice\nChatbots learned from the huge amount of text on the internet, but there is no such supply of robot experience. Levine expects working robots to become the most plentiful source of it. Each one could send back lessons that improve the next model.\nSimulations will help, he said, but they are only part of the answer. Other companies disagree on how far they can go. London start-up Machenta trains its model entirely in simulation. Tasq chief executive Yoav Ziv told TNW this month that no simulation can copy the real world yet.\nJobs, and a robot in the fridge\nLevine does not expect mechanical people to replace human ones. He compared robots to computers, which now come in many forms. One robot arm might live in a fridge and do nothing but sort the food.\nPatel pushed back on jobs. He argued that machines able to do all physical work would leave most people without one, even if society became richer. Levine agreed that the risk is real, but said that AI also brings new abilities, so more work gets done overall.\n“We should be upfront about the potential for technology to displace jobs,” Levine said.\nHis company has a clear interest in robots that learn from use, because it sells the models that run them. Factories and robot makers are already in a fight over data, CoreWeave’s Richard Ahlfeld told TNW this week.\nThe full conversation is in the video below.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "机器人一年内或能组装宜家家具，但收拾房间还早",
+  "background": "Physical Intelligence 联合创始人、UC 伯克利教授 Sergey Levine 在 Dwarkesh 播客上做出预测：一年内机器人有望组装宜家家具。该公司主攻控制各类机器人的通用 AI 模型，近期发布了 π1 模型，据报道估值 206 亿美元。衡量进展的指标是模型能完成多长的任务：人类熟练工不到 7 分钟的任务，π1 能完成约一半。但这只是平均表现，仍有大量任务失败。",
+  "key_points": [
+   "组装宜家家具比收拾民宿更可行，因为机器人事先大致知道箱子里有什么；出租房里的物品却可能千奇百怪，无法预期。",
+   "现实很麻烦：螺丝掉到沙发底下，人会挪开沙发继续，机器人却需要一整套技能加常识才能应对，这类意外让一小时作业变得极难。",
+   "Levine 强调预测“有很多星号”，例如是能组装任意宜家产品还是只限固定几款；他也不肯给出机器人真正进入日常生活的年份。",
+   "机器人没有互联网文本那样现成的训练语料，未来主要还是靠真实上岗的机器人回传经验；仿真有用，但只能解决一部分问题。",
+   "Levine 认为机器人不会像人一样全面替代人类，而会像计算机一样形态多样，比如冰箱里专门理货的机械臂；但他承认技术性失业风险真实存在。"
+  ],
+  "impact": "对行业而言，这是具身智能商业化节奏的一次公开校准：模型能力按“可完成任务时长”而非单纯演示来衡量。对开发者，重点正转向数据飞轮：谁拥有真实作业机器人，谁就掌握训练语料，仿真与真机的路线分野将持续。对普通用户，一两年内看到的是工厂、仓储等封闭场景的落地，家居场景则要更久；同时“机器人抢工作”的争论会从假设变成现实政策议题。",
+  "tools": "可关注 Physical Intelligence 的 π1 模型；开源方向有 π0/OpenVLA、Octo 等 VLA 模型以及 Hugging Face 的 LeRobot 框架；仿真与数据管线常用 NVIDIA Isaac Sim、MuJoCo、RoboCasa 等，适合复现操作类任务实验。"
+ },
+ "lang": "zh"
+}

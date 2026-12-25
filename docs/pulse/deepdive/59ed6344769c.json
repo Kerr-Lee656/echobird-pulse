@@ -1,0 +1,24 @@
+{
+ "id": "59ed6344769c",
+ "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+ "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T23:56:01.000026+00:00",
+ "content": "An Anthropic researcher says Claude has found what is likely a Chinese nuclear test in a photo that Apollo 8 took in 1968. Nitarshan Rajkumar asked Claude Opus 5.6 for space photos of nuclear tests. He shared the result on X on Tuesday.\n“It went publicly unnoticed for 58 years,” Rajkumar wrote.\nHe thinks it may be the only public photo of a nuclear explosion taken from space. Two outside experts have checked parts of the claim and say the timing fits.\nWhat the photos show\nThe first photo shows a half-lit Earth with a small bright dot over western China. The dot is weaker in the next photo and almost gone in the third, The New York Times reported.\nChina detonated a three-megaton hydrogen bomb above its Lop Nur test site that same day, 27 December 1968. The Apollo 8 crew was on its way home from the Moon. Three days earlier, the astronauts had taken Earthrise, one of the most famous photos in history.\nThe test was never a secret. The New York Times put it on its front page the next day, beside the news of Apollo 8’s return.\nHow experts checked it\nBefore posting, Rajkumar asked Jeffrey Lewis, a nuclear policy scholar at Stanford University, to help confirm when and where the test took place. Lewis used to work at Anthropic, the newspaper noted. He said the test lines up with the time and direction of the photos.\n“It is the ultimate needle in a haystack,” Lewis told The New York Times.\nAnkit Panda, of the Carnegie Endowment for International Peace, did his own analysis with Codex, a tool from Anthropic’s rival OpenAI. He estimates that the crew took the first photo nine seconds after the blast, give or take 90 seconds. Apollo 8 “almost certainly” captured the flash, he wrote.\nPanda also found that NASA’s mission report gives two different sets of figures for the spacecraft’s path. One of them would put the photo about 17 minutes after the blast. That may help explain why nobody made the link before, according to The New York Times.\nAndy Saunders, who restores Apollo photos, looked at the film too. He believes the original records list the wrong camera lens. With the other lens, the size of Earth in the photo roughly matches Apollo 8’s distance at the time of the test.\n“The timing, at least, does seem to check out,” Saunders wrote.\nWhat is still uncertain\nSaunders called this a quick assessment of one part of the theory. Panda’s timing rests partly on an assumption about distortion in the film, because NASA has no record of the exact moment.\nSome critics asked why the flash looks so large. Experts told The New York Times that the dot is not the fireball itself, but the light radiating from it. Clouds over China that day also hid the exact location.\nA search nobody had tried\nDoing this by hand would mean comparing every crewed space mission with every nuclear test in the atmosphere, Lewis said. In his view, AI tools make it easier to ask that kind of speculative question.\nResearchers have used Claude on other public archives. This month, an astronomy student said it had found a possible dwarf planet in images from a NASA telescope. Anthropic also says that Claude has settled a maths problem that had been open for decades.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "研究员称Claude在阿波罗8号旧照中找出1968年中国核试验闪光",
+  "background": "1968年12月27日，阿波罗8号在绕月返航途中拍下地球与西部中国上空的一个小亮点；同日，中国在罗布泊试爆一枚300万吨级氢弹。这次试爆本身并不保密，《纽约时报》次日将其与阿波罗8号返航并列为头版。但58年来无人把照片里的亮点与核试验联系起来，原因之一是NASA任务报告记录了相互矛盾的轨道数据。此次是Anthropic研究员Nitarshan Rajkumar让Claude Opus筛查太空核试验影像后发现的，并在X上公开。",
+  "key_points": [
+   "三张连续照片显示，西部中国上空的一个亮点先明亮、随后减弱、最后几乎消失；时间与中国罗布泊氢弹试爆吻合。若成立，这可能是唯一一张从太空拍到的公开核爆照片。",
+   "斯坦福核政策学者Jeffrey Lewis核对了爆炸的时间与方位；卡内基基金会的Ankit Panda用OpenAI的Codex独立估算，首张照片约拍于爆后9秒，误差在±90秒内。",
+   "为何长期无人发现：NASA报告给出两套航天器轨迹数据，其中一套会推得照片拍于爆后约17分钟；图像修复专家Andy Saunders认为原始记录的镜头型号有误，更正后地球大小与飞船距离大致相符。",
+   "仍有疑点：NASA没有精确拍摄时刻的记录，时间推算依赖对胶片畸变的假设；有人质疑亮点过大，专家解释那是爆炸辐射出的光而非火球本身；当日云层遮挡了爆心位置。",
+   "方法论意义：人工作业需把每次载人航天任务与每次大气层核试验逐一比对，几乎不可能；AI让这类“猜测式检索”变得可行。本月还有天文学学生称用Claude在NASA望远镜图像中发现疑似矮行星。"
+  ],
+  "impact": "对AI行业，这是“AI辅助科学发现与公共档案挖掘”的又一个高传播度案例，但也暴露结论未经完整同行评议、依赖模型与人工交叉验证的现实边界。对开发者，它示范了一个新场景：用模型在公开影像、日志、元数据中做跨源比对，其中，NASA报告的矛盾可作为交叉验证的线索。对普通用户，它提醒：AI给出线索不等于确证；信息能力增强后，“检索”本身会变成科学问题。",
+  "tools": "可关注Claude的深度检索/长任务能力、OpenAI Codex（做独立数值与时间估算复核）、NASA Apollo Image Atlas与LPI原始胶片档案，参考Andy Saunders的Apollo影像修复流程；天文学方向可用公开巡天数据（DECam、Pan-STARRS）。想做同类检索，关键是准备一致的可核验的原始元数据。"
+ },
+ "lang": "zh"
+}

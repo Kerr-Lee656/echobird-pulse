@@ -1,0 +1,25 @@
+{
+ "id": "b442c272dde4",
+ "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+ "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T23:56:46.872389+00:00",
+ "content": "Japan’s Cabinet approved a five-year plan on Friday that expects about ¥160tn ($990bn) of investment in chips, AI, robots, and other key industries. Most of that money has to come from companies. The government counts on spending about ¥27tn of its own on those industries so far.\nChips account for about a quarter of the total, ¥39.4tn ($243bn), according to the plan, which the Cabinet Secretariat published in Japanese. The state expects to pay at least ¥3.9tn of that, or about a tenth.\nThe plan covers 17 fields, from quantum computers and shipbuilding to games and anime. It runs for about five years from April 2027.\nA target, not a cheque\nThe ¥160tn is an estimate of what the state and companies will invest together. It rests partly on interviews with companies and industry groups. Future budgets will set the rest of the state’s share, depending on progress.\nSome reports put the state’s share at ¥38tn. That figure covers the whole plan, including wider measures that go beyond the 17 fields.\nPrime Minister Sanae Takaichi says the plan gives companies the certainty they need to invest.\n“We set out the outlook for public and private spending over the next five years, and secured the predictability that private investment needs,” Takaichi told a government meeting on Thursday, speaking in Japanese.\nPart of the state money will sit in a new special account of about ¥20tn over five years. That needs a change in the law, and the government plans to send a bill to parliament next year.\nThe chip target meets a delay\nJapan wants sales of chips made in the country to reach ¥15tn a year in 2030. The plan also aims to start mass production of 2-nanometre chips, among the most advanced. The date is the second half of the financial year that begins in April 2027.\nThat is the date set by Rapidus, the state-backed chipmaker. But its most powerful chips for AI will come later, Nikkei Asia reported this month. The company will first make simpler 2-nanometre chips. In October, it signed up 17 firms to help it find customers.\nRobots and data centres\nPhysical AI, which means AI that runs robots and other machines, accounts for ¥4.6tn. The state expects to pay about a third of it. Japan wants more than ¥2tn of a world robot market worth almost ¥8tn in 2030. It also wants 350,000 AI robots in use in the country by then.\nMore than half of the state’s money for this goes to one project. The draft budget sets aside ¥858bn ($5.3bn) for next year to build a Japanese AI model for robots. Noetra, a company backed by SoftBank, Sony, and Honda, is working on it with research institutes.\nJapanese companies have already started. This week, SoftBank and Daiwa House began testing a humanoid robot for building work, and Renesas signed an early agreement to develop humanoid robot chips with the Tokyo startup Atom.\nData centres and batteries account for ¥21.9tn. Here the state’s share is far smaller, about 3% so far. The goal is more than 10 gigawatts of extra data centre capacity by the end of March 2032. In October, Japan’s biggest power generator joined Dell in a data centre push across the country.\nWhat happens next\nThe government will check progress about every three months and change the measures where needed. The Cabinet approved the plan together with a record draft budget of ¥151.7tn for the coming financial year. Parliament still has to pass it.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "日本内阁批准五年160万亿日元芯片、AI与机器人投资计划，九成靠民间",
+  "background": "日本自2022年起以举国体制重振半导体，扶植Rapidus冲刺2纳米，并借台积电熊本厂重建供应链。面对中美在AI与机器人上的竞争，高市早苗政府推出这份五年产业计划，试图以政府资金撬动企业长期投资，同时缓解财政压力。计划设定的是“投资目标”而非拨款支票，实际规模取决于企业资本开支。",
+  "key_points": [
+   "160万亿日元（约9900亿美元）是五年公私投资总额的估算，政府迄今仅承担约27万亿，其余需企业出资，属目标而非承诺。",
+   "芯片占总额约四分之一（39.4万亿日元），政府至少出3.9万亿；目标2030年日本产芯片年销售额15万亿日元，2027财年下半年量产2纳米。",
+   "实体AI（机器人与机器智能）预算4.6万亿日元，政府承担约三分之一；目标2030年拿下近8万亿日元全球机器人市场中的逾2万亿，并在国内使用35万台AI机器人。",
+   "明年将拨8580亿日元开发日本机器人AI模型，由软银、索尼、本田支持的Noetra联合研究机构推进，是该领域最大单笔项目。",
+   "数据中心与电池占21.9万亿日元，但政府出资比例仅约3%；目标到2032年3月新增逾10吉瓦数据中心容量。计划每三个月检查进度并可调整。",
+   "新设约20万亿日元特别账户需修改法律，政府拟明年提交法案；计划与151.7万亿日元的创纪录预算一同待国会通过。"
+  ],
+  "impact": "对AI行业，日本以民间资本为主、政府定调的方式押注实体AI与先进制程，可能重塑全球机器人与半导体供应链；对开发者，机器人基础模型、2纳米代工和机器人芯片将带来新平台与订单；对普通用户，建筑、物流等场景的人形机器人或加速落地，但也意味着日本AI算力与产业自主的长期博弈。风险在于企业投资意愿与Rapidus的AI芯片延迟。",
+  "tools": "可关注Rapidus的2纳米代工、Noetra机器人AI模型、软银与大和房屋的人形机器人施工测试、瑞萨与Atom的机器人芯片合作，以及日本经产省/NEDO的相关资助与招标信息。"
+ },
+ "lang": "zh"
+}

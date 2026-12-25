@@ -1,0 +1,24 @@
+{
+ "id": "75cff19dad0c",
+ "url": "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry",
+ "title": "METR’s AI risk warning is about Anthropic, not the industry, Sacks says",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T23:56:11.663361+00:00",
+ "content": "David Sacks, who co-chairs a White House science council, says an AI risk warning from a METR researcher should name Anthropic, not the whole industry. He was answering Ajeya Cotra, who led the writing of METR’s report on how Anthropic’s models behave.\nThe debate began with Cotra’s post on X on Tuesday, the day the report came out. She called the project a valuable precedent. She also said that things were “not on track”.\n“I feel like the AI industry is producing risk faster than we can assess it,” Cotra wrote.\nMETR is a non-profit that tests AI models for dangerous capabilities. Its team had close to employee-level access at Anthropic and chose what to study, she wrote. Very little was redacted.\nWhy Cotra is worried\nMETR finished most of its testing by early November. Since then, Anthropic has started using several new models inside the company, Cotra wrote. One of them is Model 7, which Anthropic described publicly this month.\nCotra called it a “huge jump” in what a model can work out without writing down its reasoning. In her view, that makes Model 7 much more likely to be severely misaligned, or to act against its makers’ wishes. Her team did not study it for that kind of behaviour.\nWhat Sacks says\nSacks was Donald Trump’s AI and crypto czar until March. In his response on Thursday, he called Cotra’s wording a “deflection of responsibility”.\n“The study was of Anthropic, not ‘the industry,’” Sacks wrote.\nIf Cotra is right about Model 7, he argued, Anthropic should slow its own deployments immediately, without waiting for rivals to do the same. He said METR should state that clearly.\nHow Cotra replied\nCotra answered that she has led assessments at OpenAI, Anthropic, Meta, and Google. Across the industry, she wrote, AI seems to be advancing much faster than the work of checking whether it could escape human control.\n“I meant that comment to be reflecting on a broader pattern,” Cotra wrote.\nShe apologised if that had been unclear, and gave more examples. OpenAI and Anthropic each released at least two new frontier models while METR worked on its Frontier Risk Report, she said.\nSacks accepted part of the point. There “may be some truth” in the idea of a wider pattern, he replied, and Cotra should write that report. In an assessment of Anthropic, he added, the wider framing “deflects accountability from Anthropic”.\nThe history behind the debate\nSacks has questioned METR before. In September, he said the evaluator was intertwined with Anthropic’s investors and staff. METR says it took no payment for the Anthropic project.\nA second METR report published on Tuesday was critical of the company. It found that Anthropic’s human reviewers flagged none of 861 staged attacks by AI agents. In October, METR also reported flaws in OpenAI’s monitor.\nAnthropic has already slowed some of its work. It delayed training its next generation of models from November to January. It also promised to wait 14 days before using new frontier models in its own AI research. That rule was not in force for Model 7.\nChief executive Dario Amodei wants Congress to set limits for the whole industry. Sacks has argued that companies can slow down on their own, and that product liability already keeps them in check.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Sacks 称 METR 风险警告应点名 Anthropic 而非全行业",
+  "background": "METR 是测试 AI 危险能力的非营利机构。其研究员 Ajeya Cotra 主导撰写针对 Anthropic 模型的评估报告，并在报告发布当天称 AI 行业产生风险的速度快于评估速度。白宫科学委员会联席主席 David Sacks 随后反驳，认为报告对象是 Anthropic，不应把责任泛化为整个行业。争论还涉及 Anthropic 内部已启用的新模型 Model 7、METR 此前对 OpenAI 监控的批评，以及 Anthropic 放缓训练和部署的承诺。",
+  "key_points": [
+   "Cotra 称 METR 测试多在 11 月初完成，此后 Anthropic 已内部启用含 Model 7 的新模型；她称 Model 7 在“不写推理过程”上的能力跃升，未做严重错位测试。",
+   "Sacks 认为这是责任转移：研究针对 Anthropic 而非行业；若 Model 7 真如 Cotra 所言危险，Anthropic 应立即自行放缓部署，不必等竞争对手，METR 也应明说。",
+   "Cotra 回应称自己主导过 OpenAI、Anthropic、Meta、Google 的评估，指的是行业性模式；在 METR 报告期间，OpenAI 与 Anthropic 各发布至少两个前沿模型。",
+   "Sacks 此前质疑 METR 与 Anthropic 投资者和员工关系过密，METR 称该项目未收费；同一天另一份 METR 报告称，人工审核员未发现 861 次 AI 代理模拟攻击中的任何一次。",
+   "Anthropic 已将下一代模型训练从 11 月推迟至 1 月，并承诺在内部研究中使用新前沿模型前等待 14 天，但 Model 7 不适用；CEO Amodei 主张国会设行业限制，Sacks 主张企业自律与产品责任。"
+  ],
+  "impact": "对行业，争论把“模型级风险”与“行业级风险”的责任边界摆上台面，可能影响美国监管叙事：Amodei 主张立法设限，Sacks 倾向企业自律和产品责任。对开发者，前沿模型评估的独立性、透明度和部署前缓冲期会更受关注。对普通用户，更强自主代理若缺乏错位测试，误用与失控风险需更早披露。",
+  "tools": "可关注 METR 的 Frontier Risk Report 及评估方法、英国 AISI 开源 Inspect AI、微软 PyRIT、NVIDIA garak 等红队/评测框架，以及 OpenAI Evals、HELM，用于复现危险能力与对齐测试。"
+ },
+ "lang": "zh"
+}

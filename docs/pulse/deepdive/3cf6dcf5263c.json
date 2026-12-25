@@ -1,0 +1,24 @@
+{
+ "id": "3cf6dcf5263c",
+ "url": "https://thenextweb.com/news/plaud-china-exit-denial-73m-series-a-ai-recorder",
+ "title": "Plaud denies it has fully left China, days after revealing a $73M round",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-25T23:55:52.169420+00:00",
+ "content": "AI recorder maker Plaud says it has not fully left China, days after its chief executive revealed a $73M funding round. The San Francisco company confirmed on Friday that it had made “strategic adjustments” to its business there, TechNode reported.\nPlaud makes small devices that record conversations and turn them into notes. Chief executive Nathan Xu told Inc. on Monday that it had raised the Series A from investors including Vertex Ventures and Carbide Ventures. The company is worth more than $1bn, he said.\nTwo accounts of what is happening in China\nChinese tech site Leiphone reported on Friday that Plaud plans to leave the Chinese market. It said that more than 40 staff heard the news at a five-minute meeting on Thursday, and that talks about layoffs had begun. Staff in China who work on overseas business were not affected, it added.\nRaymond Sun, who leads Plaud’s global sales, disputed this in comments to Wallstreetcn, a Chinese financial news site. He said the adjustments would help the company to focus on long-term growth.\n“News that Plaud has fully exited the Chinese market does not match current facts,” Sun said, in our translation.\nPlaud’s official stores in mainland China remain open and customer service continues, the company said. It has not explained what the adjustments involve.\nPlaud entered mainland China in September 2025 and faces cheaper rivals there. Alibaba’s DingTalk sells a recorder from 499 yuan (about $70). Plaud’s devices cost 1,149 yuan or more at launch.\nSales have grown quickly\nPlaud’s sales rose from $70M in 2024 to $280M last year, Xu told Inc. It expects about $560M this year. Devices bring in about two-thirds of that, and subscriptions make up the rest. All these figures come from the company.\nPlaud says it has more than 3 million users and more than 8,000 business customers. It has about 640 employees and plans to go public in 2028, Inc. reported.\nIt is not alone in this market. Otter.ai, which takes notes with software, raised $320M in October. Meta is developing an AI pendant that builds on its purchase of recorder maker Limitless.\nThe question of consent\nMore people now record their conversations with AI tools, often without telling the other person. Xu told Inc. that social acceptance is a hurdle for the whole field.\n“This is the biggest challenge around how these innovations can be adopted,” Xu said.\nPlaud’s devices have lights that show when they are recording, he said. The company is also exploring automatic deletion of audio. In August, we reported on Plaud’s recording earbuds. In Germany and France, recording someone’s private words without consent can be a crime.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Plaud否认退出中国，此前刚公布7300万美元A轮融资",
+  "background": "Plaud是一款小型AI录音硬件，可以记录对话并转成笔记，总部在旧金山。CEO徐楠（Nathan Xu）日前向Inc.透露，公司获得Vertex Ventures、Carbide Ventures等参与的7300万美元A轮融资，估值超10亿美元。Plaud于2025年9月进入中国大陆市场，但面临阿里钉钉等更便宜的同类产品夹击：钉钉录音设备499元起，Plaud首发价1149元起。融资消息公布几天后，中国科技媒体雷峰网称，Plaud在5分钟会议上通知40多名员工将撤离中国市场，并已开始谈裁员。",
+  "key_points": [
+   "是否退出中国，媒体说法不一：雷峰网称Plaud约40人团队被告知退出中国并将裁员；全球销售负责人孙某回应称“完全退出中国与事实不符”，公司承认只是“战略调整”。",
+   "业务增长强劲：收入从2024年的7000万美元增至去年的2.8亿美元，今年预计约5.6亿美元，其中设备约占三分之二、订阅占三分之一。",
+   "体量不小：公司称已有300多万用户和8000多家企业客户，员工约640人，并计划2028年上市。",
+   "竞争激烈：软件派Otter.ai在10月融资3.2亿美元，Meta也在依托收购Limitless开发AI吊坠，硬件加订阅赛道明显升温。",
+   "合规风险：越来越多人不告知对方就录音，CEO承认社会接受度是行业最大挑战，德法两国未经同意录制私人对话可能构成犯罪。"
+  ],
+  "impact": "对AI行业而言，这是硬件加订阅模式走通的又一佐证，也说明消费级AI硬件正从极客玩具走向规模化生意，但中国市场对价格敏感，海外高价产品难有溢价空间。对开发者来说，语音转写、摘要与订阅服务组合仍是确定性较强的变现路径，但需面对平台级玩家（钉钉、Meta）的降维竞争。对普通用户，录音设备的隐私与知情同意问题会越来越突出，是否告知对方、音频如何留存，将成为选购与使用的关键考量。",
+  "tools": "想跟进这类产品，可关注Plaud的AI录音器与录音耳机、Otter.ai的会议转写、阿里钉钉的千元内录音设备，以及Meta收购Limitless后的AI吊坠进展；开发者可研究Whisper等开源转写模型与会议纪要摘要流水线。"
+ },
+ "lang": "zh"
+}

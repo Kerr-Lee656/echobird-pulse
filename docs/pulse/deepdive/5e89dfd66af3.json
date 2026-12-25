@@ -1,0 +1,24 @@
+{
+ "id": "5e89dfd66af3",
+ "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+ "title": "中国警告称，若特朗普实施芯片出口管制法案，全球供应链将陷入混乱 - South China Morning Post",
+ "source": "www.scmp.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-25T21:35:31.030Z",
+ "fetched_at": "2026-12-25T23:56:29.706922+00:00",
+ "content": "Advertisement\nChina warns of global supply chain chaos if Trump implements chip export control bill\nWashington must take full responsibility for any fallout from implementation of legislation, Beijing says, vowing retaliation\n1-MIN READ1-MIN\n27\n Listen\nBen Jiangin Beijing\nThe US risks undermining global supply chains and disrupting international trade if it puts into force legislation tightening export controls on advanced AI chips, China has warned.\n“If implemented, the US act will inevitably cause massive disruptions and chaos in global production and supply chains,” China’s Ministry of Commerce said in a statement on Friday. “The US should bear full responsibility for this.”\nThe warning followed US President Donald Trump’s announcement that he would sign the Export Control Modernisation Act of 2026. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” he told NBC News on Thursday.",
+ "report": {
+  "summary": "中国商务部警告美国若落实AI芯片出口管制新法案将扰乱全球供应链，并誓言反制。",
+  "background": "美国拟通过《2026年出口管制现代化法案》，进一步收紧对先进AI芯片的出口限制。特朗普于周四接受NBC采访时表示，他认为该法案“会带来很多问题”，但仍打算签署。中国商务部随即回应，称法案一旦实施将造成全球生产与供应链的严重混乱，并要求美方承担全部后果，同时表示将采取报复措施。这延续了近年来中美在半导体与算力芯片领域的持续博弈：从拜登时期的出口管制，到特朗普政府围绕关税和芯片贸易的反复表态。",
+  "key_points": [
+   "法案名为《出口管制现代化法案》，目标是进一步收紧对先进AI芯片的出口管控，特朗普表示会签署但承认会带来很多问题。",
+   "中国商务部措辞强硬，称实施将导致全球生产供应链“大规模中断与混乱”，并要求美方承担全部责任。",
+   "中方明确表示将进行反制，意味着中美在半导体与算力领域的摩擦可能进一步升级。",
+   "先进AI芯片是训练大模型的算力基础，出口管制直接影响全球AI产业链的分工与成本。",
+   "事件核心在于：美国收紧管制政策会如何影响全球AI芯片的供应，以及中国会采取何种反制措施。"
+  ],
+  "impact": "对AI行业而言，先进芯片的出口管制将打断算力供应链，抬高训练与推理成本，并迫使企业重组采购与研发路径。对开发者来说，高端GPU的可得性可能下降，需要关注国产或替代算力，并调整模型部署节奏。对普通用户来说，长期看可能体现为AI服务价格与可用性的波动，但短期内由云服务商承担部分成本。",
+  "tools": "可关注英伟达CUDA生态与对华特供型号、华为昇腾与寒武纪等国产算力方案，以及出口管制的合规追踪资源（如美国BIS实体清单与EAR条文）；从事大模型训练者，可留意vLLM、TensorRT-LLM等在不同硬件上的推理优化框架。"
+ },
+ "lang": "zh"
+}
