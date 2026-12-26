@@ -1,0 +1,24 @@
+{
+ "id": "9879dc1dfb57",
+ "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+ "title": "GitHub 推出代理主机协议，用于跨设备 AI 代理会话",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-26T05:45:10.823965+00:00",
+ "content": "GitHub 推出了代理主机协议（AHP），这是一种开放协议，可以让 AI 代理会话在编辑器、应用程序、移动设备和云环境之间无缝地延续。AHP 最初是在 Visual Studio Code（VS Code）中开发的。它将代理会话与单个客户端分离，使开发人员能够通过不同的设备访问同一个会话。该协议解决了此前存在的局限性，即在编辑器扩展中运行的代理会在编辑器窗口关闭或重启后停止运行。\nGitHub 早期的 Copilot 实现将代理框架捆绑在 VS Code 扩展中，从而将代理的生命周期与编辑器绑定在一起。与此同时，Copilot 应用和 GitHub 移动应用需要单独与云端代理进行集成。共享协议为这些客户端提供了统一的接口，使它们不需要针对每种组合单独进行集成。\nAHP 使用通过 URI 标识的通道来表示功能。必需的通道包括 root、session 和 chat，而可选通道则支持终端、模型上下文协议（MCP）扩展以及 OpenTelemetry 报告。每个通道都维护基于 reducer 的状态。客户端向主机发送有序操作，主机作为状态变更的权威节点，负责广播更新。网络中断后，客户端会重放队列中的操作，并等待主机进行状态同步及确认这些操作。\n客户端与代理主机如何共享状态（图片来源：GitHub 博客）\n在 VS Code 中采用 AHP 需要一个新的代理框架和栈。现有的 Copilot Chat 扩展已经膨胀到超过 40 万行 TypeScript 代码（不包括测试代码），并且依赖于 VS Code 扩展 API 和窗口生命周期。GitHub 将 Copilot SDK 作为新代理栈的基础。\nGitHub 开发了两个独立的主机实现：基于 TypeScript 的 VS Code 主机，以及基于 Rust 的 GitHub 云端主机。在将这两者进行对比时，我们发现了一些协议上的差异，包括如何表示没有伪终端 (PTY) 支持的 shell 输出，以及对会话 URI 结构的假设。GitHub 利用这些差异来改善客户端与主机之间的互操作性。\nGitHub 描述的工作流展示了一个会话在不同客户端之间的流转过程：一名开发者在 Copilot 应用中启动了“修复不稳定登录测试”的任务，在手机上批准一次工具调用，在 VS Code 中审查代码差异，并让云代理创建一个拉取请求。\n代理会话在不同用户界面上继续（图片来源：GitHub 博客）\n在 LinkedIn 上，人们围绕 GitHub 的这一公告展开了讨论，也引发了关于责任归属和保持任务初衷的问题。\nMk AOE Three For Technology Solutions 创始人 Musab Khiri 写道：\n跨设备延续的会话必须随身携带其凭据；否则，工作的连续性将演变为责任归属的断裂。\nNicolas Payette 强调了在长时间运行的会话中保持任务初衷所面临的挑战：\n会话开始时的初衷在 36 小时内逐步偏离：有人在周一输入的验收标准，到了周三就已经无人再读了。\nAHP 库已经提供 Rust、TypeScript、Kotlin、Swift、.NET 和 Go 版本。GitHub 已将该协议作为开放标准发布，其文档和 GitHub 代码库可以供开发人员用于构建兼容的客户端和主机。\n声明：本文为 InfoQ 翻译，未经许可禁止转载。\n原文链接：https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+ "report": {
+  "summary": "GitHub 开源代理主机协议 AHP，让 AI 代理会话跨编辑器、手机和云端持续运行",
+  "background": "此前，GitHub Copilot 的代理逻辑都绑定在 VS Code 扩展中，代理生命周期会随窗口关闭或重启而结束；Copilot 应用和 GitHub 移动应用则各自单独对接云端代理，形成了多种客户端与代理后端组合，需要逐个重复集成。VS Code 的 Copilot Chat 扩展已膨胀到 40 多万行 TypeScript 代码，并高度依赖扩展 API 与窗口生命周期。GitHub 因此抽出 AHP 这一开放协议，把代理会话从单一客户端中解耦出来，并以 Rust、TypeScript、Kotlin、Swift、.NET、Go 六种语言发布了协议库，同时开源了文档与代码库。",
+  "key_points": [
+   "协议把“会话”从“客户端”中拆出来：开发者可以在手机上批准工具调用、在 VS Code 里审查代码差异、再让云代理创建 PR，同一个任务不会因为换设备而中断。",
+   "以 URI 标识的通道划分功能：root、session、chat 为必需通道，终端、MCP 扩展、OpenTelemetry 上报为可选通道，便于不同能力的宿主与客户端组合。",
+   "每个通道维护基于 reducer 的状态，主机是唯一权威节点，负责广播更新；客户端发送有序操作，断网后会重放队列中的操作，并等待主机同步和确认。",
+   "GitHub 用两套独立主机实现（TypeScript 版 VS Code 主机、Rust 版云端主机）来相互验证协议；从对比中发现 shell 输出表示、会话 URI 结构等差异，并据此改进互操作性。",
+   "新栈以 Copilot SDK 为基础，用来替换高度依赖窗口生命周期的旧 Copilot Chat 扩展，为跨端复用提供统一接口。"
+  ],
+  "impact": "对 AI 行业而言，GitHub 把“代理会话生命周期”提升为协议层问题，可能成为继 MCP 之后又一个跨厂商互操作标准的候选，推动客户端与代理后端解耦。开发者可以一次实现客户端或主机，多方复用，不必再做 N×M 组合集成，长任务代理（跑数小时甚至数天）的工程可行性显著提高。普通用户则能真正体验“任务随身走”：在手机上批准、在电脑上审查。但正如社区讨论所指出的，跨设备延续的会话必须随身携带凭据，否则工作连续性会变成责任归属的断裂；长时间运行会话中的初始意图也会逐步偏离，需要额外机制来保留任务目标与审计痕迹。",
+  "tools": "想跟进可以关注 GitHub 开源的 AHP 协议文档与代码库，以及官方 Rust、TypeScript、Kotlin、Swift、.NET、Go SDK；VS Code 侧关注 Copilot SDK 与新版代理框架；配套可结合 MCP 扩展通道接入外部工具，用 OpenTelemetry 通道观测长会话行为。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "4d22c981f329",
+ "url": "https://thenextweb.com/news/wavpub-blocks-claude-anthropic-crawlers-podcasts",
+ "title": "Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T05:45:48.807561+00:00",
+ "content": "WavPub, a large Chinese podcast host, has blocked Claude from its audio files and data services. It says that Anthropic’s crawlers requested its audio 11,857 times in a year, while people using Claude did so just 96 times. The company shared the figures in a statement dated Tuesday.\nCrawlers are bots that visit websites and collect what they find. WavPub hosts Chinese-language shows and sends them to apps such as Apple Podcasts and Spotify. Anthropic does not offer Claude in mainland China, so WavPub says that its creators get little in return. It calls this a “one-way flow of data”.\n“Openness should be built on goodwill, respect, and reciprocity,” WavPub wrote, in our translation.\nWhat the logs show, according to WavPub\nThe requests came from two Anthropic bots, ClaudeBot and Claude-SearchBot. They covered 7,567 episodes from 207 podcasts, and all came from data centres in the US. In the whole of 2025, WavPub counted 6,364 requests.\nThose numbers have limits. They come from WavPub’s own sampled logs, and count only audio requests that named Claude. WavPub says that the real total is higher. The logs do not show how Anthropic used the audio, or whether it used it for training.\nWavPub also objects to bots collecting its episode summaries and chapter timelines, which it creates with its own computing power. Founder Zhu Feng said that the crawlers went beyond what he considers fair use, the South China Morning Post reported.\nWhat the block covers\nThe limits apply to WavPub’s audio links and to the tools that let other software use its data. People who use Claude’s own apps lose that access too. Podcast apps, ordinary listeners, and other AI products such as ChatGPT and Perplexity are not affected.\nWavPub’s public web pages remain open to Claude. On Friday evening, the robots.txt file on its website, which tells bots where they may go, still allowed ClaudeBot.\nWhat Anthropic says about its crawlers\nWe found no public reply from Anthropic to WavPub by Friday evening. Its help page says that ClaudeBot collects web content that could help to train its models, while Claude-SearchBot improves search results. Anthropic says that its bots follow robots.txt rules and that it aims to cause little disruption.\nWavPub links its decision to wider anger at Anthropic. Last week, the company said that its next Opus model would refuse pretraining research for outside users. Anthropic cited safety, and critics called it anti-competitive. Some developers responded with a software licence that excludes only Anthropic.\nOther companies have limited AI crawlers as well. Statista put most of its data behind a registration wall. In July, Cloudflare said that it would block training crawlers by default on pages with ads.\nWavPub says that it is still open to a deal. It asks AI companies to contact it before they train general models on its podcasts, so that it can arrange permission with creators.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "WavPub以抓取量远超实际访问为由封禁Claude爬虫",
+  "background": "AI训练数据来源与内容方权益的矛盾正在升温。WavPub是中国播客托管平台，把中文节目分发至Apple Podcasts、Spotify等应用。它称Anthropic的ClaudeBot与Claude-SearchBot一年内请求其音频11,857次，而通过Claude访问的用户仅96次；加之Anthropic不向中国大陆提供Claude服务，创作者几乎没有回馈。此前Anthropic宣布下一代Opus不向外部开放预训练研究，也被批评为反竞争。内容方开始用技术封禁表达不满。",
+  "key_points": [
+   "数量悬殊：两只Anthropic爬虫一年请求音频11,857次，而Claude用户仅96次；覆盖207个播客、7,567集节目，请求全部来自美国数据中心。",
+   "数据来自WavPub抽样日志，仅统计明确指向Claude的音频请求，公司承认真实总量更高；日志也无法证明Anthropic是否将音频用于训练。",
+   "封禁范围有限：只针对音频链接和对外数据接口，公开网页仍开放，robots.txt在周五晚间依然放行ClaudeBot；ChatGPT、Perplexity及普通播客应用不受影响。",
+   "WavPub还反对爬虫抓取其自建的节目摘要和章节时间线，创始人认为已超出合理使用；公司称仍愿谈授权，只要求训练前先联系创作者。",
+   "外部连锁反应：此前已有开发者推出“仅排除Anthropic”的开源许可证；Cloudflare宣布对含广告页面默认拦截训练爬虫，Statista则把数据放进注册墙。"
+  ],
+  "impact": "对AI行业：抓取多、回馈少的统计正被公开，内容方从口头抗议转向技术封禁与授权谈判，训练数据许可化会加速，模型公司需给出可核查的爬虫身份与配额。对开发者：爬虫合规、内容信号与日志审计成为必备能力，中文播客类内容也可能出现数据缺口，需要多模型或自建索引备选。对普通用户：听播客基本不受影响，但AI助手在这类内容上的检索与回答质量可能下降，部分内容或形成需授权的访问限制。",
+  "tools": "可关注Cloudflare的AI Crawl Control与内容信号策略、Spawning的Do Not Train注册表、RSL授权标准；内容方可借助日志分析区分训练爬虫与搜索爬虫，开发者则应自查robots.txt与User-Agent规范。"
+ },
+ "lang": "zh"
+}

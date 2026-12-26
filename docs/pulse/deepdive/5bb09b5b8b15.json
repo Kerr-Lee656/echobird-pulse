@@ -1,0 +1,24 @@
+{
+ "id": "5bb09b5b8b15",
+ "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+ "title": "Claude can now store your passwords and sign in to websites for you",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T05:46:02.614270+00:00",
+ "content": "Claude can now store people’s website passwords and sign in for them. If users choose, it can do this without asking each time, even during scheduled tasks that run while they are away.\nAnthropic announced saved logins on Tuesday. The feature is in beta and is reaching US users on its paid Pro, Max, and Ultra plans gradually, according to its help page. It works on the web, on iPhones, and on Macs, where Claude has its own built-in browser. Claude’s Android and Windows apps do not support it yet.\nTwo ways to sign in\nBy default, Claude asks every time. The user approves each sign-in with a passkey, such as a face or fingerprint scan. Anthropic says this locks the password with a key that it does not hold.\nThe other setting is “Always allow”. Claude can then sign in to that site without asking in most cases. Here, Anthropic holds the key that opens the stored password. A scheduled task needs approval only the first time it uses the login.\n“Claude can sign in and act as you on that site while you’re away,” the help page warns.\nAnthropic says it hides password fields from Claude and does not use saved passwords to train its models. Claude may still see a password if the website shows it on the page. Saved passwords expire after 90 days. Users cannot save logins for many banks, the company says.\nSome banks have their own rules. Spain’s BBVA is changing its contract to bar customers from sharing passwords with AI agents, from 24 February, BilbaoHiria reported.\nWhat critics and Anthropic say\nAppleInsider advised its readers to leave the feature off. Reporter Andrew Orr wrote that attackers do not need a password if they can trick an agent that is already signed in.\n“Don’t give them unrestricted access to your personal accounts,” Orr wrote about AI agents.\nSecurity experts call that trick prompt injection. Attackers hide instructions in a web page or an email, and the agent follows them. In July, security firm LayerX said it had used the method to make six AI browsers leak login details. One was Claude’s Chrome extension, which does not support saved logins.\nAnthropic addresses the risk in its safety guidance. It says its safety measures lower the risk but do not remove it, and that Claude could act on hidden instructions before the user notices. The company advises people to start with low-risk scheduled tasks. It tells them not to schedule ones that make purchases, send messages, or open sensitive files.\nDeleting a saved login does not sign Claude out. Its cloud browser can stay signed in for up to seven days after its last use, so users have to sign out separately. Anthropic says it emails users when a login is set to “Always allow”.\nHow it compares with 1Password\nClaude could already use logins kept in 1Password, through a July integration. 1Password said at the time that passwords never reached Claude or Anthropic’s systems. It asks for approval at each sign-in.\nIn November, security expert Alex Stamos said giving AI agents the passwords to your financial life was “totally insane”. He was talking about AI agents in general, before Anthropic announced this feature.\nAnthropic’s help page gives no date for a launch outside the US.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "Anthropic为Claude加入密码存储与自动登录功能，引发安全争议",
+  "background": "AI代理正从“回答问题”走向“代替用户操作浏览器”。Claude此前已支持浏览器扩展和定时任务，并能通过1Password集成调用已保存的凭据。此次Anthropic把登录能力直接内置到产品中，并新增“始终允许”模式：Claude可在用户不在场时自动登录并代为操作，这使其更接近“自主代理”，但也把AI代理的安全风险，即提示注入、账户被接管，推到前台。西班牙BBVA银行已明确禁止客户向AI代理共享密码。",
+  "key_points": [
+   "功能处于Beta（测试版），仅面向美国付费的Pro、Max和Ultra用户，支持网页、iPhone和Mac内置浏览器，安卓和Windows暂不支持。",
+   "默认每 次登录都要用户通过通行密钥（人脸或指纹）确认，密码则通过Anthropic不掌握的密钥锁定；开启“始终允许”后，Anthropic将持有解锁密钥，Claude可自行登录。",
+   "定时任务首次授权后即可在用户离开时自动执行。Anthropic承认Claude可能在你察觉前执行网页或邮件里隐藏的指令，即提示注入攻击。",
+   "Anthropic称会向Claude隐藏密码输入框，且不用保存的密码训练模型；凭据90天后过期，多家银行账户不能保存。但删除凭据不会让Claude退出登录，其云端浏览器可保持登录状态最长7天。",
+   "安全社区普遍反对：AppleInsider建议直接关掉该功能，专家指出，一旦代理已登录，攻击者无需密码，只需诱导代理执行操作即可。"
+  ],
+  "impact": "对AI行业，这标志着助手向“有凭证的自主代理”迈出关键一步，安全边界和法律责任将成为竞争焦点；对开发者，代理式浏览器会自动操作网站，服务端识别与反自动化、会话隔离设计都需要重做；对普通用户，便利性提升明显，但“不每次询问”模式的风险高于便利收益，建议只在低敏感度网站、非支付类任务上试用，并定期检查登录状态与退出情况。",
+  "tools": "想跟进可关注Anthropic官方帮助页的saved logins说明与安全指引、1Password的Claude集成（每次登录仍需用户审批，密码不进入Anthropic系统），以及LayerX等安全公司关于提示注入测试的报告；自建代理可参考浏览器隔离与凭据保险库方案。"
+ },
+ "lang": "zh"
+}

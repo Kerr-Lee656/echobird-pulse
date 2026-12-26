@@ -18484,5 +18484,68 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-25T18:11:04Z",
   "fetched_at": "2026-12-25T23:57:45.139776+00:00"
+ },
+ "d2d6bb943dcf": {
+  "id": "d2d6bb943dcf",
+  "url": "https://github.com/openpol-world/openpol",
+  "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T05:06:00Z",
+  "fetched_at": "2026-12-26T05:46:30.386651+00:00"
+ },
+ "e54dbea89503": {
+  "id": "e54dbea89503",
+  "url": "https://arxiv.org/abs/2612.39836",
+  "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-26T05:00:00.000Z",
+  "fetched_at": "2026-12-26T05:46:39.483957+00:00"
+ },
+ "3d729c2a7f53": {
+  "id": "3d729c2a7f53",
+  "url": "https://arxiv.org/abs/2612.40172",
+  "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-26T05:00:00.000Z",
+  "fetched_at": "2026-12-26T05:46:52.039513+00:00"
+ },
+ "fd09d76ea7d6": {
+  "id": "fd09d76ea7d6",
+  "url": "https://arxiv.org/abs/2612.40308",
+  "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-26T05:00:00.000Z",
+  "fetched_at": "2026-12-26T05:47:01.380042+00:00"
+ },
+ "6e603978ecc9": {
+  "id": "6e603978ecc9",
+  "url": "https://arxiv.org/abs/2612.40334",
+  "title": "The additive illusion of artificial intelligence in scientific discovery",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-26T05:00:00.000Z",
+  "fetched_at": "2026-12-26T05:47:12.753745+00:00"
+ },
+ "9f9597121c5b": {
+  "id": "9f9597121c5b",
+  "url": "https://arxiv.org/abs/2612.40612",
+  "title": "SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-26T05:00:00.000Z",
+  "fetched_at": "2026-12-26T05:47:22.530354+00:00"
+ },
+ "52ba4f73db47": {
+  "id": "52ba4f73db47",
+  "url": "https://arxiv.org/abs/2612.40618",
+  "title": "Can a Discovery Improve the Next Improver?",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2026-12-26T05:00:00.000Z",
+  "fetched_at": "2026-12-26T05:47:38.208523+00:00"
  }
 }
