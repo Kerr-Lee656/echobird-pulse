@@ -1,0 +1,24 @@
+{
+ "id": "6a0c4d34ded9",
+ "url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless",
+ "title": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T12:53:57.030967+00:00",
+ "content": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless? (axios.com) 43\n\t\t\t\n\t\t \t\n\t\t\t\tAxios reports:\nAnthropic's pledge to slow frontier AI development isn't actually slowing the company down, a dozen people close to the industry leader told Axios.  Insiders say the company's high-profile promise to \"pace the frontier\" by delaying model training is largely hollow. That's because Anthropic is continuing advanced AI research that will supercharge its next generation of models. \nMonday Anthropic announced its first results for a 14-day waiting period it's testing for\ncapabilities research using new models, calling it \"a small step toward a 'speed limit' on using AI to build more advanced AI\". Axios writes:\nThat test is part of a broader push the company announced last month to slow its AI work. That included shifting more than 100 staffers to safety and security teams and delaying a pre-training run for an upcoming model by at least six weeks.  CEO Dario Amodei called the move \"very substantial,\" framing it as a difficult trade-off in a close race where rivals are weeks or months apart, and warning that \"no one should trust\" the companies to self-regulate. \nBut Anthropic has continued work on AI research and development, a far more important way of advancing the frontier than pre-training a new model, sources told Axios... \nAnthropic co-founder and chief architect Sam McCandlish said on X that \"models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\" Algorithmic improvements that make existing computing resources more effective can lead to spikes in upcoming model capabilities once pre-training runs are restarted. These jumps in model capabilities could be \"too large for safety systems to handle,\" Sam Marks, scalable oversight lead at Anthropic, wrote in a blog post.  He argued for model input controls that could slow the pace of AI development and has asked for government intervention...\nAmodei himself has acknowledged that delaying pre-training runs won't solve pacing challenges. \"It could make sense to pause all internal R&D rather than just frontier training, in order to avoid an overhang of compute multipliers,\" Amodei wrote in his latest pacing essay. \nThe bottom line: Pausing a portion of AI model development won't meaningfully pace the frontier, according to AI development experts.  \nAnother Axios scoop this week: \"OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI.\"",
+ "report": {
+  "summary": "Anthropic 高调承诺放缓前沿 AI 研发，但被曝实际并未减速。",
+  "background": "Anthropic 上月宣布“给前沿踩刹车”：把百余名员工调往安全团队，并将一次预训练推迟至少六周；CEO Dario Amodei 称这是“相当重大的”取舍，同时坦言“不该信任企业自我监管”。本周一，Anthropic 又公布一项为能力研究设置 14 天等待期的试验，称这是“为用 AI 造更强 AI 设置限速的一小步”。但 Axios 采访十余名业内知情者后指出，这些承诺多为姿态性动作：真正决定模型能力跃升的算法研究与开发并未暂停。",
+  "key_points": [
+   "推迟预训练并不等于减速：决定模型能力的关键是算法与研究方法上的突破，而这类 R&D 仍在照常推进。",
+   "Anthropic 联合创始人 Sam McCandlish 承认，模型正越来越擅长“发明算力倍增器”，也就是用同样算力训出更强模型的算法。",
+   "这类算法积累会在预训练重启后集中释放，导致能力跃升幅度“大到安全系统接不住”，因此有人主张对模型输入施加控制。",
+   "Amodei 自己也在文章里承认，只延迟预训练不够，或许需要暂停全部内部 R&D，才能避免“算力倍增器积压”。",
+   "同期 Axios 还曝出 OpenAI 与 Anthropic 就未发布的前沿模型进行数百万美元级交易，显示竞赛节奏并未放缓。"
+  ],
+  "impact": "对 AI 行业而言，这是对“企业自我监管”可信度的一次重击：安全承诺容易变成对外公关，实际竞争由能力与商业化驱动，同行之间只差数周。对开发者来说，短期模型迭代节奏不会放缓，但未来可能出现能力突增式版本更新，迁移与评测成本上升。对普通用户，更强的模型会来得更快，但“安全限速”的叙事需谨慎看待；真正的约束更可能来自政府监管与外部审计，而非企业自愿。",
+  "tools": "若关注 AI 安全与能力评估，可跟进 Anthropic 的 Responsible Scaling Policy 与 AISI/UK AI Safety Institute 的评测框架；开源侧可看 METR（模型能力外推与自主性评估）、EleutherAI lm-eval-harness、HELM，以及用于监控“能力突增”的 eval 工具链与可解释性项目 Transformer Circuits。"
+ },
+ "lang": "zh"
+}

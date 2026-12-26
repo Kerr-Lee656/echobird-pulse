@@ -30256,5 +30256,50 @@
   "site_name": "TechURLs",
   "published_at": null,
   "fetched_at": "2026-12-26T05:46:02.614270+00:00"
+ },
+ "3230c9c092bb": {
+  "id": "3230c9c092bb",
+  "url": "https://juejin.cn/post/7722428410299301929",
+  "title": "GLM-5.4 权重放出来了，你的显卡能跑吗？我把 12 月四个开源模型的显存账单算了一遍",
+  "source": "juejin",
+  "site_name": "NewsNow",
+  "published_at": "2026-12-26T10:43:06.971Z",
+  "fetched_at": "2026-12-26T12:53:51.569168+00:00"
+ },
+ "6a0c4d34ded9": {
+  "id": "6a0c4d34ded9",
+  "url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless",
+  "title": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?",
+  "source": "Slashdot",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-26T12:53:57.030967+00:00"
+ },
+ "42508ba3872b": {
+  "id": "42508ba3872b",
+  "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference",
+  "title": "Cloudflare 开源 Infire：面向 Workers AI 的 Rust LLM 推理引擎，提升 GPU 利用率",
+  "source": "Readhub · AI",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-26T12:54:03.354548+00:00"
+ },
+ "73c102af9ecd": {
+  "id": "73c102af9ecd",
+  "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+  "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+  "source": "Hacker News",
+  "site_name": "TechURLs",
+  "published_at": null,
+  "fetched_at": "2026-12-26T12:54:22.833058+00:00"
+ },
+ "240fc72aab97": {
+  "id": "240fc72aab97",
+  "url": "https://juejin.cn/post/7722149196346310710",
+  "title": "Anthropic 不让人研究预训练，7000 个仓库把它拉黑",
+  "source": "掘金 · 人工智能本周最热",
+  "site_name": "TopHub",
+  "published_at": null,
+  "fetched_at": "2026-12-26T12:54:30.739598+00:00"
  }
 }

@@ -1,0 +1,24 @@
+{
+ "id": "42508ba3872b",
+ "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference",
+ "title": "Cloudflare 开源 Infire：面向 Workers AI 的 Rust LLM 推理引擎，提升 GPU 利用率",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-26T12:54:03.354548+00:00",
+ "content": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation.\nCloudflare Infire debuted with support for Llama 3.1-8B, later adding support for Llama 4, Kimi K2.5, and finally Kimi K2.7 Code. Benchmarks developed internally for Cloudflare Workers AI showed that, when running Kimi K2.7 Code on machines equipped with eight NVIDIA H200 GPUs, \"Infire achieved up to ~44% faster prefill and ~14% faster decode than SGLang 0.5.18\" while also reducing time to first token.\nWhile each new model architecture required significant effort to be supported, Cloudflare explains:\nThe harder work was making the models fast. We guided AI agents as they tuned GPU kernels, alternating between code changes and benchmark runs. For prefill, we improved pipeline parallelism by interleaving requests so different GPU stages could work concurrently.\nOne of the key lessons Cloudflare engineers learned while building Infire was that running prefill and decode on the same GPU can lead to resource contention. This motivated the design decision to separate the two phases using three components: a router that receives requests and coordinates execution; a prefill server that processes prompts and generates the KV cache; and a decode server that receives the KV cache and generates output tokens.\nThe prefill and decode server run on dedicated machines with different hardware configurations to account for their distinct resource requirements. The KV cache is transferred directly between GPU memory using RDMA through Mooncake’s Transfer Engine, avoiding intermediate CPU memory transfers.\nAs mentioned Infire currently lacks support for newer models and more advanced serving features, and Cloudflare does not intend to use it for new model deployments. Nevertheless, by releasing it as an open-source reference implementation, Cloudflare hopes that it can be useful for \"others interested in type-safe, memory-safe, high-performance inference\".\nInterestingly, using coding agents to develop Infire did not significantly change the engineering trade-offs that ultimately led Cloudflare to the decision of not supporting the project anymore:\nSupporting Kimi K3.1 Pro in Infire may be routine for our AI agents, but we as humans still need to prompt, review, test, deploy, or monitor these changes. That human work adds up, leaving less time for thinking about bigger questions.\nCommenting on the release, LinkedIn user Laxmi Yadav observed that\nThere is a useful lesson here for teams deploying LLMs. Model selection is only one part of inference performance. Batching, KV-cache management, memory bandwidth, scheduling and the serving architecture can materially change latency and throughput.\nFinally, LinkedIn user Ebunoluwa Olowo highlighted Cloudflare's \"honesty\" in acknowledging that its own inference engine had fallen behind more widely used engines, including SGLang and vLLM. However, he appreciated Cloudflare's decision to open-source Infire as a reference implementation, preserving the engineering lessons learned around batching, memory management, and CUDA kernel optimization.",
+ "report": {
+  "summary": "Cloudflare 开源 Rust 推理引擎 Infire，把 prefill 与 decode 分开部署，提升 GPU 利用率",
+  "background": "Cloudflare 为自家 Workers AI 平台自研了一套用 Rust 编写的 LLM 推理引擎 Infire，从支持 Llama 3.1-8B 起步，陆续扩展至 Llama 4、Kimi K2.5、Kimi K2.7 Code。在配备八张 NVIDIA H200 的机器上，其内部基准显示，prefill 比 SGLang 0.5.18 快约 44%，decode 快约 14%，首 token 延迟也更低。不过 Cloudflare 坦言它已落后于 SGLang、vLLM 等主流引擎，不支持最新架构，也不再用于新模型部署，选择作为“类型安全、内存安全、高性能推理”的参考实现开源。",
+  "key_points": [
+   "核心设计在于把 prefill（处理提示词、生成 KV cache）和 decode（逐 token 输出）拆到不同机器上，因为两者共享 GPU 会争抢资源。",
+   "系统含三个组件：router 负责接收请求并调度；prefill server 生成 KV cache；decode server 生成输出；两边按算力和显存需求配置不同硬件。",
+   "KV cache 通过 Mooncake 的 Transfer Engine 走 RDMA 在两块 GPU 显存之间直传，绕过 CPU 内存中转，减少搬运开销。",
+   "性能优化靠工程团队引导 AI agent 反复改代码、跑基准，并包括把请求交错排布以改善流水线并行。",
+   "项目已停止跟进新模型：agent 让适配新模型变简单，但人类仍需审查、测试、部署和监控，人力成本依然很高。"
+  ],
+  "impact": "对行业而言，这是一个关于推理系统工程的好案例：模型选型只是性能的一部分，批处理、KV cache 管理、内存带宽、调度与部署架构同样决定延迟和吞吐；PD 分离与 RDMA 直传也是当前推理服务优化的重要方向。对开发者，尤其是用 Rust 做推理基础设施的人，Infire 提供了可读、内存安全的实现范本。对普通用户，这类优化最终会体现为更低的推理成本和更快的响应速度。",
+  "tools": "可对照阅读 Infire 源码（Rust），并比较 SGLang、vLLM 的调度与 KV cache 实现；跨节点 KV cache 传输可看 Mooncake Transfer Engine；GPU kernel 调优可参考 Triton 与 CUDA；想复现分离式部署可从 router、prefill 和 decode 三段式架构入手，并配合 RDMA（InfiniBand 或 RoCE）网络。"
+ },
+ "lang": "zh"
+}

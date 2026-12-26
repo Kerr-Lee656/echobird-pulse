@@ -1,0 +1,24 @@
+{
+ "id": "1ca94640099c",
+ "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+ "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+ "source": "Hacker News (4pts, 1c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-26T10:46:18Z",
+ "fetched_at": "2026-12-26T12:55:38.878829+00:00",
+ "content": "Website\nCommunity\nSolutions\nhttps://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/resolve/main/LICENSE\nhf download hf://inclusionAI/LingSante-Pulse-RefineICL-2/LICENSE\ncurl -L -o LICENSE https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/resolve/main/LICENSE",
+ "report": {
+  "summary": "Ant Group's inclusionAI released an open-weight LingSante model whose license terms explicitly bar Anthropic from using it, escalating licensing friction in open AI.",
+  "background": "Ant Group, the operator of Alipay, has been building out its inclusionAI research brand, publishing the Ling and Ring families of open-weight large language models on Hugging Face. These releases have generally shipped under permissive terms, which helped them gain traction among developers who wanted capable, cheap-to-run models outside the US-dominated ecosystem. The new twist is a license carve-out naming a specific competitor: Anthropic, the maker of Claude. This fits a wider pattern in which open-weight releases are no longer purely permissive — Meta's Llama community license, Qwen's and DeepSeek's custom terms, and various Chinese lab licenses add usage restrictions, attribution demands, or prohibitions. Naming a rival company directly, however, is unusual and signals that licensing is being used as a competitive and political tool, not just a legal wrapper.",
+  "key_points": [
+   "The primary evidence is the LICENSE file hosted in the inclusionAI/LingSante-Pulse-RefineICL-2 repository on Hugging Face, which readers can pull directly via the hf download CLI or a plain curl request. The headline claim rests on that text, so anyone relying on it should read and archive the exact wording before citing it.",
+   "Targeted bans are a step beyond standard restrictions. Typical clauses limit military, surveillance, or harmful use, or impose attribution and redistribution rules. Singling out one named company as a prohibited user turns a boilerplate legal document into a public statement about a competitor.",
+   "It is unclear how enforceable or verifiable such a clause is. Model weights cannot be un-downloaded, and a lab cannot easily detect whether a competitor used a model for evaluation, distillation, or synthetic data generation. The ban is likely to function more as a norm-setting gesture than a practical control.",
+   "The move lands amid US-China tech tensions and tightening export controls on chips and models. Chinese labs increasingly frame open releases as a counterweight to closed US models, and restrictions on American rivals may play well domestically while complicating adoption by Western enterprises.",
+   "Open-weight releases that name specific prohibited users could trigger backlash. Foundations, businesses, and researchers often have policies requiring OSI-approved or clearly permissive licenses, so custom bans risk excluding the model from commercial pipelines and benchmark suites even where it is technically strong."
+  ],
+  "impact": "For the AI industry, this normalizes using licenses as competitive weapons, which could push more releases toward fragmented, bespoke terms and raise compliance overhead for everyone. For developers, the practical consequence is more work: teams must now check whether a model's license bars their employer, their customers, or their intended use case, not merely whether it permits commercial deployment. Enterprises with strict procurement review may simply skip models with targeted exclusions, undercutting the adoption benefit of open weights. For regular users, the immediate effect is limited — the model still runs, usually via hosted APIs or local inference — but the longer-term risk is a web of mutually exclusive licenses that reduces interoperability, muddies provenance of synthetic data, and makes it harder to know which models can legally be combined in a single product.",
+  "tools": "To follow up, pull the model card and LICENSE directly from Hugging Face using the `hf` CLI (`hf download inclusionAI/LingSante-Pulse-RefineICL-2`) or curl, and watch the inclusionAI organization page for related Ling/Ring releases. For compliance work, run license detection with ScanCode Toolkit or licensee, and track obligations in a software bill of materials tool such as FOSSA or SBOM generators. For serving these open-weight models, vLLM and SGLang are the standard inference stacks, with llama.cpp for local quantization."
+ },
+ "lang": "en"
+}

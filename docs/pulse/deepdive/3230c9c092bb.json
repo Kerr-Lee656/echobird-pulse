@@ -1,0 +1,25 @@
+{
+ "id": "3230c9c092bb",
+ "url": "https://juejin.cn/post/7722428410299301929",
+ "title": "GLM-5.4 权重放出来了，你的显卡能跑吗？我把 12 月四个开源模型的显存账单算了一遍",
+ "source": "juejin",
+ "site_name": "NewsNow",
+ "published_at": "2026-12-26T10:43:06.971Z",
+ "fetched_at": "2026-12-26T12:53:51.569168+00:00",
+ "content": "12 月 23 日，智谱把 GLM-5.4 的权重放上 Hugging Face，HN 那条帖子 334 分、64 条评论。评论区第一个问题不是 benchmark，是「这玩意本地跑得动吗」。\n我去把这几家 12 月发布的开源模型一个个查了仓库：参数、权重体积、量化版本、许可。结论挺朴素——所谓「开源权重」，大多数人的显卡根本装不下。\n先看账单：五个模型，五条显存线\n数据都是 12 月 24 日在 Hugging Face 上现查的，体积取仓库的 safetensors 总大小（GGUF 则按量化档位累加）。\n看完这张表，你大概能明白 GLM-5.4 那条 HN 帖子里第一个评论在说什么：\nHow realistic is it to run it locally? I see the readme attached to the smaller quantisation suggests running it on 8xB300, which goes for ~$550,000, and I assume that is far beyond most people budget.\n八张 B300、整机差不多 55 万美元。这不是「本地部署」，这是开机房。\n「开源权重」和「你能跑」中间隔着量化\n想在家里跑，唯一的路是社区量化（GGUF / NVFP4 / INT8）。但量化也得有人做得动。我把几家的量化仓库翻了一遍：\n- GLM-5.4 的 GGUF 仓库，搜出来的几个全是 0 下载，连一个像样的量化版都没落下来；社区里能看到的只有 RadixArk 的 NVFP4（466 GB）和 INT8（758 GB），前者比 FP8 少了 300 多 GB，还是装不进任何单卡。\n- GLM-5.3-Flash 的 GGUF 就好多了：unsloth 那套 Q2_K_XL 108.7 GB、Q4_K_XL 199.7 GB；光是这一个仓库就有 96 万下载。\n- Qwen4-35B-A3B 才是真的「家用档」：Q4_K_M 35.2 GB、Q3_K_XL 30.9 GB、Q2_K_XL 27.7 GB、Q8 62.3 GB，unsloth 那套 4200 万下载。模型卡写明 35B 里活跃 3B，另外还有 20B 的 n-gram embedding 和 2B 的 MTP——所以仓库合计参数是 56.8B，比名字大一圈；这也是它能在消费级卡上出字速度还能看的原因。上下文是原生 100 万 token。\n- Mistral 那个 95B-A7B 的预览权重（仓库挂的名字是 NemoChonk-Nano）走的是另一条路：活跃 7B，社区已经在做 GGUF，antirez 那个仓库 4.9 万下载。但要看清它写的是 Preview，许可也只写 other。\n补一句：Kimi 3.2 Flash 这次 HN 481 分，可它没发权重，文档直接挂在 API 平台上。想本地跑 Kimi，能拿到的还是 K3.1-Pro（2.78 万亿、1.5 TB）。\n按显存对号入座\n把上面几个数折成一句人话：\n评论区没怎么聊 benchmark，聊的是账单和情绪\n除了显存，那条帖子下面还有几类声音：\n- 有人嫌这次升级幅度小：「underwhelming release，不知道为什么还要发一版」，还顺手点了 benchmark 榜的可信度。\n- 有人问为什么权重总比 API 晚几周才放，是不是为了先吃独占期的钱。\n- 有人怀疑这类发布只是「上一版再多训一会儿」，点名了 DeepSeek 的 1214 版本也是同一类。\n- 也有人觉得芯片禁令之下，中国实验室放权重会变慢，该轮到美国实验室接棒了。\n这几条都是评论里的主观判断，我没去核，但凑在一起能看出情绪：大家对「又一个开源权重」已经不那么容易兴奋了，更在意的是显存、许可、和到底好不好用。\n4 条今晚能自己查的事\n- 先算你自己的显存预算，再决定要不要点开模型卡。权重体积乘以 1.2 左右才是实际跑起来的占用（粗算，具体看框架）（还有 KV cache 和框架开销），别照着仓库上的数字硬塞。\n- 看 GGUF 仓库的下载量。GLM-5.4 那边全是 0，Qwen4 那边 4000 万——生态在哪，说明能跑在哪，比任何榜单都实在。\n- 商用先读许可。GLM-5.4、Kimi 3.1-Pro、Mistral 那个预览权重写的都是 other（自定义条款），GLM-5.3-Flash 是 MIT、Qwen4-35B-A3B 是 Apache-2.0。这条差别对企业是等级差别。\n- 别等「本地跑大模型」。真要本地方案，就在 35B 级以下挑，然后接受它的能力比前沿差一档；要前沿能力，预算是一年几万的 API 费，不是一张显卡。\n说点反方的话\n显存账单这件事有个反例：量化技术一年比一年狠，今天装不进的，半年后可能就被人压进 INT4 了。GLM-5.4 放出来才一天，量化仓库全是 0 下载，不代表下个月还是 0。\n但有两件事是短时间内不会变的：一是许可条款，other 这种写法意味着条款在官方仓库里，商用前必须自己读；二是能力与体积的错位——真正能塞进单卡的 35B 级模型，跟一万亿级模型不在同一档。\n所以我看完这些数字的结论很简单：如果你只有一张 24 GB 的卡，追这些旗舰开源模型没什么意义，把 Qwen4-35B-A3B 这种家用档用顺更值；如果你靠它吃饭，直接买 API，别用时间换电费。\n来源\n- GLM-5.4 模型卡（754B、原生 FP8、Loop Transformer 架构）— huggingface.co/zai-org/GLM…\n- GLM-5.4-BF16（1508 GB）— huggingface.co/zai-org/GLM…\n- GLM-5.3-Flash（321B、MIT、328 GB）— huggingface.co/zai-org/GLM…\n- unsloth/GLM-5.3-Flash-GGUF（Q2 108.7 GB / Q4 199.7 GB）— huggingface.co/unsloth/GLM…\n- Qwen4-35B-A3B（Apache-2.0、113.6 GB）— huggingface.co/Qwen/Qwen4-…\n- unsloth/Qwen4-35B-A3B-GGUF（Q4_K_M 35.2 GB）— huggingface.co/unsloth/Qwe…\n- mistralai/NemoChonk-Nano-95B-A7B-Preview — huggingface.co/mistralai/N…\n- moonshotai/Kimi-K3.1-Pro（2.78 万亿、1561 GB）— huggingface.co/moonshotai/…\n- Hacker News：GLM-5.4 Weights Released 334 分 / 64 条评论（2026-12-23 14:42 UTC）— news.ycombinator.com/item?id=510…\n- Hacker News：Moonshot Kimi 3.2 Flash 481 分 / 167 条评论（2026-12-23 06:27 UTC）— news.ycombinator.com/item?id=510…",
+ "report": {
+  "summary": "GLM-5.4开源权重实测算力账单：旗舰装不下，35B档才是家用线。",
+  "background": "12月23日智谱在Hugging Face放出GLM-5.4权重，HN帖获334分、64条评论，评论区第一问是“这玩意本地跑得动吗”，而非benchmark。作者逐一核查12月发布的五个开源模型（GLM-5.4、GLM-5.3-Flash、Qwen4-35B-A3B、Mistral NemoChonk-Nano、Kimi K3.1-Pro）的参数、safetensors体积、量化档位与许可条款。结论是：754B、原生FP8的GLM-5.4官方建议8张B300（整机约55万美元），社区量化几乎空白；同期Kimi 3.2 Flash只在API平台发布，论坛情绪从“能力对比”转向显存账单、许可与实用性。",
+  "key_points": [
+   "体积即门槛：GLM-5.4为754B、原生FP8、Loop Transformer架构，BF16版1508GB。官方README建议用8×B300跑较小量化档，整机约55万美元，属“开机房”而非本地部署。",
+   "量化生态还没跟上：GLM-5.4的几个GGUF仓库搜索可见但下载量为0，社区只有NVFP4（466GB）和INT8（758GB），比FP8省300多GB仍装不进任何单卡。",
+   "家用档在35B级：Qwen4-35B-A3B（35B中仅活跃3B，另含20B n-gram embedding与2B MTP，仓库合计56.8B）Q4_K_M仅35.2GB，unsloth仓库4200万下载，原生100万token上下文，消费级卡能跑出可用速度。",
+   "许可差异是等级差别：GLM-5.4、Kimi K3.1-Pro、Mistral预览权重写的都是other（自定义条款），GLM-5.3-Flash为MIT、Qwen4-35B-A3B为Apache-2.0；企业商用前必须逐条读官方仓库条款。",
+   "情绪转向务实：评论有人嫌升级幅度小、质疑榜单可信度、追问权重为何总比API晚几周发布以先吃独占期收入，也有人担心芯片禁令下中国实验室放权重会变慢；对“又一个开源权重”明显不再兴奋。",
+   "实操提醒：权重体积×1.2才是实际显存占用（还要额外算KV cache与框架开销）；判断生态成熟度时，GGUF仓库下载量比任何榜单都实在——GLM-5.4那边全是0，Qwen4那边4000万。"
+  ],
+  "impact": "对AI行业：开源权重正从“能力竞赛”转向“可部署性竞赛”，参数量叙事让位于量化生态、许可清晰度和推理成本，“只放API不放权重”也成为并行策略。对开发者：选型应先算显存再打开模型卡，用GGUF下载量判断生态，别把万亿级旗舰当作本地基线；真正塞进单卡的35B级模型与前沿能力差一档是长期事实。对普通用户：短期内接触前沿模型的路径仍是API（一年几万元）而非买显卡；本地可玩的稳定上限在35B级以下，把Qwen4-35B-A3B这类家用档用顺更值。",
+  "tools": "想上手：unsloth的GGUF量化仓库（Qwen4-35B-A3B Q4_K_M、GLM-5.3-Flash Q2/Q4_K_XL）配llama.cpp、Ollama或LM Studio跑单卡；多卡/机房场景用vLLM、SGLang加载NVFP4/INT8权重。选型时对照Hugging Face模型卡、下载量与LICENSE文件，商用先确认自定义条款。"
+ },
+ "lang": "zh"
+}
