@@ -1,0 +1,24 @@
+{
+ "id": "cc44702f3465",
+ "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+ "title": "China speeds up AI data rules that could spare models built on flawed data",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T18:49:59.717360+00:00",
+ "content": "China will speed up a policy that supports training AI on legally obtained data, the National Data Administration said on Friday, according to state broadcaster CCTV. The agency set out its plans for 2027 at a national conference in Beijing. CCTV’s report gives no date for the final rules.\nThe agency published a draft on 26 November, with 12 measures. One of them covers a difficult case, where a model’s training data later turns out to break the rules. Under the draft, the company could keep its rights in the model.\nIn that case, a company “may still enjoy the relevant rights and interests in the model”, says a translation by Data Compliance China.\nWhat companies could do with data\nThe basic rule is simple. A company that has the right to use data could also train and run AI on it. It must not break the law or a contract, or harm the rights of others. The same applies to data that a company legally collects in its own business.\nThe draft also covers contracts that say nothing about how the data may be used. In that case, the buyer could use the data to train AI, within the law. Sellers who do not want this should say so in the contract, according to Data Compliance China, a site that analyses the country’s data laws.\nFirms that process data for a client would need the client’s clear permission first. The draft also encourages AI companies to pay for good data. It suggests that they give something back to creators, such as free AI tools.\nKeeping the model has conditions\nA company that keeps such a model would still be liable for the problem under the law. The agency also wants to explore official certificates for registered data. A buyer could use one as evidence that it had taken reasonable care.\nExisting laws on privacy, trade secrets, and copyright would still apply. Data Compliance China describes the draft as a policy document, not a law, and says it creates no penalties. The site adds that the draft does not say when a company may collect data from public websites.\nWhat comes next\nThe agency received 564 comments on the draft by 6 December, and said it would consider them. It plans to introduce the policy through pilots.\nIn 2027, it also wants detailed guidance for key industries on who owns data, how to share the income from it, and how to keep it safe. Last month, the same agency said it would improve standards for AI tokens, the small units of data that AI models process.\nCourts elsewhere are divided\nIn other countries, courts are deciding what AI companies may train on. In July, a Munich court found that the music generator Suno broke copyright law by training on songs without permission. The same month, an Indian judge reached a different view in an early ruling. He found that OpenAI could train on a news agency’s articles. Music companies have since asked to join the appeal.\nIn November, an adviser to the EU’s top court said that training on press articles is legal, but that a chatbot’s answers may infringe copyright.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "中国加速AI训练数据规则，合法数据可用于训练模型",
+  "background": "中国国家数据局在11月26日发布一份含12条措施的草案，明确\"有权使用数据即可用于训练AI\"的基本规则，并在12月的全国会议上为2027年设定了推进时间表，计划通过试点落地，还将在2027年为重点行业出台数据确权、收益分配与安全细则。草案公开征求意见期间收到564条反馈。这一政策出台的行业背景是：全球法院对AI训练数据的合法性看法分裂——慕尼黑法院判定Suno未经许可训练歌曲侵权，印度法官却认可OpenAI用通讯社文章训练，欧盟法院顾问也认为训练新闻文章合法但ChatGPT的输出可能侵权。",
+  "key_points": [
+   "只要能合法使用数据，企业就可以用它训练和运行AI；前提是不违法、不违约、不损害他人权利。企业自身业务中合法收集的数据同样适用。",
+   "合同未约定用途的，买方可在合法范围内用于训练AI；卖方如果不希望这样，需要自己在合同里写明禁止，默认规则更偏向数据使用方。",
+   "最关键的让步：如果训练数据事后被发现违规，企业仍可保留对模型的相关权益，但法律责任仍须承担。这为已发布的模型留出了缓冲空间。",
+   "受托为他人处理数据的公司必须先取得客户明确授权；草案还鼓励AI公司为优质数据付费，例如向创作者回馈免费AI工具。",
+   "官方收到564条意见，计划以试点方式推进；2027年还将给出重点行业的数据确权、收益分配与安全指引，并已开始完善AI token相关标准。"
+  ],
+  "impact": "对AI行业而言，这条规则把\"数据原罪\"的合规风险变得可以控制，在版权与网页抓取争议未定的时期，为企业留出模型留存和商业授权的余地，中国模型厂商的训练数据供应链会相对更稳。对开发者来说，重点是养成数据来源记录、授权链条留痕和合同条款审查的习惯——买方默认可用于训练，意味着数据采购谈判需要更仔细。对普通用户和创作者而言，内容被用于训练的门槛事实上降低，想拒绝须主动声明，而\"用数据换免费AI工具\"式回馈可能成为常态。放到全球看，中国的政策推进与欧美判例的走向分化形成对照。",
+  "tools": "跟进可关注：Data Compliance China 的条文翻译与解读，用于确认官方口径；数据授权与溯源实践方面，可参考 Hugging Face 的 Data Cards、OpenRAIL 等数据集许可协议、Data Provenance Initiative 的数据溯源梳理，以及 C2PA 内容凭证；国内则建议对照国家数据局试点通知，并配合网信办数据合规要求，搭建企业内部的\"数据授权记录\"管理工具。"
+ },
+ "lang": "zh"
+}

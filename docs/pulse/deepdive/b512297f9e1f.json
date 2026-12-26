@@ -1,0 +1,24 @@
+{
+ "id": "b512297f9e1f",
+ "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+ "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T18:50:08.292385+00:00",
+ "content": "North Korean hackers used Gemini, ChatGPT, Claude, and Grok at nearly every stage of a scheme that turns victims’ faces into bait, The Wall Street Journal reported on Friday. The FBI calls the operation FaceStealer. It says the scheme has led to the theft of more than $400m in cryptocurrency.\nReporters Sam Kessler and Emma Scott reviewed data from the hackers’ own servers. It held files taken from more than 1,400 victims, a year of browsing history, and the titles of hundreds of chatbot conversations. TNW has not independently verified the data.\n“I wanna test this exploit!” one hacker wrote to Google’s AI Mode, according to the Journal.\nA video call with a stolen face\nThe attack starts with a message from someone the victim knows. In fact, the hackers have already taken over that person’s account. They send an invitation to a fake video call, where the familiar face appears but the sound does not work.\nThe victim is then told to install a fix, which is malware. Meanwhile, the hackers secretly record the victim’s webcam. They use that video to trick the next person. The FBI has seized more than 900 such recordings, the US Justice Department said in November.\nWhat the chatbots were for\nThe chat titles point to help with malware that captures passwords, with fake meeting links, and with access to crypto wallets and messaging apps. In one year, the hackers visited Gemini in a browser on 121 days, ChatGPT on 107, Claude on 49, and Grok on 39, by the Journal’s count. They paid for several of the tools.\nThey also built an AI tool that wrote psychological profiles of victims, the security firm Symantec found. It helped them to decide whom to impersonate. Sociable people with many online accounts were useful, because they could reach more targets.\nIn November, security experts told Bloomberg only that North Korean hackers may be using AI to steal crypto. The Journal’s data comes from the hackers themselves. Another North Korean group, Kimsuky, runs open models on its own machines, away from the companies that could spot it.\nThe chatbots sometimes said no\nThe safety features worked at least some of the time. In translated chats, models refused some requests, including one for code that looked like malware. The hackers looked for ways around that. One posed as a company’s technology chief who wanted to monitor staff browsing.\nAnthropic and OpenAI told the Journal that they had closed accounts linked to FaceStealer earlier this year. Google said that it bans the use of its AI for cyberattacks. xAI did not respond to the newspaper.\nFive Binance workers were hit\nAt least five Binance employees, two of them executives, also had their computers hacked. The exchange told the Journal that it dealt with the breaches at the time and found no evidence of lost funds. A separate North Korean team carried out the $6bn Binance theft in October. The Journal found no evidence that the two are connected.\nThe operation did not stop when US authorities seized part of its infrastructure in November. The server that the Journal examined stayed online until 12 December. In its last week, it gained more than 50 new victims.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "朝鲜黑客借美AI聊天机器人诈骗，窃取超4亿美元加密资产",
+  "background": "FBI将朝鲜黑客利用被盗人脸视频诱导受害者安装恶意软件、进而窃取加密资产的行动称为FaceStealer。《华尔街日报》称其已造成超4亿美元损失。报道基于黑客服务器数据，显示ChatGPT、Gemini、Claude、Grok等被用于攻击各环节；TNW未独立核实。此前安全界仅称朝鲜黑客可能利用AI，此次是来自黑客侧的证据。",
+  "key_points": [
+   "攻击从熟人账号被接管开始：黑客发送假视频通话，用被盗人脸视频取得信任，再以“修复声音”为名诱导安装恶意软件并录制受害者摄像头。",
+   "聊天机器人贯穿攻击链：聊天标题显示其协助编写窃密恶意软件、伪造会议链接、访问加密钱包和通讯应用；一年内访问Gemini 121天、ChatGPT 107天、Claude 49天、Grok 39天。",
+   "黑客还开发AI工具生成受害者心理画像，优先冒充社交活跃、账号多的人，以扩大可触达目标。",
+   "模型安全机制部分生效：部分请求被拒，但黑客通过冒充企业CTO等话术绕过；Anthropic和OpenAI称已关闭关联账号，Google称禁止用于网络攻击，xAI未回应。",
+   "至少5名Binance员工电脑被入侵，含2名高管；交易所称未发现资金损失。美方11月查封部分基础设施后，该服务器仍运行至12月12日，最后一周新增50多名受害者。"
+  ],
+  "impact": "对AI行业，这说明通用聊天机器人正被国家背景攻击者当作攻击辅助工具，平台需加强滥用监测与跨公司情报共享；对开发者，API滥用检测、身份验证与终端安全更关键；对普通用户，熟人视频通话也可能是AI换脸诱饵，涉及安装软件和加密资产操作需多因素验证。",
+  "tools": "可关注VirusTotal、Any.Run做样本分析，MITRE ATT&CK梳理攻击链，硬件钱包与多签保护加密资产，Deepfake检测工具辅助识别换脸视频；企业可部署EDR和AI滥用监测。"
+ },
+ "lang": "zh"
+}

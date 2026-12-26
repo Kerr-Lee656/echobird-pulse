@@ -1,0 +1,24 @@
+{
+ "id": "3ee8516bc6a6",
+ "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+ "title": "US hospital group Orlando Health believes it has contained an AI attack",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T18:49:40.392431+00:00",
+ "content": "US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days, it said in an update on Saturday. The group blames ARTEX, an AI hacking tool.\n“Based on our investigation to date, we believe the incident is contained,” Orlando Health wrote.\nIts systems are not all back yet. Consultants must first confirm that they are clean. Orlando Health can then plan the restoration with its software suppliers, including Epic, which provides its electronic health records. On Wednesday, it said the work could take from a few days to a few weeks.\nThe group runs 28 hospitals and 15 separate emergency rooms in Florida, Alabama, and Puerto Rico.\nBack to pen and paper\nOrlando Health took some systems offline itself on the evening of 20 December. It says it did this as a precaution, to protect patients and staff.\nThe shutdown affected phone lines and several electronic systems, including the patient portal MyChart. Staff went back to paper records, WKMG reported. The outage delayed some operations and moved some appointments to January.\nPatients can now see some of their health information in MyChart again. As of Thursday, they still could not use it to book appointments, pay bills, or ask for repeat prescriptions. The group says all its emergency rooms in Florida are open.\nWhat the hospital says about ARTEX\nAt first, Orlando Health called the problem a “cyber event”. On Thursday, it called it a cyberattack and named ARTEX. The free tool lets AI agents carry out each stage of a hack. In November, the FBI warned that hackers were using it against at least ten sectors, including healthcare.\nThe group has not published technical evidence for the ARTEX link. It has also not said who was behind the attack, or how they got in. TNW has not independently verified its account.\nQuestions about patient data\nOrlando Health has not said whether the attackers took any data. It now faces three proposed class action lawsuits.\nTwo of them describe an earlier claim, according to WKMG. They say an extortion group called Vortex listed Orlando Health as a victim on 19 November. Vortex said it had taken 10.91GB of files. The hospital group has not confirmed that claim, and a spokesperson told WKMG they could not help with questions about the lawsuits. TNW found no public evidence that links Vortex to this week’s attack.\nA nurse who works for the group filed the third lawsuit, the Orlando Sentinel reported. She says she lost disability benefits because claims staff could not reach the hospital during the outage.\nOrlando Health has also warned that scammers may pose as its staff. It asks patients to be careful with unexpected calls, texts, and emails that ask for money or personal information.\nOther organisations have reported ARTEX attacks this month. Software company Ivanti shut its helpdesk cloud after one, and told customers to change the credentials they kept there. The BBC has traced much of a global surge in hacks to the tool.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "美医疗集团奥兰多健康遭AI黑客工具ARTEX攻击，称已控制事态",
+  "background": "奥兰多健康在美国佛罗里达、阿拉巴马和波多黎各运营28家医院和15个急诊室。12月20日晚，该集团为 precaution 主动下线部分系统，导致电话线路、电子病历门户MyChart等中断，医护被迫回到纸质记录，部分手术延期、预约推迟到1月。起初它只说这是\"网络事件\"，周四改口称为网络攻击并点名ARTEX。ARTEX是一款免费工具，能让AI智能体自动执行渗透攻击的每个阶段；FBI在11月已警告黑客正用它攻击包括医疗在内的至少10个行业。软件厂商Ivanti本月也因同类攻击关闭了其云帮助台。",
+  "key_points": [
+   "攻击方式变了：ARTEX让AI代理自动完成侦察、入侵、横向移动等每一步，降低黑客门槛，攻击速度和规模大幅提升。",
+   "医疗系统脆弱性暴露：医院不得不退回纸笔记录，部分手术延期、预约推到明年1月，说明数字化依赖程度远超其安全防线。",
+   "信息不透明：集团未公布技术证据证明攻击源自ARTEX，也未说明攻击者身份和入侵路径，外界无法独立验证。",
+   "患者数据存疑：院方未说明是否被窃取数据，但已面临三起集体诉讼，其中两起援引勒索团伙Vortex在11月声称窃取10.91GB文件的旧账。",
+   "连锁影响扩散：除医院外，软件公司Ivanti也因ARTEX攻击关闭云帮助台并要求用户更换凭证，BBC将全球黑客激增部分归因于该工具。"
+  ],
+  "impact": "对AI行业而言，这是AI自主攻击代理首次被直接指认为重大基础设施事件的主要成因，将推动监管和多国安全部门介入，也可能引发对开源攻击型AI工具的封禁讨论。对开发者来说，自动化AI代理的双刃剑特性凸显，红队与防御自动化工具需求上升，安全团队必须假设\"对手已经用上AI\"。对普通用户而言，重要机构可能随时回归纸笔、服务中断，个人医疗与身份数据风险上升，同时还要警惕冒充医院员工的钓鱼诈骗。",
+  "tools": "想跟进可关注：微软开源的红队框架PyRIT、NVIDIA的Garak（用于测试LLM安全弱点）、MITRE ATT&CK框架中新增的AI攻击条目，以及FBI与CISA针对自动化入侵工具的公告与医疗行业安全指南；防守方可评估端点检测与身份凭证轮换工具。"
+ },
+ "lang": "zh"
+}

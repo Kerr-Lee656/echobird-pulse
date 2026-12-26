@@ -18628,5 +18628,95 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-26T07:32:15Z",
   "fetched_at": "2026-12-26T12:56:17.208525+00:00"
+ },
+ "0b22ca37fd38": {
+  "id": "0b22ca37fd38",
+  "url": "https://github.com/anthropics/claude-code-action",
+  "title": "anthropics/claude-code-action",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2026-12-26T18:52:20.215945+00:00"
+ },
+ "706c6a4252c7": {
+  "id": "706c6a4252c7",
+  "url": "https://github.com/nuwandavek/jaywalk",
+  "title": "Show HN: Jaywalk – open-source driving sim with the recent agent-built 3D cities",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T18:32:19Z",
+  "fetched_at": "2026-12-26T18:52:29.434230+00:00"
+ },
+ "4323d7f063e5": {
+  "id": "4323d7f063e5",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-26T18:25:12.000Z",
+  "fetched_at": "2026-12-26T18:52:39.255279+00:00"
+ },
+ "799515498385": {
+  "id": "799515498385",
+  "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html",
+  "title": "Trace Act – Tracking users of AI models developed by foreign adversaries",
+  "source": "Hacker News (3pts, 2c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T16:53:41Z",
+  "fetched_at": "2026-12-26T18:53:01.072951+00:00"
+ },
+ "8120e13728cb": {
+  "id": "8120e13728cb",
+  "url": "https://unresolved.io/stories/artex-ai-hacking-tool-orlando-health/",
+  "title": "Orlando Health is fighting Artex, the AI break-in tool the FBI warned about",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T16:38:45Z",
+  "fetched_at": "2026-12-26T18:53:15.333502+00:00"
+ },
+ "ce2bbf5018d9": {
+  "id": "ce2bbf5018d9",
+  "url": "https://quesma.com/blog/gguf-backdoor/",
+  "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
+  "source": "Hacker News (4pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T16:30:32Z",
+  "fetched_at": "2026-12-26T18:53:22.689672+00:00"
+ },
+ "e2475bfb0e40": {
+  "id": "e2475bfb0e40",
+  "url": "https://newscompass.live/we-read-the-robots-files-of-the-1000-biggest-sites-even-chatgpt-locks-out-ai-crawlers/",
+  "title": "We Read the Robots Files of 1k Sites. Even ChatGPT Locks Out AI Crawlers",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T16:23:14Z",
+  "fetched_at": "2026-12-26T18:53:30.961353+00:00"
+ },
+ "45cdc552181d": {
+  "id": "45cdc552181d",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "source": "Hacker News (308pts, 123c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T16:19:19Z",
+  "fetched_at": "2026-12-26T18:53:39.024997+00:00"
+ },
+ "eb2ae808792c": {
+  "id": "eb2ae808792c",
+  "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+  "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T16:13:50Z",
+  "fetched_at": "2026-12-26T18:53:54.298772+00:00"
+ },
+ "06988fc91b2c": {
+  "id": "06988fc91b2c",
+  "url": "https://fixbugs.ai/blog/mcp-went-stateless-2026-protocol",
+  "title": "MCP is now stateless: What the latest revision changes",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-26T15:00:35Z",
+  "fetched_at": "2026-12-26T18:54:03.623775+00:00"
  }
 }

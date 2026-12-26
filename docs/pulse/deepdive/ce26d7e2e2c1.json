@@ -1,0 +1,24 @@
+{
+ "id": "ce26d7e2e2c1",
+ "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out",
+ "title": "Sony’s PlayStation Privacy Policy uses your personal data for AI training, with no way to opt out",
+ "source": "MakeUseOf",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T18:50:24.130213+00:00",
+ "content": "Summary\n- Sony’s Sept. 29, 2026 policy permits personal data use for AI training, but doesn’t specify which data.\n- No AI-training opt-out is offered, and Sony doesn’t say whether limited device data excludes information from models.\n- Privacy requests vary by region and may not prevent AI use; players deserve clear notice and a simple choice.\nIf you've unwrapped a shiny new PS5 this Christmas, you might want to look closely at the small print before you sign in. In an email sent on Christmas Eve, Sony reminded everyone that its updated PlayStation Privacy Policy, which went live on 29th September 2026, explicitly permits the company to use your personal information to develop and train AI and machine learning models, as well as to optimise services and technologies.\nIn Version 10 of the Privacy Policy, Sony says it may use personal information to \"operate its services and develop and optimise user interfaces, game performance or new technologies, including developing and training artificial intelligence and machine learning models\". The policy doesn’t say whether account details, gameplay, purchases or voice data could be used, and it names no specific AI tools or products.\nHow to opt out of Sony's Privacy Policy\nThe real issue isn’t just that Sony added AI to the policy. It’s how hard it is to opt out.\nIn the ‘Choices’ section of your PlayStation privacy settings, you can turn off personalised ads, purchase recommendations, full console device data and voice data collection for chat transcription. But there’s no switch for AI training.\nSony doesn’t even say whether setting your console to ‘limited’ device data keeps your information out of its AI models. You can use PlayStation’s privacy request process to ask about your personal information or request deletion; rights and processes vary by region. The policy does not list a dedicated AI-training opt-out, and it does not say that a deletion request will prevent information from being used to develop AI and machine learning. Check the applicable privacy policy addendum and request form for the options available where you live, and keep a copy of what you submit.\nRemember when the internet rule was ‘if it’s free, you’re the product’? That feels pretty old-fashioned now. In 2026, a PS5 has a recommended US retail price of $600 or more, a new game can cost $70, and PS+ can cost $80 a year in the US. Prices vary by region, console and subscription, of course. And yet the policy now lists developing and training AI models as a possible use of your personal information.\nTo be fair, this isn’t just a Sony problem. Major tech companies are quietly updating their terms to use your activity for AI training. At this point, it’s hardly a surprise when another one does it.\nBut what happens if you object? Sony’s terms don’t say a privacy request will automatically suspend or close your account. They also don’t clearly explain whether objecting could lock you out of PlayStation services. That uncertainty is one problem. Fair consent is another.\nYou shouldn’t have to turn a console you’ve already paid for into training data for a company’s next language model. At the very least, players deserve clear notice and a simple opt-in or opt-out switch. Until regulators step in or companies start treating paying customers like people instead of a means to an end, the deal for gamers will only get worse.",
+ "report": {
+  "summary": "索尼隐私政策允许用 PlayStation 用户数据训练 AI，且无单独退出选项",
+  "background": "索尼新版 PlayStation 隐私政策（Version 10）于 2026 年 9 月 29 日生效，其中明确把“开发和训练人工智能与机器学习模型”列为个人信息的可能用途之一。圣诞夜，索尼又向用户发送邮件提醒这项变更，引发玩家关注。政策既未说明会使用账户资料、游玩行为、消费记录还是语音数据，也未点名任何具体 AI 产品或工具。这是 2026 年大型科技公司普遍做法的一部分：厂商都在静默更新条款，把用户活动数据转为模型训练语料，而监管和用户知情同意机制明显滞后。",
+  "key_points": [
+   "政策写明可用个人信息“开发和训练 AI 与机器学习模型”，但完全没说明哪些数据会被用，账户信息、游玩记录、消费记录、语音数据都可能在内。",
+   "隐私设置虽然可以关闭个性化广告、购买推荐、完整主机设备数据和语音转写，但唯独没有“AI 训练”开关，等于强制默认同意。",
+   "索尼甚至没说把主机设为“受限数据”能否避免数据进入 AI 模型；隐私申请和删除流程也因地区而异，且未承诺会阻止数据用于 AI 开发。",
+   "这不只关系到免费服务：PS5 主机约 600 美元起、游戏 70 美元、PS+ 年费约 80 美元，付费用户的数据仍被当作训练原料。",
+   "索尼未说明提出隐私异议是否会自动停用或关闭账户，也不清楚是否会因此失去 PlayStation 服务，这种不确定性本身也是风险。"
+  ],
+  "impact": "对 AI 行业而言，这进一步确认了用户数据是训练语料的重要来源，也提醒厂商“默认同意”正在成为主要做法，未来可能引发监管审查。对开发者来说，平台条款会直接影响可用的数据来源和用户信任，游戏、语音、多模态相关项目需要提前评估合规边界。对普通玩家意味着，你付费购买的设备与账号行为可能被用于训练模型，且当前没有可行的退出方式；用户能做的只有提交隐私请求，并可保留副本作为证据。",
+  "tools": "想跟进数据合规，可关注：索尼各地区的隐私政策附则与在线隐私申请表；GDPR、CCPA 数据主体权利请求模板；以及隐私政策追踪工具（如 PrivacySpy、ToS;DR）用于对比条款变更。开发者侧的合规参考包括 IAPP 指南与各家 AI 数据治理框架。"
+ },
+ "lang": "zh"
+}

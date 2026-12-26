@@ -1,0 +1,24 @@
+{
+ "id": "5b72958f9160",
+ "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+ "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T18:49:45.397045+00:00",
+ "content": "Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store, the Financial Times reported on Friday, citing people familiar with the matter. Amazon blocks both companies’ agents today. No deal has been announced.\nThe news came four days after Amazon opened its store to an outside agent for the first time. That deal lets Instinct recommend products from Amazon, but shoppers still pay on Amazon’s own app or website.\nWhat is slowing the talks\nThe talks are moving slowly, according to the FT. Amazon’s executives are wary of sharing data with Meta, and of paying it a commission later. Amazon wants a “fair fee” for the value of its data, the paper said.\nMeta declined to comment, and OpenAI did not respond to the FT. Amazon told the paper that agents should be open about what they do, and that stores should be able to refuse them.\nTalks with Meta are not new. In November, Fortune reported that the two were discussing an end to the block on Muse, Meta’s agent. Search results and advertising were the main issues. OpenAI, which makes agents called dots, is the new name.\nWhat Jassy has said\nAmazon chief executive Andy Jassy spoke about this on 17 December, without naming any company. He told Stratechery that Amazon is talking to every maker of “horizontal agents”. These are general assistants that can shop at many stores.\n“I think we’re pretty far along with a couple of them,” Jassy told Stratechery.\nHe expects Amazon to work with all of them in time. He also said that, so far, shopping through outside agents has been a bad experience for customers. In his view, most people will use the agent of the store they buy from. Amazon’s own is Alexa for Shopping.\nWhy it matters to Amazon\nAgents could let shoppers skip Amazon’s pages, and the adverts on them. Advertising should bring in about a tenth of the $830bn in revenue that Amazon is expected to make this year, the FT said. In October, Jassy told investors that outside agents were not having a meaningful effect on that business.\nRivals have made a different choice. Walmart lets agents shop on its site, with spending limits that customers set.\nAmazon is also less visible in ChatGPT than it was. In the week of Cyber Monday, its site had 2.6% of the links in ChatGPT’s US shopping answers, down from 61.7% a year earlier, BrightEdge found. Walmart had 24.8%. BrightEdge sells tools that help brands appear in AI answers. It says its research does not show how much of the drop comes from Amazon’s block.\nAmazon is still in court\nAmazon continues to fight one agent in court. It sued Perplexity last year over Comet, a browser that can shop for its users. On 30 November, a judge threw out part of the case, but let Amazon’s iPhone claim go ahead.\nThe open question is where people would pay. Instinct sends them back to Amazon, where they still see its adverts. The reports do not say if Meta or OpenAI would accept the same terms.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "亚马逊正与Meta、OpenAI洽谈开放商品库接入AI代理购物。",
+  "background": "AI代理正成为新的购物入口。过去亚马逊封锁外部代理，防止用户跳过其商品页和广告。四天前，亚马逊首次向外部代理Instinct开放，但用户仍在亚马逊App或网站付款。此前亚马逊与Meta已就解封Muse代理谈判，争议集中在搜索和广告。CEO Jassy称，正与多家“横向代理”厂商洽谈，其中几家“进展相当顺利”，但认为目前通过外部代理购物体验不佳。",
+  "key_points": [
+   "亚马逊正同时与Meta、OpenAI谈判，让它们的AI代理接入商品库；当前双方代理被亚马逊封锁，尚无协议宣布。",
+   "卡点是数据与钱：亚马逊不愿向Meta共享数据，也不愿日后向其支付佣金，坚持数据要有“公平费用”。",
+   "亚马逊立场是代理应公开说明行为，商家也应能拒绝代理；这为其他零售商设定了博弈框架。",
+   "对手路线不同：沃尔玛已允许代理在其站内购物，由用户自设消费上限，亚马逊相对保守。",
+   "亚马逊在ChatGPT购物回答中的链接占比，从去年网络星期一的61.7%降至2.6%，沃尔玛为24.8%。"
+  ],
+  "impact": "对行业，AI代理正从“问答工具”变为交易入口，零售商必须决定是自建代理，还是让外部代理接入。对开发者，代理的协议、身份披露和结算规则将成为基础设施机会。对普通用户，未来可能由ChatGPT或Meta助手直接帮你选购，但要接受结果可能由广告和数据授权左右，价格与推荐未必中立。亚马逊还起诉Perplexity的Comet浏览器，边界尚未确定。",
+  "tools": "可关注Comet（Perplexity的代理浏览器）、Meta Muse、OpenAI的代理产品、沃尔玛的代理购物接口，以及BrightEdge类的AI搜索可见度监测工具；开发者可研究Agentic Commerce相关协议、AI代理身份与支付标准。"
+ },
+ "lang": "zh"
+}
