@@ -1,0 +1,24 @@
+{
+ "id": "908ed9299744",
+ "url": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
+ "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T23:39:52.647987+00:00",
+ "content": "The US House of Representatives plans to hire many more of the lawyers who write its bills, Axios reported on Saturday. AI has made it so easy to draft new ones that the lawyers cannot keep up. The plan comes from Joe Morelle, a New York Democrat who will chair the House Administration Committee.\n“They literally can’t keep up with the explosion of ideas,” Morelle told Axios.\nHe was talking about the Office of the Legislative Counsel, which turns lawmakers’ ideas into legal text. In August, we covered a Politico report that the office spends longer fixing AI-drafted bills than it would need to write them from scratch.\nThe money is already there\nAxios gives no number of new jobs and no date. But the office already has more money. A funding law that President Trump signed on 12 December gives it $23.7m for 2027, up from $18.7m in 2026. That is a rise of 26.5%, and about $4.5m more than the office had asked for. The budget table gives no reason for the increase.\nThe office has been growing for years. It had 78 attorneys in 2025, up from 49 in 2019. Over the same period, their average experience fell from 14.1 years to 11.\nAI is only part of the story\nMorelle points to chatbots. Anyone can now ask Claude or ChatGPT to draft a bill, he told Axios. He added that these drafts are more likely to contain mistakes, such as missing references to existing laws or wrong statute numbers.\nThe number of bills introduced in Congress has risen by about half since 2017 and 2018, according to the figures that Axios cites. However, the rise began before chatbots. In 2015 and 2016, House members introduced 6,536 bills. In 2021 and 2022, they introduced 9,709, the office’s testimony to Congress shows. ChatGPT came out only in the last weeks of that period.\nThe latest growth is slower. In the first 13 months of the current Congress, House bills rose by 3.1% compared with the same period two years earlier. Requests to the office rose by 5.7%.\nStill, the office expects more work. Its head, Warren Burke, told lawmakers in March that it was “bracing for AI to expand our workload”.\nCongress is using AI too\nThe House banned Microsoft Copilot in 2024, then approved it in September 2025 and bought 6,000 licences for staff, according to Axios. The drafting office is testing Copilot for tasks such as legal research. In the year to March, House offices also spent about 88% of their visible AI budget on ChatGPT.\nSome lawmakers are enthusiastic. Ritchie Torres, a New York Democrat, told Axios that AI is the greatest tool for productivity, and that people cannot keep up with it. Laws about AI itself are moving more slowly. In September, three AI bills in the Senate had no date for a vote.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "美众议院拟扩编法案起草律师应对AI草案洪流",
+  "background": "美国众议院立法顾问办公室负责把议员想法转成法律文本。聊天机器人和AI工具让法案起草门槛骤降，草案数量与错误率上升，办公室难以消化。众议院行政委员会主席莫雷尔提出增聘律师，相关预算已先行增加：2027财年拨款2370万美元，较2026年增26.5%。",
+  "key_points": [
+   "莫雷尔称立法顾问办公室“跟不上创意爆炸”，计划增聘更多律师，但未公布新增人数和时间表。",
+   "预算已先行：该办公室2027财年获2370万美元，较2026年的1870万增26.5%，比申请额多约450万。",
+   "律师人数从2019年49人增至2025年78人，但平均经验从14.1年降至11年；AI草案常缺法律引用或法条编号错误。",
+   "众院法案数量自2017/18年约增一半，但增长早于聊天机器人；本会期前13个月法案仅增3.1%，起草请求增5.7%。",
+   "国会也在用AI：众院2025年9月批准Copilot并采购6000个许可，办公室测试其法律研究；过去一年88%可见AI预算花在ChatGPT。"
+  ],
+  "impact": "对AI行业，立法与合规文书成为高价值场景，但错误引用和法条编号问题会抬高落地门槛；对开发者，政府采购、审计与可追溯引用是机会；对普通用户，法案供给增加可能让规则更密集，但质量与审议速度仍取决于人工把关。",
+  "tools": "可关注ChatGPT/Claude用于草案初稿，Microsoft Copilot（众院已采购）用于法律检索；开发者可用LlamaIndex或LangChain搭法条检索与引用校验，并参考LegalBench做法律推理评测。"
+ },
+ "lang": "zh"
+}

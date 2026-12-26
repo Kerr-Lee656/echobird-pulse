@@ -1,0 +1,24 @@
+{
+ "id": "4b40467ae616",
+ "url": "https://finance.yahoo.com/markets/stocks/articles/19-anthropic-float-sold-short-152331074.html",
+ "title": "Anthropic流通股中有19%被卖空，是SpaceX的六倍 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-26T19:27:43.787Z",
+ "fetched_at": "2026-12-26T23:39:31.151288+00:00",
+ "content": "Quick Read\n- Short sellers hold about 19% of Anthropic's float, and the stock's 21.5% climb since Dec. 15 has added $5.5 billion to their buyback cost.\n- SpaceX's short position is nearly the same in shares, but its 5.33 billion-share float makes the short reading just 3%, versus Anthropic's 1 billion.\n- Up to 303 million pre-IPO shares became eligible for sale Dec. 15, with larger lockup releases of 353 million shares each following in January and February.\n- Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and Anthropic, PBC didn't make the cut. See the names that beat ANT. The report is free. See if any of your stocks made the cut.\nOn Dec. 15, 2026, short sellers held 196,307,913 shares of Anthropic (NASDAQ:ANT). Buying back those same shares after the record close of $157.05 on Dec. 24 would cost $5.5 billion more than it would have on Dec. 15.\nThat position equals 19.45% of the float, meaning the shares that can trade freely. That is about 6.2 times the reading at SpaceX (NASDAQ:SPCX).\nAnthropic rose 2.71% on Dec. 24, while SpaceX edged up 0.15% to $155.15. The short figure is real, but it sits on a float of 1.01 billion shares that gets bigger each time an IPO lockup ends.\nShort Interest Nearly Doubled in Two Weeks\nShort interest rose 78.6% to 109,931,786 shares as of Nov. 30. There are only two readings because the stock began trading on Nov. 19 after pricing at $83.\nOn the same measure, SpaceX was at 3.16%, Meta Platforms (NASDAQ:META) at 2.55% and NVIDIA (NASDAQ:NVDA) at 1.59%.\nA Small Float Inflates the Headline Number\nThe share counts are close: SpaceX had 168,357,444 shares sold short on Dec. 15, while Anthropic had only 16.6% more, and the percentage gap comes from SpaceX's much larger float of 5.33 billion shares.\nOn a wider public float count of 1.39 billion shares, the position is about 14%. Against roughly 13.4 billion total shares behind a $2.099 trillion market value, it is about 1.5%.\nUp to 303 million pre-IPO shares became eligible for sale on Dec. 15. The ceilings that follow are 303 million more from Jan. 5, 2027 and 353 million each from Jan. 19 and Feb. 2, though no holder has to sell.\nBuying Back the Shares Now Costs Far More\nThe shorted shares were worth $25.4 billion at the Dec. 15 close of $129.22. After a 21.5% climb, they were worth $30.8 billion. That is how much the same shares rose in value, and nobody knows what prices the shorts were opened at.\nAverage daily volume of 133.9 million shares puts days to cover at 1.47. The position is small next to normal trading.",
+ "report": {
+  "summary": "Anthropic流通股约19%被做空，股价上涨令空头两日内浮亏55亿美元",
+  "background": "Anthropic于11月19日以每股83美元定价上市，12月15日迎来首批IPO锁定期解禁（约3.03亿股），1月与2月还有更大规模解禁。由于上市时间短、公开统计仅有两次读数，其做空比例迅速攀升至19.45%，与SpaceX、Meta、英伟达等公司形成鲜明对比，成为市场讨论AI估值是否过热的焦点。注：文中交易所代码与时间点均为原文表述，引用前建议核对交易所与监管披露数据。",
+  "key_points": [
+   "做空比例19.45%（约1.963亿股）是SpaceX的约6.2倍；后者在53.3亿股流通盘下仅3.16%，同期Meta为2.55%、英伟达为1.59%。",
+   "倍数差距主要来自小流通盘：Anthropic可自由交易股份仅10.1亿股，按更宽的公开流通口径13.9亿股算约14%，按134亿总股本算仅约1.5%。",
+   "空头回补压力：股价自12月15日收盘129.22美元累涨21.5%，对应空头市值从254亿升至308亿美元；日均成交1.339亿股，回补仅需约1.47天。",
+   "做空量两周内激增78.6%至1.099亿股（截至11月30日），但因11月19日才上市，公开统计仅两个读数，数据基础较薄弱。",
+   "解禁潮将持续放量：12月15日约3.03亿股解禁，1月5日再增3.03亿股，1月19日与2月2日各有3.53亿股；流通盘扩大将被动稀释做空比例，但持有人并无强制卖出义务。"
+  ],
+  "impact": "对AI行业，高做空比例意味着市场对AI头部公司的高估值与营收可持续性出现明显分歧，将影响后续AI公司IPO定价与融资节奏。对开发者，短期产品与API受影响有限，但若股价剧烈波动、解禁抛压加大，可能带来算力投入、定价策略与服务稳定性的不确定性。对普通用户，产品体验变化不大，但需警惕“AI概念股”波动被放大，以及对解禁与逼空类新闻叙事的过度反应。",
+  "tools": "想跟进数据可看FINRA官方做空持仓报告、Yahoo Finance/Finviz的short interest与float板块，或用开源工具yfinance、OpenBB API自建监控脚本；若关注公司本身，可上手Claude、Claude Code与Anthropic API对比其产品进展。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "6c404e6d1aa0",
+ "url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+ "title": "Reid Hoffman blames open-weight AI for a coming ‘cybersecurity apocalypse’",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-26T23:38:57.488494+00:00",
+ "content": "LinkedIn co-founder Reid Hoffman says a “cybersecurity apocalypse” has already started, and he expects the real test in 2027. He puts much of the blame on AI models that anyone can download. The Council on Foreign Relations published the talk on 23 December.\n“We’re going to have a cybersecurity apocalypse slash hurricane, which has already started,” Hoffman said.\nOnly a few people have seen it so far, he added, as Mira Bhakta reported for The Hill. Her report does not say what next year’s test would look like.\nWhy he blames open-weight AI\nCompanies that release open-weight models let anyone download, run, and change them. Hoffman called China the main provider of these models.\nHe warned about copies with their safety training removed, which he calls “obliterated” models. On average, one appears about five hours after a release, he said, according to a summary of the talk by Dealroom. The summary gives no source for that figure.\nHoffman also pointed to October’s attacks on supermarket cooling systems in France. On 7 December, he told Fortune that the attackers had probably used stripped open-weight models. He also said he had no inside information. France blames a unit tied to Iran’s Revolutionary Guards, and Iran denies it.\nWhat Hoffman wants\nHe does not want AI development to stop. He wants to steer it, Dealroom reported. For example, companies that train the largest models could have to spend a set share of their computing power on safety work.\nHoffman says technical people are wrong to think that politicians will save them. Real action would need a global agreement on open-weight models, mainly between the US and China, he said.\nWhat the tests show\nPart of his argument has support. This month, the UK’s AI Security Institute said Moonshot AI’s Kimi K3.1 Pro, a Chinese open-weight model, matched Anthropic’s Claude Mythos 5 at attacking simulated networks. The institute also said that users can strip the safeguards from such models, and that nobody can recall them after release.\nThose tests had limits, though. The simulated networks had no active defenders.\nDeepSeek, another Chinese developer, said this month that it may hold back the weights of its most powerful models. It listed cyberattacks among the risks.\nA dispute over the label\nHoffman, a partner at the venture capital firm Greylock, has used the phrase “cyber hurricane” several times this month. Martin Casado of rival firm Andreessen Horowitz mocked it on X as one more disaster label, after “Cyber Pearl Harbor” and “Cyber Apocalypse”. His post did not challenge the forecast on technical grounds, Digg noted.\nHoffman is not the only tech veteran sounding the alarm. Bill Gates said this month that warnings about AI cyberattacks are not doom marketing.\nHoffman’s forecast comes with something to check. He predicts that next year, people will start to disconnect important systems from the internet.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "LinkedIn 联合创始人 Reid Hoffman 警告：开源权重模型正把网络攻击能力交给所有人，网络危机已经启动，2027 年将迎来真正考验。",
+  "background": "Hoffman 在 12 月 23 日由美国外交关系委员会（CFR）发布的对话中提出，一场“网络安全末日级飓风”已经开始，但只有少数人察觉。他的主要担忧是：任何人都能下载、运行和改造的开源权重模型，尤其是来自中国的模型，一旦安全训练被剥离就会变成可被随意用于攻击的“去安全化”模型。他援引法国超市制冷系统 10 月遭攻击事件，并在 12 月 7 日对 Fortune 称攻击者“很可能”用了被剥离安全机制的模型，同时承认自己没有内部消息。他并不主张叫停 AI 研发，而是主张对它加以引导，例如要求训练最大模型的企业把固定比例的算力用于安全工作，但他认为真正有效的举措需要美中之间达成全球协议。",
+  "key_points": [
+   "“末日级飓风”已启动：Hoffman 称攻击已经发生，只是公众尚未察觉，他把 2027 年视为真正压力测试的时间点，但他没有具体说明测试的形态。",
+   "开源权重让安全训练形同虚设：他指出，开源模型发布后平均约 5 小时就会出现被“抹掉”安全训练的版本，这些版本可以随意下载和改造。",
+   "英国 AISI 的测试提供了部分佐证：中国开源模型 Kimi K3.1 Pro 在攻击模拟网络时追平了 Anthropic 的闭源模型 Claude Mythos 5，而且模型的保护措施可以被用户剥离，发布后也无法收回。",
+   "测试本身有局限：用于测试的模拟网络没有主动防御者，因此真实世界中的对抗强度尚未得到验证。",
+   "标签引发同行争论：a16z 的 Martin Casado 嘲讽他把“Cyber Pearl Harbor”“Cyber Apocalypse”之后又加了一个灾难标签，但没有从技术上反驳他的预测；比尔·盖茨则称这类警告并非恐吓营销。",
+   "另一个值得观察的信号：DeepSeek 表示可能不再公开最强模型的权重，并把网络攻击列为风险之一。",
+   "他给出的可验证预测是：明年会有人开始把关键系统从互联网上断开。"
+  ],
+  "impact": "对 AI 行业而言，开源权重将第一次被摆上“安全与开放”的政策谈判桌，美中之间围绕模型发布规则的博弈可能加速，领先实验室的发布策略也可能进一步收紧。对开发者来说，模型许可以及权重、蒸馏、微调等环节的合规成本会上升，“本地部署自由”可能附带更多责任。对普通用户来说，真正的风险集中在电网、冷链、医疗、水务等与日常生活密切相关的关键基础设施上，个人层面能做的是减少对联网设备的依赖。",
+  "tools": "如果你想跟进开源模型安全，可以关注：Hugging Face 上的安全对齐模型与模型卡（检查是否经过安全微调）、英国 AISI 的公开评估报告、AI Incident Database、OWASP 的 LLM Top 10 与 MITRE ATLAS 攻击战术库；实操上可用 garak、PyRIT 等开源工具对自部署模型进行红队测试，并在本地部署前检查安全护栏能否被轻易移除。"
+ },
+ "lang": "zh"
+}

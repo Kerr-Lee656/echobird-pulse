@@ -1,0 +1,24 @@
+{
+ "id": "d77413d54f72",
+ "url": "https://localnpc-demo.dvnsh-work.workers.dev",
+ "title": "Show HN: LocalNPC – 11M PyTorch Transformer in 13MB ONNX Running in WASM",
+ "source": "Hacker News (2pts, 0c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-26T21:17:47Z",
+ "fetched_at": "2026-12-26T23:40:50.223598+00:00",
+ "content": "NPC\ngrumpy\nRe-roll\nClose\nIron Loot Chest\ncursed\n<|type:item|>\nRe-roll\nClose\nAncient Obelisk // Inscription\nmysterious\n<|type:lore|>\nRe-roll\nClose\nWASD\n/\nArrows\nMove ·\nClick\nWalk or Interact\nE\nInteract ·\nEsc\nClose",
+ "report": {
+  "summary": "A developer showed LocalNPC, an 11-million-parameter transformer compressed into a 13 MB ONNX model that generates NPC, item, and lore text entirely inside the browser via WebAssembly.",
+  "background": "Game studios and indie developers have long wanted NPCs that produce varied, procedural dialogue without a server round-trip, but large language models are far too heavy for a browser tab. Recent progress on several fronts has changed that: PyTorch to ONNX export plus quantization shrinks models dramatically, ONNX Runtime Web and WebAssembly execute them on CPU with no GPU requirement, and WebGPU support is arriving. Meanwhile, a wave of 'small but specialized' language models — 10M to 100M parameters, fine-tuned on narrow domains — has shown that much of the value of an LLM comes from task framing rather than raw scale. LocalNPC sits at the intersection of these trends: a tiny fine-tuned transformer, exported and quantized to 13 MB, running client-side for instant, private, offline-capable content generation. The demo page hints at a small explorable scene with items like an 'Iron Loot Chest' tagged 'cursed' and an 'Ancient Obelisk' inscription tagged 'mysterious'.",
+  "key_points": [
+   "Tiny model, extreme compression: an 11-million-parameter PyTorch transformer was exported to ONNX and reduced to roughly 13 MB, small enough to ship as a static web asset. That is three orders of magnitude below typical hosted LLMs and fits the budget of a casual browser game, where total payload should stay in single-digit megabytes for good load times.",
+   "Type-conditioned generation: the demo displays tokens like <|type:item|> and <|type:lore|>, implying the model was fine-tuned with special control tokens so a single network can switch between describing items, writing inscriptions, and voicing NPCs. This is a lightweight alternative to prompt engineering or running several separate models.",
+   "Runs fully client-side: inference happens in WebAssembly inside the browser tab, so there is no API key, no per-token cost, no network latency, and no user text leaving the device. It also means the demo works offline and can scale to any number of players without backend capacity planning.",
+   "Interactive re-roll loop: the UI exposes 'Re-roll' on each generated label, letting a player resample a description until it fits. This is a pragmatic design pattern for small models — generation is so cheap that sampling several candidates and letting the user or a rules engine pick one beats trying to make a single output perfect.",
+   "Clear quality trade-off: an 11M model produces short, plausible fragments and mood adjectives (cursed, mysterious) rather than long coherent monologues. The demo implicitly acknowledges this by keeping outputs to a handful of words per object, which is exactly the scope where a model this small is reliable."
+  ],
+  "impact": "LocalNPC is less a product than a proof of a direction: LLM-style content generation is becoming cheap enough to run anywhere, including inside a single browser tab. For indie and web game developers it removes the biggest practical barriers — hosting costs, API keys, latency, and privacy concerns — and makes procedural variety feasible for hobby-scale projects. For the broader AI industry it is another data point that narrow, heavily fine-tuned small models can deliver most of the perceived value of large ones at a fraction of the cost. For regular users the payoff is immediate: instant, offline, private generated text with no account or subscription. The caveat is that 11M parameters limits coherence, so expect hybrid designs where a tiny local model handles flavor text and a larger remote model handles anything requiring real reasoning.",
+  "tools": "To explore this space: Transformers.js (Hugging Face) runs ONNX models natively in the browser; ONNX Runtime Web is the underlying WASM/WebGPU execution layer; Optimum and torch.onnx.export handle the PyTorch-to-ONNX path, with INT8 quantization for size reduction. For bigger browser models, look at WebLLM and mlc-ai's compiled runtimes. For game integration, Phaser, Three.js, or Babylon.js pair well with client-side inference. Also watch llama.cpp's WASM builds and llama-tokenizer demos for reference patterns."
+ },
+ "lang": "en"
+}
