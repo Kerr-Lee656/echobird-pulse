@@ -1,0 +1,24 @@
+{
+ "id": "20ffc8394e14",
+ "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+ "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+ "source": "TechCrunch",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-27T23:47:08.427350+00:00",
+ "content": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.”\nThe company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography.\nEarlier this month, the National Security Agency and other government organizations released a vaguely-worded statement suggesting that evolving threats require tech companies to work with the government to “expeditiously upgrade our digital infrastructure and cybersecurity capabilities.” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quantum cryptography.\nConfusion and speculation about the seriousness of the threat led to a major selloff of bitcoin and other cryptocurrencies. The source of these concerns appeared to be research by Anthropic and OpenAI, which said they’d discovered “weaknesses in some of the cryptography that protects the internet.”However, they also claimed those weaknesses “aren’t an immediate threat to the public.”\nToday, Google said it’s adding new guardrails as a result of “extensive discussions with defenders and engagement with the U.S. government.” That includes updating the company’s generative AI policy to “make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.”\nBut the company isn’t just changing its policies. Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.”\nIt can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. Anthropic was widely criticized after announcing new restrictions on how Claude can be used for AI research, and already, social media commenters have suggested that Google is following a similar path.\nFor its part, Google said its new restrictions should only “affect a limited number of very specific requests.” For example, Gemini users should still be able “to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.”\n“We know how important it is for developers and researchers to have uninterrupted access to Gemini,” the company said. “That’s why we’ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science.”\nGoogle acknowledged that Gemini may offer some “unnecessary refusals,” but it said it will be “continuously refining our safeguards to reduce false positives.”",
+ "report": {
+  "summary": "谷歌为Gemini模型等加装护栏，禁止其破坏主流加密方案。",
+  "background": "近期，NSA等机构模糊警告“演进中的威胁”要求科技公司加速升级网络基础设施，引发了对现有加密体系脆弱性的担忧。随后，Anthropic与OpenAI承认发现了“互联网加密的弱点”，虽强调“非即时威胁”，但已一度引发加密货币市场恐慌性抛售。作为回应，谷歌在与政府及安全社区讨论后，宣布更新其生成式AI政策，并开始调整最新Gemini模型（碳、氖）的能力，以防被用于破解或削弱主流加密方案，旨在稳定市场信心并防范未来风险。",
+  "key_points": [
+   "政策与模型双管齐下：谷歌更新生成式AI政策，明令禁止利用其模型削弱主流加密安全性，并同步修改Gemini模型（如Carbon、Neon）底层能力，阻止其破解加密或影响计算复杂度。",
+   "回应现实威胁与政府压力：此举是对NSA等机构警告及Anthropic/OpenAI发现加密弱点的直接响应，旨在缓解行业恐慌，防止AI成为攻击者破解数字基础设施的利器。",
+   "限制能力引发争议：此类为安全而限制模型能力的做法曾遭行业批评（如Anthropic限制Claude用于AI研究），谷歌新规或引发类似“限制AI研究自由”的争议与用户不满。",
+   "开发者防御不设限：谷歌强调新限制影响“极少数特定请求”，开发者仍可正常使用Gemini进行代码迁移至后量子密码学、使用密码库加固软件等防御性安全工作，以平衡安全与创新。",
+   "承认误伤并持续优化：谷歌坦承新护栏可能导致部分“不必要的拒绝”，承诺将根据反馈持续迭代，减少误判，确保对教育、科学等正向场景影响最小化。"
+  ],
+  "impact": "对AI行业而言，谷歌此举给“安全对齐”与“能力边界”提供了一个可参考的治理范本，即在模型层针对高风险领域进行定向护栏设计。对开发者，尤其是密码学研究者，短期内可能面临部分合法请求被误拒，需要适应更严苛的调用审查。对普通用户，此举旨在维护web加密根基的长期稳定，但短期内加密货币市场的敏感反应也折射出人们对AI攻破加密的深层焦虑。",
+  "tools": "若想深入了解或跟进相关领域，可关注：后量子密码学标准库（如 liboqs）、密码学审计框架（如 Cryptol）、开源密码分析工具（如 SageMath），以及各大模型发布的安全与使用政策文档，以掌握合规调用边界。"
+ },
+ "lang": "zh"
+}

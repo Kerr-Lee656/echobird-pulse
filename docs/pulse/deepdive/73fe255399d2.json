@@ -1,0 +1,24 @@
+{
+ "id": "73fe255399d2",
+ "url": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
+ "title": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year",
+ "source": "Business Insider",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-27T23:47:16.224111+00:00",
+ "content": "The seemingly endless supply of cash funding AI startups and companies could be drying up.\nBillionaire venture capitalist Michael Moritz, who was a partner at Sequoia Capital for nearly four decades, said in an interview with Axel Springer CEO Mathias Döpfner that he believes investors will be more discerning with their money in 2027.\n\"Whether they're now more mature companies or still in the startup stage, they're going to find it much, much more difficult to raise money,\" Moritz, who now serves as a senior advisor at investment partnership HRTG, said.\n\"I think there's going to be much more capital discipline in the markets, and I think that's going to make it harder,\" he said. \"I think that's going to make it harder for enormous cash-burning companies to raise money.\"\nMoritz said the AI industry will begin to see \"cracks in the dam,\" and startups will begin to fail — especially the neolabs, the lavishly funded, research-first AI startups often founded by top researchers who defected from major labs like OpenAI and Google DeepMind.\n\"I think they will gradually crumble away. But there is a chill that is setting into Silicon Valley and into the financing environment that's going to have implications,\" he said.\nDuring the interview, Moritz also spoke about how he believes the multi-billion-dollar IPOs awarded to companies like Anthropic may come to an end.\n\"I think these are more muted times now for the younger companies,\" Moritz said. \"My guess is that the larger companies, the so-called hyperscalers, actually are beneficiaries of all of this, because the strength of their balance sheets and the fact that all of them, at an operating profit level, are very profitable.\"\nThe hype around the AI industry has drawn comparisons to the dot-com bubble, which burst over two decades ago because valuation outpaced profits. It's a time that Moritz described as \"very painful.\"\n\"Venture business has always been a little bit cyclical, where people get too excited,\" Moritz said.\nWhile AI spending could take a dive in 2027, it has reached new eyebrow-raising heights in recent years. In 2025, research and advisory firm Gartner said worldwide AI spending would reach $1.5 trillion that year. Goldman Sachs, an investment bank and financial services company, said global AI investments are forecast to surpass $1 trillion in 2026.\nThe full interview originally appeared on the podcast \"MDMEETS with Mathias Döpfner\" and is courtesy of the Axel Springer Global Reporters Network, which harnesses the resources of the company's newsrooms to publish ambitious scoops, investigations, interviews, opinion pieces, and analysis. It allows journalists — including those from POLITICO, Business Insider, WELT, BILD, Onet, and Fakt — to collaborate on major stories for an international audience of hundreds of millions across platforms.",
+ "report": {
+  "summary": "红杉前合伙人莫里茨警告：2027年AI初创融资将明显收紧",
+  "background": "Michael Moritz 在红杉资本担任合伙人近四十年，是硅谷最具影响力的投资人之一，现为投资机构 HRTG 的高级顾问。他在与 Axel Springer CEO Mathias Döpfner 的播客访谈中判断，AI 融资的宽松期正在结束。这一判断有其背景：2025年全球AI支出据Gartner估计已达1.5万亿美元，高盛预测2026年全球AI投资将突破1万亿美元，估值增速远超盈利，市场因此反复将其与2000年互联网泡沫相类比。莫里茨认为创投本来就是周期性行业，人们总会过度兴奋。",
+  "key_points": [
+   "莫里茨预计2027年市场将出现更强的资本纪律，无论公司已较成熟还是仍处初创期，融资都会“难得多”，尤其是烧钱凶猛的公司。",
+   "他特别点名“新实验室”（neolabs）这类由 OpenAI、DeepMind 等大厂出走研究员创办、融资慷慨的研究导向AI初创，认为它们会“逐渐瓦解”。",
+   "他认为 Anthropic 这类公司获得的数十亿美元级IPO 待遇可能到头，年轻公司正进入更沉闷的时期。",
+   "相反，所谓的超大规模云厂商（hyperscalers）会是受益者，因为它们资产负债表稳健、运营层面高度盈利。",
+   "他形容硅谷和融资环境正“吹起一股寒意”，并称互联网泡沫破裂的那段时期“非常痛苦”。"
+  ],
+  "impact": "对AI行业而言，这意味着资本从“广撒网”转向“看利润”，纯研究叙事、无收入路径的公司估值逻辑会被重估，IPO窗口对中型AI公司收窄。对开发者来说，靠大额融资维持高薪和自由探索研究的岗位会减少，人才可能回流大厂或转向能自负盈亏的产品团队；但工具链、垂直应用等能快速产生收入的赛道反而更容易拿到钱。对普通用户，短期内免费试用和补贴或将减少，产品迭代速度可能放缓，但泡沫出清后存活产品的可靠性与性价比有望提升。",
+  "tools": "想跟踪融资风向可关注 Crunchbase、PitchBook、CB Insights 的AI投融资数据，以及 Gartner、高盛关于AI资本开支的季度报告；开发者可留意 Hugging Face、a16z 与红杉的公开AI报告，以及 Y Combinator 每期批次中转向“收入优先”的AI创业项目名单。"
+ },
+ "lang": "zh"
+}
