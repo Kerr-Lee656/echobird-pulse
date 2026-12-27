@@ -1,0 +1,24 @@
+{
+ "id": "30caa089fc42",
+ "url": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai",
+ "title": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-27T13:04:35.118136+00:00",
+ "content": "China Eliminates Thousands of Higher Education Majors to Focus on AI (cnn.com) 57\n\t\t\t\n\t\t \t\n\t\t\t\tAt thousands of universities throughout China, schools are eliminating entire fields of study as\nChina's Education Ministry prioritizes \"national strategic priorities\" and \"the evolving needs of modern industries,\" reports CNN:\nMore than 12,000 degrees have been axed over the past five years, the ministry says, with the vast majority in the arts and humanities, a stark illustration of how, as the world grapples with the onslaught of AI and new tech, few countries can move at scale like one-party China. \nBeijing is going all-in on AI, hoping it will help secure dominance in manufacturing, get ahead on things like quantum computing and inject some fizz into a slowing economy beset by a huge property slump and stubbornly high youth unemployment....  In September the State Council — China's cabinet — unveiled a reform plan for higher education that called for institutions to \"strengthen mechanisms to better align talent supply with demand.\"   One student told CNN that, at the prestigious university he attends in Beijing, AI programs that used to admit around 30-40 students per year are now recruiting up to 70. \nAll of China's top-tier universities are \"rushing to develop AI-related majors,\" said Robin, a fourth-year computer science student, who asked only to use his English name, and to withhold the name of his institution, to speak candidly with foreign media..  \"There has also been an increase in math-related majors, as well as majors related to intelligent systems.\"  The Education Ministry approved 15 new interdisciplinary undergraduate majors closely focused on AI and other cutting-edge technology fields this year. Now, at some colleges you can major in Embodied Intelligence — four years of learning how to make robots act more like humans.   Universities have also announced cuts to painting, sculpture and art education, journalism, photography.  \nOne professor told CNN that China's rush to embrace AI everywhere is \"superficial, reckless, and shortsighted,\" adding that even for humanities subjects not being culled, the focus is on \"incorporating AI, smart data, or intelligent technologies into the training and teaching\" of them.",
+ "report": {
+  "summary": "中国五年撤销逾1.2万个高校专业，转向扩招AI相关学科",
+  "background": "中国教育部以“国家战略优先”和“现代产业需求”为导向调整高校专业设置。国务院去年9月发布高等教育改革方案，明确要求“强化人才供给与需求对接机制”。五年间超过1.2万个学位点被砍，绝大多数集中在艺术与人文学科；同时AI、数学、智能系统等专业加速扩招，并新增15个AI相关交叉学科本科专业。背后是房地产低迷、青年失业率高企、经济放缓的压力，北京希望用AI巩固制造业优势、抢占量子计算等前沿并给经济注入活力，而中国的动员效率其他国家难以复制。",
+  "key_points": [
+   "五年撤销超1.2万个专业，绘画、雕塑、艺术教育、新闻、摄影等成重灾区，文科首当其冲。",
+   "头部高校AI专业招生规模翻倍，某北京名校从每年30-40人扩至70人，数学与智能系统方向同步扩张。",
+   "教育部今年批准15个AI相关交叉学科本科专业，包括读四年的“具身智能”，专门研究如何让机器人更像人。",
+   "国家层面把AI当作制造业领先、量子计算突破与稳经济的核心抓手，动用行政力量自上而下重塑教育结构。",
+   "有教授批评这种全面拥抱AI“肤浅、鲁莽、短视”，连未被裁撤的文科也被要求融入AI与智能技术教学。"
+  ],
+  "impact": "对AI行业而言，中国正以政策驱动的批量方式培养AI应用型人才，人才供给曲线将被显著改变，但学科质量与教学能力能否跟上存疑。对开发者来说，AI相关专业与复合背景将更受青睐，纯内容与创意类岗位的校招通道收窄，跨学科“AI+专业”能力成为差异点。对普通用户，尤其是考生与家长，专业选择空间明显被政策导向压缩：艺术、新闻类路径变窄，机器人、智能系统方向资源倾斜；同时教育被过度工具化、人文素养被削弱的风险也值得持续关注。",
+  "tools": "想跟进可看教育部本科专业备案与审批结果名单；技术侧可关注具身智能开源生态：ROS 2、MuJoCo/Isaac Sim、Hugging Face LeRobot、OpenVLA，以及国内上海AI Lab的RoboTwin、智元AgiBot World数据集，配合相关公开课程自学。"
+ },
+ "lang": "zh"
+}
