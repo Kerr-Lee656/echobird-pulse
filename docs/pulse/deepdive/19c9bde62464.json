@@ -1,0 +1,24 @@
+{
+ "id": "19c9bde62464",
+ "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed",
+ "title": "Nearly 30 Chinese robot companies have failed in two years",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-27T18:51:27.409530+00:00",
+ "content": "Nearly 30 Chinese robot companies have gone bankrupt or shut down in the past two years. The Financial Times reported the figure this week and said that they were humanoid robot makers. It fits fears of a bubble in China’s humanoid industry.\nThe Chinese business outlet Yicai had counted at least 29 failures in November. Its list is broader. It includes Smorobot, which sold pool-cleaning robots, and Infore Robotics, which made industrial robots. Investors valued Infore at $500m ten months after its launch. It went into liquidation in July.\n“People realise the bubble here,” Marco Wang, a researcher at Interact Analysis in Shanghai, told the FT.\nMany robots, few real jobs\nChina should ship more than 50,000 humanoid robots this year, according to the FT. State media have given higher numbers. The Global Times put production at more than 40,000 in the first half alone.\nFewer than 20% of the robots work in places such as factories and warehouses, Interact Analysis said. The rest perform, or go to education and research. The firm expects the working share to reach about 25% next year.\nRobot training centres are among the biggest customers. People there teach the machines new tasks. Many centres belong to local governments and the robot makers themselves, so some of the demand may be circular. Some centres have now cancelled or paused orders, two people told the FT.\nInvestors step back\nUnitree, one of the biggest makers, listed in Shanghai in August. Its shares fell 45% within days of their peak. They have recovered part of that, but were still about 30% below it, the FT said. Shares in its rival UBTech have lost nearly half their value this year.\nNew listings have dried up as well. In September, Chinese regulators were already slowing robot IPOs. They have since halted all IPO applications, in every sector, to protect the stock market, according to the FT.\nAllen Zhang runs the humanoid maker Matrix Robotics. He told the newspaper that up to half of China’s humanoid makers could go bust next year. He expects the stronger ones to remain.\nBeijing still backs the industry\nThe industry is trying to move into real work. On Wednesday, Unitree said its robots were in trials on a car parts line. It did not say how many robots it had there, or how much they improved output.\nThe government is not stepping back either. This month, nine departments set out a plan for national standards on humanoid robots by 2028. From Tuesday, China will also require export licences for some advanced legged robots, such as heavy robot dogs.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "中国人形机器人泡沫破裂：两年近30家公司倒闭",
+  "background": "过去两年，中国在人形机器人赛道投入了大量资本与政策资源，地方政府的训练中心、产业基金和密集的IPO预期共同推高了估值。但商业化落地远慢于产能扩张：多数机器人被用于表演、教育和科研，而非产生实际生产力的岗位。英国《金融时报》本周报道，近30家人形机器人公司在两年内破产或关停；第一财经去年11月的统计为至少29家，但统计范围更广，包含泳池清洁和工业机器人厂商。加上IPO通道收紧、上市公司股价回落，行业正从“讲故事”转向“看订单”。",
+  "key_points": [
+   "两家机构统计口径不同但结论一致：近两年约30家机器人公司倒闭，其中既有Failed的人形机器人初创，也有泳池清洁、工业机器人等更广品类厂商。",
+   "产量与实用性严重错配：今年中国预计出货超5万台人形机器人，但据Interact Analysis统计，仅不到20%真正进入工厂、仓库等岗位，其余用于表演、教育和科研。",
+   "需求存在“循环订单”嫌疑：最大客户之一是机器人训练中心，而很多训练中心由地方政府或机器人厂商自己设立，如今已有部分中心取消或暂停订单。",
+   "资本明显退潮：宇树科技8月上市后股价自高点一度跌45%，优必选年内市值近腰斩；监管层在9月已放缓机器人IPO，随后暂停所有行业的IPO申请以稳定股市。",
+   "政策仍在加码：九部门提出到2028年建立人形机器人国家标准体系，同时中国将对部分先进足式机器人（如重型机器狗）实施出口许可管理。"
+  ],
+  "impact": "对AI行业：人形机器人从资本宠儿进入残酷洗牌期，Matrix Robotics创始人预计明年最多一半厂商倒闭，资源和订单将向头部集中。对开发者：融资收紧意味着岗位和项目稳定性分化，纯演示型团队收缩，而具备真实场景落地、数据采集与运动控制能力的方向更受青睐。对普通用户：入局厂商减少可能压低产品价格，但“能表演”与“能干活”差距仍大，消费级产品的实用性和保值率需谨慎评估。",
+  "tools": "若想跟进，可关注宇树Unitree（G1/H1及开放SDK与仿真支持）、优必选Walker系列；开发侧推荐ROS 2、NVIDIA Isaac Sim与MuJoCo仿真、Hugging Face的LeRobot数据集与模仿学习工具链，用于机器人学习和评测。"
+ },
+ "lang": "zh"
+}

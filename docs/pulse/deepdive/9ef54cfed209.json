@@ -1,0 +1,24 @@
+{
+ "id": "9ef54cfed209",
+ "url": "https://huggingface.co/collections/compactintelligence-ai/mimamsa-multilingual-indic-instruction-and-reasoning-data",
+ "title": "Show HN: Mimamsa——88亿 token 的 Indic SFT 数据集及首个开放 RL 数据集（Apache 2.0）",
+ "source": "huggingface.co",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-27T13:03:49.650Z",
+ "fetched_at": "2026-12-27T18:52:04.767579+00:00",
+ "content": "compactintelligence-ai/Mimamsa-SFT-v1\n Viewer • Updated  •  5.2M •  32   \nSFT and RL datasets for Bengali, Gujarati, Hindi, Kannada, Marathi, Tamil and Telugu, plus Terminus 1 trained on Mimamsa.\nNote Supervised fine-tuning conversations. 5,203,384 rows, 8.84B tokens.\nNote RL prompts with retained reference targets. 846,653 rows.\nNote Trained with Mimamsa-SFT-v1.",
+ "report": {
+  "summary": "开源8.84B token Indic SFT数据集及首个开放Indic RL数据集",
+  "background": "印度语言（孟加拉语、古吉拉特语、印地语、卡纳达语、马拉地语、泰米尔语、泰卢固语）覆盖全球超十亿使用者，但高质量指令与推理数据长期稀缺，现有开放语料多为原始网页文本，缺少对话式监督信号。与此同时，RL（强化学习）训练提示大多闭源，社区难以复现。compactintelligence-ai 推出 Mimamsa 系列，一次性开源 520 万行、88.4 亿 token 的 SFT 对话数据，以及 84.6 万条保留参考答案的 RL 提示，并附上用其训练的 Terminus 1 模型，采用 Apache 2.0 授权，可商用。",
+  "key_points": [
+   "规模罕见：SFT 数据集含 520 万行对话、88.4 亿 token，是迄今最大的多语言 Indic 指令集之一。",
+   "覆盖七种主要印度语言：孟加拉语、古吉拉特语、印地语、卡纳达语、马拉地语、泰米尔语、泰卢固语，兼顾南北语系。",
+   "首个开放 Indic RL 数据集：84.6 万条提示且保留参考答案（retained reference targets），便于做可验证奖励的 RL 训练。",
+   "Apache 2.0 授权：数据可商用、可再分发，显著降低本地化模型的门槛。",
+   "配套发布 Terminus 1 模型，证明数据可用，同时可作为社区的比对基线。"
+  ],
+  "impact": "对行业而言，Indic 多语言模型的训练壁垒被明显拉低，金融、政务、客服等本地化场景可少走数据采集弯路；对开发者而言，SFT 与 RL 数据齐备，意味着可以复现从监督微调到强化学习的完整后训练流程，无需再自行标注；对普通用户而言，印度语言用户在数学推理、多轮对话中的回答质量有望改善，且开源数据可能推动印度政府与学校采用本土低成本模型。需注意数据质量、语言混合与参考答案正确性仍需自行抽检。",
+  "tools": "可直接从 Hugging Face 下载 Mimamsa-SFT-v1 与 RL 子集；训练用 TRL、Unsloth、Axolotl 做 SFT，用 verl、OpenRLHF 做 RL；评测可结合 AI4Bharat 的 IndicGLUE/IndicXTREME、MILU 等基准，并用 IndicTrans2 等工具做语言质量抽检。"
+ },
+ "lang": "zh"
+}

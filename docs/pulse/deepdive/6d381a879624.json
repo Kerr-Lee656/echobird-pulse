@@ -1,0 +1,24 @@
+{
+ "id": "6d381a879624",
+ "url": "https://finance.yahoo.com/technology/ai/articles/120-5-billion-deal-linking-064002721.html",
+ "title": "SpaceX与Anthropic之间价值1205亿美元的交易，以及这对双方股价到2027年底可能意味着什么 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-27T13:03:50.046Z",
+ "fetched_at": "2026-12-27T18:51:58.204403+00:00",
+ "content": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027\nRyan Vanzo, The Motley Fool\n5 min read\nLast spring, the headline number was $45 billion. That's what SpaceX's (NASDAQ:SPCX) IPO paperwork said Anthropic (NASDAQ:ANT) would pay to rent computing power at SpaceX's Colossus data centers in Memphis: roughly $1.25 billion a month through May 2029, with either side able to exit on 90 days' notice.\nThat figure is now out of date. Anthropic's own S-1, filed Oct. 26, shows the two companies amended their agreements several times between May and October. Anthropic can now spend up to $120.5 billion through 2029, or about $3.1 billion a month once all the capacity is delivered, which it expects to happen very soon.\nMissed Nvidia in 2009? This Rare Signal Is Flashing Again. In 2009, a \"Double Down\" signal flashed for a little-known chipmaker called Nvidia. For the first time in years, that same \"Total Conviction\" signal is flashing for a company 1/100th the size of Nvidia. Continue »\nWith both companies trading on the Nasdaq, one contract now ties together two of the market's biggest artificial intelligence (AI) stocks. Here's what it means for each heading into 2027.\nSpaceX's biggest customer isn't the government anymore\nSpaceX priced its IPO at $135 on June 12 and closed its first day at $161. The ride since has been bumpy. By late July, shares had fallen about 50% from their post-IPO peak. They closed near $150 on Dec. 22, about 11% above the offer price, for a market value near $2 trillion.\nAnthropic has become central to the bull case.\nIn the third quarter, SpaceX's revenue jumped about 160% to $14.6 billion, and the company earned $4.4 billion in its first GAAP-profitable quarter. Its AI segment brought in roughly $7.6 billion, accounting for a bit more than half of total revenues. Anthropic, identified in filings as \"Customer B,\" supplied 34.5% of SpaceX's revenue -- that's more than the U.S. government, a leading SpaceX customer in previous quarters.\nAnthropic's agreement to pay $3.1 billion a month totals $37.2 billion per year, or about 64% of SpaceX's third-quarter revenue on an annualized basis. That's a huge revenue stream. It's also a concentration risk. Anthropic can't give notice before January 2027, but after that the exit door is open.\nImage source: Getty Images.\nFor Anthropic, it's capacity at a price\nAnthropic priced its IPO at $83 on Nov. 18. The stock hit a record close of $155 on Dec. 18, its last session before joining the Nasdaq-100. Then it gave back 11% over the next two days to close at $138. But that's still about 66% above the IPO price.",
+ "report": {
+  "summary": "Anthropic算力租金上限飙至1205亿美元，跃居SpaceX最大客户",
+  "background": "太空探索公司（SpaceX）与AI公司Anthropic均已登陆纳斯达克，两家原本看似无关的公司因为一份数据中心租赁合同深度绑定。去年春天披露的初版协议显示，Anthropic将在2029年5月前向SpaceX位于孟菲斯的Colossus数据中心支付约450亿美元算力租金（约每月12.5亿美元，双方均可提前90天解约）。但Anthropic在10月26日提交的S-1文件显示，5月至10月间双方多次修订协议，总支出上限已上调至1205亿美元，满容量交付后约每月31亿美元。这意味着算力采购从“运营开销”演变为两家上市公司之间的长期财务纽带，也让SpaceX的营收结构从政府订单驱动转向单一AI大客户驱动。",
+  "key_points": [
+   "合同金额半年内从450亿涨到1205亿美元，满容量交付后约每月31亿美元、每年约372亿美元，相当于SpaceX第三季度营收年化后的约六成。",
+   "在SpaceX财报中化名“客户B”的Anthropic贡献了34.5%的营收，占比已超过美国政府，成为其第一大客户，彻底改变了SpaceX的客户画像。",
+   "SpaceX三季度营收同比增约160%至146亿美元，并首次实现GAAP盈利44亿美元，其中AI板块贡献约76亿美元，略超总营收的一半。",
+   "股价层面两家公司都经历了过山车：SpaceX 6月以135美元定价上市、首日收161美元，7月底一度较上市后高点腰斩，12月22日约150美元；Anthropic 11月以83美元定价上市，12月18日最高收155美元后两天回吐11%。",
+   "最大的隐忧是客户集中度风险：Anthropic在2027年1月前不得发出解约通知，但此后随时可提前90天退出，SpaceX的超高增长存在“单点依赖”。"
+  ],
+  "impact": "对AI行业而言，这是一次标志性事件：算力不再只是云厂商的生意，而成为两家上市公司之间的长期大额合约，AI资本开支正以“十年租约”的形式锁定，也意味着算力价格与供给谈判权进一步向头部模型公司集中。对开发者，短期看Claude等模型的推理容量更有保障，长期则需警惕单一算力供应商带来的续约、涨价与地缘风险，多模型、多云的架构容错更重要。对普通用户与投资者，两家公司股价与这份合同高度相关——合同一旦重谈或被缩减，SpaceX的收入预期和AI泡沫叙事都会受到冲击，而AI板块的情绪波动可能传导至指数基金。",
+  "tools": "想跟进可关注：Anthropic的Claude API、Claude Code与Agent SDK、MCP（模型上下文协议）开源生态，直接体验其模型能力与算力诉求；企业侧可参考多云/多模型路由与成本监控工具（如LiteLLM、Langfuse）对冲单一供应商风险；研究读者可查阅两份S-1文件中的客户集中度与关联交易披露。注意：该文含Motley Fool营销推广内容，数据应以监管文件为准，不构成投资建议。"
+ },
+ "lang": "zh"
+}

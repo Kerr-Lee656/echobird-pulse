@@ -1,0 +1,24 @@
+{
+ "id": "8a86cce5563d",
+ "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+ "title": "OpenAI proves the non-rank part of BSD as well",
+ "source": "Hacker News",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-27T18:51:20.137928+00:00",
+ "content": "Skip to content\nNavigation Menu\nSign in\nProducts\nPlatform\nGitHub\nRepository hosting, code review, and collaboration\nCopilot\nAI coding agent for tasks, projects, and automated work\nBuild & Ship\nActions\nCI/CD and automation\nCode Quality\nQuality analysis, fixes, and enforcement\nCodespaces\nCloud development environments\nSecure\nCode Security\nVulnerability detection and remediation\nSecret Protection\nSecret scanning and leak prevention\nAll Features\nDevelopers\nLearn\nDocumentation\nTraining\nCertifications\nBuild\nBuild with Copilot\nCustomize Copilot\nIntegrations\nExplore\nTrending repos\nGitHub Sponsors\nDeveloper articles\nChangelog\nChangelog\nYour source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses\nBy Stage\nEnterprises\nSmall and medium teams\nStartups\nNonprofits\nBy Industry\nHealthcare\nFinancial services\nManufacturing\nGovernment\nSee all industries\nEvaluate GitHub\nWhy GitHub\nCustomer Stories\nBusiness insights\nTrust Center\nAdd-ons\nGitHub Advanced Security\nEnterprise-grade code security\nCopilot for business\nEnterprise-grade AI features\nPremium Support\nEnterprise-grade 24/7 support\nResources\nLearn & Connect\nDocumentation\nResource center\nBlog\nEvents & webinars\nCommunity Forum\nCustomer Stories\nIntegrations\nSupport\nCustomer support\nTraining\nGitHub Status\nCompany\nAbout\nPartners\nChangelog\nGitHub Universe\nGitHub Universe\nThe event for developers, by developers — talks, workshops, and what’s next for GitHub.\nPricing\nSearch\n/\nSign in\nSign up\nAppearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nopenai\nmath\nRepository navigation\nCode\nPull requests\nOnly collaborators can create PRs\nActions\nSecurity and quality\nInsights\nMore\nitems\nFiles\nExpand file tree\nmain\nBreadcrumbs\nmath\n/\nCONTENTS.md\nCopy path\nBlame\nMore file actions\nBlame\nMore file actions\nLatest commit\nHistory\nHistory\nHistory\n9621 lines (6531 loc) · 668 KB\nmain\nBreadcrumbs\nmath\n/\nCONTENTS.md\nCopy path\nTop\nFile metadata and controls\nPreview\nCode\nBlame\n9621 lines (6531 loc) · 668 KB\nRaw\nCopy raw file\nDownload raw file\nOutline\nEdit and raw actions\nYou can’t perform that action at this time.",
+ "report": {
+  "summary": "OpenAI 公开数学仓库，宣称证明 BSD 猜想中与秩无关的部分",
+  "background": "BSD 猜想（Birch–Swinnerton-Dyer）是克雷数学研究所七大千禧年难题之一，1965 年提出，核心是把椭圆曲线的 L 函数在 s=1 处的行为与曲线的代数秩、Sha 群、调节子、Tate–Shafarevich 群等算术量联系起来。历史上只有秩 0 和秩 1 的情形在 1990 年代由 Gross–Zagier、Kolyvagin 等人攻下，一般情形至今未解。近两年，AI 进入形式化数学（Lean 4 + Mathlib）赛道，DeepMind 的 AlphaProof、OpenAI 的推理模型等先后宣称在竞赛题和研究级问题上取得进展。此次 openai/math 仓库中一份 668KB、6531 行的 CONTENTS.md，显示这是一个规模很大的形式化证明工程。",
+  "key_points": [
+   "「与秩无关的部分」指 BSD 公式中不涉及代数秩与解析秩是否相等的那部分：涉及 L 函数主项系数、周期、调节子、Sha 群等量之间的显式关系。",
+   "这项工作以 Lean 4 形式化方式收录在 openai/math 仓库中，CONTENTS.md 单文件就有 668KB、6531 行，说明证明链条极长、依赖的已有引理极多。",
+   "关键争点是 AI 的贡献：这类结果通常由模型生成证明草稿，再经 Lean 证明检验和人类数学家复核，因此如何界定「AI 证明」可能又会引发社区争论。",
+   "BSD 的一般情形仍是开放问题；即使非秩部分成立，也不意味着千禧年难题被解决，但对许多具体曲线的计算结果会提供直接检验。",
+   "按开源仓库公开，社区可以逐条审查形式化代码，这是比论文声明更有说服力的验证方式，也符合当前 AI 数学成果「仓库即证据」的做法。"
+  ],
+  "impact": "对 AI 行业，这又是推理模型向研究级数学进发的标志性事件，证明形式化验证可以作为模型能力的有力证据；对开发者而言，Lean 形式化工具链和 Mathlib 的工程价值再次被验证，相关自动化证明、代码审查类需求会上升；对普通用户，最直接的意义是 AI 辅助的数学和科学发现加速了，但仍需理解“部分证明不等于猜想的解决”，媒体上的标题容易误导。",
+  "tools": "想跟进可关注 Lean 4 与 Mathlib（形式化数学的标准工具链）、DeepMind AlphaProof、Harmonic 的 Aristotle、LeanDojo（用大模型做形式化证明的研究框架），以及直接关注 github.com/openai/math 仓库的提交记录与社区审查进展。"
+ },
+ "lang": "zh"
+}

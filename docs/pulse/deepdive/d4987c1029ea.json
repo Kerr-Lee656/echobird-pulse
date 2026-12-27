@@ -1,0 +1,24 @@
+{
+ "id": "d4987c1029ea",
+ "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html",
+ "title": "黄仁勋称，随着网络安全威胁日益加剧，AI模型必须“几乎免费”才能保障我们的安全 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-27T10:39:44.419Z",
+ "fetched_at": "2026-12-27T18:52:11.005207+00:00",
+ "content": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount\nBenzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nQuick Read\n- Nvidia CEO Jensen Huang says companies should use armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks, arguing that most cybersecurity work should rely on models that are practically free.\n- Huang believes deploying swarms of low-cost models could give defenders an advantage over attackers, as AI-driven threats accelerate demand for cybersecurity tools. Bank of America projects the global cybersecurity market could reach $412 billion by 2030.\n- Have $1 million or more in investable assets? Get matched with a financial advisor who can help you evaluate AI and cybersecurity investment opportunities, manage technology-sector exposure and build a wealth strategy around your financial goals.\nNvidia Corp. CEO Jensen Huang believes companies should turn to armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks.\nJensen Huang Wants Free AI Models to Power Cybersecurity\nOn Monday, Shay Boloor, chief market strategist at Futurum Equities, highlighted Huang's comments in a post on X, sharing a clip from an upcoming No Priors podcast interview with host Sarah Guo.\nIn the clip, Huang argued that roughly 99% of the cybersecurity work companies perform should rely on free, open AI models, while more expensive, advanced systems should handle specialized tasks.\n\"One model attacking us should be defended by swarms of free models,\" Huang said.\nDon't Miss:\n- Want rental income without the 2 a.m. calls about broken pipes? Here's how to invest in real estate without becoming a landlord\n- A single bad hire can set a startup back years. Here are the 5 hires founders most often misjudge — and why\nHe explained that deploying inexpensive models at scale could give defenders an advantage over attackers. \"You can't have asymmetry unless one side of it is practically free,\" he added.\n\"In order to be safe, we need models that are practically free. Otherwise, you'll never have the asymmetry that comes with it,\" he said.\n      $NVDA CEO Jensen Huang says 99% of the cybersecurity work companies do should be handled by free, open AI models.\n\"One model attacking us should be defended by swarms of free models.\" pic.twitter.com/BsQ8q5hjcu  \n— Shay Boloor (@StockSavvyShay) December 21, 2026\nGuo said the interview was her first conversation with Huang since his return as Nvidia CEO. The full discussion will be released on Tuesday.",
+ "report": {
+  "summary": "黄仁勋倡议用近乎免费的开源AI模型集群防御网络攻击。",
+  "background": "网络安全威胁正加速AI化，攻击成本降低、速度提升，防守方需要规模化且低成本的能力。黄仁勋在No Priors播客访谈中提出，约99%的网络安全工作应由免费开源模型承担，昂贵先进模型只处理专项任务；美银预计2030年全球网安市场可达4120亿美元。",
+  "key_points": [
+   "黄仁勋主张约99%的网络安全工作由免费开源模型完成，昂贵先进模型只做专项任务。",
+   "用“免费模型集群”对抗单个攻击模型，靠数量与成本形成防守方的不对称优势。",
+   "核心逻辑是攻击者一个模型，防守方需大量低成本模型；若非近乎免费就无法规模化。",
+   "AI攻击加速网安需求，市场预测2030年达4120亿美元，低成本模型或成新基础设施。",
+   "该观点来自No Priors播客访谈，完整内容将发布，反映英伟达押注开源模型生态与安全场景。"
+  ],
+  "impact": "对AI行业，推动开源小模型和模型集群安全方案；开发者需关注低成本推理、编排与安全评测；普通用户间接受益于更普及的防钓鱼和恶意软件检测，但也需警惕免费模型的质量与误报风险。",
+  "tools": "可关注开源模型Llama、Qwen、Mistral，推理框架vLLM、Ollama，以及安全评测与编排工具LangChain、Nemo Guardrails、Microsoft Presidio。"
+ },
+ "lang": "zh"
+}
