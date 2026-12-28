@@ -1,0 +1,24 @@
+{
+ "id": "5985dd2823f8",
+ "url": "https://news.ycombinator.com/item?id=51080871",
+ "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+ "source": "Hacker News (286pts, 84c)",
+ "site_name": "Hacker News",
+ "published_at": "2026-12-28T02:37:09Z",
+ "fetched_at": "2026-12-28T06:12:20.296540+00:00",
+ "content": "https://news.ycombinator.com/item?id=51079241\nhttps://news.ycombinator.com/item?id=51080089\nCurrently being processed:\nhttps://news.ycombinator.com/item?id=51079731\n(was briefly on the frontpage for 15 minutes)",
+ "report": {
+  "summary": "HN users allege Anthropic-linked flagging buried posts about a 'kill authority' for Claude, with one submission reaching the front page for only 15 minutes before disappearing.",
+  "background": "The claim surfaced as a cluster of Hacker News threads: two older submissions that are now dead or hard to find, plus a newer one that reportedly touched the front page for roughly 15 minutes before dropping off the visible feed. The underlying subject is 'kill authority' — the question of how much power Claude, or operators of Claude, have to terminate sessions, agents, or deployments, and how that control is documented. Such questions sit inside a broader debate over AI shutdown mechanisms, deployment gating under Anthropic's Responsible Scaling Policy, and how agentic systems behave when told to stop. The immediate allegation is not about the safety mechanism itself, but about transparency: whether discussion of it was suppressed on a major technical forum. Notably, Hacker News is run by Y Combinator, not Anthropic, and flagging is normally user-driven and opaque — so popularity-based flag accounts, moderator action, and independent downvote brigades are all plausible explanations, and the thread IDs alone do not prove coordinated suppression.",
+  "key_points": [
+   "The evidence is circumstantial: three HN thread IDs, two that are effectively dead and one that appeared on the front page briefly then vanished. HN does not publish who flags what or why, so visible disappearance is consistent with ordinary user flagging, a downvote wave, or moderator intervention — not only vendor pressure.",
+   "The technical subject is 'kill authority' — control over terminating a Claude session or agent. This touches real questions about shutdown instructions failing, agentic tools continuing to act after a stop request, and what operators or Anthropic can unilaterally halt.",
+   "The complaint targets discoverability, not content removal. Dead or unflagged-but-buried posts are the classic moderation gray zone: users cannot easily tell if a story was censored, flagged by volunteers, or simply lost the race for front-page attention.",
+   "Anthropic has previously drawn scrutiny for how it handles third-party access and usage-policy enforcement, so readers were primed to interpret a disappearing critical thread as vendor influence rather than noise.",
+   "Verification is thin: no audit trail of flagging activity, no statement from Anthropic or HN moderators, and no screenshot evidence in the cited links. Treat the censorship claim as an allegation pending corroboration."
+  ],
+  "impact": "For the AI industry, this is a reputational stress test for vendor transparency. Even unproven suppression claims harden the perception that model providers prefer private channels to open debate, and they arrive alongside growing pressure for explicit shutdown and incident-reporting standards. For developers, the practical lesson is to distrust any single feed: capture pages, cite mirrors, and cross-post to multiple venues if a topic matters. For regular users, the episode is a reminder that what appears — or disappears — on aggregators is shaped by opaque, automated signals, and that control over an AI system's ability to stop working is a governance question, not an engineering footnote.",
+  "tools": "Follow the thread trail with HN's own tools: hn.algolia.com/ search (try the title, 'kill authority', 'Claude shutdown'), the official Hacker News API for item trees, and hnrss.org for feed monitoring. Turn on 'showdead' in your HN profile to see flagged posts hiding at the bottom of threads, and archive every link immediately via the Wayback Machine or archive.today. For primary sources, read Anthropic's Responsible Scaling Policy and published system cards directly. Useful for evaluation: self-hostable open-weight models (Qwen, Llama) if you want to test shutdown behavior yourself."
+ },
+ "lang": "en"
+}

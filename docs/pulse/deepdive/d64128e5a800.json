@@ -1,0 +1,24 @@
+{
+ "id": "d64128e5a800",
+ "url": "https://www.aibase.com/news/43125",
+ "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-28T01:48:29.442Z",
+ "fetched_at": "2026-12-28T06:10:38.845773+00:00",
+ "content": "Google recently updated its generative AI prohibited-use policy, explicitly prohibiting the use of its models to undermine the security of widely deployed cryptographic systems. As a supporting measure, the company has rolled out dedicated safeguards in stages on its latest-generation Gemini models, Carbon and Neon, to address the compromise risks brought by AI-accelerated cryptanalysis.\nResponding to National-Level Security Alerts, Precisely Intercepting High-Risk Cracking Requests\nModern cryptography underpins the security of private communications, financial systems, and cloud infrastructure, but recent research shows that AI- and quantum computing-assisted attacks are posing severe challenges to some existing encryption schemes. Earlier, the U.S. National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the Office of the National Cyber Director issued a joint advisory on December 2 calling for accelerated migration to post-quantum cryptography. Google then joined seven other AI labs and internet companies in pledging support for this transition.\nAgainst this backdrop, the newly launched safeguards are designed to prevent models from being used to break mainstream encryption schemes, undermine the underlying hardness assumptions of cryptography, or narrow the gaps between computational complexity classes in ways that affect security. Google said the guardrails have been finely tuned to intercept only a small number of specific high-risk requests, while trying to avoid disrupting normal development and scientific research as much as possible.\nBalancing Defense and Educational Needs, Google Admits It Is Still Optimizing Its False-Positive Rate\nFor cybersecurity defenders and academic researchers, Gemini still supports migrating code to post-quantum cryptography, hardening software with cryptographic libraries, and conducting routine security reviews. In teaching and mathematical proof, the model can still assist with textbook-style learning in cryptography and formal verification, continuing its earlier related capability to verify the Signal protocol through AlphaProof Code.\nHowever, Google also admits that because cryptanalysis has dual-use characteristics, the safeguards occasionally produce unnecessary refusals, and the team is continuously refining the rules to reduce false positives. Meanwhile, Google is maintaining cooperation with security defenders through the Fairwind project to further improve cybersecurity protection across society.",
+ "report": {
+  "summary": "谷歌更新禁用政策，Gemini 分级拦截加密破解类高危请求",
+  "background": "现代密码学支撑着通信、金融和云基础设施的安全，但 AI 与量子计算的进展正让部分既有加密方案面临压力。12月2日，美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）与国家网络总监办公室联合发布公告，呼吁加速向后量子密码迁移，谷歌随后与另外七家 AI 实验室及互联网公司共同承诺支持这一转型。在这样的背景下，谷歌修订生成式 AI 禁用政策，并在新一代 Gemini（代号 Carbon、Neon）上分阶段部署专门防护，防止模型被用于攻破广泛部署的加密体系，同时尽量不干扰正常开发与科研。",
+  "key_points": [
+   "谷歌更新生成式 AI 禁用政策，明确禁止用其模型削弱主流加密系统的安全性，这是把安全约束从技术层延伸到了政策层。",
+   "防护重点包括三类：破解主流加密方案、动摇密码学的底层困难性假设，以及缩小计算复杂度类别间差距而影响安全性。",
+   "新护栏采用精细调优，只拦截少量明确的高危请求，谷歌称目标是尽量减少对正常开发、安全加固与科研的误伤。",
+   "合规用途仍被允许：向后量子密码迁移代码、用密码库加固软件、常规安全审计，以及教科书式的密码学教学和形式化验证。",
+   "谷歌承认密码分析具有军民两用属性，护栏存在误拒，正在持续优化误报率，并通过 Fairwind 项目与安全防御者保持合作。"
+  ],
+  "impact": "对 AI 行业而言，这标志着前沿模型厂商开始把“密码学安全”列为独立的滥用风险类别，可能带动其他实验室出台类似护栏，形成事实上的行业红线。对开发者，常规加密库使用、后量子迁移和安全审计基本不受影响，但涉及密码分析、复杂度理论边界探索的实验性提示可能被拒答，需做好回退与申诉准备。对普通用户，私人通信与金融系统的底层安全获得一层前置保护，但短期内也可能遇到极少数“莫名拒绝”的回答，且真正的安全收益仍取决于后量子密码迁移的整体进度。",
+  "tools": "想跟进可关注：NIST 后量子标准（ML-KEM、ML-DSA）与 Open Quantum Safe 的 liboqs 库用于迁移演练；Google 的 Fairwind 安全防御合作项目；AlphaProof 相关形式化验证工具（曾用于验证 Signal 协议）；以及 OWASP 密码学实践指南与密码库加固清单，用于自查软件中的薄弱加密实现。"
+ },
+ "lang": "zh"
+}

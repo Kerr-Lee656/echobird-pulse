@@ -1,0 +1,24 @@
+{
+ "id": "e4e0e33e969c",
+ "url": "https://bit.ly/4m1ToBS",
+ "title": "顶尖数学家 Terence Tao 表示，过度依赖 AI 可能导致“认知肥胖”",
+ "source": "bit.ly",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-27T23:11:36.764Z",
+ "fetched_at": "2026-12-28T06:11:02.681411+00:00",
+ "content": "Maybe we need a new kind of Ozempic — one for our minds.\nTerence Tao, a UCLA professor widely regarded as one of the world's leading mathematicians, said that an overreliance on AI could lead to what he called \"cognitive obesity.\"\n\"We may not be exercising our brains enough,\" Tao said in a recent interview with South Korean broadcaster EBSCulture.\nTao compared the modern trend of plugging every question into a chatbot, thereby outsourcing all of the thinking you used to do with your brain, to the onset of food abundance in the 20th Century.\nExcept instead of a dozen Twinkies being a short walk and $20 away, now we have what Tao called \"all these junk answers\" courtesy of your preferred large language model.\nThose answers, Tao said, \"are kind of solving all our problems but without making us any smarter.\"\nAnd like we have sports to keep fit because most of humanity no longer has to chase down gazelles in the African Savannah for dinner, Tao predicted that \"mental games\" will similarly rise in popularity to keep our brains sharp.\n\"There will be dedicated math gyms to do these things,\" he said.\nThe phenomenon Tao described is hardly unfamiliar in 2026. Perhaps you watched a relative ask Claude what they should eat for dinner or how they should spend their afternoon over the holidays.\nThough research is still relatively thin on the subject (capable chatbots being only about four years old), early reports suggest that relying too heavily on LLMs can negatively affect your ability to think and reason without them.\nIn one study published last year, researchers at the University of Pennsylvania gave nearly 1,000 high school students a set of math problems. Some 242 had access to a ChatGPT analog.\nWhile students with the chatbot performed better on a series of practice problems, when the tool was removed and everyone took a written test, the students who had never used the chatbot outperformed those who had.\n\"While generative AI tools such as ChatGPT can make tasks significantly easier for humans, they come with the risk of deteriorating our ability to effectively learn some of the skills required to solve these tasks,\" the authors wrote.",
+ "report": {
+  "summary": "陶哲轩警告：过度依赖AI或致「认知肥胖」，削弱思考能力",
+  "background": "陶哲轩（Terence Tao）是UCLA教授、全球公认的顶尖数学家。他在接受韩国EBS Culture采访时提出，把每个问题都塞给聊天机器人、把思考外包出去，可能导致「认知肥胖」。他把AI时代类比为20世纪的食物过剩：过去人类要为觅食奔波，如今卡路里唾手可得，于是需要健身房；如今答案唾手可得，于是大脑也需要专门的「锻炼」。这一担忧有早期实证支持：宾夕法尼亚大学去年对近1000名高中生的研究显示，使用ChatGPT类工具的学生练习时表现更好，但工具被撤走后，从未使用AI的学生在笔试中反超。",
+  "key_points": [
+   "陶哲轩提出「认知肥胖」概念：把每个问题都交给聊天机器人，等于把原本由自己完成的思考外包出去，大脑因此得不到足够锻炼。",
+   "他把AI类比为20世纪的食物过剩：模型给出大量「垃圾答案」，能解决眼前问题，却不让人变得更聪明，正如快餐解决饥饿却不带来健康。",
+   "他预测「脑力游戏」和专门的「数学健身房」会像体育健身一样兴起，成为人类维持认知能力的日常机制。",
+   "宾夕法尼亚大学研究：近1000名高中生中242人可用ChatGPT类工具，练习成绩更好，但工具撤走后，从未使用AI的学生在笔试中反超。",
+   "相关研究仍不充分（对话机器人只有约四年历史），但早期证据一致指向：过度依赖大模型会削弱脱离工具后的推理与学习能力。"
+  ],
+  "impact": "对AI行业，这是对「替代思考」式产品的警示，产品设计重心可能从给答案转向保留用户思考过程；教育科技会出现「苏格拉底式提问」和「先思考后验证」的新品类。对开发者，评估模型能力时需加入「移除工具后的表现」这一维度，避免用练习场景的高分掩盖学习效果下滑。对普通用户，AI仍是效率工具，但关键决策和学习场景需刻意保留「自己先想一遍」的空间，把AI当作校验器和陪练，而非思考的替代品。",
+  "tools": "想跟进可关注：Khanmigo（可汗学院苏格拉底式提问AI导师）、Wolfram Alpha（展示求解过程而非直接给答案）、Anki等间隔重复工具配合自测；开发者可研究自建 Open WebUI 并接入提示工程，强制模型先反问再作答。"
+ },
+ "lang": "zh"
+}

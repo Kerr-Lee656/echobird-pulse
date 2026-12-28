@@ -1,0 +1,24 @@
+{
+ "id": "f76b6ba51b11",
+ "url": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
+ "title": "美国还是中国的 AI？为什么东南亚可能两边都得付费 - South China Morning Post",
+ "source": "www.scmp.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-28T00:00:11Z",
+ "fetched_at": "2026-12-28T06:10:54.541277+00:00",
+ "content": "Advertisement\nCan Southeast Asia afford to keep its options open in the US-China AI race?\nMalaysia’s reported plans for separate American and Chinese systems highlight the potential cost of avoiding dependence on either power\n4-MIN READ4-MIN\n Listen\nSam Beltranin Manila\nSoutheast Asian nations’ efforts to keep control over their artificial intelligence infrastructure could become increasingly costly as the US-China rivalry threatens to force them to maintain separate systems for the technology, analysts have said.\nThe United States is seeking to embed American technology in public services across the region – from healthcare in Indonesia to government cloud computing in Malaysia – even as it tightens restrictions on advanced chip exports to prevent them from reaching China.\nMalaysia is preparing to develop two separate AI systems, one using American technology and the other Chinese, after Washington pressed it to give US companies a role in a national data project, Bloomberg reported this month, citing people familiar with the matter.",
+ "report": {
+  "summary": "东南亚想在中美AI间保持中立，或被迫为两套系统买单",
+  "background": "中美AI竞争加剧，美国一边在东南亚推广自身技术（如印尼医疗、马来西亚政府云计算），一边收紧先进芯片对华出口管制。据彭博社本月报道，华盛顿施压要求美国公司参与马来西亚国家数据项目后，马来西亚正准备分头建设两套AI系统：一套采用美国技术，另一套采用中国技术。这类“不选边”的策略过去被视为东南亚维持战略自主的常见做法，如今却意味着要同时承担两套生态的建设成本。",
+  "key_points": [
+   "马来西亚据报将分头搭建美系、中系两套AI系统，导火索是美国施压，要求本国企业参与其国家数据项目。",
+   "美国的切入点是公共部门：从印尼医疗到马来西亚政府云，先把美式技术嵌入政府服务，再收紧芯片对华出口。",
+   "“两边都要”并不免费，算力、模型、云平台、合规体系都需备双份，采购与运维开支显著上升。",
+   "东南亚把AI基础设施视为主权问题，但维系主权的技术门槛与财政负担正被大国竞争不断抬高。",
+   "先进芯片出口管制压缩了转口、混用等中间路线空间，第三国很难在两个体系间自由切换而不留痕。"
+  ],
+  "impact": "对行业而言，全球AI市场可能分裂成两套生态，跨国厂商需维护“双栈”产品线，成本与复杂度上升。对开发者来说，模型、API与数据合规会因地区而异，跨区域部署要额外抽象与适配，供应链风险管理成为必备技能。对普通用户，公共服务中的AI落地或更快，但代价是长期技术锁定、更高的公共支出，以及数据本地化与隐私方面的隐性约束。",
+  "tools": "想了解和跟进可关注：多语言东南亚开源模型（SEA-LION、SeaLLM）、自托管推理工具（vLLM、Ollama）、多云编排方案（Terraform），以及LiteLLM等模型无关抽象层，便于在美系与中系模型间切换；同时留意各国数据本地化与合规清单。"
+ },
+ "lang": "zh"
+}

@@ -18979,5 +18979,50 @@
   "site_name": "TechCrunch AI",
   "published_at": "2026-12-27T19:32:22.000Z",
   "fetched_at": "2026-12-27T23:49:34.322598+00:00"
+ },
+ "20710d77d520": {
+  "id": "20710d77d520",
+  "url": "https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md",
+  "title": "Encrypted device-check module found in Claude Desktop (now turned off)",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-28T04:37:09Z",
+  "fetched_at": "2026-12-28T06:11:42.119645+00:00"
+ },
+ "795a79fcaa7b": {
+  "id": "795a79fcaa7b",
+  "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+  "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+  "source": "Hacker News (29pts, 3c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-28T03:46:30Z",
+  "fetched_at": "2026-12-28T06:11:50.955051+00:00"
+ },
+ "5985dd2823f8": {
+  "id": "5985dd2823f8",
+  "url": "https://news.ycombinator.com/item?id=51080871",
+  "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+  "source": "Hacker News (286pts, 84c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-28T02:37:09Z",
+  "fetched_at": "2026-12-28T06:12:20.296540+00:00"
+ },
+ "e9b0afa1035f": {
+  "id": "e9b0afa1035f",
+  "url": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
+  "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
+  "source": "Hacker News (2pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-28T01:27:50Z",
+  "fetched_at": "2026-12-28T06:12:28.986404+00:00"
+ },
+ "188e751cc3ac": {
+  "id": "188e751cc3ac",
+  "url": "https://hacked.com/news/mistral-vibe-sandbox-access-notification/",
+  "title": "Mistral warns Vibe users after intruder accessed temporary coding workspaces",
+  "source": "Hacker News (8pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-28T00:46:01Z",
+  "fetched_at": "2026-12-28T06:12:36.232539+00:00"
  }
 }
