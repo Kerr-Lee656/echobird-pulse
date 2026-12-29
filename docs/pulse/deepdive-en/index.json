@@ -19087,5 +19087,59 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-29T15:45:09Z",
   "fetched_at": "2026-12-29T17:58:57.784083+00:00"
+ },
+ "6503d9b85995": {
+  "id": "6503d9b85995",
+  "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
+  "title": "Open Problems for AI Evaluations",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T22:27:29Z",
+  "fetched_at": "2026-12-29T23:31:33.508966+00:00"
+ },
+ "5b0baa3859d3": {
+  "id": "5b0baa3859d3",
+  "url": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html",
+  "title": "Google says attacker stole code of two Gemini AI models",
+  "source": "Hacker News (1pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T22:24:25Z",
+  "fetched_at": "2026-12-29T23:31:40.110969+00:00"
+ },
+ "e866f46456a6": {
+  "id": "e866f46456a6",
+  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "title": "Amazon Bedrock Managed Agents for OpenAI (Preview)",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T22:13:11Z",
+  "fetched_at": "2026-12-29T23:31:47.079081+00:00"
+ },
+ "609cebb46ac5": {
+  "id": "609cebb46ac5",
+  "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+  "title": "FBI Investigates Hack That Stole Code from Google's Most Powerful AI Model",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T21:27:32Z",
+  "fetched_at": "2026-12-29T23:32:02.177462+00:00"
+ },
+ "1ba7849069e2": {
+  "id": "1ba7849069e2",
+  "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+  "title": "Google Is Banning Gmail API Scripts with Claude Code and Codex",
+  "source": "Hacker News (15pts, 5c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T20:59:12Z",
+  "fetched_at": "2026-12-29T23:32:10.684063+00:00"
+ },
+ "dd69ac9bbb30": {
+  "id": "dd69ac9bbb30",
+  "url": "https://www.kernel.org/doc/html/next/process/coding-assistants.html",
+  "title": "Linux Kernel guidelines for AI-assisted contributions",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T20:57:10Z",
+  "fetched_at": "2026-12-29T23:32:16.556792+00:00"
  }
 }

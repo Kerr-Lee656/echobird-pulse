@@ -1,0 +1,24 @@
+{
+ "id": "600ee9968a4a",
+ "url": "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices",
+ "title": "Anthropic Removes Claude Feature That Silently Scanned Your Devices",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-29T23:30:28.370475+00:00",
+ "content": "Anthropic Removes Claude Feature That Silently Scanned Your Devices 27\n\t\t\t\n\t\t \t\n\t\t\t\tAnthropic has removed an undocumented module from Claude Desktop called \"Umber Finch\" that silently collected information about users' hardware, antivirus software, disk encryption, and VPN usage. The Verge reports:  In an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that ran between December 15th and December 27th on fewer than 10 percent of Free, Pro, Max, and Ultra accounts. The company said the test \"did not read your chats, documents, or anything you typed,\" and that it was introduced after detecting a spike in account abuse, including fake accounts being created and then sold to users who don't live in regions that support Claude Desktop, or have previously been banned from the service. Anthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it. Users can also remove any inactive code by updating to the latest version of the Claude Desktop app.  \"Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why,\" said Anthropic. \"While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.\"",
+ "report": {
+  "summary": "Anthropic 移除 Claude 桌面端隐蔽的设备扫描模块",
+  "background": "Claude Desktop 中一个未公开的模块 \"Umber Finch\" 被发现会在后台采集用户硬件、杀毒软件、磁盘加密状态和 VPN 使用情况，引发媒体与社区质疑。Anthropic 回应称，这是一个反欺诈测试，于 12 月 15 日至 27 日期间对不到 10% 的 Free、Pro、Max、Ultra 账户运行，起因是检测到账户滥用激增：批量注册的假账号被转卖给不在支持地区或曾被封禁的用户。公司已终止测试、移除代码并删除采集到的数据，同时承认该代码范围超出了测试所需。",
+  "key_points": [
+   "名为 \"Umber Finch\" 的模块未出现在任何文档中，却静默读取硬件信息、杀毒软件、磁盘加密和 VPN 使用情况，用户事前毫不知情。",
+   "Anthropic 称测试覆盖不足 10% 的账户、持续仅 12 天，并强调它未读取聊天记录、文档或用户输入的任何内容。",
+   "官方给出的动机是反欺诈：检测到假账号被批量注册后转售给非支持地区用户或曾被封禁者，滥用行为明显上升。",
+   "公司承认该代码的采集范围超出了测试实际需要，理论上可能访问到并未采集的数据，这是本次信任受损的核心。",
+   "补救措施包括终止测试、从应用中移除代码、删除已收集数据，用户更新 Claude Desktop 到最新版即可清除残留代码。"
+  ],
+  "impact": "对 AI 行业而言，本地客户端的遥测与风控边界成为舆论和监管焦点，未公开的采集逻辑会带来合规与声誉风险；对开发者而言，提醒在桌面端集成模型时必须设计显式授权、可审计的遥测机制，也可借此自查第三方客户端的权限行为；对普通用户而言，设备信息被静默读取令人不安，建议及时更新客户端、审阅权限与隐私设置，并关注厂商的透明度承诺是否真正落实。",
+  "tools": "可关注 Claude Desktop 最新版及官方支持文档的变更说明；网络与行为审计工具如 Little Snitch、LuLu、GlassWire、Wireshark；进程监控工具 osquery、Sysmon、Process Monitor；遥测设计可参考 OpenTelemetry，并采用显式同意与隐私设计实践。"
+ },
+ "lang": "zh"
+}

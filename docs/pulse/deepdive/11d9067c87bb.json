@@ -1,0 +1,23 @@
+{
+ "id": "11d9067c87bb",
+ "url": "https://finance.yahoo.com/markets/article/deepseek-beat-openai-and-anthropic-in-a-1000-test-heres-what-one-economist-says-that-means-for-the-ai-trade-190348771.html",
+ "title": "DeepSeek在一项1,000美元的测试中击败了OpenAI和Anthropic。一位经济学家解读了这对AI交易意味着什么。",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-29T19:59:44.082Z",
+ "fetched_at": "2026-12-29T23:31:14.572469+00:00",
+ "content": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade.\nA new experiment found that spending the most on AI may not always produce the best results.\nRamp lead economist Ara Kharazian told Deirdre Bosa on Yahoo Finance that the surprising takeaway from a recent test the fintech company ran on leading AI models was that return on investment was the key differentiator.\nRamp allocated $1,000 each to ChatGPT Astra from OpenAI (OPAI.PVT), Anthropic's (ANT) Claude Mythos, and DeepSeek, the Chinese AI startup that rocked the industry in 2025, to scan one of the company's key code repositories for flaws.\nWhile Astra found 10 vulnerabilities and Mythos found eight, both models hit the budget limit before completing the task. DeepSeek, meanwhile, found 34 vulnerabilities and discovered more \"high severity\" vulnerabilities in the code, the company said.\n\"You actually can get pretty far with the cheap open-source models, and if you're a cost-sensitive company, you're probably better off using those cheap open-source models because given a budget, they're actually likely to do better,\" Kharazian said.\nHe added that most companies that can afford to do so can still get reliable results from the frontier labs, while companies on a budget or that are more \"experimental\" would be better off relying on open-source models like DeepSeek.\nThat would turn the open-source models into a \"sort of competitive cap\" on how much OpenAI and Anthropic can charge for access to their models, Kharazian said.\n\"Where it really matters for the AI trade is that cybersecurity is not this silver bullet to solving the slowing revenue problem faced by OpenAI and Anthropic,\" Kharazian told Bosa. Recent reports about OpenAI falling short of some revenue targets and how quickly the ChatGPT maker is burning through cash have weighed on parts of the AI trade amid worries about the sustainability of the AI sector's financing.\nRead more: Anthropic axes Claude desktop 'fraud prevention test' amid privacy criticism",
+ "report": {
+  "summary": "千美元预算下，DeepSeek 漏洞挖掘表现远超 OpenAI 与 Anthropic",
+  "background": "2025 年，中国的 DeepSeek 以低成本开源模型冲击行业。近期又有报道称 OpenAI 未达部分收入目标、现金消耗过快；对 AI 行业融资可持续性的担忧，也因此令部分 AI 相关交易承压。在这一背景下，金融科技公司 Ramp 做了一次对照实验：给三家各 1000 美元预算，扫描同一核心代码仓库找漏洞，试图回答“同样的钱，谁的产出更高”这一投资回报率问题。",
+  "key_points": [
+   "实验设置很简单：Ramp 给 OpenAI、Anthropic 和 DeepSeek 各分配 1000 美元预算，让它们在同一个关键代码仓库中寻找安全漏洞，比拼单位成本下的产出。",
+   "结果反差明显：DeepSeek 发现 34 个漏洞，且高危漏洞更多；OpenAI 的 ChatGPT Astra 找到 10 个，Anthropic 的 Claude Mythos 找到 8 个，而且后两者在任务完成前就已耗尽预算。",
+   "Ramp 首席经济学家 Kharazian 认为，关键变量是投资回报率而非模型知名度：预算敏感的公司用便宜的开源模型反而更划算，预算充裕的公司仍可依赖前沿闭源模型。",
+   "这意味着开源模型为 OpenAI 和 Anthropic 的定价设置了竞争天花板，压缩其溢价空间；它也说明网络安全并非解决这两家公司收入放缓问题的万能办法。"
+  ],
+  "impact": "对 AI 行业：这会削弱“只有前沿闭源模型才能胜任高价值任务”的说法，使投资者把注意力从“能力榜”转向“单位任务成本”。对开发者：这会降低采用门槛，在预算受限时可用开源模型替代闭源模型处理安全审计等批量任务。对普通用户：模型价格上涨可能放缓，但服务质量的差异将从参数规模转向能否运行稳定、成本可控；安全自动化也属于此类服务。",
+  "tools": "可以关注 DeepSeek 的开源权重与 API 定价；静态扫描可搭配 Semgrep、CodeQL；若想自行比较，可编写一个带固定预算上限的评测脚本，记录漏洞数量、严重级别和资金耗尽速度，以测算 API 投资回报率。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "0552cb4d40b9",
+ "url": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety",
+ "title": "Congress Summons Five Tech CEOs To Testify on AI Safety",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-29T23:30:21.815744+00:00",
+ "content": "Congress Summons Five Tech CEOs To Testify on AI Safety (nytimes.com) 35\n\t\t\t\n\t\t \t\n\t\t\t\tElon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei have agreed to testify before Congress on AI safety (alternative source) in one of the first hearings of the new Democratic-led Congress. On February 9, 2027, lawmakers are expected to grill the executives on their companies' growing dominance and willingness to support federal regulations, including mandatory third-party safety audits and AI \"kill switches.\" The New York Times reports:  The committee's members have already introduced several bills aimed at bolstering the safety of A.I. models, securing technology supply chains and restraining the most powerful systems from launching cyberattacks.\n\"The American people want Congress to establish rules of the road for A.I., and we are ready to deliver strong, enforceable guardrails,\" Representative Frank Pallone, Democrat of New Jersey, who is the incoming chair of the committee, said in a statement. \"I'm hopeful these companies will be a productive part of that process.\"\nThe hearing is a first step in what is expected to be increased congressional scrutiny over A.I. amid growing concerns about the technology's ability to go rogue and enable hackers. Voters in the midterms overwhelmingly chose candidates -- many of them Democrats -- who said they supported more regulation of the technology.",
+ "report": {
+  "summary": "五位AI巨头CEO将赴国会就AI安全作证",
+  "background": "美国中期选举后，民主党拿下国会控制权，选民压倒性支持主张加强AI监管的候选人，AI立法因此提速。新一届国会的科技委员会已提出多项法案，涵盖模型安全、技术供应链安全以及限制超强模型发动网络攻击。当地时间2027年2月9日的听证会将由即将上任的委员会主席Frank Pallone主持，马斯克、奥特曼、扎克伯格、皮查伊和阿莫代伊均已同意出席。这是新一轮国会加强AI监管的第一步，重点考察各公司的市场支配地位，以及它们是否愿意支持强制性第三方安全审计和AI“终止开关”等联邦监管措施。",
+  "key_points": [
+   "五位CEO同台：马斯克、奥特曼、扎克伯格、皮查伊、阿莫代伊已确认于2027年2月9日出席作证，横跨xAI、OpenAI、Meta、谷歌与Anthropic。",
+   "两大监管焦点：强制第三方独立安全审计，以及为高危模型加装可远程关停的AI“终止开关”。",
+   "立法基础已形成：委员会成员已提出多项法案，分别针对模型安全性、技术供应链安全和防止最强模型被用于网络攻击。",
+   "政治推力明确：中期选举中，选民大量选择了支持AI监管的候选人，委员会主席Pallone称要拿出“强有力、可执行的护栏”。",
+   "听证会只是开始：这是新一轮国会审查的第一步，后续预计会有更多针对AI能力和黑客滥用风险的立法与质询。"
+  ],
+  "impact": "对AI行业，头部公司可能借主动接受监管来提高门槛，从而挤压中小公司的空间，合规成本与审计要求将成为新的竞争壁垒；对开发者，模型需要具备可追溯日志、可中断机制和第三方评测接口，部署架构和上线流程会被迫改造；对普通用户，AI安全兜底和透明度上升，但监管过严也可能拖慢产品迭代速度。",
+  "tools": "想跟进合规与安全审计，可关注NIST AI风险管理框架（AI RMF）、欧盟AI法案合规清单、MITRE ATLAS对抗性AI威胁矩阵、AI Incident Database事件库，以及开源评测工具garak、Llama Guard、Inspect/AI Evals等，用于红队测试与安全评估。"
+ },
+ "lang": "zh"
+}

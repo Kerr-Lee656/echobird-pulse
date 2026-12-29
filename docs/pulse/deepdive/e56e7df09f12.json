@@ -1,0 +1,24 @@
+{
+ "id": "e56e7df09f12",
+ "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
+ "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-29T23:30:34.647994+00:00",
+ "content": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models (bleepingcomputer.com) 17\n\t\t\t\n\t\t \t\n\t\t\t\tGoogle has confirmed that an attacker stole code from its Gemini 4 Hydrogen and Carbon AI models after exploiting a vulnerability over Christmas. In an SEC filing, parent company Alphabet said it found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" nor any indication that its unreleased AI models were compromised. BleepingComputer reports:  The attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment, stealing code from two publicly available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google's security teams have since blocked the attacker's access to the environment. \"Google has seen no indication that the perpetrator accessed its other models -- including its unreleased, next-generation offerings, and its products and operations continue to operate normally.\"\nGoogle says its products and operations continue to function normally, and the company is working with law enforcement to investigate the breach and identify the attacker. Google did not disclose details about the exploited vulnerability or how much AI model code was stolen in the attack.",
+ "report": {
+  "summary": "谷歌确认黑客窃取两个 Gemini 4 模型代码",
+  "background": "事件发生在圣诞节期间，攻击者利用员工凭据相关漏洞进入独立云测试环境，窃取 Gemini 4 Hydrogen 与 Carbon 两个已公开模型的代码。谷歌母公司 Alphabet 在 SEC 文件中披露此事，并强调未发现模型被篡改、内部人员参与或客户/用户/训练数据被未授权访问，也未发现未发布模型受影响。谷歌已封堵攻击者访问并配合执法调查，但未披露漏洞细节与代码泄露规模。",
+  "key_points": [
+   "攻击入口是员工凭据相关漏洞，目标为独立云测试环境，而非核心生产系统；谷歌已封堵攻击者访问。",
+   "被盗代码来自 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个已公开可用模型，未涉及未发布模型。",
+   "Alphabet 向 SEC 披露：未发现模型篡改、内部人员参与，也无客户、用户或训练数据被未授权访问。",
+   "谷歌称产品与运营正常，正与执法部门调查并追查攻击者，但未公布漏洞细节和被盗代码量。",
+   "事件发生在圣诞节期间，凸显 AI 模型代码与云测试环境同样是高价值攻击目标。"
+  ],
+  "impact": "对 AI 行业，模型代码与训练数据是核心资产，云测试环境和员工凭据会成为攻击面，安全审计需前置。开发者应加强凭据管理、零信任访问与测试环境隔离，避免在低防护环境放置核心代码。普通用户短期无需恐慌，谷歌称服务正常且客户数据未受影响，但需警惕后续钓鱼和仿冒通知。",
+  "tools": "可关注 Google Cloud Security Command Center、Secret Manager、BeyondCorp 零信任方案；开源可用 HashiCorp Vault、Trivy、Falco、OpenSSF Scorecard 做凭据管理与供应链审计。"
+ },
+ "lang": "zh"
+}
