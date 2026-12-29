@@ -19024,5 +19024,68 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-28T00:46:01Z",
   "fetched_at": "2026-12-28T06:12:36.232539+00:00"
+ },
+ "9c15e0144647": {
+  "id": "9c15e0144647",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "title": "cloudflare/security-audit-skill — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2026-12-29T17:58:07.989998+00:00"
+ },
+ "65ef6a432b89": {
+  "id": "65ef6a432b89",
+  "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+  "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T17:11:01Z",
+  "fetched_at": "2026-12-29T17:58:14.476509+00:00"
+ },
+ "c4f0cfe31ec3": {
+  "id": "c4f0cfe31ec3",
+  "url": "https://gist.github.com/vseplet/f82928d6bcca631ddfe76744d9137a9e",
+  "title": "Intercepting Claude Code CLI: telemetry, .gitignore bypass, and secret reads",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T16:42:38Z",
+  "fetched_at": "2026-12-29T17:58:21.649171+00:00"
+ },
+ "a97d40e0ccd9": {
+  "id": "a97d40e0ccd9",
+  "url": "https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198",
+  "title": "Nintendo Files Patent Application for AI-Powered Game Data Compression",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T16:36:23Z",
+  "fetched_at": "2026-12-29T17:58:32.189235+00:00"
+ },
+ "4ac269f09f65": {
+  "id": "4ac269f09f65",
+  "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+  "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+  "source": "Hacker News (36pts, 4c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T16:08:33Z",
+  "fetched_at": "2026-12-29T17:58:40.385509+00:00"
+ },
+ "21022bb6a336": {
+  "id": "21022bb6a336",
+  "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "source": "TechCrunch AI",
+  "site_name": "TechCrunch AI",
+  "published_at": "2026-12-29T16:05:00.000Z",
+  "fetched_at": "2026-12-29T17:58:48.470471+00:00"
+ },
+ "123a25d23195": {
+  "id": "123a25d23195",
+  "url": "https://github.com/simeronAI/marlin",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "source": "Hacker News (177pts, 54c)",
+  "site_name": "Hacker News",
+  "published_at": "2026-12-29T15:45:09Z",
+  "fetched_at": "2026-12-29T17:58:57.784083+00:00"
  }
 }

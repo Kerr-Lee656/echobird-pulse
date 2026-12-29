@@ -1,0 +1,24 @@
+{
+ "id": "20226a5dcf1f",
+ "url": "https://www.aibase.com/news/43166",
+ "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-29T14:11:37.140Z",
+ "fetched_at": "2026-12-29T17:57:43.447958+00:00",
+ "content": "On the afternoon of December 29, AGIBOT officially launched NORA, a hyper-realistic advanced intelligent robot (Chinese name: Nora), positioning it as the \"world's first embodied idol.\" NORA is built around the design philosophy of \"Born for Full Anthropomorphism,\" packing 103 degrees of freedom into a 174 cm, 49 kg body, making it the industry's first hyper-realistic humanoid robot with more than 100 degrees of freedom across its entire body.\nIn terms of body engineering, NORA revolves around three core technologies: the MyoDrive anthropomorphic tendon power system, SlimJet ultra-thin integrated joints, and the BioForm compact anthropomorphic body architecture, balancing high-density actuation with slim form-factor constraints. On the capability side, leveraging its new body, NORA advances coordinated upgrades in advanced motion intelligence (AGILE full-body coordinated motion control), interaction intelligence (WITA-Omni omni-modal interaction), and operational intelligence (GO-3 large model), with a focus on commercial scenarios such as entertainment and retail.\nAs multimodal interaction and full-body coordinated control become increasingly engineered, competition among humanoid and hyper-realistic robots is shifting from single metrics such as payload or walking to comprehensive capability validation in high-DoF expression and complex commercial interaction. NORA's deployment progress and cost control remain to be tested by the market.",
+ "report": {
+  "summary": "智元发布103自由度超拟人机器人NORA，定位“全球首个具身偶像”。",
+  "background": "人形机器人此前比拼的是负载、续航、步态等单一物理指标，高自由度（DoF）往往受限于关节体积与驱动密度，难以兼顾纤细体型与灵巧表达。智元（AGIBOT）此前已通过远征系列和GO系列具身大模型铺路，此次NORA把自由度推过100个门槛，意味着厂商竞争开始从“能走能搬”转向拟人表达力与复杂商业交互的综合验证，同时也要回答量产成本与真实场景落地的问题。",
+  "key_points": [
+   "NORA身高174cm、体重49kg，全身103个自由度，是行业内首款自由度破百的超拟人机器人，主打“为全拟人而生”的设计理念。",
+   "背后靠三项自研硬件技术：MyoDrive仿生腱绳动力系统、SlimJet超薄一体化关节、BioForm紧凑仿生本体架构，在纤细体型里塞进高密度驱动。",
+   "软件侧三线并进：AGILE全身协同运动控制负责动作、WITA-Omni负责全模态交互、GO-3大模型负责任务操作，构成“身体+交互+大脑”组合。",
+   "定位不是工厂搬运而是“具身偶像”，首批商业场景锁定娱乐与零售，强调表情、姿态与情绪化互动而非单纯负重或行走速度。",
+   "官方尚未披露售价与量产节奏，部署进展和成本控制被明确点出仍需市场检验，这也是超拟人路线能否跑通的关键变量。"
+  ],
+  "impact": "对AI行业，这意味着人形机器人的竞争维度从硬件参数转向“拟人表达+多模态交互”的系统工程，高自由度腱绳驱动或成新赛道。对开发者，全模态交互与全身协同控制带来新的API、技能编排与内容创作空间，具身智能应用层机会增多。对普通用户，机器人更可能以“服务型偶像”形态出现在商场、展演和零售门店，短期更像品牌营销工具，而非家用助手，价格与可靠性仍是普及门槛。",
+  "tools": "跟进可关注智元已开源的AgiBot World具身数据集、AimRT实时通信中间件，以及GO系列具身大模型的技术报告；仿真侧可参考RoboTwin等双臂灵巧操作仿真平台，配合Isaac Sim做高自由度运动控制验证。"
+ },
+ "lang": "zh"
+}

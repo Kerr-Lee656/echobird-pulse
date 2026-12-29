@@ -1,0 +1,25 @@
+{
+ "id": "2b2f58adac47",
+ "url": "https://www.aibase.com/news/43169",
+ "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-29T14:11:37.140Z",
+ "fetched_at": "2026-12-29T17:57:28.381698+00:00",
+ "content": "JD.com Group announced on December 29 that it has launched the world's first global AI agent operations control center in Suqian, Jiangsu, and simultaneously opened three global operations control centers for robots, drones, and autonomous vehicles. Together with the already operating global customer service center and global training center, Suqian will have six global centers.\nXu Ran, vice chair of JD.com Group's Strategy Executive Committee (SEC) and CEO, said that over the next five years, JoyAI, embodied AI, and the six centers will serve as the \"three engines\" of physical AI, completing more than 10 billion real-world tasks, collecting more than 10 million hours of embodied AI data, establishing more than 80 robot industry bases, procuring 3 million robots, 1 million autonomous vehicles, and 100,000 drones, and building the world's largest physical-world operations center.\nAlongside large-scale deployment, JD.com disclosed its employment arrangements for the AI era. Xu Ran said that founder Liu Qiangdong launched the \"Nirvana Plan\" internally this year, with the fundamental aim of doing its utmost to protect jobs for employees, especially frontline employees, amid the wave of AI and robotics, and not wanting any employee to be left behind in the new era. To this end, JD.com has signed agreements with more than 120 schools across the country, plans to provide new skills training to employees in batches, and will build 80 robot industry bases and 10 training and certification centers to help frontline employees learn skills such as robot maintenance.\nOn-site information shows that the six global centers have already helped drive employment for more than 100,000 people, provided cumulative training to more than 1 million person-times, and directly created nearly 20 new AI-related roles, including AI agent trainers, robot teleoperation engineers, and drone pilots. In the next five years, they will also train hundreds of thousands of practitioners in new professions and help create 1 million job opportunities. JD.com is advancing the expansion of physical AI infrastructure in tandem with employment security, providing a quantifiable sample for observing the impact of automation on the workforce structure.",
+ "report": {
+  "summary": "京东五年采购300万台机器人，并启动员工转训保岗位计划",
+  "background": "京东近年持续在宿迁布局客服中心与培训中心，此次新增AI智能体、机器人、无人机、无人车四个全球运营控制中心，合计六个全球中心，形成“物理AI”基础设施。同时，具身智能与AI智能体正从试验走向规模化落地，行业普遍担忧自动化替代一线岗位。刘强东因此在内部启动“涅槃计划”，试图在推进机器人部署的同时稳住员工就业，并把转训与产业基地建设绑定。",
+  "key_points": [
+   "宿迁建成六个全球中心：AI智能体运营控制中心，以及机器人、无人机、无人车三大运营中心，另有客服与培训中心，构成物理AI的运营底座。",
+   "五年量化目标：完成超100亿个真实任务、采集超1000万小时具身智能数据、建80个机器人产业基地，采购300万台机器人、100万辆无人车、10万架无人机。",
+   "“涅槃计划”核心是保护一线岗位：京东已与全国120多所学校签约，分批开展新技能培训，并建80个产业基地和10个培训认证中心，教员工机器人维修等技能。",
+   "新职业已现：六个中心已带动超10万人就业、累计培训超100万人次，催生AI智能体训练师、机器人遥操作工程师、无人机飞手等约20个新岗位。",
+   "就业目标明确：未来五年计划培训数十万名新职业从业者，帮助创造100万个就业机会，为自动化对劳动力结构的影响提供可量化样本。",
+   "把物理AI基础设施扩张与就业保障同步推进，是京东这套方案最受关注的地方，也为观察“机器换人”与“人机协作”的平衡提供了现实案例。"
+  ],
+  "impact": "对AI行业，具身智能正从模型竞赛转向规模化运营，真实任务数据和闭环运营能力成为关键壁垒；对开发者，机器人运维、遥操作、智能体训练、无人机调度等软硬结合岗位需求上升，纯算法岗位之外出现新机会；对普通用户，物流配送有望更快更便宜，但一线岗位面临转型压力，培训与再就业将成为个人必须主动抓住的窗口。",
+  "tools": "可关注京东JoyAI与具身智能平台；开源侧看ROS 2、NVIDIA Isaac Sim、LeRobot、Open X-Embodiment数据集，智能体方向可研究LangGraph、AutoGen；无人车与无人机仿真可用CARLA、AirSim。想转岗者可优先学习机器人维护、遥操作与数据标注训练。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "5256aa2ea626",
+ "url": "https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out",
+ "title": "PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out",
+ "source": "Slashdot",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-29T17:56:36.406170+00:00",
+ "content": "PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out 28\n\t\t\t\n\t\t \t\n\t\t\t\tSony has updated its PlayStation privacy policy to allow it to train AI models on players' personal information without offering a dedicated opt-out. \"The rules took effect in late September, yet many users were only emailed nearly three months later,\" notes Notebookcheck. To make matters worse, the policy leaves out which data it may use for training and states that continuing to use PlayStation services counts as accepting the updated terms. From the report:  Those changes also merge PlayStation's older region-specific privacy policies into a single global document, keeping extra country-specific details only where local laws require them. Until now, none of those versions mentioned AI. Archived copies reviewed by Inven Global show that Sony's previous US policy from March 2026 only covered developing and optimizing user interfaces or game performance, and earlier UK and Japanese editions used similar wording. At the time of writing, PlayStation's Kazakhstan page still hosted an older Version 9.3 policy with the same language under a separate Development section. Version 10 folds that passage into the Services section and expands it to include AI and machine learning.\nThe updated wording does not specify which player data can be used for training. Instead, it only refers to personal information, a category that on PlayStation covers voice and text messages (including their content), recorded support calls, user-generated content, gameplay recordings, in-game actions, and error screenshots or videos. Consoles can also save offline session data locally and upload it the next time they connect to the internet.\nPlayers who want to keep their data out of AI training do not have a dedicated opt-out. PlayStation's privacy settings only let users limit personalized ads and purchase recommendations, certain device data, marketing emails, social and content sharing, and voice data for Chat Transcription. Outside of those controls, Sony says it only processes personal information when it has a lawful basis depending on the user's country, alongside extra privacy rights in the policy's regional sections.",
+ "report": {
+  "summary": "索尼更新PlayStation隐私政策，允许用玩家数据训练AI且无专门退出选项",
+  "background": "PlayStation原本按地区分别制定隐私政策，美国版（2026年3月）只提到“开发与优化用户界面或游戏性能”，英国和日本版本措辞类似。新版v10把各地区条款合并成一份全球单一文档，只在当地法律要求处保留本地细节，并把原来的 Development 章节内容移入 Services 章节，扩展为明确包含 AI 与机器学习。新规9月底生效，但不少用户近三个月后才收到邮件通知；哈萨克斯坦页面当时还挂着旧版9.3，说明各地区同步并不彻底。",
+  "key_points": [
+   "没有专门的退出开关：隐私设置只能限制个性化广告、购买推荐、部分设备数据、营销邮件、社交分享和语音转写数据，用户无法单独拒绝AI训练。",
+   "数据范围写得模糊：政策只说“个人信息”，实际涵盖语音和文字聊天内容、客服通话录音、用户生成内容、游戏录屏、游戏内操作、报错截图和视频。",
+   "默认同意并延迟上传：继续使用PlayStation服务即视为接受新条款；主机可先在本地保存离线会话数据，等下次联网再上传。",
+   "合并条款并滞后通知：各地区政策合并为单一全球版本，9月底生效、近三个月后才通知用户，旧版页面仍可上网看到。",
+   "法律依据不明确：索尼称只会按用户所在国家适用的法律基础处理数据，额外隐私权利需另查地区条款，用户难以据此操作。"
+  ],
+  "impact": "对AI行业，游戏主机产生的高质量对话与行为数据正在成为新的语料来源，也暴露出“沉默同意”的监管灰区。对开发者，游戏内聊天、UGC和遥测数据的合规风险上升，需要提前设计数据开关、留存同意记录并明确日志删除流程。对普通用户，几乎没有选择权，只能关闭聊天转写、减少语音、分享和报错上传，或依据GDPR、CCPA等法规提交访问、删除请求或提出反对处理请求。",
+  "tools": "可关注：PlayStation隐私设置逐项自查（个性化广告、语音数据、社交分享）；GDPR、CCPA权利请求模板库（如个人数据权利申请工具）；网络流量监测工具（Pi-hole、Exodus Privacy）来观察主机上传行为；若在意语音数据，可改用支持关闭AI训练的Discord或在本地部署的语音方案。"
+ },
+ "lang": "zh"
+}

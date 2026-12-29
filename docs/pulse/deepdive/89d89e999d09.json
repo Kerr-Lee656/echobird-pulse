@@ -1,0 +1,23 @@
+{
+ "id": "89d89e999d09",
+ "url": "https://www.aibase.com/news/43167",
+ "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-29T14:11:37.140Z",
+ "fetched_at": "2026-12-29T17:57:35.771746+00:00",
+ "content": "Driven by discussions among multiple parties and related moves by the U.S. government, Google DeepMind announced that it is enabling dedicated cryptographic analysis safety guardrails for Gemini, first rolling them out on the Carbon and Neon models. Facing the risk that AI and quantum computing could accelerate the cracking of encryption, the company will also update its prohibited-use policy to explicitly ban using the models to weaken mainstream encryption systems.\nThree High-Risk Pathways Are Specifically Blocked\nThe new guardrails mainly block three categories of use: directly breaking widely used encryption schemes, weakening the mathematical hardness assumptions that modern cryptography relies on, and effectively narrowing the gaps between computational complexity classes. Previously, relevant U.S. agencies issued notices urging faster migration to post-quantum cryptography, and Google, along with several peers, made corresponding commitments.\nDefense and Teaching Get Exceptions, but Collateral-Damage Concerns Remain\nGoogle says security teams can still use the models to migrate post-quantum code and conduct security reviews, while university textbook learning and mathematical proof verification will also be preserved as much as possible. However, dual-use rules inevitably cause unintended restrictions, and the academic community is watching the real-world experience closely, hoping Google will not go astray while tightening its boundaries and become the next Anthropic.",
+ "report": {
+  "summary": "谷歌Gemini增设密码学护栏，防AI破解加密但恐误伤科研。",
+  "background": "在多方讨论及美国政府相关举措推动下，Google DeepMind宣布为Gemini启用专门的密码学分析安全护栏，首批覆盖Carbon和Neon模型，并更新禁止使用政策，明确禁止用模型削弱主流加密系统。背景是AI与量子计算可能加速加密破解，美国相关机构此前已敦促加快向后量子密码迁移，谷歌等公司也作出相应承诺。",
+  "key_points": [
+   "护栏重点阻断三类高危用途：直接攻破广泛使用的加密方案、削弱现代密码学依赖的数学困难假设、有效缩小计算复杂性类之间的差距。",
+   "政策同步更新，明确禁止利用模型削弱主流加密系统；谷歌先在Carbon与Neon模型上线，后续可能扩展至更多Gemini模型。",
+   "防御与教学保留例外：安全团队仍可用模型做后量子代码迁移和安全审查，大学教材学习与数学证明验证也尽量保留。",
+   "双重用途规则易产生误伤：学术界担忧正常密码学研究被限制，正密切关注实际执行，避免在收紧边界时成为“下一个Anthropic”。"
+  ],
+  "impact": "对AI行业，这会把密码学滥用纳入模型安全治理，推动厂商与后量子迁移政策对齐；开发者做安全迁移和代码审计仍可用，但敏感密码学研究可能遭遇拒答，需准备合规说明与替代工具；普通用户短期感知不强，长期有望降低AI被用于削弱加密的风险，但正常学习问答可能更谨慎。",
+  "tools": "可关注Google DeepMind的Gemini安全政策文档及Carbon/Neon模型更新说明；开源侧可跟进OpenSSL、liboqs等后量子密码迁移工具，以及NIST PQC标准和密码学证明验证工具。"
+ },
+ "lang": "zh"
+}

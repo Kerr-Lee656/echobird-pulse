@@ -1,0 +1,24 @@
+{
+ "id": "a713e56463c3",
+ "url": "https://www.aibase.com/news/43163",
+ "title": "高盛预测 AI 年化支出逼近 1.4 万亿美元，2028 年将迎盈利大考",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-29T14:11:37.140Z",
+ "fetched_at": "2026-12-29T17:57:49.271047+00:00",
+ "content": "Goldman Sachs' latest report projects that AI investment will rise by another $500 billion next year, with annualized spending on track to reach $1.4 trillion by the end of 2027 — an increase only slightly below this year's $550 billion. The report also expects U.S. corporate investment growth to exceed 6% next year, far above the general market consensus.\nLocal Bans Won't Stop the Expansion, Recession Odds Edge Up\nAlthough some U.S. states plan to pause new data center construction — covering more than one-third of total planned capacity — Goldman Sachs believes such bans are unlikely to drag on for long, and most approved projects will still move forward. On the macroeconomic front, U.S. GDP is expected to grow about 2% in 2027, though the probability of a recession has been raised from 15% to 20%.\nAfter the Party, the Real Numbers: 2028 Is the Turning Point\nGoldman Sachs warns that the bigger test comes in 2028, when investors will demand that companies deliver real, hard profits to prove the money was worth spending. After all, building data centers is one thing; making big, sustained money from them is quite another — and the pressure for returns is steadily closing in as the tide of capital begins to recede.",
+ "report": {
+  "summary": "高盛预测AI年化支出2027年底达1.4万亿美元，2028年迎来盈利考验",
+  "background": "高盛最新报告给出AI基建投资的新时间表：明年AI投资再增5000亿美元，年化支出到2027年底将达1.4万亿美元，规模略低于今年的5500亿美元增量。报告同时上调了乐观预期，预计明年美国企业投资增速超6%，远高于市场共识。背景是AI资本开支已连续数年高速攀升，数据中心、芯片与电力成为主要投向；但与此同时，部分美国州已计划暂停新数据中心建设，涉及超三分之一规划容量，市场也开始质疑“只花钱、难见钱”的闭环是否成立。高盛认为这类地方性禁令不会持续太久，多数已获批项目仍会推进。",
+  "key_points": [
+   "明年AI投资预计再增5000亿美元，年化支出到2027年底逼近1.4万亿美元，增速仅比今年的5500亿美元略低。",
+   "高盛预计明年美国企业投资增速超6%，远高于市场普遍预期，说明AI仍是拉动资本开支的主要力量。",
+   "部分州暂停新数据中心建设，涉及超三分之一规划容量，但高盛判断禁令不会长期持续，已批项目大多照样推进。",
+   "宏观层面，2027年美国GDP增速约2%，但衰退概率从15%上调至20%，经济风险与AI热度并存。",
+   "2028年是从花钱到赚钱的关键节点：投资者将要求企业拿出真金白银的利润，证明巨额投入物有所值。"
+  ],
+  "impact": "对AI行业来说，1.4万亿美元的投入意味着算力供应链在2027年前仍有订单支撑，但市场重心会逐步从“谁在建”转向“谁能变现”，2028年将成为分水岭。对开发者，算力成本短期不会明显下降，竞争要素会更偏向产品落地与商业化能力，依赖“烧钱换规模”的路径风险上升。对普通用户，周边硬件、电力与数据中心建设会带来就业和电价等现实影响，而AI产品在价格与质量上的变化，也要等2028年盈利压力显现后才更清晰。",
+  "tools": "可关注高盛的公开研报与AI基建资本开支追踪数据；跟踪英伟达、台积电、CoreWeave等算力与数据中心标的的财报电话会以观察回报兑现；开发者可留意成本更可控的推理优化与算力租赁方案，如vLLM、SGLang等开源推理框架，提前为算力成本压力做准备。"
+ },
+ "lang": "zh"
+}
