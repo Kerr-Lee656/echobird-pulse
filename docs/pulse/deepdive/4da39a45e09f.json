@@ -1,0 +1,24 @@
+{
+ "id": "4da39a45e09f",
+ "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+ "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-30T06:11:04.078257+00:00",
+ "content": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety\nSundar Pichai and Anthropic's Dario Amodei will also attend.\nThe CEOs of five leading AI companies will testify in Congress about AI safety on February 9. Representative Frank Pallone, incoming chair of the House Energy and Commerce Committee, announced the upcoming hearing, which will feature SpaceX CEO Elon Musk, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei and Google CEO Sundar Pichai.\n\"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,\" Pallone said in a statement. \"Congress has a responsibility to establish governing rules for AI, and I'm hopeful these companies will be a productive part of that process.\"companies.\"\nIt will be one of the first major Congressional hearings after Democrats take control of the House and Senate next month. Members of Congress are likely to grill the CEOs on AI safety issues and cybersecurity incidents involving their companies' models. House members are also likely to try to pin down the CEOs on whether they will commit to supporting specific pieces of AI safety-related legislation.\nThe hearing comes as polls show that Americans have an increasingly negative view of the AI industry. AI and data centers were also a central issue of November's election, with voters overwhelmingly voting in favor of additional restrictions on data centers.",
+ "report": {
+  "summary": "五大AI公司CEO将于2月9日就AI安全赴国会作证",
+  "background": "美国众议院能源和商业委员会候任主席帕隆宣布，马斯克、扎克伯格、奥尔特曼、皮查伊和阿莫代伊五位CEO将出席听证。这将是民主党掌控参众两院后的首批重大国会听证之一。此前民调显示公众对AI行业看法转负，AI与数据中心成为11月选举核心议题，选民普遍支持对数据中心加限制。",
+  "key_points": [
+   "听证会定于2月9日举行，由众议院能源和商业委员会候任主席帕隆宣布，五位CEO将出席。",
+   "帕隆称美国民众希望国会为AI划定规则，国会将推动“强有力、可执行”的护栏。",
+   "议员预计将围绕AI安全、各公司模型涉及的网络安全事件追问CEO。",
+   "议员还可能要求CEO说明是否支持具体AI安全立法，并作出公开承诺。",
+   "背景是公众对AI行业看法日益负面，AI与数据中心成为选举核心议题。"
+  ],
+  "impact": "对AI行业，头部公司需在国会公开承诺安全投入，可能加速统一监管；对开发者，模型安全文档、红队测试和合规审计将更受重视；对普通用户，短期看听证更多是信号，长期有望带来更透明的风险披露和更强消费者保护。",
+  "tools": "可关注NIST AI风险管理框架、AI Incident Database、OECD AI政策观察站，以及Garak、PyRIT等红队测试工具和模型卡/安全报告。"
+ },
+ "lang": "zh"
+}

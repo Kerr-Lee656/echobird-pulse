@@ -1,0 +1,24 @@
+{
+ "id": "2113ca32a49f",
+ "url": "https://bit.ly/4Dv636Q",
+ "title": "1X称正在向亲友交付机器人，且机器人不会由远程操作员控制",
+ "source": "bit.ly",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-30T00:31:58.480Z",
+ "fetched_at": "2026-12-30T06:10:38.164514+00:00",
+ "content": "Robotics company 1X is officially shipping its household helpers — but only to friends and family.\nThe OpenAI-backed startup, which opened pre-orders for its Neo humanoid robots more than a year ago, began sending its first deliveries this month, CEO Bernt Børnich wrote in a year-end letter. Børnich also said that the company has ditched its plan to have human operators remotely control robots for some tasks.\nBørnich's letter answered the question many followers had been asking: \"Where is my robot?\"\n\"We started with Friends & Family because the product is still early-stage, they want to see this work, and give honest feedback and support while we're still improving,\" Børnich wrote.\nReplicating human movement is difficult, and earlier versions of Neo have made public stumbles. A Wall Street Journal video last year showed a tele-operated Neo robot taking five tough minutes to load a dishwasher, prompting jabs on \"The Daily Show.\" The robot lost its balance on the \"Hard Fork\" podcast, a technical snafu the robotics company attributed to WiFi issues.\nChristian Hubicki, the director of the Optimal Robotics Laboratory at Florida State University, praised 1X for allowing journalists to experiment with the robot. The fumbles were likely a lesson for the startup, he said: Keep testing tight.\n\"They're sending out products to friends and family, people who aren't going to post videos of the robot falling on the ground and flopping around,\" Hubicki told Business Insider.\nPreviously, 1X said that early adopters could expect Neo to be piloted by a remote human operator at least some of the time to perform housekeeping tasks the robot couldn't do autonomously and to collect data to train the underlying AI models.\nPivoting away from teleoperation assuages potential user concerns about a faraway human having visibility into their home, Hubicki said, and could save 1X in labor costs. It could also keep the company competitive with Tau Robotics, another home-cleaning robotics company that uses teleoperation.\nAccording to 1X, Neo can tackle household tasks like folding laundry and organizing shelves. The company promised to ship its first orders in 2026, priced at $20,000 or a $499-a-month subscription. The startup has raised over $140 million since its founding, according to PitchBook.\n1X will expand its shipments of Neo in 2027, Børnich wrote. The next recipients will be \"developers who help us learn the fastest.\" As it moves down the preorder list, 1X will give priority to those in proximity to the Bay Area, where the startup is based, and to a service center planned for Los Angeles.\nThose fed up with waiting are free to cancel and receive their refundable deposit back, Børnich wrote — though he said he hopes they continue to wait.\n\"We would rather take the time to deliver a NEO you'll actually use than rush one that falls short,\" Børnich wrote.\nFriends-and-family customers are already sharing videos of their household helpers.\nOpenAI alum Will DePue posted a video of his robot dancing to \"Funkytown,\" and a photo of the robot rocking a winter scarf.\nHe named it Carlton.",
+ "report": {
+  "summary": "1X开始向亲友交付Neo人形机器人，放弃远程遥操作方案",
+  "background": "由OpenAI投资的1X一年前就开放了Neo家用人形机器人的预购，定价2万美元或每月499美元订阅。此前Neo公开演示屡屡出丑：华尔街日报拍到的遥操作版本装洗碗机花了五分钟，还在播客上因WiFi问题失去平衡。如今CEO Bernt Børnich在年终信里宣布首批订单本月开始发货，但只发给亲友，并取消了原本用人类远程操作员接管部分家务、同时采集训练数据的计划。公司将2026年作为首批交付节点，2027年扩大发货。",
+  "key_points": [
+   "首批Neo只交付给亲友，因为产品仍处早期，1X想要的是诚实反馈而不是公开翻车视频。",
+   "1X放弃了远程遥操作方案，既避免「家里有陌生人远程看你」的隐私顾虑，也省下人力成本。",
+   "Neo号称能做叠衣服、整理货架等家务，售价2万美元或月付499美元订阅，已融资超1.4亿美元。",
+   "2027年起扩大发货，优先给「帮公司学得最快的开发者」，并优先湾区及洛杉矶服务中心周边用户。",
+   "等不及的用户可取消预购并拿回可退定金，但CEO表示更愿意慢慢交付一台「你真的会用」的机器人。"
+  ],
+  "impact": "对AI行业而言，1X从遥操作转向自主，是人形机器人能否摆脱「背后有人类」质疑的关键测试；对开发者，2027年的开发者优先批次意味着早期硬件与数据接口机会；对普通用户，家用机器人上门仍需等待，但隐私担忧因取消遥操作而缓解，且亲友实测视频将决定市场信心。",
+  "tools": "想跟进可关注1X官网的Neo预购与开发者计划、竞争对手Tau Robotics的遥操作方案；技术侧可上手开源机器人框架LeRobot、仿真平台Isaac Sim/MuJoCo，以及OpenAI提供的基础模型生态。"
+ },
+ "lang": "zh"
+}

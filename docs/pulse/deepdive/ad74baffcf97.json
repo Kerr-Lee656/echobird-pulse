@@ -1,0 +1,24 @@
+{
+ "id": "ad74baffcf97",
+ "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models",
+ "title": "Google says a hacker stole code from two of its Gemini AI models",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-30T06:11:19.156667+00:00",
+ "content": "Google says a hacker stole code from two of its Gemini AI models\nIt’s unclear exactly what the attacker obtained.\nOn Tuesday, Google disclosed a security incident that targeted its latest Gemini AI models. Over the Christmas holiday, the search giant says an attacker \"exploited a vulnerability involving an employee credential\" to access a cloud testing environment where it was storing code for its Gemini 4 Hydrogen and Carbon models. The company has since blocked the attacker's access, but not before they obtained some part of the code for those models. Google did not specify if the hacker obtained the underlying architecture.\n\"Our security teams blocked the attacker's access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" the company wrote in a terse blog post short on details. \"We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally.\"\nGoogle says it's working with law enforcement to investigate the incident and identify the attacker. That Gemini 4 Carbon was a target of the attack is notable. Over the weekend, Google said it would add stronger guardrails to its Carbon and Neon models to prevent their use in breaking common cryptographic schemes. On Tuesday, the company said it has recently seen \"a number of attempts\" to access, distill or exfiltrate code related to its AI models and that of other AI labs.\n\"Countering fast-moving adversaries targeting leading AI companies requires collective defense,\" the company said. \"We'll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.\"",
+ "report": {
+  "summary": "谷歌披露黑客窃取两款Gemini模型的部分代码",
+  "background": "谷歌近日披露，去年圣诞假期期间，一名攻击者利用员工凭证漏洞进入存放其最新 Gemini 4「Hydrogen」与「Carbon」模型代码的云端测试环境。谷歌表示已封锁攻击者访问，但对方在此之前已拿走部分代码。谷歌未说明被窃内容是否包含模型底层架构或权重，并强调未发现模型被篡改，也未发现用户数据或训练数据被访问。事件背景是，谷歌上周末刚宣布为 Carbon 和 Neon 模型加上更强的安全护栏，防止它们被用来破解常见加密方案；谷歌还表示近期观察到多起针对自家及其他 AI 实验室模型代码的访问、蒸馏与窃取尝试。",
+  "key_points": [
+   "攻击途径是员工凭证：黑客并没有攻破模型本身，而是借一名员工的登录凭证，进入存放模型代码的云端测试环境，这属于典型的身份与权限管理失守。",
+   "损失范围尚不明确：谷歌只承认部分代码被窃，却不证实是否包括模型架构、权重或训练细节，因此这次事件的实际影响目前难以评估。",
+   "谷歌已采取后续处置并回应敏感模型需求：已封锁访问、联合执法部门调查，并明确没有发现模型被篡改或用户数据泄露。",
+   "攻击行为不只发生在谷歌：谷歌坦承近期出现多起针对自家及别家 AI 实验室的模型代码窃取、蒸馏和未授权访问尝试，说明这类行为已经规模化。",
+   "值得关注的是攻击目标选择：被攻击的 Carbon 模型刚被谷歌加强防滥用护栏，该模型涉及防范「被用来破解加密」的用途，因此它成为攻击目标的时间点颇为敏感。"
+  ],
+  "impact": "对 AI 行业而言，这是重要模型代码资产首次以公开事件的形式出现在安全报告中，说明「模型机密」已经进入真实威胁范围；企业需要重新审视云端测试环境的隔离与审计。对开发者来说，更应重视短期凭证和硬件密钥，以及代码仓库的出网监控，避免一个泄露的登录凭证就导致存储库被访问，进而造成数据外泄。对普通用户来说，谷歌称没有发现用户数据或模型被篡改，因此日常使用暂时不受影响；不过，这也提醒人们：AI 服务的安全取决于信任，而不只是模型能力。",
+  "tools": "如果想跟进这类 AI 供应链风险，可以关注 MITRE ATLAS 攻击矩阵、OWASP 的 LLM 应用十大风险清单，以及谷歌 Threat Intelligence 和 Mandiant 的威胁情报报告；在工程实践中，可以优先采用硬件安全密钥、短期临时凭证和云环境的出网审计日志。"
+ },
+ "lang": "zh"
+}
