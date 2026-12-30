@@ -1,0 +1,25 @@
+{
+ "id": "a5349bf7e405",
+ "url": "https://www.aibase.com/news/43187",
+ "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-30T11:25:46.743Z",
+ "fetched_at": "2026-12-30T14:10:23.363993+00:00",
+ "content": "On December 30, Alibaba released three speech models in the Qwen-Audio-4 series, covering real-time interaction (Live), text-to-speech (TTS), and automatic speech recognition (ASR). All are now available via API on the Qwen AI platform, with Live costing as little as RMB 0.18 per minute.\nFrom \"Listening While Speaking\" to Voice Programming\nLive is a native full-duplex real-time model that can judge when to listen or respond based on context, tone, and pauses. It took first place in five of six FDB benchmark metrics, surpassing GPT-Live-1.2 and SeedDuplex. It also allows users to add to, modify, or cancel tasks by voice at any time, enabling \"speak, and the code follows\" voice programming.\nTTS supports 138 languages and 24 dialects, and adds 7 Chinese and English accents. In DRAMA-Eval, it achieves a Chinese character error rate of 2.16% and an English word error rate of 3.69%, both the lowest among the evaluated models. On the Artificial Analysis blind test leaderboard, it ranks first globally in both speech synthesis and voice cloning.\nASR can recognize 153 languages and separate multiple speakers in real time. Its average error rate for 16 key languages is down 42.2% from the previous generation. It also introduces visual context, allowing it to use PPTs and documents on a shared screen to identify technical terms and product model numbers.\nIn-House Chips Handle Part of Post-Training\nZhenwu 810 (officially named Zhenwu 810E) is a training-and-inference integrated chip launched by T-Head on January 29 this year. Its performance is comparable to Nvidia's H20. A single card can process 4.65 million tokens and 60 hours of speech per hour. Part of the post-training for the three models was completed on it.",
+ "report": {
+  "summary": "阿里Qwen-Audio-4三款语音模型齐发，TTS夺双榜第一，部分后训练用自研真武810芯片。",
+  "background": "过去一年，语音交互成为大模型竞争的新焦点：OpenAI的Realtime API、字节Seed的Duplex等都主打全双工实时对话，但延迟高、打断不自然和成本高仍是普遍问题。阿里此次把语音能力拆成实时交互（Live）、语音合成（TTS）、语音识别（ASR）三条产品线，并同时采用API和自研芯片这两条路线：一方面对标海外标杆，另一方面用国产训练推理一体芯片降低后训练成本。这是在英伟达供应受限的背景下，国产算力与模型协同演进的一次公开验证。",
+  "key_points": [
+   "Live是原生全双工实时模型，能根据上下文、语调和停顿判断何时该听、何时该说；在FDB六项评测中拿下五项第一，超过GPT-Live-1.2和SeedDuplex。",
+   "TTS覆盖138种语言、24种方言，并新增7种中英文口音；在DRAMA-Eval上，中文音素错误率为2.16%、英文词错误率为3.69%，均为评测中最低。",
+   "在Artificial Analysis盲测榜上，TTS在语音合成和声音克隆两项都排全球第一，说明其音色自然度和相似度已获第三方认可。",
+   "ASR支持153种语言并能实时区分多个说话人，16个重点语言的平均错误率比上一代下降42.2%；它可结合屏幕上的PPT和文档识别专业术语与型号。",
+   "Live支持用语音随时增加、修改或取消任务，实现“说一句，代码就跟着变”的语音编程；API最低每分钟0.18元，处于行业中低价位。",
+   "三款模型的部分后训练在平头哥真武810E上完成。该芯片于1月29日发布，性能对标英伟达H20；单卡每小时可处理465万token、60小时语音。"
+  ],
+  "impact": "对AI行业而言，阿里这次发布既为国产芯片参与大模型后训练提供了公开案例，也把实时语音的竞争标准从“能不能对话”推进到“全双工自然打断、多语种、带屏幕视觉”。对开发者来说，Live、TTS、ASR三条API以低价提供，可直接用于客服、同传、有声内容和语音编程智能体，切换成本因此降低。对普通用户来说，语音助手将更少出现“你说话时它插话”或“听不懂方言”的情况；带口音的中文和英文朗读、多说话人会议记录会更实用。",
+  "tools": "若想上手，可先在Qwen AI平台申请Live、TTS、ASR的API，并用同段带口音的中英文音频分别测试延迟和错误率；开源侧可关注Qwen-Audio系列在ModelScope的权重、开源TTS项目CosyVoice与GPT-SoVITS做音色对比，以及FunASR或WhisperX做多说话人识别；如果关注算力，可查阅平头哥真武810E的规格与适配文档。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "98b513f691fc",
+ "url": "https://www.aibase.com/news/43188",
+ "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-30T11:25:46.743Z",
+ "fetched_at": "2026-12-30T14:10:16.275251+00:00",
+ "content": "According to Dazhong News, the U.S. artificial intelligence company Anthropic and its large model Claude are facing an open boycott from the global developer community. Third-party statistics show that as of December 28, more than 17,000 public code repositories on a major code hosting platform had switched to the MITNC license.\nThe traditional MIT license allows code to be used, modified, and even commercialized for free, as long as the copyright notice and license terms are retained; MITNC (short for “NO CLAUDE”) adds an exclusionary restriction on top of that, explicitly refusing to grant authorization to Anthropic and its affiliates.\nThe main text on the current page outside the collapsed area has not yet disclosed the specific details that triggered the boycott, but the recommended reading section simultaneously features related reports such as “48-hour boycott,” “refusal of authorization,” and model competition, reflecting that frictions around frontier model invocation, training boundaries, and commercialization distribution are spreading into underlying code governance. As open-source licenses shift from general permissiveness to targeted exclusivity, this may force large-model vendors to reassess ecosystem cooperation and compliance costs.",
+ "report": {
+  "summary": "逾1.7万个开源仓库改用MITNC协议，公开拒绝向Anthropic授权",
+  "background": "MIT 是最宽松的主流开源协议之一，允许免费使用、修改和商用，只需保留版权声明。MITNC 即 “NO CLAUDE” 的缩写，在 MIT 条款上叠加一条排他性限制：明确不向 Anthropic 及其关联方授予授权。事件起于开发者对前沿模型调用边界、训练数据归属与商业分成方式的不满；此前已经有 “48 小时抵制”“拒绝授权” 等小规模行动。截至 12 月 28 日，第三方统计显示已有超过 1.7 万个公开仓库完成切换，说明许可证正从“通用宽松”转向“定向排他”，成为开发者对模型厂商施加影响的手段。",
+  "key_points": [
+   "MITNC 并非新许可证，只是在 MIT 上增加一条限制：Anthropic 及其关联方不得使用相关代码。",
+   "参与者众多：超过 1.7 万个公开仓库完成切换，覆盖面从一些小项目扩展到被广泛依赖的仓库。",
+   "导火索是开发者在模型调用、训练数据边界和商业分成上的摩擦，本质上是开源治理与模型厂商之间的利益冲突。",
+   "这种以许可证方式实施的抵制带有“传染性”，依赖这些仓库的上游、下游项目可能被间接排除在 Claude 生态之外。",
+   "法律效力仍待检验：如何界定“Anthropic 使用”、如何通过 SPDX 识别和 CI 审计落实，都缺乏成熟机制。"
+  ],
+  "impact": "对 AI 行业来说，此举把生态系统风险变成了许可证风险：模型厂商今后评估合规成本时，必须考虑许可证排斥，这可能推动其与开发者签订更透明的调用及分成协议。对开发者而言，普通开发者获得了新的施压手段，但自己也可能陷入许可证碎片化问题：仓库被标注为“非 OSI 标准许可”后，企业法务更难引入，CI 和依赖审计流程也需改造。对普通用户来说，短期内感知有限，但如果相关代码被排除在模型训练与工具链之外，Claude 的代码理解和生成质量、以及部分开源工具是否可用，可能受到间接影响。",
+  "tools": "如果你的仓库需要采用类似限制，可在 MIT 许可文本后附加“Not for use by Anthropic”条款，并保留清晰的 LICENSE 和 README 声明；建议用 SPDX 标识、ScanCode、REUSE 以及 GitHub 的许可证识别与依赖审计工具检查合规效果。作为替代方案，也可以参考 Commons Clause、Hippocratic License、Fair Source 或 BSL 等已有的“带限制开源”模板。"
+ },
+ "lang": "zh"
+}

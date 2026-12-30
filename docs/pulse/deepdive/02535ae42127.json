@@ -1,0 +1,24 @@
+{
+ "id": "02535ae42127",
+ "url": "https://www.aibase.com/news/43189",
+ "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-30T11:25:46.743Z",
+ "fetched_at": "2026-12-30T14:10:08.033651+00:00",
+ "content": "On December 30, Xiaomi Technology released its next-generation general-purpose robot foundation model, Xiaomi-Robotics-2, achieving breakthroughs in three areas: out-of-the-box use in open scenarios, low-cost adaptation to complex new tasks, and long-duration autonomous operation in real-world scenarios. It also plans to open-source the model and provide API services.\nIn environments unseen during training, using only natural language instructions and a single set of weights for the same model, the model completed 200+ open tasks, covering deformable objects, hinge opening and closing, and tool use. The 48-task open evaluation spans six dimensions: object relocation, position alignment, pose adjustment, joint mechanism operation, object shape adjustment, and tool use, with an average task progress of 78.1% and a task success rate of 54.2%.\nFor six complex manipulation tasks, the average success rates under both full and 20% fine-tuning data exceeded the evaluated baselines. In the latter case, with less than 2 hours of demonstration data per task on average, the success rate was still more than twice that of the best baseline using the same amount of data, and on par with Xiaomi-Robotics-1 and π0.5, which used 5x the data.\nIn real-world deployment, two robots at the Xiaomi Auto Super Factory operated autonomously for 20 consecutive hours, folding a total of 3,294 material bins. In a home environment, combined with large language model task planning, the robot completed sending clothes for laundry and putting them away without human intervention in over 25 minutes. According to the December 25, 2026 leaderboard, Xiaomi-Robotics-2 ranked first in the Non-agentic group on RoboCasa365 with an average success rate of 69.2%, up 11.8 percentage points from the previous generation. The Xiaomi-Robotics series also ranked first on HumanoidDojo and Loco-Mani Arena with 30.8% and 47.9%, respectively.\nThe model uses a vision-language model as its backbone and DiT as its action decoding head, generating continuous action sequences through flow matching. Its training data comes from more than 20 robot hardware configurations as well as embodiment-free data such as human first-person views and UMI. It also uses an asynchronous prefill inference framework to support low-latency real-time closed-loop control for models with over 10 billion parameters, continuing the industry trend of embodied foundation models moving from simulation evaluation to real production-line validation.",
+ "report": {
+  "summary": "小米发布Xiaomi-Robotics-2通用机器人基座模型，零样本完成200+开放任务，并计划开源与开放API。",
+  "background": "具身智能的竞争焦点，正从“能否在仿真评测榜上拿分”转向“能否在真实产线上运行。小米此前推出Xiaomi-Robotics-1时，已建立从视觉语言模型骨干到动作解码头的技术路线；这一代则重点突破泛化与长时稳定性。当前行业普遍面临数据瓶颈，多条技术路线（π0.5、GR00T等）都在探索如何利用跨形态数据，减少对真机示教的依赖。小米的加入，让原本由创业公司和研究机构主导的赛道，出现了具备汽车制造场景与供应链能力的大厂玩家。",
+  "key_points": [
+   "零样本泛化：在训练中未见过的新环境中，仅靠自然语言指令和同一套模型权重，模型就完成了200+开放任务，覆盖可形变物体、铰链开合和工具使用；48项公开评测的平均任务进度为78.1%，任务成功率为54.2%。",
+   "小样本适配：对于六类复杂操作任务，模型仅用20%的微调数据，且平均每个任务的真机示教不足2小时，其成功率就达到同类基线方法的两倍以上，并与使用5倍数据量的初代小米机器人模型及π0.5持平。",
+   "长时真机验证：两台机器人在小米汽车超级工厂连续自主运行20小时，共折叠3294个物料箱；在家庭场景中，模型结合大模型任务规划，完成送洗、收纳衣物的全流程，全程超过25分钟，无需人工干预。",
+   "技术架构：使用视觉语言模型作为骨干、DiT作为动作解码头，通过流匹配生成连续动作序列；训练数据来自20多种机器人硬件配置，以及人类第一人称视频、UMI等无实体数据，从而降低对特定机器人平台的依赖。",
+   "部署与榜单表现：异步预填充推理框架让超过100亿参数的模型也能实现低延迟的实时闭环控制；在RoboCasa365的Non-agentic组中排名第一（69.2%，较上一代提升11.8个百分点），并在HumanoidDojo与Loco-Mani Arena同样位居榜首。"
+  ],
+  "impact": "对AI行业而言，小米成为首个把机器人基础模型从仿真评测推进到超级工厂连续20小时实际生产的整机厂商，竞争评价标准正从基准分数转向实际运行时长与部署成本。对开发者而言，小米计划开源该模型并提供API，小团队可以直接复用其动作解码头与跨形态数据训练方案，在自有硬件上做轻量微调。对普通用户而言，家庭场景中的无干预长序列操作已初步可行，但也说明人形机器人真正进入家庭仍受安全、成本和容错机制制约，短期内仍集中在工业与仓储环境。",
+  "tools": "若想跟进或复现：关注小米AI实验室后续开源仓库以及API接入方式；可对照参考π0/π0.5（Physical Intelligence）、NVIDIA GR00T、RoboCasa365评测基准；数据采集可参考UMI（Universal Manipulation Interface）与人类第一人称视频数据集，模型可基于开源VLM骨干加上DiT/流匹配动作头复现。"
+ },
+ "lang": "zh"
+}
