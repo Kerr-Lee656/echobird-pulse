@@ -1,0 +1,24 @@
+{
+ "id": "787c791149db",
+ "url": "https://www.aibase.com/news/43201",
+ "title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-31T08:46:12.149Z",
+ "fetched_at": "2026-12-31T12:14:02.451302+00:00",
+ "content": "On December 31, according to Reuters, citing people familiar with the matter, after Google disclosed the theft of model code, Anthropic also discovered and thwarted multiple similar intrusion attempts. Following an investigation, its source code, customer and employee data, and model weights were all unaffected, and nothing has been found to have been stolen yet.\nTheft of Google Gemini 4 Code Sends Shockwaves\nOn December 29, Google said in a post that attackers stole part of the software code for Gemini 4 Hydrogen and Gemini 4 Carbon on the 24th and 25th, which is regarded as the first time a Silicon Valley giant has publicly disclosed that its AI technology was stolen. A filing submitted by parent company Alphabet to regulators shows no signs that the models were tampered with or that training data was accessed without authorization.\nSecurity Alerts Mount as Investigation Remains Unresolved\nAt present, it is still impossible to confirm whether the attackers who hit Google and those who attempted to attack Anthropic are the same group. Google and law enforcement are still tracking down those behind it, and several leading organizations and law enforcement agencies have not yet responded. Just two days before Google's disclosure, French AI company Mistral also reported a security incident in its testing environment, as the industry's security defenses face an even more severe test.",
+ "report": {
+  "summary": "谷歌 Gemini 模型代码被窃后，Anthropic 也拦下多起 AI 入侵企图",
+  "background": "12月24日至25日，谷歌称攻击者窃取了 Gemini 4 Hydrogen 与 Carbon 的部分软件代码，被视为硅谷巨头首次公开承认 AI 技术被盗；Alphabet 提交给监管机构的文件称，未发现模型遭篡改或训练数据被未授权访问。12月31日路透社援引知情人士称，Anthropic 也发现并挫败了多起类似入侵，调查后其源代码、客户与员工数据、模型权重均未受影响，暂未发现被窃内容。此前两天，法国 Mistral 也报告测试环境安全事件。",
+  "key_points": [
+   "谷歌首次公开承认 AI 核心代码被窃，涉及 Gemini 4 Hydrogen 与 Carbon 两个模型，目前尚未确认模型是否被篡改或训练数据是否被访问。",
+   "Anthropic 同步披露挫败多起类似入侵企图；调查显示其源代码、客户与员工数据及模型权重均安全完好，也未发现实际被窃内容。",
+   "尚无法确认攻击谷歌和尝试攻击 Anthropic 的是否为同一团伙；谷歌与执法部门仍在追查幕后黑手，多家机构暂未回应。",
+   "就在谷歌披露前两日，法国 AI 公司 Mistral 也报告了测试环境的安全事件，表明整个行业的安全防线正面临集中考验。",
+   "模型权重、训练代码和客户数据成为 AI 公司新的高价值攻击目标，安全事件从单点偶发变为行业性连续发生的风险信号。"
+  ],
+  "impact": "对 AI 行业而言，头部实验室接连遭袭说明前沿模型的知识产权与权重文件已成为国家级、组织化攻击的重点目标，安全投入将从“合规装饰”变成核心竞争要素。对开发者而言，依赖第三方模型 API 与私有模型的团队需重新评估访问控制、密钥管理与供应链风险。对普通用户而言，客户数据与模型权重暂时安全是底线，但此类事件会推动更严格的实名审计与日志留存，使用体验上可能增加验证步骤。",
+  "tools": "可关注 Anthropic 的安全研究发布、Google Threat Intelligence、Mistral 安全公告，以及开源侧的模型权重加密与访问审计方案（如 Sigstore、OpenSSF 供应链安全项目）；企业可参考 NIST AI RMF 与 MITRE ATLAS 攻击知识库做防御对标。"
+ },
+ "lang": "zh"
+}

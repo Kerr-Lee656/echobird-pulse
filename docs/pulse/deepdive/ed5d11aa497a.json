@@ -1,0 +1,23 @@
+{
+ "id": "ed5d11aa497a",
+ "url": "https://www.aibase.com/news/43208",
+ "title": "腾讯总办发全员邮件:Hy模型日调用破100T，核心业务全面转向AI创业",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-31T08:46:12.149Z",
+ "fetched_at": "2026-12-31T12:13:56.594258+00:00",
+ "content": "On December 31, Tencent’s Executive Committee sent an all-staff email summarizing its 2026 business performance and setting out its AI strategic direction for 2027.\nThe email showed that despite pressure on consumption and market competition, Tencent’s core businesses still achieved steady growth. The WeChat ecosystem operated healthily, WeChat Channels expanded rapidly, gaming continued to advance AI innovation, advertising leveraged AI to expand incremental growth and its revenue growth outpaced the broader industry, fintech developed steadily, and Tencent Cloud’s domestic and overseas businesses both showed accelerating momentum.\nIn terms of new AI businesses, the Hy model has entered China’s first tier and, with its cost-effectiveness advantage, driven average daily Token call volume past 100T; WorkBuddy ranks first in the AI ToB office sector; Xiaowei has integrated into the WeChat ecosystem to advance its personal assistant layout, while Yuanbao’s product experience and retention continued to improve.\nLooking ahead, Tencent has established three paths: firmly invest in new AI businesses; push all core businesses to the front lines of the AI revolution to launch a new round of entrepreneurship; and use “joint operations” to unlock synergies between core and new businesses.\nManagement was asked to take the lead in reducing layers and barriers and accelerating the flow of resources. After industry large models entered the stage of large-scale usage and commercialization validation, leading internet companies are shifting from single-point model competition to restructuring organizational processes and ecosystem collaboration. Tencent’s move is intended to transform its existing connectivity and scenario advantages into an overall moat for the AI era.",
+ "report": {
+  "summary": "腾讯全员信：Hy模型日调用破100T，核心业务全面转向AI创业",
+  "background": "30日（12月31日），腾讯总办发全员邮件，总结2026年业务并明确2027年AI战略方向。过去一年，微信生态、视频号、游戏、广告和金融科技等核心业务保持增长，广告借助AI扩大增量，腾讯云海内外业务加速。行业大模型已进入大规模使用和商业化验证阶段，头部互联网公司的竞争重点从单点模型比拼转向组织流程重构与生态协同，腾讯希望把连接能力和场景优势转化为AI时代的整体壁垒。",
+  "key_points": [
+   "混元（Hy）模型跻身国内第一梯队，凭借性价比优势把日均Token调用量推过100T，用户和开发者规模都用调用量体现。",
+   "AI ToB办公产品WorkBuddy在行业内排名第一，说明腾讯在办公场景的智能体方向已取得先发身位和客户认可。",
+   "个人助手“小微”直接嵌入微信生态，元宝的产品体验与留存持续改善，腾讯在C端形成“微信+元宝”两条 AI 入口。",
+   "战略确定三条路径：坚定投入AI新业务；推动所有核心业务走到AI革命前线，开启“新一轮创业”；用“联合运营”打通核心业务与新业务的协同。",
+   "管理层被要求带头减少组织层级和部门壁垒，加速资源流动，本质是用组织变革支撑AI投入的落地效率。"
+  ],
+  "impact": "对行业而言，腾讯把AI从“新业务试点”升格为核心业务的“二次创业”，意味着国内大厂的竞争重心将从模型参数转向分发场景、组织效率和商业闭环。对开发者来说，混元调用量破100T说明API生态已具备规模，基于微信生态做智能体、小微插件的想象空间变大。对普通用户而言，AI助手会更快进入微信、办公与游戏等日常场景，成为默认功能而非独立App。"
+ },
+ "lang": "zh"
+}

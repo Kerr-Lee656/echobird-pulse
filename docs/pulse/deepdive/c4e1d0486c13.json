@@ -1,0 +1,24 @@
+{
+ "id": "c4e1d0486c13",
+ "url": "https://www.aibase.com/news/43216",
+ "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-31T08:46:12.149Z",
+ "fetched_at": "2026-12-31T12:13:49.969475+00:00",
+ "content": "Sand AI has officially open-sourced MAGI-2, a large audio-video generation model, pushing the total parameter count to 482B and activating about 27B parameters per generation. The model integrates text, video, and audio into a single timeline sequence, supports text-to-video, image-to-video, and multimodal reference generation, and can directly output 720p video with 44.1kHz stereo audio.\nPowered by a Full-Duplex Mixture-of-Experts Architecture\nMAGI-2 uses a 40-layer diffusion Transformer architecture, with 36 layers introducing a mixture-of-experts design that selects 8 of 256 experts, requiring only 16 denoising steps to complete guidance-free sampling. The full model consists of 965GB of main weights and components including a Qwen3.5-27B text encoder and a proprietary video decoder, and the open-source community quickly released dozens of quantized and fine-tuned derivative models.\nFull Version’s Compute Requirements Are Maxed Out",
+ "report": {
+  "summary": "Sand AI 开源 482B 参数 MAGI-2，可同步生成 720p 视频与立体声音频",
+  "background": "此前开源视频模型大多只生成画面、音频需另行生成或后期合成，音画同步一直是难点。Sand AI 把文本、视频、音频放进同一条时间轴序列，用 40 层扩散 Transformer 加 MoE 架构（36 层采用混合专家设计，从 256 个专家中选 8 个），单次生成只激活约 27B 参数，16 步去噪即可完成无需引导的采样，直接输出 720p 视频和 44.1kHz 立体声。完整权重达 965GB，含 Qwen3.5-27B 文本编码器和自研视频解码器，开源后社区迅速推出数十个量化与微调版本。",
+  "key_points": [
+   "482B 总参数中每次只激活约 27B，MoE 稀疏激活让超大模型的实际生成成本可控",
+   "音画共享一条时间轴序列，声音与画面由同一模型同步推理，无需事后对口型或配音",
+   "16 步去噪即可完成无需引导的采样，大幅压缩推理步数，是能在开源社区铺开的关键",
+   "完整权重高达 965GB，普通消费级显卡无法运行，必须依赖社区量化版才能上手",
+   "生态启动快，社区已产出数十个量化与微调衍生模型，形成可落地的工具链"
+  ],
+  "impact": "对 AI 行业而言，音画同出把“视频生成 + 音频生成”合并到一个模型里，会推动更多厂商跟进全模态生成竞赛，视频模型对比标准从画面质量扩展到声画一致性。对开发者，482B 原始权重几乎无法本地运行，实际机会在量化、蒸馏、LoRA 微调、推理引擎优化和行业场景定制。对普通用户，最直接的改变是短视频、广告、动画预演等创作流程显著缩短，配音与音效环节被压缩，但初期算力成本仍决定它更多先服务于专业创作者。",
+  "tools": "可关注 Sand AI 官方 MAGI-2 仓库的模型卡与推理示例；社区量化版本（GGUF、FP8 等）和 ComfyUI 相关节点适合本地尝试；音频侧可对比 Qwen3.5-27B 文本编码器与自研视频解码器在非官方推理框架中的适配，配合 vLLM、SGLang 类引擎做部署优化。"
+ },
+ "lang": "zh"
+}

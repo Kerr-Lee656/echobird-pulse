@@ -1,0 +1,24 @@
+{
+ "id": "08c906c0ea9c",
+ "url": "https://news.mydrivers.com/1/1177/1177337.htm",
+ "title": "黄仁勋宣布 NVIDIA 新战略：进军顶尖 AI 大模型研发，全程未提 RTX 60 显卡",
+ "source": "Readhub · AI",
+ "site_name": "TopHub",
+ "published_at": null,
+ "fetched_at": "2026-12-31T12:13:27.559981+00:00",
+ "content": "正文内容 评论（0）\n快科技12月31日消息，NVIDIA创始人兼CEO黄仁勋近日在接受播客节目No Priors采访时透露，NVIDIA将成为一家开发顶尖AI模型的公司，进一步将业务从GPU硬件拓展至AI模型领域。\n黄仁勋表示，NVIDIA目前已在物理AI、人形机器人、自动驾驶及生物科学等领域布局开放模型，但在语言模型领域，与行业最领先的企业仍存在差距。\n按照NVIDIA的规划，新一代开放模型Nemotron 4 Super预计将于2027年初推出，主要面向编程、企业知识处理及AI智能体等应用场景。\nNVIDIA将负责基础模型研发，并与Mistral、Perplexity及Cognition等合作伙伴开展微调和强化学习，使模型在特定专业领域具备更强的能力。\n不过，这一战略也意味着NVIDIA将在AI模型领域与OpenAI、谷歌、Anthropic及马斯克旗下xAI等芯片大客户形成一定程度的竞争。\n据此前披露的消息，涵盖xAI业务的SpaceX预计2027年将采购约2500亿美元（约合人民币1.67万亿元）的NVIDIA芯片，相当于分析师对NVIDIA同期营收预测的三分之一左右。\n另一方面，定制AI芯片厂商也在加速抢占市场，美满电子（Marvell）预计其2028财年定制芯片业务营收将实现超过一倍的增长。\n值得游戏玩家关注的是，在此次长达39分钟的采访中，黄仁勋全程未提及下一代RTX 60系列游戏显卡，也没有透露相关产品的规格及发布时间。\n        \n            - 热门文章\n- 换一波\n        \n            - 好物推荐\n- 换一波\n          \n            - 关注我们\n- 微博：快科技官方 快科技官方微博\n- 今日头条：快科技 带来硬件软件、手机数码最快资讯！\n- 抖音：kkjcn 科技快讯、手机开箱、产品体验、应用推荐...",
+ "report": {
+  "summary": "黄仁勋宣布NVIDIA将自研顶尖AI大模型，与OpenAI等大客户正面竞争",
+  "background": "NVIDIA长期靠GPU硬件占总营收大头，但AI价值链正向上游的基础模型迁移。NVIDIA此前已在物理AI、人形机器人、自动驾驶、生物科学等领域开源模型，唯独通用大语言模型落后于OpenAI、谷歌、Anthropic和xAI。按规划，NVIDIA下一代开放模型Nemotron 4 Super将于2027年初推出，瞄准编程、企业知识处理和AI Agent。同时，Marvell等定制ASIC厂商在加速抢占超大规模客户，游戏显卡市场热度也在下降，这些因素促使NVIDIA“向上走”扩张模型业务。",
+  "key_points": [
+   "NVIDIA将从GPU厂商转型为“顶尖AI模型公司”，把硬件优势延伸到模型层，但通用LLM目前与业界最强仍有差距。",
+   "新一代开放模型Nemotron 4 Super定于2027年初推出，主攻编程、企业知识处理和AI Agent，属于开放权重路线。",
+   "NVIDIA负责基础模型研发，Mistral、Perplexity、Cognition等负责微调与强化学习，帮助模型深入特定专业领域。",
+   "NVIDIA在模型领域将与OpenAI、谷歌、Anthropic、xAI等客户竞争；而SpaceX系2027年预计采购约2500亿美元芯片，客户和对手关系变得微妙。",
+   "39分钟采访全程未提RTX 60系列，暗示公司战略资源正在向数据中心与AI模型倾斜。"
+  ],
+  "impact": "对行业：NVIDIA从卖“铲子”变成也去“挖矿”，会重塑芯片厂商与模型公司之间的议价关系，也推动开源权重模型竞争更激烈。对开发者：多了能跑在NVIDIA全栈（CUDA+NeMo+NIM）上的开源强模型选择，也更易获得推理优化；不过开发者需留意厂商锁定风险，保持模型可迁移。对普通用户：未来会用上更多由NVIDIA芯片和模型共同驱动的一些AI编程、办公与Agent产品；但游戏显卡的更新节奏可能更慢。",
+  "tools": "可关注 Hugging Face 上的 Nemotron 系列开放权重；NVIDIA NeMo 训练/微调框架与 NIM 推理微服务；Isaac GR00T（机器人）、DRIVE（自动驾驶）、BioNeMo（生物医药）等垂直开放模型；以及合作方的 Mistral 模型与 Cognition Devin 智能体。"
+ },
+ "lang": "zh"
+}
