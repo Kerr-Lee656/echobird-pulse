@@ -1,0 +1,25 @@
+{
+ "id": "8fc32d896660",
+ "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+ "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-31T02:35:32.067831+00:00",
+ "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing “a person familiar with the matter,” the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.\nGoogle’s Gemini AI code breach is being investigated by the FBI\nHackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear.\nIn the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker. Google didn’t respond to The Verge’s request for comment on exactly what was taken. The company described the attack as “material cybersecurity incidents” in its SEC filing.\nThe attack took place on December 24th and 25th, according to a blog post published by Google yesterday, with the company reporting “a cyber intrusion into a standalone cloud testing environment hosting Gemini models.” Google said that “copies of code” from its Gemini 4 Hydrogen and Gemini 4 Carbon models were obtained by the infiltrator by exploiting a vulnerability using Google employee credentials. The company says it’s working with law enforcement to identify the hacker.\n“Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,” Google said in the attack disclosure. “We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.”\nGemini 4 Hydrogen and Carbon were both released in November 2026. While Gemini Hydrogen is pitched as a workhorse AI model for Search and everyday tasks, Google says that Gemini Carbon provides its “strongest cybersecurity capabilities to date.”\n“More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies,” Google said in the disclosure blog. “Countering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.”",
+ "report": {
+  "summary": "谷歌Gemini 4模型代码遭窃，FBI介入调查",
+  "background": "谷歌在提交给美国证券交易委员会（SEC）的披露中称，2026年12月24日至25日，攻击者利用一名谷歌员工的凭证，入侵了一个独立的云端测试环境，窃取了Gemini 4 Hydrogen与Carbon两款模型的部分代码。谷歌将其定性为“重大网络安全事件”，并已封锁攻击者访问；但具体失窃范围尚未公开。X和Reddit上已有传言称被窃的是模型权重，若属实，风险将远超谷歌自身。谷歌强调未发现模型被篡改、内部人员参与，也未发现客户数据或训练数据泄露，并表示已与美国联邦调查局（FBI）合作追查攻击者。",
+  "key_points": [
+   "攻击发生在2026年12月24日至25日，攻击者利用谷歌内部员工凭证，突破了托管Gemini模型的独立云端测试环境。",
+   "失窃对象是Gemini 4 Hydrogen与Carbon两款模型的代码副本；谷歌未确认损失规模，官方也拒绝回应是否涉及模型权重。",
+   "谷歌称未发现模型被篡改、内部人员参与或客户与训练数据泄露，并称未发布的下一代模型也未受影响。",
+   "两款模型刚于2026年11月发布，其中Carbon主打“史上最强网络安全能力”，却被用于窃取代码，颇具讽刺。",
+   "谷歌承认业界普遍存在针对AI模型代码的访问、蒸馏与窃取企图，呼吁行业“集体防御”、共享威胁情报。",
+   "FBI已介入调查；若失窃内容确为模型权重，攻击者可复制模型能力，构成远超谷歌一家的安全风险。"
+  ],
+  "impact": "对AI行业而言，这是一次警示：顶级实验室的测试环境与员工凭证同样可能成为突破口，AI模型代码、模型权重与训练配方正成为国家级与商业间谍的新目标，行业或被迫加快威胁情报共享并提升合规披露要求。对开发者来说，短期内可能面临更严格的企业账号与云环境访问管控、更频繁的密钥轮换与审计；对普通用户，谷歌称其数据未受影响，但模型能力若被复制，会催生更多难以追溯的仿冒或滥用服务。",
+  "tools": "若想跟进模型安全与防窃取议题，可关注MITRE ATLAS（AI攻击手法知识库）、OWASP LLM Top 10、Google的Threat Intelligence与Mandiant威胁报告；自建防护可参考云平台的IAM最小权限配置、短期凭证（STS）与密钥托管方案，以及模型水印与权重访问审计工具。"
+ },
+ "lang": "zh"
+}
