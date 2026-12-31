@@ -1,0 +1,24 @@
+{
+ "id": "8691fb1b3620",
+ "url": "https://www.aibase.com/news/43217",
+ "title": "黄仁勋宣布NVIDIA进军顶尖AI大模型研发，2027年初推Nemotron4Supe",
+ "source": "AIbase",
+ "site_name": "AIbase",
+ "published_at": "2026-12-31T16:53:21.084Z",
+ "fetched_at": "2026-12-31T19:49:38.531295+00:00",
+ "content": "On December 31, Jensen Huang, founder and CEO of NVIDIA, said in a 39-minute interview on the podcast No Priors that NVIDIA will expand its strategic focus from GPU hardware to the development of top-tier large AI models. The company has already laid out open models in physical AI, humanoid robots, autonomous driving, and biological sciences, but it still lags behind leading players in the language model field.\nUnder the plan, the next-generation open model Nemotron4Super is expected to launch in early 2027, focusing on coding, enterprise knowledge processing, and AI agents. NVIDIA will be responsible for foundation model R&D and will work with Mistral, Perplexity, and Cognition on fine-tuning and reinforcement learning.\nThis move means NVIDIA will compete at the model layer with major chip customers such as OpenAI, Google, Anthropic, and xAI. Earlier reports showed that SpaceX, including its xAI business, is expected to purchase about $250 billion (about RMB 1.67 trillion) worth of NVIDIA chips in 2027, roughly one-third of analysts' revenue forecast for the same period.\nAt the same time, Marvell expects its custom chip revenue to more than double in fiscal 2028; the entire interview did not mention the specifications or launch timing of the RTX60 series gaming graphics cards. When compute vendors enter model development, they will still rely on existing orders for support in the short term, while over the medium and long term, ecosystem collaboration and a rebalancing of customer boundaries will be put to the test.",
+ "report": {
+  "summary": "黄仁勋宣布英伟达从GPU硬件扩展至顶尖大模型，2027年初推Nemotron4Super",
+  "background": "英伟达长期以GPU算力供应商的身份出现在AI产业链上游，其客户包括OpenAI、Google、Anthropic、xAI等头部模型公司。随着模型成为AI价值分配的关键环节，硬件厂商也面临从芯片供应商向平台提供者转型的压力。英伟达已在物理AI、人形机器人、自动驾驶和生物科学领域推出开源模型，但在语言模型领域明显落后。此次黄仁勋在No Priors播客中宣布加码自研基础模型，并选择与Mistral、Perplexity、Cognition合作完成微调和强化学习，是公司战略重心从硬件向模型层扩展的标志性动作。",
+  "key_points": [
+   "英伟达计划从GPU硬件向顶尖AI大模型研发扩展，把战略重心延伸到模型层，不再只做算力供应商。",
+   "下一代开源模型Nemotron4Super预计2027年初发布，重点面向编程、企业知识处理和AI Agent场景。",
+   "英伟达负责基础模型研发，微调与强化学习环节则交由Mistral、Perplexity、Cognition等外部伙伴协作。",
+   "这意味着英伟达将在模型层与自己的大客户OpenAI、Google、Anthropic和xAI直接竞争，客户与供应商的边界变模糊。",
+   "与此同时，SpaceX及其旗下xAI预计2027年采购约25万亿美元?（原文为2500亿美元，约1.67万亿元人民币）英伟达芯片，占分析师同期营收预期约三分之一；Marvell预计2028财年定制芯片收入翻倍以上。"
+  ],
+  "impact": "对AI行业而言，芯片供应商进入模型层将重塑以硬件与模型的分工为基础的合作模式，中小模型公司可能更依赖英伟达的生态位，而头部厂商的“既合作又竞争”关系会加剧。对开发者来说，Nemotron系列的开源与工具链会提供新选择，尤其在编程、Agent与企业知识场景可提前跟进其微调范式。对普通用户，更多开源模型意味着更强的性价比与本地化部署可能，但头部厂商竞争加剧也可能带来模型更新的不确定性。",
+  "tools": "可关注英伟达Nemotron系列开源模型及相关训练框架，配合Mistral的微调工具链；若有Agent需求，可试用Cognition相关产品与Perplexity的能力；关注NVIDIA NIM、TensorRT-LLM等推理和部署工具，以及Marvell等定制芯片生态的进展。若想评估替代性开源模型，可对比Llama、Qwen等系列。"
+ },
+ "lang": "zh"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "54136236db21",
+ "url": "https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps",
+ "title": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
+ "source": "Mac Rumors",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-31T19:49:10.321632+00:00",
+ "content": "When OpenAI brought Codex to the ChatGPT app in May, iPhone users could pick up a coding session running on a paired Mac. The live previews that OpenAI announced on December 28 use Codex Cloud, which runs coding tasks on the company's own computers.\nTo get started, iPhone users can select a cloud environment in the Codex section of the ChatGPT app and explain what they want their app to do. When they ask for a preview, Codex provides a private link that opens in a web browser. Users can try out the controls and return to the same chat to request changes.\nIn a new video, OpenAI demonstrates the feature with an existing snowboarding game. In response to the prompt \"Add backflips to my iOS game,\" Codex adds a \"Flip\" button in the lower-right corner of the screen. The player earns 500 points for landing the trick in the preview.\nThe feature is available to ChatGPT Plus, Pro, and Business subscribers with access to Codex Cloud.\nThe browser preview doesn't install a copy of the app on the device. OpenAI says developers still need Xcode on a Mac to compile the native app, sign it, and install it on an iPhone or ‌iPad‌. Apple added support for Codex in February with the release of Xcode 26.3.\nFriday December 18, 2026 7:46 am PST by Joe Rossignol\nOpenAI on Thursday announced it has added three new features to its always-on AI assistant ChatGPT Dot on the iPhone, Mac, and Apple Watch.\nFirst, the ChatGPT app is now available on the Apple Watch exclusively for using Dots. You can see your Dot's messages, receive notifications about new messages, send messages, and have voice chats with your Dot from your wrist.\nSecond, your Dot can...\nMonday December 14, 2026 4:29 pm PST by Juli Clover\nOpenAI today launched Skydive, a new mode in the ChatGPT Mac app that uses your computer as quickly as you can. While you talk or type to ChatGPT, it can view a live video feed of your screen so it can navigate apps and files, type, and complete tasks as you speak. OpenAI says Skydive \"lets you work at the pace of your ideas.\"\nAccording to OpenAI, Skydive is 17 times faster on Default speed...\nFriday December 11, 2026 12:57 pm PST by Juli Clover\nOpenAI today announced a new flagship model for ChatGPT and Codex, GPT–6.3 Astra. The company says GPT–6.3 Astra communicates more clearly and better understands context. It outperforms models like Claude Fable 5.2 and Gemini 4 Neon on most benchmarks measuring coding and professional work, while also offering the lowest cost per task at medium effort.\nThe model can perceive sound and...",
+ "report": {
+  "summary": "ChatGPT 上线云端 Codex：无 Mac 也能构建并预览 iOS 应用",
+  "background": "Codex 于今年 5 月进入 ChatGPT App，当时 iPhone 用户只能接续配对 Mac 上运行的编码会话。12 月 28 日 OpenAI 宣布实时预览改用 Codex Cloud，任务直接跑在自家服务器上。此前苹果在 2 月发布的 Xcode 26.3 中已加入对 Codex 的支持。近期 OpenAI 还密集推出 GPT-6.3 Astra 旗舰模型、用 Mac 屏幕视频驱动操作的 Skydive 模式以及 ChatGPT Dot 助理，编程与代理能力成为与 Claude、Gemini 竞争的核心战场。",
+  "key_points": [
+   "在 ChatGPT 的 Codex 区域选择云端环境，用自然语言描述想要的 App，请求预览后会得到一个私密链接，用浏览器打开就能点按操作。",
+   "预览与对话绑定：试玩后回到同一段聊天继续提修改需求，由云端重新生成，无需在本地搭建开发环境或配置模拟器。",
+   "OpenAI 演示用一款已有雪板游戏：输入“给我的 iOS 游戏加上后空翻”，Codex 在屏幕右下角加了 Flip 按钮，落地成功得 500 分。",
+   "这并非完整发布流程：浏览器预览不会把 App 装到设备上，编译原生应用、签名并安装到 iPhone/iPad 仍需要 Mac 上的 Xcode。",
+   "订阅门槛为 ChatGPT Plus、Pro、Business，且需具备 Codex Cloud 访问权限。"
+  ],
+  "impact": "对行业，这代表“开发环境向云端与聊天窗口迁移”，本地桌面 IDE 不再是写代码的必经入口。对开发者，创意验证与交互原型的成本被大幅压低，但要真正上架仍绕不开苹果的签名与 Xcode 工具链。对普通用户，做小游戏、小工具的准入门槛进一步下降，出现更多“一句话改需求”的消费级创作者。",
+  "tools": "想跟进可关注：ChatGPT iOS App 中的 Codex 云环境（原型与预览）、Xcode 26.3（原生编译签名）、TestFlight 与 App Store Connect（分发）、Swift Playgrounds（iPad 端配合调试）。"
+ },
+ "lang": "zh"
+}

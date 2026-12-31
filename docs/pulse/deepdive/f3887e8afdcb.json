@@ -1,0 +1,24 @@
+{
+ "id": "f3887e8afdcb",
+ "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
+ "title": "Anthropic 股价暴跌，CEO 将安全置于首位，Musk 发布 Grok 5 测试版 - Yahoo Finance",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-31T17:32:35.119Z",
+ "fetched_at": "2026-12-31T19:49:31.762020+00:00",
+ "content": "Anthropic (ANT) stock fell roughly 6% in early trading Thursday as the AI developer signaled it would prioritize security, even at the expense of slowing new AI model development, while Musk touted Grok 5's performance.\nAnthropic CEO Dario Amodei said Wednesday evening the company had avoided being compromised by cyberattacks this week, following Google's (GOOG) disclosure that hackers had stolen code from two of its AI models. Amodei said Anthropic would devote more researchers to security in January, \"even if it slows down model development.\"\nA slower pace of development could give rivals like OpenAI, Google, and SpaceX more time to close the gap with Anthropic as they compete on both AI capabilities and cost.\nMeanwhile, SpaceX (SPCX) CEO Elon Musk said Wednesday night the company had opened its Grok 5 beta to select users, claiming the model outperformed publicly available frontier models on some internal Tesla and SpaceX engineering benchmarks. Musk didn't disclose the scores or a date for a wider release.\nThe announcement came hours after Musk revealed a long-term Tesla deal with Anthropic in a post that also refuted a New York Times report that SpaceX had secretly used Anthropic's AI to train Grok.\nAnthropic is also facing a series of IPO lockup expirations. Up to 303 million shares become eligible for sale Jan. 5, followed by up to 353 million each on Jan. 19 and Feb. 2, according to Anthropic's IPO prospectus. That's roughly 1 billion shares in all. Anthropic shares rose following their first lockup expiration on Dec. 15 but fell 4% on Dec. 21, their first day in the Nasdaq-100.\nDespite Thursday's decline, the stock is still up about 75% from its $83 IPO price, having gotten off to the best start of any giant US IPO since 1999.\nFollow Rani Molla on X at @ranimolla or on Bluesky. Work at a big tech company? Send tips to rani.molla@yahooinc.com or ranimolla.01 on Signal.",
+ "report": {
+  "summary": "Anthropic 因把安全放在首位而放缓研发，股价跌 6%，Musk 同期放出 Grok 5 测试版",
+  "background": "本周 Google 披露其两款 AI 模型的代码遭黑客窃取，引发业界对 AI 模型资产安全的担忧；Anthropic 随后表示已躲过这波攻击。与此同时，Anthropic 作为刚完成大额 IPO 的公司正面临密集的股份解禁：IPO 招股书显示，1 月 5 日、1 月 19 日和 2 月 2 日将各有约 3 亿股以上解禁，合计约 10 亿股，股价承压明显。Anthropic 此前还进入了纳斯达克 100 指数。竞争对手方面，OpenAI、Google、xAI 正在能力与成本上全面追赶；而 Musk 与 Anthropic 刚宣布长期 Tesla 合作，又否认了有关 SpaceX 秘密使用 Anthropic 模型训练 Grok 的报道，竞争与合作的边界变得微妙。",
+  "key_points": [
+   "Anthropic CEO Dario Amodei 称公司本周未被网络攻击攻破，并宣布 1 月起向安全团队增派更多研究员，明确表示“即便这会放慢模型研发速度”也在所不惜。",
+   "市场对 AI 模型研发减速的反应是直接的：Anthropic 股价开盘下跌约 6%。投资者担心的是，放缓研发会让 OpenAI、Google、xAI 更有机会追平其在能力和成本上的领先。",
+   "Musk 宣布 Grok 5 测试版仅向部分用户开放，声称在 Tesla 与 SpaceX 的内部工程基准上超越公开的前沿模型，但未公布具体分数，也未给出全面开放时间。",
+   "同期 Musk 公布 Tesla 与 Anthropic 的长期合作，并否认《纽约时报》关于 SpaceX 暗中使用 Anthropic 模型训练 Grok 的报道，双方“既合作又竞争”的关系引发猜测。",
+   "更大的压力来自股份解禁：1 月 5 日、1 月 19 日、2 月 2 日三批解禁合计约 10 亿股可流通。12 月 15 日首批解禁后股价曾上涨，但 12 月 21 日纳入纳斯达克 100 首日下跌 4%。"
+  ],
+  "impact": "对行业而言，头部厂商主动为安全让出研发节奏，可能被视为 AI 治理从口号走向成本的信号，也让安全团队的投入变成可量化的竞争优势或估值折价项。对开发者来说，Anthropic 的模型迭代可能放缓，但安全接口和工具链会更成熟；同时 Musk 的 Grok 5 内测提示其模型能力值得继续观察。对普通用户，更强的安全意味着更少滥用风险，但新功能上线会变慢；股价波动则是 AI 板块高估值的又一次情绪测试。",
+  "tools": "可关注的工具和项目包括：Anthropic 的 Claude 系列及安全相关文档、官方红队测试与模型卡；其开发者平台 API 与联网搜索、Computer Use 能力；以及 Grok 5 的公开测试入口。想跟进 AI 安全实践，可参考 OWASP 的 LLM Top 10 与开源的红队测试框架。"
+ },
+ "lang": "zh"
+}

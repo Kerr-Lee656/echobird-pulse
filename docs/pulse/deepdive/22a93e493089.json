@@ -1,0 +1,25 @@
+{
+ "id": "22a93e493089",
+ "url": "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy",
+ "title": "Claude’s Mac app sent chat titles to an outside firm, researcher says",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-31T19:49:03.066585+00:00",
+ "content": "Claude’s Mac app sent the titles of private chats to Sift, an outside company that checks for fraud, AI researcher David Bellamy wrote on X early on Thursday, European time. He has published one saved request, with the title of one chat. It does not hold any messages.\nSift received “the plaintext titles of my private conversations which describe personal health queries and other sensitive topics”, Bellamy wrote.\nBellamy says that he found hundreds of background requests to Sift on his Mac. He does not say how many held a chat title. We found no public answer from Anthropic or Sift.\nWhat the file shows\nThe request that he put on GitHub is from 11 September. It holds the title of a chat about a health question, the chat’s web address, an account ID, and details about the Mac. Bellamy says that he chose it as an example, and that more sensitive data went to Sift too.\nThe request went to an address that ends in anthropic.com, but the file includes a security certificate issued to Sift. That supports his account of where the data went. It does not show what Sift kept, or how it used it. TNW cannot confirm on its own that the file came from his computer unchanged.\nTitles can say a lot. Claude writes them itself, as a short summary of how a chat begins.\nA later check found no private titles\nAn AI commentator on X who posts as Chubby looked at their own Mac. They found 14 requests to Sift between 27 September and 30 December. The 11 from December held the account ID, but none of the 14 held the title or address of a private chat.\nChubby also says that the app’s code, as of 30 December, seems designed to stop Sift from recording chat pages. They do not know when Anthropic added that. TNW has not checked the code, and one Mac does not prove that the titles have stopped.\nSift’s code in Claude is not a new find. The privacy company Kaamel tested the Mac app in October. It reported that the requests carried the title and address of the page on screen, but did not say that it saw a private chat’s title. It also could not see whether the data reached Sift.\nWhat users were told\nAnthropic does name Sift. The company is on its public list of suppliers, for “fraud and abuse detection”. The list does not say what data Sift gets. Anthropic’s privacy policy says that it shares data with service providers to investigate fraud, but it does not mention Sift or chat titles.\nSift’s general privacy notice says that it collects the title and address of the pages that people visit. It does not mention Claude. Bellamy himself calls the request Sift’s default one for page views. In Claude, a page can be a private chat.\nA second row in a week\nThis is not the hidden device check that Anthropic ran until 27 December. The company built that test itself, and one of its engineers apologised for it. Anthropic said that the test did not read chats. That statement does not cover Sift.\nThe timing is awkward. Anthropic has just promised better security for 2027. Some business customers are also unhappy about a separate rule: to use Opus 5.6, they must let the company keep their data for 30 days, unless it approves an exception.\nThe main questions are still open. Nobody has shown how many users this affected, what Sift kept, or whether Claude still sends the titles of private chats.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "研究员称Claude的Mac应用把私密聊天标题发给了外部风控公司Sift",
+  "background": "AI研究员David Bellamy在X上披露，Claude的Mac桌面应用在后台向第三方公司Sift发送了私密对话的标题。Sift是Anthropic公开供应商名单中负责“欺诈与滥用检测”的公司。这些标题由Claude自动生成，常能概括聊天主题，其中可能包含健康咨询等敏感内容。这并非Anthropic首次因隐私问题受到质疑：该公司此前一项隐蔽设备检测持续到12月27日，引发用户不满；同时，Anthropic刚承诺在2027年加强安全，却又要求使用Opus 5.6的企业客户同意接受30天数据留存，因此此时曝出该问题显得时机并不合适。",
+  "key_points": [
+   "Bellamy在GitHub公开了一份请求样本：其中包含一条健康类聊天的标题、聊天网址、账户ID和Mac设备信息，但不含消息正文。",
+   "他称自己在这台Mac上发现数百次发往Sift的后台请求，但这些请求中究竟有多少携带聊天标题，并未说明；Anthropic和Sift均未公开回应。",
+   "另一位X用户Chubby自查发现，9月至12月共有14次发往Sift的请求，其中12月的11次只有账户ID，且都不含私密聊天的标题或网址；他还称，12月30日的版本代码似乎已阻止Sift记录聊天页面。",
+   "隐私公司Kaamel在10月测试Mac应用时已发现，这些请求会携带当前页面的标题和网址，但无法确认这些数据是否真的到达Sift。",
+   "Anthropic在隐私政策中称会向服务商共享数据以调查欺诈，但未点名Sift，也未说明会共享聊天标题；而Claude中的“页面”本身就可能是私密对话。",
+   "目前仍缺少以下信息：受影响用户规模有多大、Sift保留并如何使用这些数据，以及Claude是否仍在发送私密聊天的标题。"
+  ],
+  "impact": "对AI行业而言，这说明“AI聊天标题由模型自动生成”这一看似方便的功能，本身会成为一种不易察觉的隐私泄露途径，也会促使企业更加重视第三方风控SDK的数据边界。对开发者来说，向外部SDK传入用户生成内容（UGC）之前，需要先评估其中是否包含可识别主题的信息，并做好脱敏与功能开关。对普通用户来说，与AI的对话标题可能已经暴露敏感的健康或情绪话题，因此需要在隐私设置和桌面端流量监控上多一些警惕。",
+  "tools": "可以用Little Snitch或LuLu等macOS防火墙监控应用的出站连接，用mitmproxy或Charles抓包，查看请求载荷（其中包含标题、URL、账户ID），再用Wireshark确认TLS连接的目标域名。Linux和Windows用户可参考OpenSnitch、GlassWire等工具，思路一致。"
+ },
+ "lang": "zh"
+}

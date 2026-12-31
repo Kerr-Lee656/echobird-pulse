@@ -1,0 +1,24 @@
+{
+ "id": "0eb0e473b6cf",
+ "url": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html",
+ "title": "沃尔玛在人工智能竞赛中拥有一项秘密优势，而它就在你的购物车里",
+ "source": "finance.yahoo.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-31T13:33:45.895Z",
+ "fetched_at": "2026-12-31T19:50:00.165404+00:00",
+ "content": "Walmart (WMT) knows what you want before you do. That's the potential power of AI in retail, especially in the hands of one of the most dominant names in the entire space.\nFormer Walmart International and Sam's Club CEO Kathryn McLay said Walmart is using years of customer purchase data to take the grunt work out of shopping. Walmart knows how often customers buy eggs, milk, and dishwasher detergent. It can use those patterns to build a basket before shoppers even start clicking.\n\"You can use that information to predict a customer's shopping basket and suggest what they need,\" McLay said in a new episode of the Power Players With Brian Sozzi podcast. \"Actually, now you just took away a task of building a basket, which used to take me 15 minutes. And it's time I don't need to spend because you can do it for me.\"\nThat's a powerful proposition for a retailer with Walmart's scale. And McLay sees the opportunity going well beyond groceries.\nImagine taking a picture of your backyard, uploading a vision board for your daughter's birthday party, and asking an AI agent to buy everything you need. Or snapping a photo of a malfunctioning home alarm and having AI tell you which battery to purchase.\nMcLay sees three very practical applications for AI: building shopping baskets, helping customers plan purchases, and solving obscure household problems.\n\"Retail will remain such a human-centric industry,\" she said. AI can solve problems, while physical stores can provide \"inspiration and experience.\"\nMcLay knows how to run the machinery behind that opportunity.\nShe started her career at Deloitte at 17, moved through audit and finance roles at Qantas and Australia's Woolworths, then joined Walmart. She eventually led Sam's Club before becoming CEO of Walmart International.\nAt Sam's Club, she helped deliver 12 consecutive quarters of double-digit comparable sales growth.\nHer approach was to challenge the organization's expectations. After one strong year, her team warned her that another good year rarely followed. McLay pushed back.\n\"I think we've earned the right to have another good year,\" she told them.\nThey did.\nFor investors, Walmart's AI opportunity isn't about chasing the latest technology buzzword. It's about using data, scale, and customer relationships to make shopping easier — and get customers to spend more.\nSounds like a good setup for the stock in 2027.\nFollow Brian Sozzi on X @BrianSozzi, Instagram, and LinkedIn. Tips on stories? Email him at brian.sozzi@yahoofinance.com.",
+ "report": {
+  "summary": "沃尔玛用购物数据做AI预测购物篮，零售AI优势在数据规模",
+  "background": "沃尔玛前国际及山姆会员店CEO凯瑟琳·麦克莱在播客中表示，沃尔玛正利用多年客户购买数据减少购物琐事。公司知道顾客多久买一次鸡蛋、牛奶和洗碗剂，可据此预测并提前生成购物篮。她认为AI机会不止食品杂货，还包括上传后院照片或生日愿望板让AI代理采购、拍故障报警器照片询问电池型号。其核心是数据、规模与客户关系，而非追逐技术热词。",
+  "key_points": [
+   "沃尔玛利用多年购买记录预测顾客购物篮，在用户开始点击前推荐所需商品，减少选品时间。",
+   "麦克莱称AI可自动完成过去约15分钟的购物篮搭建任务，直接降低购物摩擦并提升转化。",
+   "应用场景延伸至杂货之外：上传后院照片、生日愿望板让AI代理采购，或拍故障设备照片获取配件建议。",
+   "她总结三类落地应用：搭建购物篮、帮助规划采购、解决小众家庭问题，均围绕真实生活任务。",
+   "实体店提供灵感与体验，AI负责解决问题，零售仍将是以人为中心的行业，数据与规模构成护城河。"
+  ],
+  "impact": "对AI行业而言，零售AI正从推荐系统走向多模态代理购物，数据资产、履约网络和客户关系成为竞争核心。开发者需整合消费数据、图像理解与代理工作流，同时重视隐私和可解释性。普通用户将获得更省时的预判式购物，但也更依赖平台算法，需关注数据授权与选择权。",
+  "tools": "可关注 LangChain 或 LlamaIndex 编排购物代理流程，CLIP/LLaVA 处理图像理解，RecBole 做推荐系统实验；企业还需配套数据隐私与治理工具。"
+ },
+ "lang": "zh"
+}

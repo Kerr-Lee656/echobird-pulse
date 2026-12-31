@@ -1,0 +1,24 @@
+{
+ "id": "561b229bfefd",
+ "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+ "title": "Anthropic 也遭遇了与导致 Google Gemini 4 代码被盗的事件类似的网络攻击 - The Hacker News",
+ "source": "thehackernews.com",
+ "site_name": "Buzzing",
+ "published_at": "2026-12-31T15:25:44.755Z",
+ "fetched_at": "2026-12-31T19:49:44.317871+00:00",
+ "content": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\nThere is no evidence that the incident had any material impact, with no source code, customer or employee data, models, or model weights stolen or accessed in an unauthorized manner.\nIn a post shared on X, Anthropic CEO Dario Amodei acknowledged the incident, adding the company is making \"security its top priority in the new year.\"\n\"We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future,\" Amodei said.\n\"I continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen. I believe the right response is to greatly ramp up our investment in security, even if it slows down model development.\"\nOn Tuesday, Google said an unknown attacker on December 24 and 25 stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaching a testing environment using a flaw involving an employee credential. It's unclear if the same threat actor is behind the attacks on both Google and Anthropic.\nIn a Form-8K filing with the U.S. Securities and Exchange Commission (SEC), the Alphabet-owned internet giant said it found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\"\nGoogle's disclosure also came two days after French AI company Mistral said it suffered a security incident that impacted a limited number of Vibe sandboxes in early November 2026, urging customers to revoke and replace any credentials or secrets that may have been stored in the affected sandboxes.",
+ "report": {
+  "summary": "Anthropic 称已拦截一起与 Google 代码遭窃事件相似的网络攻击，未造成损失。",
+  "background": "2026 年 12 月底，Google 披露有未知攻击者利用员工凭证相关漏洞闯入测试环境，窃取 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的源代码，并已向 SEC 提交 8-K 文件。两天前，法国 Mistral 也通报其部分 Vibe 沙箱在 11 月初遭到入侵，并建议客户更换凭证。在这一连串事件背景下，路透社援引知情人士称 Anthropic 同样遭到类似攻击，但成功拦截。Anthropic CEO Dario Amodei 在 X 上确认此事，并称这次没被攻破“有运气成分”。这一连串事件涉及三家头部 AI 公司，凸显 AI 模型知识产权已成为国家级攻击者的重点目标。",
+  "key_points": [
+   "Anthropic 成功拦截了攻击，并确认没有源代码、客户数据、员工数据、模型或模型权重被窃取或未授权访问。",
+   "CEO 本人公开承认“挡住攻击和沦为受害者之间有很大运气成分”，显示即便是头部实验室，安全能力也并非绝对可靠。",
+   "值得注意的是，Amodei 的态度发生转变：他强调领先意义不大，如果 IP 和模型能被轻易偷走，并决定大幅加码安全投入，即便放慢模型研发进度。",
+   "Google 的失窃细节：攻击者利用员工凭证漏洞进入测试环境，在 12 月 24 日至 25 日窃取 Gemini 4 的两款模型的代码，但未发现模型篡改或训练数据泄露。",
+   "Mistral 此前也通报部分 Vibe 沙箱被入侵，三家公司在时间上相近，但目前尚不确定是否为同一威胁行为体所为。"
+  ],
+  "impact": "对 AI 行业而言，模型权重与源代码已是国家级网络行动的高价值目标，安全投入从“合规成本”变为竞争要素，实验室可能被迫在研发速度与安全之间重新权衡。对开发者来说，第三方沙箱、测试环境与凭证管理成为最薄弱的环节；使用云上 AI dev 环境时，需要主动轮换密钥，并隔离生产与测试。对普通用户而言，目前没有个人数据泄露的证据，但这类事件会推动 AI 公司加强访问审计与日志透明度，长期有利于用户信任。",
+  "tools": "可关注凭证与密钥管理工具，如 HashiCorp Vault、AWS Secrets Manager；短时凭证与最小权限方案，如 SPIFFE/SPIRE、OIDC 联合身份；供应链与代码仓库扫描工具，如 Sigstore、GitHub Secret Scanning、TruffleHog；以及针对 AI 资产（模型权重、数据集）的访问审计与异常检测平台。企业应重点演练“员工凭证泄露”这一常见攻击路径。"
+ },
+ "lang": "zh"
+}

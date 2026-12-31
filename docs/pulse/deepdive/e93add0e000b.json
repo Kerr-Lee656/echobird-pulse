@@ -1,0 +1,24 @@
+{
+ "id": "e93add0e000b",
+ "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
+ "title": "AI agents find a 26-year-old Linux flaw that gives any user full control",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2026-12-31T19:48:42.726261+00:00",
+ "content": "AI agents have found a security hole that sat in most Linux systems for 26 years. The glibc flaw lets an ordinary user of a computer take full control of it, without a password. Security start-up Wakefield published the details on Tuesday. A fix has been available since 8 December.\nAn attacker cannot use it from the internet alone. They must already have a normal account on the machine, or have broken into one. Wakefield has not reported any real attacks.\nWhat went wrong\nThe bug is in glibc, a library of basic code that almost every Linux program uses. It affects how the system translates error messages into other languages. An attacker can choose a very old text format that hides the end of the message. The program then keeps reading into memory that the attacker controls.\n“For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root, before any password prompt, while testing how it reported an invalid option in UTF-7,” the Wakefield researchers wrote.\nRoot is the account that can do anything on a Linux computer. Su is the command that switches to it, and it normally asks for a password first.\nTwo hours and a couple of cents\nThe agents had full control of a test machine about two hours after they started, according to Wakefield. It says that writing the attack code cost “a couple of cents”. The company does not name the AI model, and four of its researchers signed the work. It has not released the attack code, BleepingComputer reported.\nThat price covers only the attack code, not the search for the bug. Last month, security firm Calif spent less than $200 on AI to find and exploit a flaw in Java.\nAI keeps turning up old bugs like this. In November, Anthropic said that one of its models had found an 18-year-old flaw in the code that starts most servers. One of the Wakefield researchers, Özgün Kültekin, also reported the QEMU bug that made hosting company netcup restart customers’ servers this week.\nIs it really 26 years old?\nPartly. The weak code dates from around 2000. But Wakefield’s attack also relies on two changes made to glibc in 2020. Some older systems, such as CentOS 7, escape this method because their version of glibc came before those changes.\nWho should update\nWakefield took over standard installations of Debian, Ubuntu Desktop, Red Hat Enterprise Linux, Fedora, Amazon Linux 2023, openSUSE, and Arch. The attack does not work every time, but it can be repeated. On Ubuntu, it succeeds within seconds. The slowest system, Red Hat 9, held out for about half an hour on average.\nSome systems are safe. Alpine Linux does not use glibc. Ubuntu’s server and cloud versions are not at risk unless someone has added a language pack. Most container images, the small packages that run many cloud apps, leave out the translations too.\nFor everyone else, the answer is a normal system update. Ubuntu has fixed version 22.04 and later. It still lists three older releases, 16.04, 18.04, and 20.04, as vulnerable. All three are past their standard support period.\nCompanies may have less time for updates like this in future. From 1 January, Anthropic will wait only 30 days, down from 90, before it publishes serious flaws that it reports.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "AI代理发现glibc中潜伏26年的漏洞，普通用户可无密码获取root权限",
+  "background": "Wakefield的一支安全研究团队当地时间周二披露，Linux核心基础库glibc存在一个权限提升漏洞，黑客只要先获得一个普通本地账号，即可在不需要密码的情况下获取root权限。该漏洞藏在系统将错误信息翻译成其他语言的逻辑中，攻击者利用旧式字符集（如UTF-7）让程序持续读取攻击者控制的内存。glibc代码的薄弱环节大约始于2000年，2020年的两次改动使攻击链得以成立，因此“26年”的说法需要打些折扣。修复补丁已于12月8日发布。这并非孤例：11月Anthropic称其模型在多数服务器启动相关代码中发现了18年历史漏洞；上月有安全公司用不到200美元的AI成本挖掘Java漏洞。AI批量发现陈年旧缺陷正在成为新趋势。",
+  "key_points": [
+   "漏洞根子在glibc翻译错误信息时的字符集处理：攻击者指定UTF-7等旧格式，让程序越界读取内存，最终拿到root权限。",
+   "攻击不来自互联网，前提是攻击者已拥有或攻破一个普通本地账号，但一旦得手就能无密码完全控制系统。",
+   "AI代理约两小时拿下测试机，编写攻击代码的成本只有“几分钱”，公司未披露模型，也未公开攻击代码。",
+   "受影响范围广：Debian、Ubuntu桌面版、RHEL、Fedora、Amazon Linux 2023、openSUSE、Arch均被攻破；Ubuntu最快数秒成功，最顽强的RHEL 9平均撑约半小时。",
+   "部分系统幸免：Alpine用musl、Ubuntu服务器和云版未装语言包、多数容器镜像缺翻译文件；Ubuntu 16.04、18.04、20.04仍列为受影响且已过支持期。"
+  ],
+  "impact": "对AI行业而言，这是一次信号：低成本AI代理已能在数小时内独立发现并利用潜伏数十年的系统级漏洞，安全研究的成本曲线正在快速下降。对开发者与运维，最直接的动作是立刻打补丁、核查是否暴露了翻译语言包，并把老旧发行版（16.04、18.04、20.04）的清点提上日程。对普通用户，桌面Linux用户应尽快系统更新。更值得警惕的是流程压力：Anthropic将于1月1日起把严重漏洞的公开等待期从90天缩短到30天，企业修补窗口正被明显压缩。",
+  "tools": "想跟进可关注：Wakefield官方公告与BleepingComputer的报道（攻击代码未公开）；上游glibc的修复提交以及各发行版的CVE公告页面（Ubuntu、Red Hat、SUSE）；同时可观察Anthropic、Google等推进的AI漏洞挖掘项目，以及AI安全代理和模糊测试工具（如OSS-Fuzz与各类大模型辅助审计框架）在真实项目中的应用。企业侧建议引入持续CVE监控和自动化补丁流程，以应对30天披露期。"
+ },
+ "lang": "zh"
+}
