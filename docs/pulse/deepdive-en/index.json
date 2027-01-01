@@ -19582,5 +19582,68 @@
   "site_name": "Hacker News",
   "published_at": "2026-12-31T20:18:15Z",
   "fetched_at": "2027-01-01T01:24:35.273427+00:00"
+ },
+ "cc3eedd955ec": {
+  "id": "cc3eedd955ec",
+  "url": "https://github.com/KeygraphHQ/shannon",
+  "title": "KeygraphHQ/shannon — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2027-01-01T09:42:43.437671+00:00"
+ },
+ "98d36c247c75": {
+  "id": "98d36c247c75",
+  "url": "https://www.apodex.com/flash",
+  "title": "Apodex Flash – AI Foundation Model for Scientific Discovery",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T09:11:08Z",
+  "fetched_at": "2027-01-01T09:42:52.282484+00:00"
+ },
+ "845a16820c09": {
+  "id": "845a16820c09",
+  "url": "https://github.com/openai/codex/issues/71902",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "source": "Hacker News (208pts, 51c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T07:21:10Z",
+  "fetched_at": "2027-01-01T09:43:02.990633+00:00"
+ },
+ "ef678fdad329": {
+  "id": "ef678fdad329",
+  "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+  "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+  "source": "Hacker News (19pts, 1c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T06:52:09Z",
+  "fetched_at": "2027-01-01T09:43:16.954492+00:00"
+ },
+ "11a32fd63d2f": {
+  "id": "11a32fd63d2f",
+  "url": "https://news.ycombinator.com/item?id=51143507",
+  "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+  "source": "Hacker News (5pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T06:10:30Z",
+  "fetched_at": "2027-01-01T09:43:28.552492+00:00"
+ },
+ "045941ad412f": {
+  "id": "045941ad412f",
+  "url": "https://pathguided.com/reports/workhorses",
+  "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+  "source": "Hacker News (63pts, 6c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T02:27:19Z",
+  "fetched_at": "2027-01-01T09:43:44.162534+00:00"
+ },
+ "e4def3455828": {
+  "id": "e4def3455828",
+  "url": "https://latent.space/p/ainews-grok-5/",
+  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+  "source": "Latent Space",
+  "site_name": "Latent Space",
+  "published_at": "2027-01-01T02:03:22.000Z",
+  "fetched_at": "2027-01-01T09:43:52.178381+00:00"
  }
 }
