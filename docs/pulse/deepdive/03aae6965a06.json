@@ -1,0 +1,24 @@
+{
+ "id": "03aae6965a06",
+ "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk",
+ "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2027-01-01T01:22:56.965321+00:00",
+ "content": "US lists which cybersecurity standards are most at risk from AI cracking\nThe NSA and NIST is providing more details from the early-December announcement.\nThe National Security Agency (NSA) has issued a follow-up to its bombshell announcement on AI and cybersecurity. It is urging companies to upgrade their encryption standards to Post-Quantum Cryptography (PQC) \"with an increased sense of urgency and prioritization.\" It also posted a list of which cryptographic standards are at the highest risk of being cracked by AI (if they haven't been already). At the same time, the National Institute of Standards and Technology (NIST) posted a timeline of when these standards will be deprecated.\nAt the start of December, the NSA and Cybersecurity and Infrastructure Security Agency (CISA) published a statement on the risks of AI to common cybersecurity standards. It pointed to the power of frontier AI models, which are now capable of easily smashing the mathematical tasks used to underpin many of these older security protocols. Then, as now, the bodies pushed for the wider industry to switch to Post-Quantum Cryptography — algorithms designed to be resistant to the (at-present theoretical) threat posed by quantum computing.\nReuters quotes an unnamed US official, who said the new announcement was not a sign of panic. Instead, this additional guidance was designed to help \"less well-resourced organizations\" who would need \"a more explicit road map to tackle the upgrade.\" The Financial Times, meanwhile, quoted another unnamed US official who said there was a concern some of these standards are used within the \"critical infrastructure community.\" Either way, it looks as if there will be plenty of IT departments who, if they haven't already, will be spending much of the next month working on this at the expense of literally everything else.",
+ "report": {
+  "summary": "NSA/NIST列AI密码风险清单，敦促升级PQC。",
+  "background": "12月初，NSA与CISA警告前沿AI模型可轻易攻破支撑旧安全协议的数学难题，推动行业转向抗量子计算攻击的后量子密码（PQC）。此次NSA发布后续指引，列出最高风险密码标准，NIST同步给出弃用时间表，并要求企业以更高紧迫性升级。",
+  "key_points": [
+   "NSA发布高风险密码标准清单，指出哪些旧标准最可能已被或将被AI攻破；NIST同步公布弃用时间表，为迁移设定期限。",
+   "官方敦促企业升级到后量子密码PQC，并强调“更高紧迫性和优先级”；PQC旨在抵御未来量子计算威胁，也与AI破解风险相关。",
+   "美方官员称新公告并非恐慌信号，而是为资源较少组织提供更明确的升级路线图，帮助其制定迁移计划。",
+   "另一官员提到担忧部分旧标准仍用于关键基础设施领域，意味着能源、交通、金融等系统可能面临更大暴露面。",
+   "文章指出，许多IT部门可能不得不在接下来一个月投入大量精力处理升级，挤占其他工作。"
+  ],
+  "impact": "对AI行业，前沿模型的双用途能力将更受审查，安全评估与合规要求上升；开发者需尽快盘点加密资产、规划PQC迁移；普通用户短期无感，但关键基础设施若滞后，长期隐私与账号安全风险会上升。",
+  "tools": "可关注NIST PQC标准（ML-KEM/ML-DSA）、OpenSSL OQS provider、liboqs及云厂商密码迁移评估工具，先做资产盘点与试点。"
+ },
+ "lang": "zh"
+}
