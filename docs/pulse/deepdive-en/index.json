@@ -19645,5 +19645,77 @@
   "site_name": "Latent Space",
   "published_at": "2027-01-01T02:03:22.000Z",
   "fetched_at": "2027-01-01T09:43:52.178381+00:00"
+ },
+ "d17b0500bab0": {
+  "id": "d17b0500bab0",
+  "url": "https://github.com/NVIDIA/SkillEvaluator",
+  "title": "NVIDIA/SkillEvaluator — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2027-01-01T18:11:41.149601+00:00"
+ },
+ "9a2b1071758d": {
+  "id": "9a2b1071758d",
+  "url": "https://github.com/genspark-ai/genoffice",
+  "title": "genspark-ai/genoffice — Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+  "source": "GitHub Trending",
+  "site_name": "GitHub Trending",
+  "published_at": null,
+  "fetched_at": "2027-01-01T18:11:49.099761+00:00"
+ },
+ "84992e71ae9f": {
+  "id": "84992e71ae9f",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+  "source": "Hacker News (10pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T17:20:37Z",
+  "fetched_at": "2027-01-01T18:12:14.627590+00:00"
+ },
+ "57df07c8d871": {
+  "id": "57df07c8d871",
+  "url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
+  "title": "Is Michael Burry Right About the A.I. Boom?",
+  "source": "Hacker News (4pts, 2c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T16:32:01Z",
+  "fetched_at": "2027-01-01T18:12:25.406482+00:00"
+ },
+ "bfc3d87dc2d6": {
+  "id": "bfc3d87dc2d6",
+  "url": "https://awfulaitools.com/blog2",
+  "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+  "source": "Hacker News (16pts, 2c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T15:59:54Z",
+  "fetched_at": "2027-01-01T18:12:33.060547+00:00"
+ },
+ "75c77e50ae18": {
+  "id": "75c77e50ae18",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+  "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+  "source": "Hacker News (4pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T15:58:56Z",
+  "fetched_at": "2027-01-01T18:12:41.246882+00:00"
+ },
+ "618540b21fc5": {
+  "id": "618540b21fc5",
+  "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+  "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+  "source": "Hacker News (7pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T15:22:15Z",
+  "fetched_at": "2027-01-01T18:12:53.470408+00:00"
+ },
+ "f4325b9e5af4": {
+  "id": "f4325b9e5af4",
+  "url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+  "title": "As AI Closed in on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
+  "source": "Hacker News (4pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-01T14:14:40Z",
+  "fetched_at": "2027-01-01T18:13:09.997013+00:00"
  }
 }

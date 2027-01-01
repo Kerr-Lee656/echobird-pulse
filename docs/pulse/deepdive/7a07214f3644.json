@@ -1,0 +1,24 @@
+{
+ "id": "7a07214f3644",
+ "url": "https://thenextweb.com/news/starcloud-88000-satellites-fcc-approval-data-centres-space",
+ "title": "Starcloud may launch 88,000 AI satellites, despite problems with its first",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2027-01-01T18:09:26.145437+00:00",
+ "content": "Starcloud can launch up to 88,000 satellites that work as data centres for AI, the US Federal Communications Commission (FCC) decided on Thursday. The start-up, which Nvidia backs, has one satellite in orbit today. The regulator added a safety rule because of problems with it.\nStarcloud must report any fault that stops a satellite from staying in its orbit, or from moving up or down.\n“We place this condition out of an abundance of caution following anomalies on Starcloud’s experimental satellite, Starcloud-1,” the FCC wrote in a footnote.\nThe FCC does not say what went wrong. It says that Starcloud has promised to fix it, and points to a letter that the company sent on 21 December. Starcloud-1 went up in November 2025 with an Nvidia chip on board.\nA very long deadline\nThe new satellites would fly between 600 and 850 kilometres above Earth. Starcloud has until 30 December 2033 to get the first one working. It needs 8,800 by the end of 2035, half of the total by the end of 2038, and all of them by the end of 2040.\nEven the 2035 target is huge. Starlink, the largest satellite network in the world, has about 11,150 satellites today, according to Via Satellite.\nStarcloud wants to move faster than the deadline. It plans to launch its second satellite this year, and its third model in 2028, Via Satellite reported. In August, it raised $250m, partly to book rockets, which are in short supply.\nWhat the FCC turned down\nDarkSky International and two other groups had asked for a full study of the environmental effects of data centres in space. The FCC refused. It said that its rules do not require one, and that worries about satellites burning up in the atmosphere “remain speculative”.\nOthers warned that low orbits are getting crowded. The FCC said that it does not measure the combined risk of collisions from all satellites. It also let Starcloud skip the financial guarantee that satellite operators normally have to provide.\nAstronomers fear that so many satellites will spoil their view of the sky. The FCC said its rules do not protect optical telescopes. Starcloud has promised to work with astronomers, in another letter, dated one day before the approval.\nA growing queue\nThis is the second approval of its kind. In November, the FCC cleared up to 1 million SpaceX satellites. At the time, Starcloud was still waiting. Blue Origin, which wants 51,600, still is.\n“We act today to advance America’s leadership in space and super intelligence,” FCC chairman Brendan Carr said in a statement.\nCompanies like the idea because sunlight is almost constant in some orbits, and there is no power grid to wait for. But heat is hard to get rid of in space, and scientists doubt that it can work on a large scale.\nThe approval does not settle that question. The order says nothing about computing power, cooling, or cost. Starcloud now has 30 days to turn down the licence if it does not like the conditions.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "FCC批准Starcloud部署最多8.8万颗AI算力卫星",
+  "background": "把数据中心搬到太空是AI算力扩张的新想象：某些轨道可几乎持续接收阳光，无需等待地面电网。英伟达投资的初创公司Starcloud目前只有一颗实验卫星Starcloud-1（2025年11月搭载英伟达芯片入轨）。美国联邦通信委员会（FCC）此次批准其最多发射88,000颗卫星，但鉴于Starcloud-1出现异常，新增了故障报告条件。这与FCC去年11月批准SpaceX最多100万颗卫星一脉相承，显示监管层正加速为“太空算力”放行。",
+  "key_points": [
+   "监管放行但加条件：FCC批准最多8.8万颗卫星，因Starcloud-1出现异常，要求公司上报任何导致卫星无法维持轨道或升降轨的故障。",
+   "时间表十分激进：首颗工作卫星要在2033年12月30日前到位，2035年前达到8,800颗，2040年前全部部署完毕，相当于要在十几年内建成“第二个星链”。",
+   "环保与天文担忧被搁置：FCC拒绝做环境影响评估，称卫星在大气层烧毁的担忧“仍属推测”，也承认规则不保护光学望远镜，并免除财务担保。",
+   "竞赛正在加速：SpaceX获批最多百万颗，Blue Origin申请51,600颗仍在等待；Starcloud计划今年发射第二颗卫星，2028年推出第三代。",
+   "技术仍不明朗：批准令未涉及算力、散热和成本，而太空散热困难，科学家怀疑该模式能否大规模落地。"
+  ],
+  "impact": "对AI行业，这为“太空数据中心”打开了政策窗口，但算力、散热与成本尚无答案，短期内更像资本故事。对开发者和云服务商，它提示未来可能出现新的算力供应形态与监管体系，值得关注轨道资源与频谱的竞争。对普通用户，卫星数量激增可能影响天文观测和夜空景观，也带来轨道碰撞与大气烧毁残留物等长期环境隐患。",
+  "tools": "想跟进可关注：FCC IBFS 频谱与卫星许可查询、CelesTrak / Space-Track 的卫星轨道数据、SatChecker 与 Stellarium 等天文观测与卫星干扰追踪工具，以及 Starcloud 官方博客和 Via Satellite 的行业报道。"
+ },
+ "lang": "zh"
+}
