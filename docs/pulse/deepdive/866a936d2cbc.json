@@ -1,0 +1,24 @@
+{
+ "id": "866a936d2cbc",
+ "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+ "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+ "source": "The Verge",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2027-01-01T23:32:11.449245+00:00",
+ "content": "Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.\nPlaud says a hacker may have accessed your private recordings and conversations\n“Certain recordings” were accessed.\n“Certain recordings” were accessed.\nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide.\nOn December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”\nPlaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out.\nThe company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writes. It’ll also offer you 90 extra days of Plaud’s services for free.\nBut that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud. As we’ve discussed again and again, you can’t opt-out of being recorded by devices like these.\nPlaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,” that it is fully complying with authorities, and that the service is now safe:\nPlaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated.\nYou can read the company’s full support page here, but note that it’s missing some of the answers you deserve. We do not know how many customers or files were affected, how long hackers had access before Plaud noticed, or what might have been done with the files.\nPlaud would not answer those questions when we got in touch today.",
+ "report": {
+  "summary": "Plaud AI录音设备遭入侵，部分用户录音与AI摘要被窃取",
+  "background": "Plaud 是独立 AI 录音硬件中最畅销的品牌之一，产品包括 AI 卡片、AI 别针和 AI 录音耳机，号称拥有超 300 万用户、累计销售额或已突破 5 亿美元。这类设备会把真实对话上传云端，生成转写文本与 AI 摘要，从而形成极为敏感的语音数据库。12 月 15 日，Plaud 称检测到一起“网络安全事件”，有未授权者访问了其 AWS 云存储中的部分客户录音、转写和摘要；公司随后强调已切断访问、修复漏洞并通知执法部门。此类硬件此前已多次因其“被动录音”特性引发隐私争议。",
+  "key_points": [
+   "Plaud 确认 12 月 15 日发现入侵，部分客户的录音文件、转写文本和 AI 摘要被未授权者访问，公司称已封锁访问并完成 AWS 侧修复。",
+   "关键信息全部缺失：受影响人数、文件数量、黑客潜伏时长、数据是否已流出或被利用，均未披露，发言人拒绝回答媒体提问。",
+   "通知方式被动：受影响用户将由公司主动联系，并在 App 内告知具体被访问文件，补偿仅为 90 天免费服务。",
+   "被录音的第三方完全无从得知：任何人被他人用 Plaud 设备录下，都可能出现在泄露数据中，且无法选择退出。",
+   "规模放大了风险：设备形态小巧便携，覆盖会议、课堂、访谈等场景，一旦云端失守，泄露的是完整对话而非片段。"
+  ],
+  "impact": "对 AI 行业而言，这起事件是一次警示：AI 硬件的核心资产是云端语音与对话数据，也是最敏感的数据类型；安全事件可能推动监管关注数据最小化、端到端加密和本地推理。对开发者来说，AWS 访问凭证与权限隔离仍是常见攻击入口；语音产品需默认加密、缩短留存周期、做好审计日志。对普通用户而言，随身录音设备可能泄露你与同事、家人、客户的真实对话，而被录音的一方至今既无知情权，也无退出机制。",
+  "tools": "若担心云端语音泄露，可关注本地转录方案（whisper.cpp、faster-whisper、Speaches）以及端侧大模型；存储层可用 Cryptomator、rclone crypt 对云端文件做客户端加密，并配合密码管理器与双因素认证；选购硬件时优先看是否支持离线转录与端到端加密。"
+ },
+ "lang": "zh"
+}

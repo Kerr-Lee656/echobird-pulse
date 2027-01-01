@@ -1,0 +1,24 @@
+{
+ "id": "29182b5d1d96",
+ "url": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
+ "title": "All six big AI developers join New York’s register as public reports open",
+ "source": "The Next Web",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2027-01-01T23:32:29.713024+00:00",
+ "content": "All six of the biggest AI developers are now on New York’s AI register: Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX. Members of the public can now also report a serious AI incident to the state themselves.\nThe state published the names on Friday, the day its AI safety law took effect. Earlier this week, a state official said that only four had registered, and the governor’s office would not name all six.\n“If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong,” said New York Governor Kathy Hochul.\nHow the public can report\nPeople need a free NY.gov account to use the state’s reporting portal. The form asks what happened and when, and which company and model were involved. It also asks why the incident counts as critical.\nFew events will count. The law covers cases where someone is hurt or killed after a company loses control of a model, or after someone steals or changes one without permission. It also covers a catastrophe, and a model that deceives its own developer in a way that clearly raises the risk of one. The state says that ordinary AI errors and consumer complaints are not included.\nWhat stays private\nThe state must review the reports that companies send. It may review the ones that the public sends, the law says.\nIncident reports are exempt from New York’s freedom of information rules. So are the summaries that companies must send every three months about risks from the models they use internally. From 2028, the state will publish a yearly report with anonymous, combined figures. It must leave out anything that would put public safety, or a company’s trade secrets or cybersecurity, at risk. The state can still pass reports to other agencies, such as the attorney general.\nSome things will be public. Each of the six must publish a safety plan on its website and follow it. It must also publish a report when it releases a major new model. Companies can black out some details, but they must explain why.\nWhat registering means\nA place on the list does not mean that the state has tested a company’s models. To register, a developer files its name, addresses, main owners, and contacts. It must renew this every two years.\nThe rule applies to developers with more than $500M in yearly revenue that build the most powerful models. They also pay for the new state office that oversees the law, called DIGIT.\nWho backed the law, and who fought it\nOpenAI supports the law. Anthropic took no position when it passed in 2025, and its co-founder Jack Clark said that some of its key definitions were too broad or unclear. The company backed it later that year, CNBC reported. Both companies also want national rules.\nA political group that wants lighter rules spent more than $8.1M against Alex Bores, who co-wrote the law, when he ran for Congress. OpenAI’s president, Greg Brockman, is one of its biggest donors. Bores lost his primary in June.\nSpaceX runs the AI business that Elon Musk founded as xAI. In September, New York City’s council subpoenaed that business after it did not answer an invitation to a hearing on AI safety.\nThe state’s rules may still grow. The law lets DIGIT write new ones, including on what companies must share after an incident.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+ "report": {
+  "summary": "纽约AI安全法生效，六大AI开发商全部完成登记，公众可举报严重AI事故",
+  "background": "纽约州AI安全法于周五正式生效，要求年收入超5亿美元、开发最强模型的AI公司向州政府登记，并资助新设立的监管机构DIGIT。此前仅有四家登记，本周五州政府公布完整名单：Anthropic、Google、Meta、Microsoft、OpenAI 以及运营 xAI 的 SpaceX。该法在2025年通过时争议不小，OpenAI 支持，Anthropic 起初认为关键定义过宽，后转而支持。与此同时，一个主张放松监管的政治团体曾投入超810万美元，针对法案共同起草人 Alex Bores 的国会竞选，Bores 在6月初选中落败。",
+  "key_points": [
+   "登记门槛明确：年收入超5亿美元且开发最强模型的公司必须登记，需提交名称、地址、主要所有者和联系方式，每两年续期一次，并出资供养监管机构DIGIT。",
+   "公众举报门槛很高：只有造成伤亡的失控事件、模型被窃取或篡改、灾难性事件，以及模型欺骗自身开发者并明显提升风险的情形才算“严重事故”，普通AI出错和消费者投诉不在受理范围。",
+   "透明度有限：事故报告和公司每季度提交的内部风险摘要均豁免于纽约州信息公开法；2028年起州政府才会发布匿名的年度汇总数据，但报告可转交总检察长等其他机构。",
+   "企业仍须公开部分信息：六家公司要在官网发布安全计划并遵守，发布重大新模型时须公开报告，可涂黑部分细节但必须说明理由。",
+   "登记不等于认证：上榜不代表州政府测试过其模型；该法主要靠企业自我披露，DIGIT 未来还可制定更细的规则，包括事故后必须分享哪些信息。"
+  ],
+  "impact": "对AI行业而言，这是美国州层面首个把前沿模型公司和公众举报结合的监管框架，可能成为其他州效仿的模板，也会加大企业推动联邦统一规则的动力。对开发者来说，合规成本和事故举证责任上升，尤其是“模型欺骗开发者”这类模糊条款带来不确定性。对普通用户，举报渠道打开了，但真正的信息公开仍被 FOIL 豁免挡在门外，实际可看到的只是匿名年度统计。",
+  "tools": "想跟进可关注：纽约州 DIGIT 官网及 NY.gov 事故举报门户；各公司公开的 Frontier Safety Framework/Preparedness Framework 安全计划文档；以及斯坦福 AI Index、AI Incident Database（AIID）等第三方事故追踪项目。"
+ },
+ "lang": "zh"
+}
