@@ -1,0 +1,30 @@
+{
+ "id": "3a5f0b844c04",
+ "url": "https://sift.com/data-request/",
+ "title": "Show HN: Find out what of your Claude chat data is stored at Sift",
+ "source": "Hacker News (3pts, 2c)",
+ "site_name": "Hacker News",
+ "published_at": "2027-01-02T13:13:10Z",
+ "fetched_at": "2027-01-02T13:34:21.442570+00:00",
+ "content": "Data Rights Request\nIn order to process your rights request, please complete this form. Subject to where you are located, or which privacy laws are applicable, further information may be provided, or required. If you have questions, please reach out to our support team at [email protected].\nSubmit Request",
+ "report": {
+  "summary": "A Show HN post directs Claude users to Sift's data rights request form to check whether their AI chat data is held by the data broker.",
+  "background": "AI chat transcripts have become a new category of personal data, and consumers increasingly want to know who holds copies. Data brokers and people-search sites aggregate information from breaches, ad-tech trackers, public records and third-party sharing, and AI prompts can leak into that ecosystem when services share data with vendors, analytics partners or advertisers. US state privacy laws (CCPA/CPRA in California and similar statutes in a dozen-plus states) and GDPR in Europe give individuals the right to know what data a company holds, to request deletion and to opt out of sale or sharing. Companies are required to provide a request mechanism, which is why pages like Sift's exist. The Show HN post is a community-driven awareness effort: rather than a product launch, it points people to an official Data Rights Request form so they can discover for themselves whether their Claude conversations or related identifiers surfaced at a data broker.",
+  "key_points": [
+   "The submission is essentially a link to Sift's 'Data Rights Request' form, a standard compliance page used to submit privacy requests under laws like CCPA/CPRA and GDPR, not a custom privacy auditing tool.",
+   "The page itself is generic and thin: it asks users to complete a form, notes that additional information may be required depending on jurisdiction, and gives a support email for questions. No specifics about Claude or AI data are listed.",
+   "The underlying claim worth testing is whether AI chat data — prompts, account identifiers, or derived profiles — can end up in data broker databases via analytics, advertising or third-party sharing pipelines.",
+   "The practical takeaway for users is procedural: file a data subject access request, ask for categories of data, sources and recipients, then follow with a deletion or opt-out request if anything unexpected appears.",
+   "Because the post originated on Hacker News, treat the premise as a prompt for verification rather than a confirmed finding; the linked form does not confirm that Sift holds any Claude chat data."
+  ],
+  "impact": "For the AI industry, this signals rising scrutiny of what happens to chat logs after the session ends — whether prompts are shared with vendors, used for training, or passed to ad-tech partners. Developers building AI apps should assume regulators and users will ask for data maps and deletion workflows, and should design retention limits and logging hygiene accordingly. For regular users, the practical lesson is that privacy rights are exercised, not assumed: submitting access requests to services you use — and to brokers you have never heard of — is now a reasonable habit, especially if you paste sensitive material into chatbots. The demo also highlights a gap: there is no consumer-friendly way to trace how AI prompts propagate across third parties.",
+  "tools": [
+   "YourDigitalRights.org and JustGetMyData.com — free generators for GDPR/CCPA access and deletion emails.",
+   "Incogni, DeleteMe and Optery — paid data broker removal services with recurring scans.",
+   "Anthropic's privacy controls — disable training on your conversations and export your Claude data.",
+   "Have I Been Trained? and Have I Been Pwned — check whether your content or credentials leaked.",
+   "State AG privacy portals (e.g., California Privacy Protection Agency) for escalating unfulfilled requests."
+  ]
+ },
+ "lang": "en"
+}

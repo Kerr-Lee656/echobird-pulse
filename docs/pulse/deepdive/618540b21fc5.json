@@ -1,0 +1,24 @@
+{
+ "id": "618540b21fc5",
+ "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+ "title": "NSA公布AI已削弱的加密算法，毁了各地的新年前夜计划 - The Register",
+ "source": "www.theregister.com",
+ "site_name": "Buzzing",
+ "published_at": "2027-01-02T06:51:37.364Z",
+ "fetched_at": "2027-01-02T13:33:43.494068+00:00",
+ "content": "AI\n- As AI cranks up datacenter voltage, solid-state transformers take the strain Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them\n- Less power, less complexity, less latency: Lambda sings praise for CPO switching OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech\n- interview MariaDB welcomes AI-assisted contributions, but wants humans accountable Open source database community takes cues from PostgreSQL as it courts developers\n- What evil lurks in the hearts of LLMs? AI forensics is on the case Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?\n- South Korean memory giant SK Hynix earmarks $10B for AI expansion Oh, you thought this was good news for memory pricing? Check back in three to five years\nInfosec\n- NSA names the crypto algos AI has weakened, ruins NYE plans everywhere Sorry, security teams: You've got a lot of work to do\n- PWNED Phishers created fake video conference to fool CEO into giving up his password Be wary when someone asks you to download an update over Telegram\n- Anthropic under fire for hoovering up metadata on Claude users The Claudefather is watching\n- Starlink praised for quick patch of RCE vuln in Dishy terminal Researchers gained full control of the device without needing physical access\n- Hollywood-style cyberattacks became a reality in 2026, thanks to AI 'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg\nFOSS\n- Linux Mint and Deepin both turn 27 amid distro release flurry Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more\n- ManxOS steps onto the stage to honor the Isle of Man Whole new digital sovereignty-focused remix of Kubuntu with added AI\n- AI-free Haiku OS seeing lots of AI-related activity Plus it has a whole new family of LLM-assisted forks\n- If you must vibe code, here are some projects we'd like to see Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind\n- LibreOffice downloads and donations surge as Europe grows wary of US tech Maybe threats, tariffs, and capricious policies aren't great for business\n- SQLite 3.55.0 ends the database's entirely human-written run Creator turns to coding assistants as AI-generated bug reports swamp small team",
+ "report": {
+  "summary": "NSA公布被AI削弱加密算法清单，安全团队年末被迫临时加班改密码学配置",
+  "background": "原文仅为《The Register》年终盘点中的一条标题及副题，正文细节未展开，但指向一个清晰趋势：AI正从两个方向冲击密码学——一是加速对弱算法、短密钥和错误实现的搜索与破解；二是催生对「现在收集、以后解密」的担忧，推动机构提前向抗量子与强算法迁移。NSA此前已通过CNSA 2.0给出后量子迁移时间表，此次点名「被AI削弱的算法」等于给全球安全团队下了一份年终整改清单，而发布时间恰逢跨年假期，运维人手最紧，形成典型的「节日补丁危机」。",
+  "key_points": [
+   "NSA以清单形式点名被AI削弱的加密算法，本质是给出明确的「禁用/限期淘汰」名单，而非泛泛的威胁预警。",
+   "影响面覆盖TLS、VPN、SSH、代码签名、固件与遗留系统，企业需要先做加密资产盘点（CBOM），才能知道哪些地方踩了雷。",
+   "AI的威胁不在「瞬间破解AES」，而在于加速漏洞挖掘、口令猜解、旁路与实现缺陷利用，以及压低密码分析的人力门槛。",
+   "跨年发布让安全团队在假期被打断，暴露了多数组织缺乏加密算法可替换的「敏捷迁移」预案与自动化配置管理。",
+   "NSA点名往往被解读为供应商与合规的风向标，后续大概率会有对应的采购要求与审计项跟进。"
+  ],
+  "impact": "对AI行业，密码学从「静态基础设施」变成需要持续跟踪AI攻击能力的动态风险面，模型能力评估要新增密码分析维度；对开发者，硬编码旧算法、跳过密钥轮换、依赖默认配置的做法会被点名，库与SDK的加密套件升级将成为常规运维；对普通用户，最直观的是更多「强制改密码、重新登录、固件升级」的打扰，以及长期隐私数据被提前泄露的隐性风险。",
+  "tools": "可关注：NIST后量子标准ML-KEM/ML-DSA/SLH-DSA及NIST IR 8547迁移指南；NSA CNSA 2.0清单；OpenSSL 3.5+的PQC与混合密钥交换（X25519MLKEM768）；liboqs与OQS-Provider；IBM CBOMkit用于生成加密资产清单；Keyfactor、SandboxAQ AQtive Guard等加密发现与治理平台。"
+ },
+ "lang": "zh"
+}

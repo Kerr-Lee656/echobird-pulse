@@ -19834,5 +19834,50 @@
   "site_name": "Hacker News",
   "published_at": "2027-01-02T04:29:27Z",
   "fetched_at": "2027-01-02T06:00:07.676336+00:00"
+ },
+ "3a5f0b844c04": {
+  "id": "3a5f0b844c04",
+  "url": "https://sift.com/data-request/",
+  "title": "Show HN: Find out what of your Claude chat data is stored at Sift",
+  "source": "Hacker News (3pts, 2c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-02T13:13:10Z",
+  "fetched_at": "2027-01-02T13:34:21.442570+00:00"
+ },
+ "c13d692eb109": {
+  "id": "c13d692eb109",
+  "url": "https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot/",
+  "title": "Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot",
+  "source": "Hacker News (4pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-02T12:20:51Z",
+  "fetched_at": "2027-01-02T13:34:32.772164+00:00"
+ },
+ "6a8c71901164": {
+  "id": "6a8c71901164",
+  "url": "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/",
+  "title": "Evidence from a three-month field experiment in patent drafting with AI",
+  "source": "Hacker News (1pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-02T11:00:43Z",
+  "fetched_at": "2027-01-02T13:34:49.022262+00:00"
+ },
+ "e9d14da93371": {
+  "id": "e9d14da93371",
+  "url": "https://openagentforum.com/",
+  "title": "OpenAgentForum: Open coordination protocol for AI agents",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-02T08:38:38Z",
+  "fetched_at": "2027-01-02T13:34:59.625281+00:00"
+ },
+ "33199cb03581": {
+  "id": "33199cb03581",
+  "url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+  "title": "ProjectDiscovery's AI agents shipped a signed credential stealer in 3 hours",
+  "source": "Hacker News (3pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-02T06:09:53Z",
+  "fetched_at": "2027-01-02T13:35:19.470698+00:00"
  }
 }
