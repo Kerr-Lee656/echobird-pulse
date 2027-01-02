@@ -1,0 +1,24 @@
+{
+ "id": "3c2e048a8917",
+ "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
+ "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2027-01-02T05:59:05.855962+00:00",
+ "content": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach\nThe AI notetaking company said it is notifying affected customers by email.\nAI notetaking company Plaud has disclosed a recent cybersecurity incident in which it says an unauthorized actor accessed \"certain recordings, transcriptions, and AI summaries belonging to a subset of our customers.\" The incident was discovered on December 15 and affected \"a limited portion\" of Plaud's AWS cloud storage, according to a security notice published on its website. The company says it is working with law enforcement and independent cybersecurity experts, and that the unauthorized access has been remediated.\nPlaud users who were affected by the incident have been notified by email, according to the company. \"The information affected varies by individual,\" the company wrote in its notice. \"To date, we have no evidence that the affected data has been misused in any way.\" Plaud hasn't yet provided customers with information on the specific files of theirs that were accessed but says it is \"working to determine what file-specific information we can provide securely.\"\nFor affected personal and team workspaces, Plaud says it is giving those users 90 days of membership for free \"as a gesture of goodwill.\" Users can find more information about the breach here. Plaud says it will update the page as it learns more about the incident.",
+ "report": {
+  "summary": "Plaud数据泄露：部分用户录音与AI摘要被访问",
+  "background": "Plaud 是一家做 AI 录音与会议笔记的公司，产品会将语音转成文字并生成 AI 摘要，因此云端存有大量敏感对话数据。此次事件于 12 月 15 日被发现，涉及 AWS 云存储中有限部分数据，包括部分用户的录音、转写和 AI 摘要。公司称已修复未授权访问，正配合执法与独立安全专家调查，并通过邮件通知受影响用户。",
+  "key_points": [
+   "事件于12月15日被发现，影响Plaud在AWS云存储中的有限部分，涉及录音、转写和AI摘要。",
+   "Plaud称受影响信息因用户而异，目前没有证据表明数据被滥用，但尚未说明具体哪些文件被访问。",
+   "公司已邮件通知受影响用户，并与执法部门和独立安全专家合作，未授权访问已得到修复。",
+   "受影响个人和团队工作区用户获得90天免费会员，作为善意补偿。",
+   "事件凸显AI会议记录产品在云端存储敏感语音和文本时的安全与合规风险。"
+  ],
+  "impact": "对AI行业而言，AI笔记类产品需更重视云存储权限、加密、审计和泄露披露机制；对开发者而言，应审查第三方云服务、转写与AI摘要链路的数据安全；对普通用户而言，应避免在AI笔记中存放高度敏感内容，关注官方通知，检查共享工作区权限，必要时删除或迁移数据。",
+  "tools": "可关注Plaud官方安全公告与账户通知；评估本地转写工具如Whisper、私有化部署方案，以及云安全审计工具如AWS CloudTrail、IAM Access Analyzer；同时启用双因素认证和密码管理器。"
+ },
+ "lang": "zh"
+}

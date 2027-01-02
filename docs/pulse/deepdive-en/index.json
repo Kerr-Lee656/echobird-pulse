@@ -19789,5 +19789,50 @@
   "site_name": "Hacker News",
   "published_at": "2027-01-01T18:57:20Z",
   "fetched_at": "2027-01-01T23:34:27.188521+00:00"
+ },
+ "7de25cbf94bf": {
+  "id": "7de25cbf94bf",
+  "url": "https://arxiv.org/abs/2612.49404",
+  "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2027-01-02T05:00:00.000Z",
+  "fetched_at": "2027-01-02T05:59:25.837524+00:00"
+ },
+ "dd4d8ae52b48": {
+  "id": "dd4d8ae52b48",
+  "url": "https://arxiv.org/abs/2612.50198",
+  "title": "Superhuman AI for real-world multiplayer poker",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2027-01-02T05:00:00.000Z",
+  "fetched_at": "2027-01-02T05:59:35.215061+00:00"
+ },
+ "29268a1d4b87": {
+  "id": "29268a1d4b87",
+  "url": "https://arxiv.org/abs/2612.50691",
+  "title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2027-01-02T05:00:00.000Z",
+  "fetched_at": "2027-01-02T05:59:46.340913+00:00"
+ },
+ "70352c039637": {
+  "id": "70352c039637",
+  "url": "https://arxiv.org/abs/2612.50941",
+  "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+  "source": "arXiv cs.AI",
+  "site_name": "arXiv cs.AI",
+  "published_at": "2027-01-02T05:00:00.000Z",
+  "fetched_at": "2027-01-02T05:59:56.776628+00:00"
+ },
+ "e3bce4aee724": {
+  "id": "e3bce4aee724",
+  "url": "https://github.com/GautamSharma-coder/checkvalve",
+  "title": "Show HN: Checkvalve – Local-first Rust security proxy and MCP sandbox",
+  "source": "Hacker News (2pts, 0c)",
+  "site_name": "Hacker News",
+  "published_at": "2027-01-02T04:29:27Z",
+  "fetched_at": "2027-01-02T06:00:07.676336+00:00"
  }
 }

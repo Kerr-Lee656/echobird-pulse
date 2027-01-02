@@ -1,0 +1,24 @@
+{
+ "id": "c25e8fdbe083",
+ "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+ "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+ "source": "Engadget",
+ "site_name": "TechURLs",
+ "published_at": null,
+ "fetched_at": "2027-01-02T05:58:07.775370+00:00",
+ "content": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor\nThe data includes chat titles, page addresses and device locations.\nJust days after Anthropic removed device fingerprinting code from Claude apps, the company has revealed another privacy issue. In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it uses for fraud detection. The company also explained that mobile location data was also shared \"in some limited cases.\"\nAnthropic said that Sift assured it that chat titles were not used to train its own models. What's more, the company said that chat titles weren't shared with other aspects of its services, specifically noting the info wasn't shared with Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal, Claude Desktop in third-party mode and Claude for Government. The affected areas are Claude on the web and Claude Desktop (all plans, June 2024-December 2026), Claude Code on the web (January 2026-May 2026), Claude Code on Claude Desktop (January 2026-December 2026) and Claude Duet on the web and in Claude Desktop (September 2026-December 2026).\n\"Sift doesn't need all this data, and we shouldn't have sent it,\" the article stated. \"We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\"\nThe company also said that page addresses from links with a pre-filled prompt were also erroneously shared with Sift. In terms of location data, Anthropic explained that Sift may have collected a user's device location, if they had given the Claude mobile app location access, from September 2025 to July 2026.\nAnthropic is urging users to make sure their Claude apps on iOS and Android are up to date (version 1.260709 or later). It says that Claude and Claude Duet users on the web or in Claude Desktop should refresh all open tabs and restart Desktop. The company is currently performing an audit on the data it shares will the rest of its vendors, according to the article, and will provide updates as they're available. There's no mention of how many users were affected, or if those users will be notified directly.",
+ "report": {
+  "summary": "Anthropic承认误将部分Claude用户数据发给反欺诈商",
+  "background": "Anthropic几天前刚移除Claude应用中的设备指纹代码，随后又在支持文章中披露新的隐私问题：用于反欺诈的第三方供应商Sift收到了不应发送的Claude用户数据。事件发生在AI助手加速商业化、企业客户对数据流向高度敏感的背景下，第三方供应商的数据最小化、合同约束与合规审计正成为生成式AI公司的关键治理议题。",
+  "key_points": [
+   "误发数据包括聊天、项目和Artifact标题，带预填提示的链接页面地址，以及部分用户的移动设备位置信息。",
+   "受影响范围覆盖Claude网页版与桌面版多个套餐，以及Claude Code网页版、桌面版和Claude Duet的特定时段。",
+   "Anthropic称Sift保证聊天标题未用于训练其自有模型，且相关数据未流向Claude API、Bedrock、Vertex AI、Foundry、终端版Claude Code、第三方模式桌面版及政府版。",
+   "Anthropic承认Sift不需要这些数据、公司本不应发送，正在修复并推动Sift删除相关数据，同时审计其他供应商的数据共享情况。",
+   "官方建议iOS/Android用户升级至1.260709或更高版本，网页版和桌面版用户刷新标签页并重启应用；未披露受影响人数或是否逐一通知。"
+  ],
+  "impact": "对AI行业而言，第三方供应商的数据边界和透明度将成为合规审查重点，企业采购会更关注数据流向与删除机制。对开发者，Claude API及主流云平台未受影响，但需重新审视自身产品的供应商数据映射和日志脱敏。对普通用户，聊天标题和位置数据可能暴露敏感信息，应尽快更新应用、检查位置权限，并谨慎在标题和链接中写入隐私内容。",
+  "tools": "关注Claude官方支持文章和隐私中心更新；检查iOS/Android位置权限并升级应用。企业可用Microsoft Presidio等开源PII识别工具审计日志与供应商数据流，配合DPA、数据最小化配置和删除确认机制。"
+ },
+ "lang": "zh"
+}
